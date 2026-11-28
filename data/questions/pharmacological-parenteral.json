@@ -16,17 +16,17 @@
    "stem": "A 68-year-old client with atrial fibrillation takes warfarin. Five days ago the client started ciprofloxacin for a urinary tract infection. This morning the INR is 5.4 (the usual target is 2.0 to 3.0). The client has no bleeding, and the blood pressure is normal. Which action should the nurse take first?",
    "options": [
     "Give the scheduled warfarin dose and recheck the INR tomorrow.",
-    "Give vitamin K intravenously right away.",
     "Hold the warfarin dose until the provider has been contacted, and report the INR and the new antibiotic.",
-    "Tell the client to stop taking the ciprofloxacin without calling anyone."
+    "Give vitamin K intravenously right away.",
+    "Tell the client to stop taking the ciprofloxacin without calling anyone, and to take the warfarin as usual at the normal time tonight."
    ],
    "optionRationales": [
     "Incorrect. The INR is far above the target, so another dose raises the risk of bleeding. Ciprofloxacin can increase the effect of warfarin.",
-    "Incorrect. Vitamin K is the antidote for warfarin, but it is given on the provider's order, and IV vitamin K is kept for serious bleeding. This client is not bleeding.",
     "Correct. The antibiotic is a likely cause of the rise in INR. The provider decides on the dose, repeat INR and whether vitamin K is needed.",
+    "Incorrect. Vitamin K is the antidote for warfarin, but it is given on the provider's order, and IV vitamin K is kept for serious bleeding. This client is not bleeding.",
     "Incorrect. Stopping an antibiotic is the prescriber's decision, and the infection would be left untreated."
    ],
-   "key": 2,
+   "key": 1,
    "rationale": "Many antibiotics, including ciprofloxacin, increase the effect of warfarin and raise the INR. An INR of 5.4 is well above 2.0 to 3.0, so the bleeding risk is high even though the client is not bleeding now. The nurse holds the dose and notifies the provider.",
    "needsReview": false
   },
@@ -44,25 +44,25 @@
    "difficulty": 3,
    "stem": "A 74-year-old client with heart failure takes digoxin 0.125 mg daily and furosemide. The client reports nausea, poor appetite and seeing yellow-green halos around lights. Which findings indicate digoxin toxicity or increase the risk of it? Select all that apply.",
    "options": [
-    "Apical heart rate 48/min",
     "Serum potassium 3.1 mmol/L [3.1 mEq/L]",
-    "Serum digoxin level 3.1 ng/mL [4.0 nmol/L]",
     "Serum potassium 4.4 mmol/L [4.4 mEq/L]",
+    "Serum digoxin level 3.1 ng/mL [4.0 nmol/L]",
+    "Apical heart rate 48/min",
     "Apical heart rate 76/min",
     "Serum digoxin level 1.0 ng/mL [1.3 nmol/L]"
    ],
    "optionRationales": [
-    "Correct. Bradycardia is a common sign of digoxin toxicity.",
     "Correct. Low potassium (often from furosemide) makes digoxin toxicity more likely.",
-    "Correct. The usual therapeutic range is about 0.5 to 2.0 ng/mL [0.6 to 2.6 nmol/L], so this level is toxic.",
     "Incorrect. This is a normal potassium level.",
+    "Correct. The usual therapeutic range is about 0.5 to 2.0 ng/mL [0.6 to 2.6 nmol/L], so this level is toxic.",
+    "Correct. Bradycardia is a common sign of digoxin toxicity.",
     "Incorrect. A normal heart rate does not suggest toxicity.",
     "Incorrect. This level is within the usual therapeutic range."
    ],
    "key": [
     0,
-    1,
-    2
+    2,
+    3
    ],
    "rationale": "Digoxin has a narrow safe range. Nausea, visual changes (such as yellow-green halos) and a slow heart rate point to toxicity, and low potassium makes it more likely. The nurse holds the dose and reports the findings and laboratory results to the provider.",
    "needsReview": false
@@ -204,17 +204,17 @@
    "stem": "An adult client is to receive 1 unit of packed red blood cells. The nurse checks the client's IV access. Which access is the most appropriate to use?",
    "options": [
     "A 24-gauge catheter in the back of the hand.",
-    "A 20-gauge catheter in the forearm with brisk blood return and no redness or swelling.",
     "A catheter that is infusing 5% dextrose in water, with the blood run in through a Y-tubing.",
+    "A 20-gauge catheter in the forearm with brisk blood return and no redness or swelling.",
     "A catheter at the wrist with bruising and tenderness around the insertion site."
    ],
    "optionRationales": [
     "Incorrect. A very small catheter slows the flow and can damage the red cells. Most policies call for a larger catheter for adults.",
-    "Correct. A large enough catheter in a healthy site allows blood to run safely. The exact size is set by facility policy, often 18 to 20 gauge for adults.",
     "Incorrect. Dextrose solutions can make red cells clump or burst. Only 0.9% sodium chloride is compatible with blood.",
+    "Correct. A large enough catheter in a healthy site allows blood to run safely. The exact size is set by facility policy, often 18 to 20 gauge for adults.",
     "Incorrect. The site must be intact. A painful or bruised site may be leaking and could be infiltrated."
    ],
-   "key": 1,
+   "key": 2,
    "rationale": "Blood products need a patent, appropriately sized catheter in an intact site, and only 0.9% sodium chloride may be run with them.",
    "needsReview": false
   },
@@ -326,7 +326,7 @@
     {
      "options": [
       "the product and unit number, the start and end times, the volume given, and the vital signs before, during and after",
-      "only that the blood was given without problems",
+      "only that the blood was given without problems and that the client agreed to the transfusion at the start of the shift this morning",
       "the donor's name and address"
      ],
      "key": 0,
@@ -334,11 +334,11 @@
     },
     {
      "options": [
-      "the client's response, any reaction and the actions taken, and the two people who completed the identity check",
       "that no more blood tests are needed because the unit was given",
-      "the reason the client's hemoglobin was low, as the nurse's own diagnosis"
+      "the reason the client's hemoglobin was low, as the nurse's own diagnosis of the anemia, and the plan for further treatment",
+      "the client's response, any reaction and the actions taken, and the two people who completed the identity check"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Evaluating the response and recording who verified the product are part of the record. A follow-up hemoglobin is usually ordered, and the nurse does not make medical diagnoses."
     }
    ],
@@ -361,16 +361,16 @@
    "options": [
     "Flush the catheter with 10 mL of 0.9% sodium chloride to clear the air.",
     "Help the client sit upright in a chair and reassess in 10 minutes.",
-    "Clamp or pinch the catheter, place the client on the left side with the head lowered, give oxygen and call for help.",
-    "Remove the catheter and hold pressure on the site."
+    "Remove the catheter and hold pressure on the site.",
+    "Clamp or pinch the catheter, place the client on the left side with the head lowered, give oxygen and call for help."
    ],
    "optionRationales": [
     "Incorrect. Flushing could push air farther into the circulation.",
     "Incorrect. This delays treatment of a possible air embolism, which is life-threatening.",
-    "Correct. Closing the catheter stops more air from entering, and the other actions support breathing and bring help quickly.",
-    "Incorrect. Removing the catheter is not the first step and can let more air enter. The provider decides when to remove it."
+    "Incorrect. Removing the catheter is not the first step and can let more air enter. The provider decides when to remove it.",
+    "Correct. Closing the catheter stops more air from entering, and the other actions support breathing and bring help quickly."
    ],
-   "key": 2,
+   "key": 3,
    "rationale": "Sudden shortness of breath, chest pain and a fast heart rate after a disconnection suggest an air embolism. The nurse closes the catheter, gives oxygen and calls for help. The traditional teaching is to turn the client onto the left side with the head lowered.",
    "needsReview": true,
    "reviewKind": "clinical",
@@ -390,28 +390,28 @@
    "difficulty": 2,
    "stem": "A client is going home with a peripherally inserted central catheter (PICC) for 6 weeks of IV antibiotics. Which instructions should the nurse include? Select all that apply.",
    "options": [
-    "Keep the dressing clean, dry and in place, and cover it with a waterproof cover when showering.",
+    "If the dressing gets damp, change it yourself with any clean bandage.",
     "Report redness, swelling, pain, drainage or fever to the care team right away.",
-    "Clean your hands before touching the catheter or the dressing.",
     "Report swelling of the arm, new arm pain or shortness of breath at once.",
+    "Keep the dressing clean, dry and in place, and cover it with a waterproof cover when showering.",
     "Soak your arm in a bath or swimming pool to keep the site clean.",
     "Lift heavy objects with the PICC arm to keep the arm strong.",
-    "If the dressing gets damp, change it yourself with any clean bandage."
+    "Clean your hands before touching the catheter or the dressing."
    ],
    "optionRationales": [
-    "Correct. A wet or loose dressing increases the risk of infection.",
+    "Incorrect. The dressing must be changed with sterile technique by a trained person. The client should call the care team.",
     "Correct. These can be signs of a catheter infection.",
-    "Correct. Hand hygiene is the most important way to prevent infection.",
     "Correct. These can be signs of a blood clot in the arm or lung.",
+    "Correct. A wet or loose dressing increases the risk of infection.",
     "Incorrect. Soaking exposes the site to germs and loosens the dressing.",
     "Incorrect. Heavy lifting or strain can move the catheter. The care team will tell the client what activity is safe.",
-    "Incorrect. The dressing must be changed with sterile technique by a trained person. The client should call the care team."
+    "Correct. Hand hygiene is the most important way to prevent infection."
    ],
    "key": [
-    0,
     1,
     2,
-    3
+    3,
+    6
    ],
    "rationale": "Teaching about a central catheter covers keeping the site dry and clean, hand hygiene, and when to report signs of infection or a blood clot.",
    "needsReview": false
@@ -469,55 +469,55 @@
    "condition": {
     "prompt": "Condition most likely experienced by the client",
     "options": [
-     "Central line-associated bloodstream infection",
      "Air embolism",
+     "Central line-associated bloodstream infection",
      "Catheter occlusion"
     ],
-    "key": 0,
+    "key": 1,
     "optionRationales": [
-     "Correct. Fever, chills, an infected exit site and a very low neutrophil count point to an infection that has reached the bloodstream.",
      "Incorrect. An air embolism causes sudden shortness of breath and chest pain, not fever and a pus-filled exit site.",
+     "Correct. Fever, chills, an infected exit site and a very low neutrophil count point to an infection that has reached the bloodstream.",
      "Incorrect. An occlusion makes the catheter hard to flush or draw from. It does not cause fever or an infected exit site."
     ]
    },
    "actions": {
     "prompt": "Actions the nurse should take (select 2)",
     "options": [
-     "Notify the provider right away and prepare to collect blood cultures before any antibiotic is given.",
-     "Prepare to give the prescribed IV antibiotics promptly once the cultures have been taken.",
      "Flush the catheter hard with 0.9% sodium chloride to clear it.",
+     "Notify the provider right away and prepare to collect blood cultures before any antibiotic is given.",
      "Give acetaminophen and recheck the temperature in 4 hours.",
-     "Apply a warm compress over the exit site."
+     "Apply a warm compress over the exit site.",
+     "Prepare to give the prescribed IV antibiotics promptly once the cultures have been taken."
     ],
     "keys": [
-     0,
-     1
+     1,
+     4
     ],
     "optionRationales": [
-     "Correct. Fever with a very low neutrophil count is an emergency, and cultures should be taken before antibiotics.",
-     "Correct. Prompt antibiotics improve survival in infection with a low neutrophil count.",
      "Incorrect. Forceful flushing could push infected material into the bloodstream.",
+     "Correct. Fever with a very low neutrophil count is an emergency, and cultures should be taken before antibiotics.",
      "Incorrect. Treating only the fever and waiting hides the problem and delays urgent treatment.",
-     "Incorrect. A warm compress does not treat a bloodstream infection and delays care."
+     "Incorrect. A warm compress does not treat a bloodstream infection and delays care.",
+     "Correct. Prompt antibiotics improve survival in infection with a low neutrophil count."
     ]
    },
    "parameters": {
     "prompt": "Parameters the nurse should monitor (select 2)",
     "options": [
      "Temperature, heart rate, blood pressure and oxygen saturation",
-     "Level of consciousness and urine output",
      "Bowel sounds",
+     "Level of consciousness and urine output",
      "Range of motion of the neck",
      "Appetite"
     ],
     "keys": [
      0,
-     1
+     2
     ],
     "optionRationales": [
      "Correct. These show whether the infection is progressing to sepsis.",
-     "Correct. Confusion and low urine output are early signs of poor perfusion.",
      "Incorrect. Bowel sounds are not a priority here.",
+     "Correct. Confusion and low urine output are early signs of poor perfusion.",
      "Incorrect. Neck movement is not related to this problem.",
      "Incorrect. Appetite is not a priority while the client may be developing sepsis."
     ]
@@ -840,18 +840,18 @@
    "difficulty": 2,
    "stem": "A client with a deep vein thrombosis has taken warfarin for several days. Which laboratory result shows the expected therapeutic effect of the medication?",
    "options": [
+    "INR 2.4",
     "aPTT 35 seconds (control 30 seconds)",
     "Platelet count 250 × 10⁹/L",
-    "INR 1.0",
-    "INR 2.4"
+    "INR 1.0"
    ],
    "optionRationales": [
+    "Correct. For most clients on warfarin, including those with a deep vein thrombosis, the target INR is 2.0 to 3.0.",
     "Incorrect. The aPTT is used to monitor heparin, not warfarin.",
     "Incorrect. A normal platelet count does not measure the effect of warfarin.",
-    "Incorrect. An INR of 1.0 is the normal value for someone who is not on warfarin, so the drug is not yet having its full effect.",
-    "Correct. For most clients on warfarin, including those with a deep vein thrombosis, the target INR is 2.0 to 3.0."
+    "Incorrect. An INR of 1.0 is the normal value for someone who is not on warfarin, so the drug is not yet having its full effect."
    ],
-   "key": 3,
+   "key": 0,
    "rationale": "Warfarin is monitored with the INR (target 2.0 to 3.0 for most conditions). Heparin is monitored with the aPTT.",
    "needsReview": false
   },
@@ -869,26 +869,26 @@
    "difficulty": 2,
    "stem": "A nurse is about to give a medication that the nurse has never given before. Which information should the nurse review before giving the first dose? Select all that apply.",
    "options": [
+    "The main adverse effects, contraindications and interactions with the client's other medications.",
     "The drug's usual action and why it was ordered for this client.",
     "The usual dose range and route, and whether the ordered dose is within it.",
-    "The main adverse effects, contraindications and interactions with the client's other medications.",
-    "Any laboratory tests or vital signs to check before the dose or to monitor afterward.",
     "A coworker's memory of what the drug is for, without checking a reference.",
-    "The drug company's advertising material."
+    "The drug company's advertising material.",
+    "Any laboratory tests or vital signs to check before the dose or to monitor afterward."
    ],
    "optionRationales": [
+    "Correct. This is needed to give the drug safely and to monitor the client.",
     "Correct. The nurse should know what effect to expect and whether it fits the client's condition.",
     "Correct. This helps catch ordering and calculation errors.",
-    "Correct. This is needed to give the drug safely and to monitor the client.",
-    "Correct. Some drugs have values that must be checked first, such as the heart rate or potassium level.",
     "Incorrect. Memory can be wrong. A current drug reference or the pharmacist is a reliable source.",
-    "Incorrect. Advertising is not an unbiased or complete source of safety information."
+    "Incorrect. Advertising is not an unbiased or complete source of safety information.",
+    "Correct. Some drugs have values that must be checked first, such as the heart rate or potassium level."
    ],
    "key": [
     0,
     1,
     2,
-    3
+    5
    ],
    "rationale": "Before giving an unfamiliar drug, the nurse uses a reliable source, such as a drug reference or the pharmacist, to learn its action, dose, adverse effects, interactions and monitoring needs.",
    "needsReview": false
@@ -993,17 +993,17 @@
    "blanks": [
     {
      "options": [
-      "below",
       "within",
-      "above"
+      "above",
+      "below"
      ],
-     "key": 0,
+     "key": 2,
      "why": "38 seconds is about 1.3 times the control (38 ÷ 30), which is lower than 1.5 times the control (45 seconds). The heparin effect is below the target."
     },
     {
      "options": [
       "report the result and adjust the infusion according to the heparin protocol or the provider's order",
-      "stop the infusion and give protamine sulfate",
+      "stop the infusion and give protamine sulfate, as a precaution, until the next blood test result comes back",
       "keep the rate the same and recheck in 24 hours"
      ],
      "key": 0,
@@ -1030,7 +1030,7 @@
     "Ask another nurse to sign the medication record after the dose has been given.",
     "Ask a second qualified nurse to check the insulin type, the dose and the pen or syringe setting independently before it is given, and then document.",
     "Tell the second nurse the dose that was calculated and ask whether it looks right.",
-    "Skip the check because the nurse has given this dose many times."
+    "Skip the second check because the nurse has given this dose of insulin to this client many times and the meal tray has already arrived, so a delay would be unsafe."
    ],
    "optionRationales": [
     "Incorrect. The check must happen before the dose is given. Signing afterward cannot prevent an error.",
@@ -1106,20 +1106,20 @@
    "blanks": [
     {
      "options": [
+      "pour the unused drug into the sink without anyone watching, because the amount is small and wasting it is quick",
       "have a second licensed nurse watch the unused drug being wasted, and both should sign the record",
-      "pour the unused drug into the sink without anyone watching",
       "keep the vial in a pocket for the client's next dose"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A witness at the waste protects the client, the staff and the supply of a controlled drug. Wasting it alone, or keeping it, leaves room for diversion."
     },
     {
      "options": [
-      "document the dose given and the amount wasted, and make sure the controlled-substance record matches",
-      "wait until the end of the shift to record the waste",
-      "leave the record blank because the dose was small"
+      "wait until the end of the shift to record the waste, when there is more time to complete all the documentation",
+      "leave the record blank because the dose was small",
+      "document the dose given and the amount wasted, and make sure the controlled-substance record matches"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Controlled drugs must be recorded when they are taken, given and wasted, so that the count is always correct. Delaying or skipping the record is a serious breach."
     }
    ],
@@ -1212,18 +1212,18 @@
    "difficulty": 3,
    "stem": "A client receiving 0.9% sodium chloride through a forearm IV catheter reports burning at the site. The nurse finds the area cool, pale and swollen, and the infusion is running slowly. What should the nurse do first?",
    "options": [
-    "Flush the catheter with 10 mL of 0.9% sodium chloride to check that it is working.",
+    "Flush the catheter with 10 mL of 0.9% sodium chloride to check that it is working, and then restart the infusion.",
     "Slow the infusion and recheck the site in 1 hour.",
-    "Stop the infusion, remove the catheter, assess the site and restart the IV in another site as ordered.",
-    "Apply a warm compress and keep the infusion running."
+    "Apply a warm compress and keep the infusion running.",
+    "Stop the infusion, remove the catheter, assess the site and restart the IV in another site as ordered."
    ],
    "optionRationales": [
     "Incorrect. Flushing a catheter that has infiltrated puts more fluid into the tissue.",
     "Incorrect. Continuing the infusion into the tissue increases swelling and can damage the tissue.",
-    "Correct. A cool, pale, swollen site with a slow infusion indicates infiltration. The infusion must be stopped and the catheter removed.",
-    "Incorrect. The infusion must be stopped first. Continuing it puts more fluid into the tissue."
+    "Incorrect. The infusion must be stopped first. Continuing it puts more fluid into the tissue.",
+    "Correct. A cool, pale, swollen site with a slow infusion indicates infiltration. The infusion must be stopped and the catheter removed."
    ],
-   "key": 2,
+   "key": 3,
    "rationale": "Infiltration (fluid leaking into the tissue) causes a cool, pale, swollen, sometimes painful site and a slowed infusion. The nurse stops the infusion, removes the catheter, assesses and treats the site, and restarts the IV elsewhere.",
    "needsReview": false
   },
@@ -1362,18 +1362,18 @@
    "blanks": [
     {
      "options": [
-      "premixed by the pharmacy and given by an infusion pump, never by IV push",
       "drawn up from a concentrated vial at the bedside and pushed slowly",
+      "premixed by the pharmacy and given by an infusion pump, never by IV push",
       "run by gravity so that it goes in faster"
      ],
-     "key": 0,
+     "key": 1,
      "why": "Concentrated potassium given too fast can stop the heart. A premixed bag on a pump controls the rate. Pushing it, or letting it run by gravity, can deliver a deadly dose."
     },
     {
      "options": [
       "watch the heart rhythm and the IV site for pain or infiltration, and recheck the potassium as ordered",
       "stop all monitoring once the infusion has started",
-      "increase the rate if the client says the site burns"
+      "increase the rate if the client says the site burns, so that the drug is finished sooner and the pain ends"
      ],
      "key": 0,
      "why": "Potassium irritates veins and affects the heart, so the nurse watches the site, the rhythm and the follow-up level. Burning means the rate may be too fast or the site has a problem, so the nurse slows or stops and checks, never speeds up."
@@ -1396,18 +1396,18 @@
    "difficulty": 3,
    "stem": "A client 6 hours after surgery asks for a PRN dose of morphine for pain rated 8/10. The nurse finds the client very drowsy and hard to wake, with a respiratory rate of 8/min and an oxygen saturation of 89% on room air. What should the nurse do first?",
    "options": [
-    "Give the morphine as ordered because the pain is 8/10.",
     "Withhold the morphine, stimulate the client, give oxygen and call for urgent help.",
+    "Give the morphine as ordered, because the pain is 8/10 and the provider has written the order for this client.",
     "Give half the dose and recheck in 30 minutes.",
     "Document the findings and give the morphine after the shift change."
    ],
    "optionRationales": [
-    "Incorrect. Morphine further slows breathing. This client already shows signs of opioid-related respiratory depression.",
     "Correct. The priority is breathing. The provider may order naloxone, and the nurse prepares for it.",
+    "Incorrect. Morphine further slows breathing. This client already shows signs of opioid-related respiratory depression.",
     "Incorrect. Even a half dose can worsen respiratory depression.",
     "Incorrect. This delays the response to a life-threatening problem."
    ],
-   "key": 1,
+   "key": 0,
    "rationale": "Before every opioid dose, the nurse assesses pain, breathing rate and level of sedation. A slow respiratory rate with sedation is a sign of respiratory depression. The opioid is withheld, breathing is supported, and help is called.",
    "needsReview": false
   },
@@ -1640,17 +1640,17 @@
    "stem": "A client's parenteral nutrition (PN) bag is empty at 02:00, and the next bag has not arrived from the pharmacy. What should the nurse do?",
    "options": [
     "Stop the infusion and wait for the next bag to arrive.",
-    "Hang a dextrose solution as ordered or per protocol, check the blood glucose, and call the pharmacy.",
     "Hang 0.9% sodium chloride at the same rate.",
+    "Hang a dextrose solution as ordered or per protocol, check the blood glucose, and call the pharmacy.",
     "Use the leftover bag from yesterday."
    ],
    "optionRationales": [
     "Incorrect. Stopping a high-dextrose infusion suddenly can cause rebound hypoglycemia.",
-    "Correct. A dextrose infusion (often 10%) prevents low blood glucose until the new bag arrives, and the glucose is checked.",
     "Incorrect. Saline does not supply the glucose that the body has become used to.",
+    "Correct. A dextrose infusion (often 10%) prevents low blood glucose until the new bag arrives, and the glucose is checked.",
     "Incorrect. Old or unlabeled bags are not sterile or safe and may not match the order."
    ],
-   "key": 1,
+   "key": 2,
    "rationale": "PN gives a large amount of glucose. If it is stopped suddenly, the client can become hypoglycemic. The nurse obtains and gives a dextrose solution as ordered or per protocol, checks the blood glucose and notifies the pharmacy.",
    "needsReview": false
   },
@@ -1668,26 +1668,26 @@
    "difficulty": 3,
    "stem": "A client who cannot absorb nutrients after bowel surgery will go home on parenteral nutrition. Which teaching points should the nurse include? Select all that apply.",
    "options": [
-    "The solution gives nutrition directly into a vein because the bowel cannot absorb enough.",
     "Check your temperature daily and report fever, chills or redness at the catheter site.",
+    "If the pump alarms, add water to the bag so that the solution runs faster.",
+    "The solution gives nutrition directly into a vein because the bowel cannot absorb enough.",
     "Use clean, aseptic technique every time you connect or disconnect the tubing.",
     "Check your blood glucose as taught and report readings that are too high or too low.",
-    "If the pump alarms, add water to the bag so that the solution runs faster.",
     "You can stop the infusion any time you feel full, with no need to tell the care team."
    ],
    "optionRationales": [
-    "Correct. Clients who understand why they need PN take part better in their care.",
     "Correct. Infection is a major risk with PN and a central catheter.",
+    "Incorrect. Nothing is ever added to a PN bag at home, and the rate is set only by the care team.",
+    "Correct. Clients who understand why they need PN take part better in their care.",
     "Correct. Careful technique prevents infection.",
     "Correct. PN can cause high blood glucose, and stopping it suddenly can cause low blood glucose.",
-    "Incorrect. Nothing is ever added to a PN bag at home, and the rate is set only by the care team.",
     "Incorrect. Stopping PN suddenly can cause low blood glucose, and changes to the schedule need the care team."
    ],
    "key": [
     0,
-    1,
     2,
-    3
+    3,
+    4
    ],
    "rationale": "Home PN teaching covers why it is needed, infection prevention, aseptic technique, glucose monitoring, and never changing the bag or rate without the care team.",
    "needsReview": false
