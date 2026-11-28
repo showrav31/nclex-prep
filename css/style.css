@@ -304,3 +304,19 @@ body.timing .wrap{padding-bottom:calc(var(--nav) + 64px + env(safe-area-inset-bo
 .centry.cnew{border-color:var(--amber)}
 .newtag{font-size:.7rem;font-weight:700;background:var(--asoft);color:var(--amber);border-radius:6px;padding:1px 6px;margin-left:4px}
 tr.cnew td,tr.cnew th{background:var(--asoft)}
+
+/* ---- mock exam (js/mock.js) ---- */
+.mockbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;margin-bottom:4px;background:var(--card);border-bottom:1px solid var(--line)}
+.mockbar>*{white-space:nowrap;font-size:.88rem}
+.mockbar .btn{padding:6px 10px;min-height:36px}
+.mkclock{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.mkclock.low{color:var(--rose)}
+.mkbanner{background:var(--asoft);border:1px solid var(--tipline);border-radius:12px;padding:10px 12px;font-size:.9rem;color:var(--ink)}
+.mkchart{width:100%;height:auto;display:block;margin:8px 0;font-size:10px}
+.mkchart text{fill:var(--muted)}
+.mkband{fill:var(--teal);opacity:.16}
+.mkline{fill:none;stroke:var(--teal);stroke-width:2;stroke-linejoin:round}
+.mkpass{stroke:var(--rose);stroke-width:1.5;stroke-dasharray:5 4}
+.mkmin{stroke:var(--muted);stroke-width:1;stroke-dasharray:2 3}
+.mkbar1{fill:var(--teal2)}
+.mkaxis{stroke:var(--line);stroke-width:1}

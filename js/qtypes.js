@@ -211,6 +211,7 @@ function reviewHtml(q, z) {
 
 function drawQ() {
   const z = QZ;
+  if (z.mode === "mock") return mockDraw(z); // js/mock.js: no score, no feedback
   if (z.i >= z.list.length) return finishQuiz();
   const q = z.list[z.i], k = kindOf(q);
   if (z.selFor !== z.i) { z.sel = initSel(q); z.selFor = z.i; }

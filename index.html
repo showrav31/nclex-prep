@@ -145,6 +145,7 @@
   <div class="seg" id="practiceTabs">
     <button data-sub="drill">Quiz</button>
     <button data-sub="cases">Cases</button>
+    <button data-sub="mock">Mock</button>
     <button data-sub="cards">Cards</button>
     <button data-sub="mistakes">Mistakes</button>
   </div>
@@ -167,6 +168,11 @@
   <div class="sub" id="cases">
     <div class="card tip">Case studies are like the Next Generation NCLEX cases: one client, six questions, one for each step of clinical judgment. New information appears as you go, and <b>you cannot go back</b> to an earlier question. At the end you see your score for each step.</div>
     <div class="card" id="caseList"></div>
+  </div>
+
+  <div class="sub" id="mock">
+    <div id="mockHomeWrap"><div class="card" id="mockHome"></div><div class="card" id="mockHistory"></div></div>
+    <div class="card" id="mockRun" hidden></div>
   </div>
 
   <div class="sub" id="cards">
@@ -260,6 +266,8 @@
 <script src="js/syllabus.js"></script>
 <script src="js/qtypes.js"></script>
 <script src="js/cases.js"></script>
+<script src="js/mockengine.js"></script>
+<script src="js/mock.js"></script>
 <script src="js/ecg.js"></script>
 <script src="js/flashcards.js"></script>
 <script src="js/notes.js"></script>
