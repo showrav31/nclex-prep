@@ -66,6 +66,7 @@ if ("serviceWorker" in navigator) {
 function start() {
   $("loading").hidden = true;
   renderCats(); renderPlanInfo(); renderFilter(); renderFacts(); drawCat(); renderCJ(); renderPrio(); renderTypes(); renderDay();
+  progBackfill();
   renderQuick(); renderCan(); renderSettings(); renderLook();
   document.querySelectorAll("#tabbar button").forEach(b => b.onclick = () => go(b.dataset.go));
   document.querySelectorAll("#learnTabs button").forEach(b => b.onclick = () => go("learn", b.dataset.sub));
@@ -109,7 +110,8 @@ function show() {
     if (cur === "mistakes") renderMistakes();
   }
   if (screen === "home") renderHome();
-  if (screen === "progress") { renderLog(); renderCJAcc(); renderPhases(); renderWeek(); renderBadges(); }
+  if (screen === "progress") { renderMyProgress(); renderLog(); renderCJAcc(); renderPhases(); renderWeek(); renderBadges(); }
+  if (screen === "more") renderPlaceCard();
   if (pendingScroll) { const el = pendingScroll; pendingScroll = null; el.scrollIntoView({ block: "start" }); }
   else window.scrollTo(0, 0);
 }
@@ -178,7 +180,7 @@ function renderHome() {
   $("hWeek").innerHTML = week.map(c => `<i class="${c}"></i>`).join("");
   $("hDue").textContent = dueCount();
   $("hMin").textContent = Object.values(S.study[dayKey()] || {}).reduce((a, b) => a + b, 0);
-  renderTask();
+  renderPlaceCard(); renderWeekly(); renderTask(); renderFocus();
   renderStats();
 }
 
@@ -192,60 +194,7 @@ function renderStats() {
   $("sAcc").textContent = n ? Math.round(c / n * 100) + "%" : "–";
 }
 
-/* Today's study task: one topic a day, picked from her own ratings.
-   Weak topics first, then topics not rated yet (rotating categories), then OK, then review. */
-function todayTask() {
-  const d = dayKey(), t = S.task;
-  if (t && t.d === d && TOPIC[t.topic]) return t;
-  const all = [];
-  CATS.forEach(c => c.topics.forEach(tp => all.push({ c: c.id, id: tp.id, v: S.lv[tp.id] || 0 })));
-  const n = Math.floor(Date.parse(d + "T00:00:00Z") / 864e5);
-  const by = v => all.filter(x => x.v === v);
-  const weak = by(1), fresh = by(0), ok = by(2);
-  let p, why;
-  if (weak.length) { p = weak[n % weak.length]; why = "weak"; }
-  else if (fresh.length) {
-    const cats = [...new Set(fresh.map(x => x.c))], c = cats[n % cats.length];
-    p = fresh.find(x => x.c === c); why = "new";
-  }
-  else if (ok.length) { p = ok[n % ok.length]; why = "ok"; }
-  else { p = all[n % all.length]; why = "review"; }
-  S.task = { d, topic: p.id, why, done: false };
-  persist();
-  return S.task;
-}
-
-function renderTask() {
-  const t = todayTask(), topic = TOPIC[t.topic], cat = CAT[topic.cat], m = S.minutes || 30;
-  const nq = Q.filter(q => catOf(q) === cat.id).length;
-  const qn = Math.min(nq, m <= 15 ? 5 : m <= 30 ? 10 : m <= 45 ? 15 : 20);
-  const read = Math.max(5, m - Math.round(qn * 1.5) - (m >= 60 ? 10 : 0));
-  const why = { weak: "You marked this <b>Weak</b>, so let's make it stronger.", new: "A topic you haven't rated yet.", ok: "Rated <b>OK</b>: let's push it to Confident.", review: "Everything is Confident! Quick review to keep it fresh." }[t.why];
-  const v = S.lv[t.topic] || 0;
-  let h = `<h3><span>📌 Today's study task</span><span class="pill ${t.done ? "done" : ""}">${t.done ? "Done ✔" : "~" + m + " min"}</span></h3>
-  <div class="topicname">${topic.name}</div><div class="note">${cat.name} · ${why}</div>`;
-  if (t.done) {
-    h += `<p style="margin:12px 0 4px">🎉 <b>Done for today!</b> Come back tomorrow to keep your streak going.</p>
-    <div class="row"><button class="btn ghost" onclick="startQuiz('${cat.id}')">Practise more</button><button class="btn ghost" onclick="taskDone(false)">Undo</button></div>`;
-  } else {
-    h += `<ol>
-    <li>📖 <b>Review the topic</b> for about ${read} min in your textbook or notes. <a href="#" onclick="event.preventDefault();openTopic('${t.topic}')">Open the topic: learning points</a></li>
-    ${qn ? `<li>✍️ <b>Answer ${qn} questions</b> on ${cat.short}.<br><button class="btn" style="margin-top:6px" onclick="startQuiz('${cat.id}',${qn},true)">Start practice ▶</button></li>` : ""}
-    ${m >= 60 ? `<li>🧪 <b>10 min quick review</b>: <a href="#learn/quick">lab values & drug suffixes</a></li>` : ""}
-    <li>📝 <a href="#" onclick="event.preventDefault();editTopicNote('${t.topic}')">${S.notes[t.topic] && S.notes[t.topic].text ? "Open my notes" : "Write notes"} on this topic</a> · ⏱️ <a href="#" onclick="event.preventDefault();openTimer('${t.topic}')">Start the study timer</a></li>
-    <li>⭐ <b>How do you feel about it now?</b><div class="lvl" style="margin-top:6px">${["Weak", "OK", "Confident"].map((l, i) => `<button class="s${i + 1} ${v == i + 1 ? "on" : ""}" onclick="rateTask(${i + 1})">${l}</button>`).join("")}</div></li>
-    </ol><button class="btn block" onclick="taskDone(true)">✔ I've done today's task</button>`;
-  }
-  $("hTask").className = "card task" + (t.done ? " done" : "");
-  $("hTask").innerHTML = h;
-}
-
-function rateTask(v) { setLv(todayTask().topic, v, true); renderTask(); }
-function taskDone(done) {
-  const t = todayTask(); t.done = done;
-  if (done) markActive();
-  save(); renderHome();
-}
+/* Today's plan (adaptive): todayTask(), renderTask(), startPlan(), rateTask(), taskDone() are in js/progress.js. */
 function openCat(cid) {
   pendingScroll = $("c-" + cid);
   if (pendingScroll) pendingScroll.classList.add("open");
@@ -319,6 +268,7 @@ $("qstart").onclick = () => startQuiz();
 
 function finishQuiz() {
   if (QZ.mode === "case") return finishCase(); // js/cases.js
+  if (QZ.mode === "place") return finishPlacement(); // js/progress.js
   const z = QZ, p = Math.round(z.score / z.list.length * 100);
   S.sessions.push({ d: dayKey(), q: z.list.length, c: z.score, cat: z.mode === "retry" ? "Mistakes" : z.cat ? CAT[z.cat].short : "All", cid: z.mode === "retry" ? "mistakes" : z.cat || "all" });
   let taskMsg = "";
@@ -335,10 +285,6 @@ function renderLog() {
   const L = S.sessions.slice(-30);
   $("chart").innerHTML = L.map(r => { const a = Math.round(r.c / r.q * 100); return `<div class="${a < 60 ? "low" : ""}" style="height:${Math.max(a, 3)}%" title="${r.d}: ${a}%"></div>`; }).join("") || '<span class="note" style="margin:auto">No sessions yet</span>';
   $("hist").innerHTML = S.sessions.slice(-8).reverse().map(r => `<tr><td>${r.d}</td><td>${r.cat}</td><td>${r.c}/${r.q}</td><td>${Math.round(r.c / r.q * 100)}%</td></tr>`).join("");
-  $("catAcc").innerHTML = CATS.map(c => {
-    const s = S.stat[c.id], a = s ? Math.round(s.c / s.n * 100) : null;
-    return `<div class="catrow"><span>${c.name}</span><div class="bar" style="margin:0"><i style="width:${a || 0}%;${a !== null && a < 60 ? "background:var(--rose)" : ""}"></i></div><b style="text-align:right">${a === null ? "–" : a + "%"}</b></div>`;
-  }).join("");
 }
 
 /* ---------- EXAM GUIDE ---------- */

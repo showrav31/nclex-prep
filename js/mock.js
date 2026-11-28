@@ -188,6 +188,7 @@ function mockFinish() {
     const q = qById(x.id), ok = x.g === x.m; if (ok) right++;
     if (!q) return;
     recordAnswer(q, ok);
+    progRecord(q, { got: x.g, max: x.m }, d);
     const cid = catOf(q), s = S.stat[cid] || (S.stat[cid] = { n: 0, c: 0 }); s.n++; if (ok) s.c++;
   });
   if (items.length) S.sessions.push({ d, q: items.length, c: right, cat: M ? M.name : "Mock", cid: "mock" });
