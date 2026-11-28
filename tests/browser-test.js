@@ -26,7 +26,7 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 6;
+const LATEST = 7;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
@@ -273,7 +273,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 6, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 7, T.adv), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -634,6 +634,122 @@ const V5 = {
     const dark = await p.evaluate(() => { const t = getComputedStyle(document.querySelector("#quiz svg.ecg .tr")).stroke, bg = getComputedStyle(document.querySelector("#quiz svg.ecg")).backgroundColor; return { t, bg }; });
     check(dark.t !== dark.bg && /rgb/.test(dark.t), "in dark mode the trace and the strip background are different colours: " + dark.t + " on " + dark.bg);
     check(p.errs.length === 0, "no console errors (ECG)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // K. Case studies (Practice > Cases): 12 unfolding cases, 6 questions each, results by step, mistakes, Progress card
+  {
+    const CASEFILE = JSON.parse(fs.readFileSync(path.join(root, "data/casestudies.json"), "utf8")).caseStudies;
+    const STEP_IDS = ["recognize-cues", "analyze-cues", "prioritize-hypotheses", "generate-solutions", "take-action", "evaluate-outcomes"];
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Cases", exam: "2028-07-01" });
+    await p.waitForSelector("#home.on");
+    await p.goto(U + "#practice/cases"); await p.waitForSelector("#cases.on #caseList .item");
+    check((await p.$$("#caseList .item")).length === 12 && CASEFILE.length === 12, "the Cases list shows all 12 case studies");
+    check(await noSideScroll(p), "the case list has no sideways scroll at 360px");
+    check(CASEFILE.every(c => c.questions.length === 6 && c.questions.every((q, i) => q.cjStep === STEP_IDS[i])), "every case has 6 questions, one per clinical judgment step, in order");
+    check(CASEFILE.filter(c => ["Pediatric", "Maternity", "Older adult"].includes(c.group)).length >= 2, "at least 2 cases are pediatric, maternity or older adult");
+
+    // case 1 in detail: tabs, unfolding information, no going back
+    const c1 = CASEFILE[0];
+    await p.click("#caseList .item:nth-child(1) button");
+    await p.waitForSelector("#drill.on #quiz #caseWrap");
+    check(await p.evaluate(() => QZ.mode === "case" && QZ.list.length === 6), "starting a case plays its 6 questions as one run");
+    check((await p.$$eval("#caseWrap .ctab", els => els.map(e => e.textContent.trim().replace(/\s+/g, " ")))).join("|") === "Nurses' notes|Vital signs|Lab results|Orders and medications|History and physical", "the 5 exhibit tabs are shown, named like the real exam");
+    const nNotes1 = (await p.$$("#caseWrap .centry")).length;
+    await p.click('#caseWrap .ctab:has-text("Lab results")');
+    check((await p.textContent("#caseWrap .cbody")).includes("Nothing here yet"), "a tab with no information yet says so (labs appear later in the case)");
+    check(await p.$$eval("#quiz button", bs => !bs.some(b => /previous|go back|back/i.test(b.textContent))), "there is no way to go back to an earlier question");
+    check(await noSideScroll(p), "question 1 has no sideways scroll");
+    await tapRight(p, c1.questions[0]);
+    await p.click('#quiz button:has-text("Submit")');
+    check((await p.textContent("#quiz .rat b")).includes("Correct"), "case question 1: the right answer shows Correct");
+    check((await p.textContent("#quiz")).includes("Scoring:"), "the review states the scoring method");
+    await p.click('#quiz button:has-text("Next question")');
+    await p.waitForSelector("#quiz #caseWrap");
+    check((await p.textContent("#quiz")).includes("question 2 of 6"), "after Next the case moves to question 2");
+    check((await p.$$("#caseWrap .ctab .dot")).length >= 1, "tabs with new information show a dot at question 2");
+    await p.click('#caseWrap .ctab:has-text("Lab results")');
+    check((await p.textContent("#caseWrap .cbody")).includes(c1.tabs.find(t => t.id === "labs").entries[0].title.slice(0, 20)) && (await p.$$("#caseWrap .newtag")).length >= 1, "new information appears with a 'New' tag (labs at question 2)");
+    check(await noSideScroll(p), "question 2 with its lab table has no sideways scroll");
+    await p.click('#caseWrap .ctab:has-text("Nurses")');
+    const notesTab = c1.tabs.find(t => t.id === "notes").entries;
+    check(nNotes1 === notesTab.filter(e => e.from <= 1).length && (await p.$$("#caseWrap .centry")).length === notesTab.filter(e => e.from <= 2).length && notesTab.some(e => e.from > 2), "the Nurses' notes show only what has appeared so far, and the case adds more notes later");
+
+    // every case, answered correctly on screen, question by question
+    let allTapOk = true;
+    for (let ci = 0; ci < CASEFILE.length; ci++) {
+      const c = CASEFILE[ci];
+      await p.goto(U + "#practice/cases"); await p.waitForSelector("#cases.on #caseList .item");
+      await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+      await p.click(`#caseList .item:nth-child(${ci + 1}) button`);
+      await p.waitForSelector("#drill.on #quiz #caseWrap");
+      for (let qi = 0; qi < 6; qi++) {
+        const q = c.questions[qi];
+        if (!(await noSideScroll(p))) { allTapOk = false; check(false, `${q.id}: sideways scroll before answering`); }
+        for (const tb of ["Vital signs", "Orders and medications", "History and physical", "Nurses' notes"]) { await p.click(`#caseWrap .ctab:has-text("${tb}")`); if (!(await noSideScroll(p))) { allTapOk = false; check(false, `${q.id}: tab ${tb} scrolls sideways`); } }
+        await tapRight(p, q);
+        await p.click('#quiz button:has-text("Submit")');
+        if (!(await p.textContent("#quiz .rat b")).includes("Correct")) { allTapOk = false; check(false, `${q.id}: right answer not marked Correct`); }
+        if (!(await noSideScroll(p))) { allTapOk = false; check(false, `${q.id}: sideways scroll after answering`); }
+        await p.click('#quiz button:has-text("' + (qi < 5 ? "Next question" : "See results") + '")');
+      }
+      await p.waitForSelector("#quiz h2");
+      const head = await p.textContent("#quiz h2");
+      const max = await p.evaluate(id => S.cases[id] && S.cases[id].last.max, c.id);
+      if (!new RegExp(`^${max} / ${max} points \\(100%\\)`).test(head.trim())) { allTapOk = false; check(false, `${c.id}: result shows "${head.trim()}"`); }
+      if ((await p.$$("#quiz details.whyall")).length !== 6 || (await p.$$("#quiz table.exh tr")).length !== 7) { allTapOk = false; check(false, `${c.id}: the result needs 6 step rows and 6 rationales`); }
+    }
+    check(allTapOk, "all 12 cases: every question draws without sideways scroll, in every tab, and the right answers give Correct and a 100% result");
+    const st1 = await state(p);
+    check(CASEFILE.every(c => st1.cases[c.id] && st1.cases[c.id].last.steps.length === 6 && st1.cases[c.id].best.got === st1.cases[c.id].last.got), "results are saved by case id (tries, last result with 6 steps, best)");
+    check(Object.keys(st1.mistakes).every(k => !CASEFILE.some(c => c.questions.some(q => q.id === k))), "right answers do not go to My mistakes");
+
+    // a case with wrong answers: a partial result, the wrong answers go to My mistakes, the result shows each step
+    const c2 = CASEFILE[1];
+    await p.goto(U + "#practice/cases"); await p.waitForSelector("#caseList .item");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+    await p.click("#caseList .item:nth-child(2) button");
+    await p.waitForSelector("#drill.on #quiz #caseWrap");
+    const wrongIds = [];
+    for (let qi = 0; qi < 6; qi++) {
+      const q = c2.questions[qi];
+      if (q.type === "mcq") { wrongIds.push(q.id); await p.click(`#quiz .opt >> nth=${q.key === 0 ? 1 : 0}`); } else await tapRight(p, q);
+      await p.click('#quiz button:has-text("Submit")');
+      await p.click('#quiz button:has-text("' + (qi < 5 ? "Next question" : "See results") + '")');
+    }
+    await p.waitForSelector("#quiz h2");
+    const st2 = await state(p), r2 = st2.cases[c2.id];
+    check(r2.n === 2 && r2.last.got < r2.last.max && r2.best.got > r2.last.got, "a second, weaker try is saved as the last result and the best result is kept");
+    check(wrongIds.length >= 1 && wrongIds.every(id => !!st2.mistakes[id] && st2.mistakes[id].rationale.length > 30), "wrong case answers are saved to My mistakes with their rationale");
+    check(r2.last.steps.every((s, i) => (c2.questions[i].type === "mcq") === (s.got < s.max)), "the result shows which steps were lost (only the multiple-choice steps were answered wrongly)");
+    await p.goto(U + "#practice/mistakes"); await p.waitForSelector("#mistakes.on .item");
+    await p.click("#mkRetry"); await p.waitForSelector("#drill.on #quiz .stem");
+    check(await p.evaluate(() => QZ.mode === "retry" && QZ.list.length >= 1 && QZ.list.every(q => q.id in S.mistakes)), "Retry my mistakes plays the case questions that were missed");
+    check(await noSideScroll(p), "a retried case question has no sideways scroll");
+
+    // Progress: accuracy at each of the 6 steps
+    await p.goto(U + "#progress"); await p.waitForSelector("#cjAcc .catrow");
+    const rows = await p.$$eval("#cjAcc .catrow", els => els.map(e => e.textContent.replace(/\s+/g, " ").trim()));
+    check(rows.length === 6 && rows[0].includes("Recognize cues") && rows[5].includes("Evaluate outcomes"), "Progress shows accuracy for each of the 6 clinical judgment steps: " + rows.join(" | "));
+    const exp = STEP_IDS.map((_, i) => { let g = 0, m = 0; CASEFILE.forEach(c => { const r = st2.cases[c.id].last.steps[i]; g += r.got; m += r.max; }); return Math.round(g / m * 100) + "%"; });
+    check(rows.every((r, i) => r.includes(exp[i])), "the step percentages match the saved results (worked out here): " + exp.join(", "));
+    check(await noSideScroll(p), "the Progress screen has no sideways scroll");
+    check(p.errs.length === 0, "no console errors (case studies)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // L. Progress saved before case studies (schema v6) still loads, and the data is kept
+  {
+    const V6 = { v: 6, setup: true, name: "Six", exam: "2028-07-01", minutes: 30, lv: { [T.adv]: 3, [T.dose]: 1 }, notes: { [T.adv]: { text: "keep", updated: "2026-11-20T10:00:00.000Z" } }, stat: { "management-of-care": { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "management-of-care" }], mistakes: {}, days: { "2026-11-20": 1 } };
+    const { ctx, p } = await page(V6);
+    await p.waitForSelector("#home.on");
+    const s = await state(p);
+    check(s.v === LATEST && s.lv[T.adv] === 3 && s.lv[T.dose] === 1 && s.notes[T.adv].text === "keep" && s.stat["management-of-care"].n === 4 && s.sessions.length === 1, "v6 progress moves to v7 with every rating, note, stat and session kept");
+    check(!!s.cases && Object.keys(s.cases).length === 0, "v7 adds an empty case-study record");
+    check(JSON.parse(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v6"))).v === 6, "a raw copy of the v6 data is kept (nclexDash2_backup_v6)");
+    await p.goto(U + "#progress"); await p.waitForSelector("#cjAcc");
+    check((await p.textContent("#cjAcc")).includes("Play a case study"), "Progress invites her to play a case before there is any result");
+    check(p.errs.length === 0, "no console errors (v6 migration)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
     await ctx.close();
   }
 

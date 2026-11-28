@@ -1,7 +1,7 @@
 /* Offline support. Caches the whole app on first visit, then serves it from the
    phone even with no internet. BUMP VERSION whenever any app file changes, or
    phones keep the old copy. Paths are relative: the site lives under /nclex-prep/. */
-const VERSION = "v12";
+const VERSION = "v13";
 const CACHE = "nclex-" + VERSION;
 const FILES = [
   "./",
@@ -11,6 +11,7 @@ const FILES = [
   "js/app.js",
   "js/syllabus.js",
   "js/qtypes.js",
+  "js/cases.js",
   "js/ecg.js",
   "js/flashcards.js",
   "js/notes.js",
@@ -28,6 +29,7 @@ const FILES = [
   "data/questions/health-promotion.json",
   "data/questions/psychosocial-integrity.json",
   "data/questions/basic-care-comfort.json",
+  "data/casestudies.json",
   "data/plan.json",
   "data/canada.json",
   "data/reference.json",

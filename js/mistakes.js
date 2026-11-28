@@ -27,12 +27,13 @@ function setWhy(qid, k) {
   document.querySelectorAll(`[data-why="${qid}"]`).forEach(el => el.outerHTML = whyChips(qid));
 }
 
-function openMistakes() { return Object.keys(S.mistakes).filter(id => !S.mistakes[id].fixed && Q.some(q => q.id === id)); }
+const findQ = id => Q.find(q => q.id === id) || CASEQ.find(q => q.id === id); // case questions are retried one at a time, with their exhibit tabs
+function openMistakes() { return Object.keys(S.mistakes).filter(id => !S.mistakes[id].fixed && findQ(id)); }
 
 function retryMistakes() {
   const ids = openMistakes();
   if (!ids.length) return toast("No mistakes to retry. 🎉");
-  runQuiz(shuffle(ids.map(id => Q.find(q => q.id === id))).slice(0, 20), { mode: "retry", cat: "" });
+  runQuiz(shuffle(ids.map(findQ)).slice(0, 20), { mode: "retry", cat: "" });
 }
 
 function renderMistakes() {

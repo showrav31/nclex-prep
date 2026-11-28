@@ -6,7 +6,7 @@
    can be reordered, inserted or removed safely. Never reuse a deleted ID. */
 
 const KEY = "nclexDash2";
-const VERSION = 6;
+const VERSION = 7;
 
 const DEFAULTS = () => ({
   v: VERSION,
@@ -36,7 +36,9 @@ const DEFAULTS = () => ({
   theme: "auto",      // auto | light | dark
   textSize: 1,        // 1, 1.12, 1.25
   // v6: official 2026 syllabus
-  points: {}          // learning points ticked: learningPointId -> true
+  points: {},         // learning points ticked: learningPointId -> true
+  // v7: case studies
+  cases: {}           // caseId -> {n: tries, last: {at, got, max, steps: [{got, max} x6]}, best: {at, got, max}}
 });
 
 /* FROZEN: the content order used by versions 1–3, which saved progress by
@@ -356,7 +358,9 @@ function migrate(x, raw) {
     if (Object.keys(left).length) x.unmapped = Object.assign(obj(x.unmapped), { v6: left });
     x.v = 6;
   }
-  // future: if (x.v < 7) { ...; x.v = 7; }
+  // v6 -> v7: case study results. Nothing to convert: x.cases starts empty (see loadState).
+  if (x.v < 7) { if (!x.cases || typeof x.cases !== "object" || Array.isArray(x.cases)) x.cases = {}; x.v = 7; }
+  // future: if (x.v < 8) { ...; x.v = 8; }
   return x;
 }
 
@@ -371,7 +375,7 @@ function loadState() {
   }
   const s = Object.assign(DEFAULTS(), x && typeof x === "object" ? migrate(x, raw) : {});
   const d = DEFAULTS();
-  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
+  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
   ["sessions", "myCards", "freeNotes"].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
   return s;
 }

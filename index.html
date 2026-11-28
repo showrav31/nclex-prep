@@ -144,6 +144,7 @@
   <h2 class="title">Practice</h2>
   <div class="seg" id="practiceTabs">
     <button data-sub="drill">Quiz</button>
+    <button data-sub="cases">Cases</button>
     <button data-sub="cards">Cards</button>
     <button data-sub="mistakes">Mistakes</button>
   </div>
@@ -161,6 +162,11 @@
   </div>
   <div class="card" id="quiz" hidden></div>
   <div class="card tip">Commercial question banks such as UWorld and Archer are harder and much bigger. Scores of 55–65% there are common for students who go on to pass. Use this bank for daily practice on each topic, and a real bank in Phase 3.</div>
+  </div>
+
+  <div class="sub" id="cases">
+    <div class="card tip">Case studies are like the Next Generation NCLEX cases: one client, six questions, one for each step of clinical judgment. New information appears as you go, and <b>you cannot go back</b> to an earlier question. At the end you see your score for each step.</div>
+    <div class="card" id="caseList"></div>
   </div>
 
   <div class="sub" id="cards">
@@ -191,6 +197,7 @@
   <div class="card"><h3>⏱️ Study time this week</h3><div class="wk" id="wkChart"></div><div id="wkTopics"></div><button class="btn ghost small" style="margin-top:10px" onclick="openTimer()">Open study timer</button></div>
   <div class="card"><h3>🏅 Badges <span class="note" id="badgeCount"></span></h3><div class="badges" id="badgeGrid"></div></div>
   <div class="card"><h3>Accuracy by category</h3><div id="catAcc"></div></div>
+  <div class="card"><h3>Clinical judgment steps</h3><p class="note" style="margin-top:4px">Your accuracy at each of the 6 steps, across all case studies.</p><div id="cjAcc"></div></div>
   <div class="card"><h3>Session history</h3><div class="chart" id="chart"></div><p class="note">Each bar = one practice session. Red = below 60%.</p><div class="scroll"><table id="hist"></table></div></div>
   <h3 class="group">Study plan</h3>
   <div class="card tip">Tap a phase to see its tasks. Tick each task when it's done; when every task is ticked, the phase turns green ✔.</div>
@@ -252,6 +259,7 @@
 <script src="js/app.js"></script>
 <script src="js/syllabus.js"></script>
 <script src="js/qtypes.js"></script>
+<script src="js/cases.js"></script>
 <script src="js/ecg.js"></script>
 <script src="js/flashcards.js"></script>
 <script src="js/notes.js"></script>
