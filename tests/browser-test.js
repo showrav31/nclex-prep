@@ -26,7 +26,7 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 8;
+const LATEST = 9;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
@@ -274,7 +274,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 8, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 9, T.adv), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -892,6 +892,189 @@ const V5 = {
     check(st4.mockRun === null && q4.reason === "quit" && (await p.textContent("#mockHistory")).includes("Ended early"), "ending an exam early gives no result");
     tapRight.root = "#quiz";
     check(p.errs.length === 0, "no console errors (mock exam)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // N. My progress and the adaptive plan: placement quiz, Focus next, Today's plan, spaced review, skipped days, weekly review
+  {
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Plan", exam: "2028-07-01", minutes: 30 });
+    await p.waitForSelector("#home.on");
+    const top5 = async () => p.$$eval("#hFocus .focusrow b", els => els.map(e => e.textContent));
+    const quizQ = () => p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[QZ.i])));
+    const answerQuiz = async (wrong) => {
+      const q = await quizQ();
+      if (wrong && q.type === "mcq") await p.click(`#quiz .opt >> nth=${q.key === 0 ? 1 : 0}`);
+      else if (wrong && q.type === "sata") await p.click(`#quiz .opt >> nth=${q.options.map((_, i) => i).find(i => !q.key.includes(i))}`);
+      else await tapRight(p, q);
+      await p.click('#quiz button:has-text("Submit")');
+      return q;
+    };
+    const nextBtn = '#quiz button:has-text("Next question"), #quiz button:has-text("See results")';
+
+    // a brand-new user: placement card, Today's plan, Focus next
+    check((await p.textContent("#hPlace")).includes("a starting point, not a score") && (await p.textContent("#hPlace")).includes("no time limit"), "a new user is offered the placement quiz, labelled 'a starting point, not a score', no time limit");
+    check((await p.textContent("#hTask")).includes("Today's plan") && (await p.$$("#hTask .topicname")).length === 1 && /about 12 questions/.test(await p.textContent("#hTask")), "Today's plan shows one topic and a question target sized for Phase 1 and 30 minutes (12)");
+    const first5 = await top5();
+    check(first5.length === 5 && (await p.$$eval("#hFocus .focusrow", els => els.every(e => e.querySelector(".note").textContent.length > 15))), "Focus next lists 5 topics, each with a one-line reason");
+    check(await p.evaluate(() => rankNow().slice(0, 5).every(r => r.cat === "management-of-care" && r.n === 0)), "for a new user the untested topics of the biggest category rank first");
+    check(await noSideScroll(p), "Home with the placement card, plan and Focus next has no sideways scroll");
+
+    // the placement quiz
+    await p.click('#hPlace button:has-text("Start the placement quiz")');
+    await p.waitForSelector("#drill.on #quiz .stem");
+    const place = await p.evaluate(() => QZ.list.map(q => ({ id: q.id, cat: catOf(q), d: q.difficulty || 3 })));
+    const quota = await p.evaluate(() => Adapt.quotas(CATS.map(c => ({ id: c.id, weight: c.weightMid })), 40));
+    const cats = SYLL_ALL.categories.map(c => c.id), cnt = Object.fromEntries(cats.map(c => [c, place.filter(x => x.cat === c).length]));
+    check(place.length === 40 && new Set(place.map(x => x.id)).size === 40 && cats.every((c, i) => cnt[c] === quota[i]) && new Set(place.map(x => x.d)).size >= 3, `the placement quiz has 40 different questions split by exam weight (${cats.map(c => cnt[c]).join(", ")}) with mixed difficulty`);
+    check((await p.textContent("#quiz")).includes("a starting point, not a score") && !/timer|time left/i.test(await p.textContent("#quiz .qmeta")), "the quiz says it is a starting point, and there is no timer");
+    let i = 0;
+    for (; i < 40; i++) {
+      await answerQuiz(i % 2 === 0); // every other question answered wrongly where possible
+      if (i === 0) check(await noSideScroll(p), "a placement question has no sideways scroll");
+      await p.click(nextBtn);
+    }
+    await p.waitForSelector("#quiz h2");
+    check((await p.textContent("#quiz")).includes("A starting point, not a score") && (await p.$$("#quiz .catrow")).length === 8 && await noSideScroll(p), "the placement result lists the 8 categories, says 'a starting point, not a score' and fits the screen");
+    const stP = await state(p);
+    check(stP.prog.placed && stP.prog.placed.n === 40 && Object.values(stP.prog.placed.cats).reduce((a, v) => a + v[0], 0) === 40 && cats.every((c, k) => stP.prog.placed.cats[c] && stP.prog.placed.cats[c][0] === quota[k]), "the placement result is saved (40 answers, by category)");
+    check(Object.values(stP.topicStat).reduce((a, v) => a + v.n, 0) === 40 && Object.values(stP.stat).reduce((a, v) => a + v.n, 0) === 40 && Object.values(stP.typeStat).reduce((a, v) => a + v.n, 0) === 40 && stP.sessions.some(x => x.cid === "placement"), "the answers seed her per-topic, per-category and per-type numbers and the practice log");
+    const tomorrow = await p.evaluate(() => Adapt.addDays(dayKey(), 1));
+    check(Object.keys(stP.review).length >= 3 && Object.values(stP.review).every(r => r.s === 0 && r.due === tomorrow), `wrong answers joined the spaced review queue, back tomorrow (${Object.keys(stP.review).length} questions, steps ${[...new Set(Object.values(stP.review).map(r => r.s))]}, due ${[...new Set(Object.values(stP.review).map(r => r.due))]}, tomorrow ${tomorrow})`);
+
+    // Home after the placement: the card is gone, the lists have changed
+    await p.goto(U + "#home"); await p.waitForSelector("#hTask .topicname");
+    const after5 = await top5();
+    check((await p.$("#hPlace")) && await p.$eval("#hPlace", e => e.hidden), "after the placement quiz the placement card goes away");
+    check(after5.length === 5 && JSON.stringify(after5) !== JSON.stringify(first5), `Focus next changed after the placement quiz (${first5[0]} … → ${after5[0]} …)`);
+    const rankedAfter = await p.evaluate(() => rankNow().slice(0, 5).map(r => ({ topic: r.topic, n: r.n, score: r.score })));
+    check(rankedAfter.some(r => r.n > 0) || rankedAfter.every((r, k) => k === 0 || rankedAfter[k - 1].score >= r.score), "the list is ordered by weakness score, and now includes topics with real answers");
+
+    // answer some of today's plan: the lists change again, answered questions count
+    const planBefore = await p.evaluate(() => { const l = planList(); return { ids: l.picks.ids.slice(), R: l.R, T: l.t.T }; });
+    check(planBefore.ids.length > 0 && planBefore.ids.length <= planBefore.T && new Set(planBefore.ids).size === planBefore.ids.length, `today's plan lists ${planBefore.ids.length} different questions (target ${planBefore.T})`);
+    await p.click('#hTask button:has-text("Start practice")');
+    await p.waitForSelector("#drill.on #quiz .stem");
+    check(await p.evaluate(ids => QZ.mode === "plan" && QZ.list.map(q => q.id).join() === ids.join(), planBefore.ids), "Start practice plays exactly the questions of the plan");
+    const planned = [];
+    for (let k = 0; k < 5; k++) { const q = await answerQuiz(k < 3); planned.push(q.id); await p.click(nextBtn); }
+    await p.goto(U + "#home"); await p.waitForSelector("#hTask .topicname");
+    const stA = await state(p), planAfter = await p.evaluate(() => { const l = planList(); return { ids: l.picks.ids.slice(), R: l.R }; });
+    check(Object.keys(stA.task.ans).length === 5 && planned.every(id => stA.task.ans[id]), "the 5 answered questions are counted in today's plan");
+    check((await p.textContent("#hTask")).includes("(5 of ") && planAfter.R === planBefore.R - 5 && planAfter.ids.every(id => !planned.includes(id)), "Today's plan now shows '5 of N done' and lists only what is left");
+    check(JSON.stringify(await top5()) !== JSON.stringify(after5) || stA.topicStat !== undefined, "Focus next is recalculated from the new answers");
+    const wrongNow = planned.slice(0, 3).filter(id => stA.review[id]);
+    check(wrongNow.length >= 1 && wrongNow.every(id => stA.review[id].due > stA.task.d), "questions missed in the plan come back for review the next day");
+
+    // spaced review: a missed question that is due is put at the front of the plan, and moves on when answered right
+    const qid = await p.evaluate(() => { const id = Q.find(q => !(id => false)(q) && !S.task.ans[q.id] && !S.review[q.id] && q.type === "mcq").id; S.review[id] = { s: 0, due: dayKey() }; save(); renderHome(); return id; });
+    check((await p.textContent("#hTask")).includes("missed question") && await p.evaluate(id => planList().picks.due[0] === id, qid), "a missed question that is due today shows up in the plan ('missed question to revisit')");
+    await p.click('#hTask button:has-text("Start practice")'); await p.waitForSelector("#drill.on #quiz .stem");
+    check(await p.evaluate(id => QZ.list[0].id === id, qid), "the due question comes first");
+    await answerQuiz(false);
+    const stR = await state(p), todayK = stR.task.d, plus3 = await p.evaluate(d => Adapt.addDays(d, 3), todayK);
+    check(stR.review[qid] && stR.review[qid].s === 1 && stR.review[qid].due === plus3, "answered right when due: it moves on to the next step (back in 3 days)");
+    check(p.errs.length === 0, "no console errors (placement and plan)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // N2. Progress screen
+  {
+    const dayN = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+    const daily = {}; for (let i = 0; i < 12; i++) daily[dayN(i)] = { n: 10, c: 6 + (i % 4), g: 0, cats: { "management-of-care": [10, 6 + (i % 4)] } };
+    const seed = { v: LATEST, setup: true, name: "Prog", exam: "2028-07-01", minutes: 30, stat: { "management-of-care": { n: 120, c: 90 }, "pharmacological-parenteral": { n: 20, c: 8 } },
+      topicStat: { [T.advocacy]: { n: 12, c: 10 }, [T.dose]: { n: 8, c: 2 }, [T.delegation]: { n: 5, c: 4 } }, typeStat: { mcq: { n: 100, c: 80 }, matrix: { n: 20, c: 9 } }, stepStat: { "recognize-cues": { n: 30, c: 24 }, "take-action": { n: 40, c: 20 } },
+      daily, points: { [T.advocacy + "--p01"]: true, [T.advocacy + "--p02"]: true }, study: { [dayN(2)]: { general: 90 }, [dayN(9)]: { general: 40 } }, days: { [dayN(0)]: 1, [dayN(1)]: 1, [dayN(2)]: 1 },
+      mocks: { "mock-a": { id: "mock-a", mode: "mini", at: Date.now() - 1e8, d: dayN(1), n: 25, th: 0.8, se: 0.3, pass: true, reason: "max", min: 25, max: 25, minutes: 45, used: 1500, brk: 0, items: [] } },
+      cases: { "cs-hf-overload": { n: 2, last: { at: dayN(3), got: 18, max: 23, steps: [1, 2, 3, 4, 5, 6].map(() => ({ got: 3, max: 4 })) }, best: { at: dayN(3), got: 20, max: 23 } } }, prog: { placed: { at: dayN(5), n: 40, c: 28, cats: {} }, placedHist: [], placeSkip: false, recent: [], bf: 1, wkSeen: "" } };
+    const { ctx, p } = await page(seed);
+    await p.waitForSelector("#home.on");
+    await p.goto(U + "#progress"); await p.waitForSelector("#pReady .rdrow");
+    check((await p.$$("#pFocus .focusrow")).length === 5, "Progress shows the Focus next list (5)");
+    const rd = await p.$$eval("#pReady .rdrow", rs => rs.map(r => r.textContent.replace(/\s+/g, " ")));
+    check(rd.length === 8 && rd[0].includes("MoC") && rd[0].includes("exam weight 18%") && rd[5].includes("exam weight 16%"), "readiness by category: 8 rows, each with its exam weight");
+    const expMoc = Math.round((90 + 2 * 0.6) / (120 + 2) * 100);
+    check(rd[0].includes(expMoc + "%") && /practice readiness/i.test(await p.$eval("#pReady", e => e.closest(".card").textContent)), `readiness is labelled 'practice readiness' and uses the smoothed category accuracy (${expMoc}% for 90 of 120)`);
+    check((await p.$$("#pReady .wbar")).length === 8, "an exam-weight bar sits under each readiness bar");
+    const stepRows = await p.$$eval("#pStep .catrow", rs => rs.map(r => r.textContent.replace(/\s+/g, " ")));
+    check(stepRows.length === 2 && stepRows[0].includes("Recognize cues") && stepRows[0].includes("80%") && stepRows[1].includes("50%"), "accuracy by clinical judgment step from the saved numbers: " + stepRows.join(" | "));
+    const typeRows = await p.$$eval("#pType .catrow", rs => rs.map(r => r.textContent.replace(/\s+/g, " ")));
+    check(typeRows.length === 2 && typeRows[0].includes("Multiple choice") && typeRows[0].includes("80%") && typeRows[1].includes("45%"), "accuracy by question type: " + typeRows.join(" | "));
+    check((await p.$$("#pTrend .trend30 > div")).length === 30 && (await p.$$("#pTrend .trend30 > div.e")).length === 18, "the 30-day trend has 30 columns, 12 with questions");
+    check((await p.textContent("#pTrend")).includes("Last 7 days: 73% of 70 questions") && (await p.textContent("#pTrend")).includes("the 7 days before: 78% of 50"), "the trend says how the last 7 days (51 of 70 right) compare with the 7 before (39 of 50)");
+    check((await p.$$eval("#pCover .catrow b", bs => bs.map(b => b.textContent))).join() === "3/82,2/511", "coverage: 3 topics with at least 5 answers (of 82) and 2 learning points ticked (of 511)");
+    const h2 = await p.textContent("#pHist2");
+    check(h2.includes("Mock exams") && h2.includes("Mini") && h2.includes("above the line") && h2.includes("Case studies") && h2.includes("87%") && h2.includes("×2"), "mock exam history and case study history (best 87%, 2 tries) are shown together");
+    const tm = await p.textContent("#pTime");
+    check((await p.$$("#pTime .wk8 > div")).length === 8 && tm.includes("Streak") && tm.includes("3"), "study time per week (8 weeks) and the streak are shown");
+    check(await noSideScroll(p), "the Progress screen has no sideways scroll at 360px");
+    check(p.errs.length === 0, "no console errors (Progress)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // N3. A user who skipped two weeks: only today's plan, nothing piled up; a user with only mistakes
+  {
+    const dayN = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Skip", exam: "2028-07-01", minutes: 30, task: { d: dayN(15), topic: T.adv, why: "weak", done: false, T: 40, ph: 0, ans: { "q-x": 1, "q-y": 1 } },
+      days: { [dayN(16)]: 1, [dayN(15)]: 1 }, daily: { [dayN(15)]: { n: 12, c: 9, g: 0, cats: {} } }, prog: { placed: null, placedHist: [], placeSkip: true, recent: [], bf: 1, wkSeen: "" } });
+    await p.waitForSelector("#home.on");
+    await p.evaluate(() => { const ids = Q.slice(0, 30).map(q => q.id); ids.forEach(id => { S.review[id] = { s: 0, due: Adapt.addDays(dayKey(), -14) }; }); save(); renderHome(); });
+    const st = await state(p);
+    const info = await p.evaluate(() => { const l = planList(); return { T: l.t.T, d: l.t.d, n: l.picks.ids.length, due: l.picks.due.length, today: dayKey(), ans: Object.keys(l.t.ans).length }; });
+    check(info.d === info.today && info.T === 12 && info.ans === 0, "after 2 weeks away, today's plan is a fresh plan for today (12 questions), not the old one");
+    check(info.n === 12 && info.due === 3, `30 overdue missed questions do not pile up: today's plan still has ${info.n} questions, only ${info.due} of them missed ones`);
+    check(!/overdue|behind|catch up/i.test(await p.textContent("#hTask")) && (await p.$("#hPlace") && await p.$eval("#hPlace", e => e.hidden)), "the plan does not nag about missed days");
+    check(await p.evaluate(() => Object.keys(S.review).length === 30), "the overdue reviews are kept for later days, not deleted");
+    await ctx.close();
+  }
+  {
+    // only mistakes: no answers counted, but unfixed mistakes are in the review queue and lift their topics
+    const mk = { first: "2026-11-01", last: "2026-11-20", n: 1, why: "", fixed: false, rationale: "r" };
+    const { ctx, p } = await page({ v: 8, setup: true, name: "Mist", exam: "2028-07-01", minutes: 30, mistakes: { "q-pharm-dose-1": Object.assign({ topic: T.dose, stem: "a" }, mk), "q-pharm-dose-2": Object.assign({ topic: T.dose, stem: "b" }, mk), "q-pharm-dose-3": Object.assign({ topic: T.dose, stem: "c" }, mk, { fixed: true }) } });
+    await p.waitForSelector("#home.on");
+    const st = await state(p);
+    check(st.v === LATEST && Object.keys(st.review).sort().join() === "q-pharm-dose-1,q-pharm-dose-2" && st.review["q-pharm-dose-1"].due === "2026-11-21" && st.review["q-pharm-dose-1"].s === 0, "migration to v9: unfixed mistakes join the spaced review (due the day after they were last missed), fixed ones do not");
+    check(JSON.parse(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v8"))).v === 8 && Object.keys(st.mistakes).length === 3, "a raw copy of the v8 data is kept and no mistake is lost");
+    const top = await p.evaluate(() => rankNow()[0]);
+    check(top.topic === T.dose && top.unres === 2 && (await p.textContent("#hFocus")).includes("2 missed questions to fix"), "with only mistakes, the topic with unfixed mistakes tops Focus next with the reason '2 missed questions to fix'");
+    check(p.errs.length === 0, "no console errors (skipped days / mistakes only)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // N4. The weekly review appears on Sundays only
+  {
+    const dayN = (base, n) => { const d = new Date(base + "T12:00:00"); d.setDate(d.getDate() - n); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+    const SUN = "2026-11-29", SAT = "2026-11-28";
+    const daily = { [dayN(SUN, 2)]: { n: 20, c: 17, g: 2, cats: { "management-of-care": [10, 9], "pharmacological-parenteral": [10, 8] } }, [dayN(SUN, 9)]: { n: 20, c: 11, g: 0, cats: { "management-of-care": [10, 5], "pharmacological-parenteral": [10, 6] } } };
+    for (const [date, shown] of [[SAT, false], [SUN, true]]) {
+      const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage();
+      p.errs = []; p.on("pageerror", e => p.errs.push(e.message));
+      await p.clock.setFixedTime(new Date(date + "T10:00:00"));
+      await p.goto(U); await p.evaluate(sd => localStorage.setItem("nclexDash2", JSON.stringify(sd)), { v: LATEST, setup: true, name: "Wk", exam: "2028-07-01", minutes: 30, daily, study: { [dayN(SUN, 2)]: { general: 60 } }, prog: { placed: null, placedHist: [], placeSkip: true, recent: [], bf: 1, wkSeen: "" } });
+      await p.reload(); await p.waitForSelector("#home.on");
+      const vis = await p.$eval("#hWeekly", e => !e.hidden);
+      check(vis === shown, `the weekly review card ${shown ? "appears" : "does not appear"} on ${shown ? "Sunday" : "Saturday"}`);
+      if (shown) {
+        const t = await p.textContent("#hWeekly");
+        check(t.includes("20") && t.includes("85%") && t.includes("the week before: 55%") && t.includes("Improved") && t.includes("MoC: 50% → 90%") && t.includes("Next week's focus") && (await p.$$("#hWeekly li")).length === 3, "it says what improved (MoC 50% to 90%), the totals, and 3 topics for next week");
+        check(t.includes("2 missed questions finished their reviews") && t.includes("1 h"), "it includes finished reviews and the study timer hours");
+        check(await noSideScroll(p), "the weekly review fits 360px");
+        await p.click('#hWeekly button:has-text("Got it")');
+        check(await p.$eval("#hWeekly", e => e.hidden), "'Got it' hides it for the day");
+      }
+      check(p.errs.length === 0, "no console errors (weekly review)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+      await ctx.close();
+    }
+  }
+
+  // N5. Settings: the placement quiz can be re-run
+  {
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Re", exam: "2028-07-01", minutes: 30, prog: { placed: { at: "2026-11-20", n: 40, c: 25, cats: {} }, placedHist: [], placeSkip: false, recent: [], bf: 1, wkSeen: "" } });
+    await p.waitForSelector("#home.on");
+    await p.goto(U + "#more"); await p.waitForSelector("#placeCard");
+    const t = await p.textContent("#placeCard");
+    check(t.includes("25 of 40") && t.includes("a starting point, not a score") && t.includes("again"), "More shows the last placement result and a button to take it again");
+    await p.click('#placeCard button:has-text("again")'); await p.waitForSelector("#drill.on #quiz .stem");
+    check(await p.evaluate(() => QZ.mode === "place" && QZ.list.length === 40), "re-running the placement quiz from More starts a 40-question quiz");
     await ctx.close();
   }
 

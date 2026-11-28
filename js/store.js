@@ -6,7 +6,7 @@
    can be reordered, inserted or removed safely. Never reuse a deleted ID. */
 
 const KEY = "nclexDash2";
-const VERSION = 8;
+const VERSION = 9;
 
 const DEFAULTS = () => ({
   v: VERSION,
@@ -41,7 +41,15 @@ const DEFAULTS = () => ({
   cases: {},          // caseId -> {n: tries, last: {at, got, max, steps: [{got, max} x6]}, best: {at, got, max}}
   // v8: mock exams (js/mock.js)
   mocks: {},          // finished mocks by id: {id, mode, at, d, n, th, se, pass, reason, min, max, minutes, used, brk, items[]}
-  mockRun: null       // the mock exam in progress (engine state, see js/mockengine.js), or null
+  mockRun: null,      // the mock exam in progress (engine state, see js/mockengine.js), or null
+  // v9: My progress and the adaptive plan (js/progress.js, js/adapt.js)
+  topicStat: {},      // topicId -> {n: answered, c: fully right, last: day}
+  typeStat: {},       // question type -> {n, c}
+  stepStat: {},       // clinical judgment step id -> {n, c}
+  seen: {},           // questionId -> day she last answered it
+  daily: {},          // "YYYY-MM-DD" -> {n, c, g, cats: {catId: [n, c]}} (last 120 days)
+  review: {},         // spaced review of missed questions: questionId -> {s: step, due: day}; back after 1, 3, 7, 14 days
+  prog: { placed: null, placedHist: [], placeSkip: false, recent: [], bf: 0, wkSeen: "" } // placement quiz result, recent plan topics, backfill done, weekly review seen
 });
 
 /* FROZEN: the content order used by versions 1–3, which saved progress by
@@ -365,7 +373,16 @@ function migrate(x, raw) {
   if (x.v < 7) { if (!x.cases || typeof x.cases !== "object" || Array.isArray(x.cases)) x.cases = {}; x.v = 7; }
   // v7 -> v8: mock exams. Nothing to convert: x.mocks starts empty and x.mockRun null (see loadState).
   if (x.v < 8) { if (!x.mocks || typeof x.mocks !== "object" || Array.isArray(x.mocks)) x.mocks = {}; if (x.mockRun === undefined) x.mockRun = null; x.v = 8; }
-  // future: if (x.v < 9) { ...; x.v = 9; }
+  // v8 -> v9: My progress. New fields start empty (see loadState); every missed question that is not fixed yet joins the spaced review (due the day after it was last missed).
+  if (x.v < 9) {
+    const obj = o => o && typeof o === "object" && !Array.isArray(o) ? o : {};
+    ["topicStat", "typeStat", "stepStat", "seen", "daily"].forEach(k => { x[k] = obj(x[k]); });
+    x.review = obj(x.review);
+    Object.entries(obj(x.mistakes)).forEach(([id, m]) => { if (m && !m.fixed && !x.review[id]) x.review[id] = { s: 0, due: Adapt.addDays(m.last || dayKey(), 1) }; });
+    x.prog = Object.assign({ placed: null, placedHist: [], placeSkip: false, recent: [], bf: 0, wkSeen: "" }, obj(x.prog));
+    x.v = 9;
+  }
+  // future: if (x.v < 10) { ...; x.v = 10; }
   return x;
 }
 
@@ -380,8 +397,11 @@ function loadState() {
   }
   const s = Object.assign(DEFAULTS(), x && typeof x === "object" ? migrate(x, raw) : {});
   const d = DEFAULTS();
-  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
+  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "prog"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
   ["sessions", "myCards", "freeNotes"].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
+  s.prog = Object.assign(d.prog, s.prog);
+  if (!Array.isArray(s.prog.recent)) s.prog.recent = [];
+  if (!Array.isArray(s.prog.placedHist)) s.prog.placedHist = [];
   return s;
 }
 

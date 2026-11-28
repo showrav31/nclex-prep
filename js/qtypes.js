@@ -215,7 +215,8 @@ function drawQ() {
   if (z.i >= z.list.length) return finishQuiz();
   const q = z.list[z.i], k = kindOf(q);
   if (z.selFor !== z.i) { z.sel = initSel(q); z.selFor = z.i; }
-  let h = z.mode === "case" ? caseMetaHtml(q, z) : `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
+  let h = z.mode === "place" ? `<div class="note" style="margin:0 0 6px"><b>Placement quiz</b> · a starting point, not a score · no time limit</div>` : "";
+  h += z.mode === "case" ? caseMetaHtml(q, z) : `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
   h += reviewTop(q);
   h += `<div class="bar" style="margin:0 0 12px"><i style="width:${z.i / z.list.length * 100}%"></i></div><div class="stem">${fmt(q.stem)}</div>`;
   if (q.case) h += `<div id="caseWrap">${caseTabsHtml(q, z)}</div>`; // js/cases.js
@@ -259,6 +260,9 @@ function submitQ() {
   st.n++; if (ok) st.c++;
   if (!ok) { const k = q.topic; if (!S.lv[k] || S.lv[k] == 2) S.lv[k] = 1; }
   recordAnswer(q, ok);
+  progRecord(q, pts); // js/progress.js: per-topic numbers, spaced review
+  if (z.mode === "place") z.place.push({ cat: cid, topic: q.topic, ok });
+  if (z.mode === "plan" && S.task && S.task.d === dayKey()) S.task.ans[q.id] = 1;
   markActive(); save(); drawQ();
   const r = $("quiz").querySelector(".rat"); if (r) r.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
