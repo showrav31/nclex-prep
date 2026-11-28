@@ -1,0 +1,1740 @@
+{
+ "categoryId": "basic-care-comfort",
+ "quotas": {
+  "basic-care-comfort--assistive-devices": 4,
+  "basic-care-comfort--elimination": 6,
+  "basic-care-comfort--mobility-immobility": 6,
+  "basic-care-comfort--nonpharmacological-comfort-interventions": 8,
+  "basic-care-comfort--nutrition-and-oral-hydration": 8,
+  "basic-care-comfort--personal-hygiene": 4,
+  "basic-care-comfort--rest-and-sleep": 3
+ },
+ "questions": [
+  {
+   "id": "q-bcc-assist-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p03",
+    "basic-care-comfort--assistive-devices--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is teaching clients how to walk with crutches. For each client, select the crutch gait that is described.",
+   "cols": [
+    "Two-point gait",
+    "Three-point gait",
+    "Four-point gait",
+    "Swing-through gait"
+   ],
+   "rows": [
+    {
+     "text": "The client may not put any weight on the right leg. Both crutches and the right leg move forward together, and then the left leg moves up.",
+     "key": 1,
+     "why": "In the three-point gait, the weight is carried by the unaffected leg and the crutches. It is used when one leg cannot bear weight, for example after a fracture."
+    },
+    {
+     "text": "The client has weakness in both legs. The right crutch moves, then the left foot, then the left crutch, then the right foot, so that three points are always on the floor.",
+     "key": 2,
+     "why": "The four-point gait is slow but very stable, because three points are always in contact with the floor. It is used for clients with weakness or poor balance in both legs."
+    },
+    {
+     "text": "The client can bear partial weight on both legs. The right crutch and the left foot move together, and then the left crutch and the right foot move together.",
+     "key": 0,
+     "why": "The two-point gait copies normal walking, with the opposite arm and leg moving together. It is faster than the four-point gait but needs more balance."
+    },
+    {
+     "text": "The client has paralysis of both legs and wears braces. Both crutches are moved forward, and then the body swings past or up to the crutches.",
+     "key": 3,
+     "why": "The swing-through gait is the fastest, and it needs strong arms and good balance. It is used by clients with paralysis of the legs who wear braces."
+    }
+   ],
+   "rationale": "The crutch gait is chosen by the provider or physiotherapist, depending on how much weight the client can put on each leg. The nurse checks that the client uses the correct gait, that the crutches fit (the hands bear the weight, and not the armpits) and that the client has non-slip shoes.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-assist-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A nurse watches a client who has right-sided weakness use a cane to walk in the hallway and to climb the stairs. Select the findings that show unsafe use of the cane.",
+   "segments": [
+    {
+     "text": "The nurse observes that "
+    },
+    {
+     "text": "the client holds the cane in the right hand, on the same side as the weak leg",
+     "key": true,
+     "why": "This is unsafe. The cane is held on the stronger side, so that it works with the weak leg and widens the base of support."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "the rubber tip of the cane is worn smooth and has cracks",
+     "key": true,
+     "why": "This is unsafe. A worn tip may slip on a smooth floor. The tip is replaced."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "the client goes up the stairs leading with the weak leg",
+     "key": true,
+     "why": "This is unsafe. The rule is \"up with the good, down with the bad\": the stronger leg leads going up, and the cane and the weaker leg go first when going down."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "the client moves the cane forward at the same time as the weak leg, and then steps through with the strong leg",
+     "key": false,
+     "why": "This is the correct sequence. The cane and the weak leg move together, so that the cane takes some of the weight."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "the top of the cane is at the level of the client's wrist when the arm hangs at the side",
+     "key": false,
+     "why": "This is the correct height. The elbow is bent slightly when the client holds the cane."
+    },
+    {
+     "text": ", and "
+    },
+    {
+     "text": "the client wears flat shoes with a non-slip sole",
+     "key": false,
+     "why": "This is a safe choice. Slippery shoes and high heels are avoided."
+    },
+    {
+     "text": "."
+    }
+   ],
+   "rationale": "A nurse checks the way that a client uses an assistive device. The cane is held on the stronger side, the tip is in good condition, the height is correct, and the client uses the correct sequence on the level and on the stairs. The nurse corrects the technique and reports a problem with the fit to the physiotherapist.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-assist-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A nurse is caring for a client who has a hearing loss and wears a hearing aid in the right ear. Which approach will best help the nurse to communicate with the client?",
+   "options": [
+    "Check that the hearing aid is in and working, reduce the noise, face the client and speak clearly at a normal pace, and confirm that the client has understood.",
+    "Speak loudly and slowly from the doorway while the nurse is busy with the equipment, so that the client hears the instructions from a distance.",
+    "Let the client's family members take over the communication, and ask them to repeat what the nurse says so that the client does not have to be asked, which saves the client's energy.",
+    "Turn up the volume of the hearing aid to its maximum setting before every conversation, so that the client will be sure to hear everything that is said."
+   ],
+   "optionRationales": [
+    "Correct. A working hearing aid, less noise, a view of the face and clear speech give the client the best chance to understand, and checking understanding confirms it.",
+    "Incorrect. Shouting from a distance distorts the words and may sound angry. The client needs to see the nurse's face, and background noise makes it harder.",
+    "Incorrect. The client should be addressed directly, and the nurse should not speak about the client to others as if the client were not there.",
+    "Incorrect. A volume that is too high may cause pain and feedback, and it does not make speech clearer. The setting is adjusted for comfort."
+   ],
+   "key": 0,
+   "rationale": "To communicate with a client who has a hearing loss, the nurse gets the client's attention, faces the client in good light, reduces noise, speaks clearly (not shouting) and uses written or visual aids as needed. The nurse checks that the hearing aid works and is in the ear, and asks the client to repeat the message in his or her own words.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-assist-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p04",
+    "basic-care-comfort--assistive-devices--p05"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "dropdown",
+   "difficulty": 2,
+   "stem": "A nurse is teaching a client how to look after a new behind-the-ear hearing aid.",
+   "template": "When the hearing aid is not in use, the client should {1}, and the ear mold should be cleaned with {2}.",
+   "blanks": [
+    {
+     "options": [
+      "leave it on the bedside table, switched on, in case someone calls",
+      "store it in a plastic bag, in the bathroom beside the sink",
+      "turn it off and open the battery door, to save the battery"
+     ],
+     "key": 2,
+     "why": "Turning the aid off and opening the battery door saves the battery and allows moisture to escape. A hearing aid is kept dry, and the bathroom is a humid place."
+    },
+    {
+     "options": [
+      "alcohol or a strong cleaning solution that kills the germs",
+      "a soft, dry cloth or a small brush, without soaking it",
+      "hot water, with the aid still attached to the ear mold"
+     ],
+     "key": 1,
+     "why": "Water, alcohol and cleaning solutions can damage the electronics. The ear mold is wiped with a soft cloth, and wax is removed with the tool that comes with the aid."
+    }
+   ],
+   "rationale": "A client who understands how to look after a hearing aid is more likely to use it. The nurse teaches turning it off, keeping it dry, changing the battery, cleaning it gently, storing it safely, and keeping it away from pets and children.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-elim-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 2,
+   "stem": "A nurse is teaching a client who has constipation about a bowel regimen. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Strain firmly with each bowel movement to empty the bowel completely.",
+    "Eat more fibre, such as whole grains, fruit, vegetables and legumes, and add it slowly.",
+    "Try to go to the toilet at the same time each day, such as 30 minutes after a meal, and do not delay when the urge comes.",
+    "Increase fluids to about 1.5 to 2 litres a day, unless fluids are restricted.",
+    "Cut down on fluids, so that the stool does not become too loose.",
+    "Be as physically active as possible, such as taking a short walk each day.",
+    "Use a stimulant laxative every day to keep the bowel regular.",
+    "Use a stool softener or laxative only as ordered or advised by the provider or pharmacist."
+   ],
+   "optionRationales": [
+    "Incorrect. Straining can cause hemorrhoids and raises the blood pressure and heart rate, which is dangerous for some clients.",
+    "Correct. Fibre adds bulk, but adding too much too quickly causes gas, and extra fluid is needed.",
+    "Correct. A routine uses the body's natural reflex after meals, and ignoring the urge makes constipation worse.",
+    "Correct. Fluids keep the stool soft, but a client with heart or kidney failure may have a limit.",
+    "Incorrect. Less fluid makes the stool harder and the constipation worse.",
+    "Correct. Activity stimulates the bowel.",
+    "Incorrect. Daily use can lead to dependence, cramping and loss of potassium. It is used for short periods.",
+    "Correct. Regular use of laxatives without advice can lead to dependence and electrolyte problems."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "rationale": "A bowel regimen for constipation uses fluids, fibre, activity, a regular routine and, if needed, a stool softener or a laxative as ordered. The nurse also asks about medicines that cause constipation (such as opioids and some antacids) and reports blood in the stool, severe pain or a sudden change in habit.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-elim-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A nurse is irrigating the ear of an adult client to remove wax, as ordered. Place the steps in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Dry the outer ear, ask about dizziness or pain, and record the amount and the colour of the return.",
+     "why": "The nurse checks that the client has tolerated the procedure and documents the findings."
+    },
+    {
+     "text": "Check the order, ask about allergies and a perforated eardrum, and explain the procedure to the client.",
+     "why": "Irrigation is not done if the eardrum has a perforation or a tube, because fluid could enter the middle ear. The client's cooperation helps."
+    },
+    {
+     "text": "Sit the client up with the head tilted toward the affected ear over a basin, and pull the ear up and back.",
+     "why": "Pulling the ear up and back straightens the ear canal in an adult. The tilt lets the fluid drain into the basin."
+    },
+    {
+     "text": "Warm the solution to body temperature, about 37.0 °C [98.6 °F], and check it on the inside of the wrist.",
+     "why": "A solution that is too cold or too hot may cause dizziness (vertigo) and nausea, because it stimulates the balance organ."
+    },
+    {
+     "text": "Direct the stream gently along the top wall of the ear canal, without blocking the canal.",
+     "why": "A gentle stream along the wall lets the fluid get behind the wax and flow back out. A blocked canal builds up pressure and may damage the eardrum."
+    }
+   ],
+   "key": [
+    1,
+    3,
+    2,
+    4,
+    0
+   ],
+   "rationale": "Irrigation of the ear is done gently, with a solution at body temperature, an open canal and a stream aimed at the canal wall. It is not done when the eardrum may be perforated. The nurse stops if the client has pain, dizziness or bleeding.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-elim-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is planning skin care for an older client who has urinary incontinence. For each action, select whether it is appropriate or not appropriate.",
+   "cols": [
+    "Appropriate",
+    "Not appropriate"
+   ],
+   "rows": [
+    {
+     "text": "Clean the skin right after each episode with a gentle, pH-balanced cleanser, and pat it dry.",
+     "key": 0,
+     "why": "Urine and stool irritate the skin. Prompt, gentle cleaning and drying protect it, and a pH-balanced product does not strip the skin's natural barrier."
+    },
+    {
+     "text": "Scrub the skin vigorously with soap and hot water, to be sure that all the urine is removed.",
+     "key": 1,
+     "why": "Scrubbing and hot water damage the skin and increase the risk of breakdown. The skin is cleaned gently with warm water."
+    },
+    {
+     "text": "Apply a moisture barrier cream or ointment after the skin is clean and dry.",
+     "key": 0,
+     "why": "A barrier product protects the skin from further contact with moisture."
+    },
+    {
+     "text": "Use several layers of plastic-backed pads under the client, so that the bed stays dry.",
+     "key": 1,
+     "why": "Plastic-backed layers trap moisture and heat against the skin. A single breathable pad is better."
+    }
+   ],
+   "rationale": "Incontinence-associated skin damage is prevented by prompt, gentle cleaning, thorough drying, a barrier product and breathable pads, as well as a toileting plan. The nurse inspects the skin each day and reports redness, open areas or signs of infection.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-elim-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client on the first day after hip replacement surgery has not passed urine for 8 hours and has a full, tender lower abdomen. Before the nurse asks about a catheter, which action is most likely to promote voiding?",
+   "options": [
+    "Give the client a large amount of fluid to drink quickly and tell her that she must void within the next 10 minutes or have a catheter.",
+    "Provide privacy, help her to a normal position as the surgical precautions allow, run water or pour warm water over the perineum, and give her time.",
+    "Ask her to lie flat on her back in bed and to use the bedpan, because the position is the safest after hip surgery and most clients can void in it.",
+    "Press firmly on the lower abdomen with the hands, so that the bladder is emptied by force and the client does not need a catheter."
+   ],
+   "optionRationales": [
+    "Incorrect. A rush of fluid without relaxation may increase discomfort, and pressure to void increases anxiety, which makes voiding harder.",
+    "Correct. Privacy, a normal position, the sound of running water and warm water over the perineum relax the sphincter and stimulate the voiding reflex.",
+    "Incorrect. Lying flat on a bedpan is a difficult position for voiding. Where the surgery allows, a more natural position helps.",
+    "Incorrect. External pressure can injure the bladder and cause pain. It is not a safe nursing method."
+   ],
+   "key": 1,
+   "rationale": "After surgery, anesthesia, opioids and pain may cause urinary retention. Non-invasive ways to promote voiding come before catheterization: privacy, a normal position, the sound or the feel of warm water, and enough time. If these fail, the nurse reports and expects an order for a bladder scan and an intermittent catheterization.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-elim-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p05",
+    "basic-care-comfort--elimination--p01"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "trend",
+   "difficulty": 4,
+   "stem": "A client's urinary catheter was removed after surgery. The nurse reviews the intake and output record over three shifts to evaluate whether the client can empty the bladder. For each measure, select whether it is expected or needs to be reported.",
+   "exhibit": {
+    "title": "Intake and output",
+    "columns": [
+     "Measure",
+     "Day",
+     "Evening",
+     "Night"
+    ],
+    "rows": [
+     [
+      "Oral fluids (mL)",
+      "900",
+      "850",
+      "880"
+     ],
+     [
+      "Urine output (mL)",
+      "420",
+      "260",
+      "140"
+     ],
+     [
+      "Number of voids",
+      "3",
+      "4",
+      "6"
+     ],
+     [
+      "Bladder scan after a void (mL)",
+      "Not done",
+      "60",
+      "310"
+     ]
+    ]
+   },
+   "cols": [
+    "Expected",
+    "Report to the provider"
+   ],
+   "rows": [
+    {
+     "text": "Oral fluid intake",
+     "key": 0,
+     "why": "The intake is steady, which is expected. It is not the cause of the problem."
+    },
+    {
+     "text": "Urine output",
+     "key": 1,
+     "why": "The output has fallen from 420 to 140 mL per shift, although the intake is unchanged. This is low and suggests retention or a kidney problem."
+    },
+    {
+     "text": "Number of voids",
+     "key": 1,
+     "why": "More frequent voids with a falling total volume are small voids. They may be overflow from a bladder that is not emptying."
+    },
+    {
+     "text": "Bladder scan after a void",
+     "key": 1,
+     "why": "A scan of 310 mL after the client has voided shows that a large amount of urine remains, and the bladder is not emptying. The provider needs to know, and a catheter may be ordered."
+    }
+   ],
+   "rationale": "After a catheter is removed, the nurse expects the client to void within about 6 to 8 hours, in adequate amounts. Small, frequent voids, a falling output and a large post-void residual are signs of urinary retention with overflow. The nurse reports and prepares for a bladder scan or catheterization as ordered.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-elim-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p01",
+    "basic-care-comfort--elimination--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A nurse is teaching a client who has a new colostomy how to care for the stoma and the pouch.",
+   "template": "A healthy stoma looks {1}. The pouch should be emptied when it is about {2} full, and the opening in the skin barrier is cut {3}.",
+   "blanks": [
+    {
+     "options": [
+      "moist and pink to red, like the inside of the mouth",
+      "dark purple or black and dry",
+      "pale, white and cool to the touch"
+     ],
+     "key": 0,
+     "why": "A healthy stoma is moist and pink to red. A dark, pale or dry stoma means that the blood supply is poor, and the provider is told right away."
+    },
+    {
+     "options": [
+      "completely",
+      "one quarter, and no earlier than that",
+      "one third to one half"
+     ],
+     "key": 2,
+     "why": "A pouch that is emptied when it is one third to one half full does not pull away from the skin because of its weight. A full pouch can leak and break the seal."
+    },
+    {
+     "options": [
+      "about 3 mm (1/8 inch) larger than the stoma",
+      "10 mm (about 1/2 inch) larger, so that it does not touch the stoma",
+      "exactly the same size as the stoma, so that no skin shows"
+     ],
+     "key": 0,
+     "why": "A close fit protects the skin around the stoma from stool, which is irritating. An opening that is too big exposes the skin, and one that is too small can cut the stoma."
+    }
+   ],
+   "rationale": "A stoma is checked for colour, moisture and swelling at each pouch change. The skin around it is cleaned and dried and inspected for redness, and the skin barrier is cut to fit. The client is taught to empty the pouch when it is one third to one half full, and to report a dark stoma, bleeding, a large amount of output or skin breakdown.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-mobil-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is caring for a client who has been on bed rest for several days. For each complication of immobility, select the body system that is affected.",
+   "cols": [
+    "Musculoskeletal",
+    "Cardiovascular",
+    "Respiratory",
+    "Integumentary (skin)"
+   ],
+   "rows": [
+    {
+     "text": "Contractures and loss of muscle strength.",
+     "key": 0,
+     "why": "Joints that are not moved shorten and stiffen (contractures), and unused muscles weaken and waste."
+    },
+    {
+     "text": "Deep vein thrombosis and orthostatic hypotension.",
+     "key": 1,
+     "why": "Slow blood flow in the legs leads to clots, and the body adapts poorly to standing, which causes a drop in blood pressure."
+    },
+    {
+     "text": "Atelectasis and pneumonia.",
+     "key": 2,
+     "why": "Shallow breathing and a lack of movement allow secretions to collect in the lower lungs, which lets the air sacs collapse and germs grow."
+    },
+    {
+     "text": "A pressure injury over the sacrum.",
+     "key": 3,
+     "why": "Constant pressure on the skin over a bony area cuts off the blood flow and the tissue is damaged."
+    }
+   ],
+   "rationale": "Immobility affects every system. The nurse prevents complications by repositioning, moving the joints through their range, encouraging deep breathing, using compression devices as ordered, keeping the skin clean and dry, and getting the client up as soon as the provider allows.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-mobil-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 2,
+   "stem": "A client has a plaster cast on the left forearm that was applied this morning. Which instructions should the nurse include in the teaching? Select all that apply.",
+   "options": [
+    "Keep the cast dry, and cover it with a waterproof bag when bathing.",
+    "Do not push objects, such as a pencil or a coat hanger, inside the cast to scratch an itch.",
+    "Move the fingers often, and report pain, numbness, tingling, or a change in colour or temperature of the fingers.",
+    "Cover the cast with a plastic sheet and a thick blanket so that it dries more quickly.",
+    "Keep the arm hanging at the side to help the blood to flow to the hand.",
+    "Keep the arm raised above the level of the heart for the first 24 to 48 hours.",
+    "Trim the edges of the cast with scissors if they feel rough.",
+    "Handle a wet plaster cast with the palms of the hands, and not the fingertips, until it has dried."
+   ],
+   "optionRationales": [
+    "Correct. A wet plaster cast softens, and the skin under it can break down.",
+    "Correct. Objects can break the skin and cause infection or become stuck.",
+    "Correct. These may be signs of compartment syndrome or poor circulation, which are emergencies.",
+    "Incorrect. A covering traps heat and moisture, which slows drying and may burn the skin as the cast gives off heat. A wet cast dries best in the open air.",
+    "Incorrect. Keeping the arm lower than the heart increases the swelling.",
+    "Correct. Elevation lowers the swelling, which can make a cast too tight.",
+    "Incorrect. Cutting the cast weakens it. Rough edges are padded, or the provider is asked to smooth them.",
+    "Correct. Fingertips make dents in the soft plaster, and dents cause pressure points on the skin."
+   ],
+   "key": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "rationale": "A client with a cast learns to elevate it, keep it dry and clean, check the circulation, movement and feeling of the fingers, and never to put objects inside it. Pain that is not relieved by prescribed medicine, numbness, a change in colour or a cast that feels too tight are reported at once.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-mobil-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p07",
+    "basic-care-comfort--mobility-immobility--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Three nurses are logrolling a client who has a suspected spinal injury onto the left side, to check the skin of the back. Place the steps in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Place a pillow between the client's knees, and cross the client's arms over the chest.",
+     "why": "The pillow keeps the hips and legs in line, and the crossed arms are out of the way of the roll."
+    },
+    {
+     "text": "Position the nurses on the side to which the client will turn, with one at the head, one at the trunk and one at the legs, and hold the draw sheet.",
+     "why": "The head and neck are supported by one nurse, and the others move the body as one unit."
+    },
+    {
+     "text": "Check the skin, then roll the client back the same way, and place pillows to keep the body in line.",
+     "why": "The skin is inspected while the client is on the side, and the return follows the same rule of one-piece movement."
+    },
+    {
+     "text": "On the leader's signal, roll the client as a single unit toward the nurses, keeping the head, the spine and the legs in line.",
+     "why": "Turning the body as one piece prevents twisting of the spine, which could injure the spinal cord."
+    },
+    {
+     "text": "Explain the procedure to the client, and agree who will lead and give the signal.",
+     "why": "A clear plan and one leader let the team move at the same time and protect the spine."
+    }
+   ],
+   "key": [
+    4,
+    0,
+    1,
+    3,
+    2
+   ],
+   "rationale": "Logrolling keeps the head, the spine and the hips in a straight line, which protects the client with a suspected or known spinal injury. It needs a team, a clear leader and a signal. The nurse watches the client's face and breathing, and does not twist or bend the spine.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-mobil-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p08"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client with a fractured femur is in skeletal traction with weights that hang from a pulley at the foot of the bed.",
+   "template": "The weights must {1}, and the nurse checks the pin sites for {2}.",
+   "blanks": [
+    {
+     "options": [
+      "be lifted onto the bed whenever the client is repositioned",
+      "hang freely and never rest on the floor or the bed",
+      "be removed for meals and for a bath each day"
+     ],
+     "key": 1,
+     "why": "Traction works only when the weights hang freely, because it pulls the bone into line. Lifting or removing them interrupts the pull and may harm the client."
+    },
+    {
+     "options": [
+      "redness, swelling, drainage, odour and pain, which are signs of infection, and cleans them as the policy says",
+      "a firm, dry surface, which shows that healing is complete, and covers them with a tight dressing",
+      "loosening of the pins, which the nurse corrects by turning them with a gloved hand"
+     ],
+     "key": 0,
+     "why": "Pin sites are an entrance for bacteria, and infection of the bone (osteomyelitis) is a serious risk. The nurse watches for signs of infection and does not touch or turn the pins."
+    }
+   ],
+   "rationale": "The nurse maintains traction by keeping the weights hanging, the ropes in the pulley grooves and free of knots, the client in correct alignment and the bed in the right position. The neurovascular status of the limb and the pin sites are checked, and the client is repositioned as ordered, without removing the weights.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-mobil-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p09"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is giving passive range-of-motion exercises to the arms and legs of a client who cannot move them. For each action, select whether it is appropriate or not appropriate.",
+   "cols": [
+    "Appropriate",
+    "Not appropriate"
+   ],
+   "rows": [
+    {
+     "text": "Support the limb above and below the joint, and move the joint slowly and smoothly through its range.",
+     "key": 0,
+     "why": "Supporting the joint prevents strain, and slow movements protect the muscles and the joint."
+    },
+    {
+     "text": "Push the joint past the point of resistance to stop contractures from forming.",
+     "key": 1,
+     "why": "Forcing a joint past its resistance can damage it. The nurse moves only to the point of mild resistance and stops."
+    },
+    {
+     "text": "Stop the exercise and report if the client shows signs of pain.",
+     "key": 0,
+     "why": "Pain is a warning sign. The nurse stops, checks the joint and tells the provider."
+    },
+    {
+     "text": "Do the exercises only once a week, to avoid tiring the client.",
+     "key": 1,
+     "why": "Joints need to be moved through their range at least once or twice a day, or as ordered, to prevent contractures and to help the circulation."
+    }
+   ],
+   "rationale": "Range-of-motion exercises keep the joints flexible, improve the circulation and prevent contractures. Passive exercises are done by the nurse when the client cannot move, and active exercises are done by the client. The nurse moves each joint smoothly, within a comfortable range, and checks the skin and the client's comfort.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-mobil-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p04",
+    "basic-care-comfort--mobility-immobility--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse is helping a client who has weakness of the left leg after a stroke to move from the bed to a chair. Which technique is correct?",
+   "options": [
+    "Stand on the client's stronger right side, hold the client's hands and pull firmly, so that the client stands up quickly and gets to the chair in a single motion.",
+    "Place the chair on the weaker left side, and ask the client to turn toward it so that the weaker leg is used to hold the body weight.",
+    "Apply a gait belt, stand on the client's weaker left side, and have the client pivot toward the stronger right side, with the chair placed on that side.",
+    "Ask two family members to lift the client under the arms, and then lower the client into the chair, because a lift is the quickest method to use."
+   ],
+   "optionRationales": [
+    "Incorrect. Pulling on the hands can injure the nurse and the client's shoulder. The nurse should be on the weak side with a gait belt.",
+    "Incorrect. The client should turn toward the stronger side. Turning toward the weak leg puts the weight on the leg that cannot bear it, and increases the risk of a fall.",
+    "Correct. Standing on the weak side lets the nurse support the weak leg and prevent a fall, and moving toward the strong side lets the client use the stronger leg to bear the weight.",
+    "Incorrect. Lifting under the arms can injure the shoulders and the helpers. A safe patient handling policy asks for a gait belt, a lift or other equipment."
+   ],
+   "key": 2,
+   "rationale": "For a safe transfer, the nurse checks the client's ability to bear weight, uses a gait belt, locks the wheels, places the chair at an angle on the strong side, stands on the weak side, gives clear instructions, and uses equipment or more staff if the client cannot help. A no-lift policy applies.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse needs to assess the pain of four different clients. For each client, select the pain scale that is most suitable.",
+   "cols": [
+    "Numeric rating scale (0 to 10)",
+    "Faces pain scale",
+    "FLACC scale (face, legs, activity, cry, consolability)",
+    "PAINAD scale (for advanced dementia)"
+   ],
+   "rows": [
+    {
+     "text": "An alert, oriented adult who is 1 day after abdominal surgery.",
+     "key": 0,
+     "why": "An adult who can understand numbers is asked to rate the pain from 0 (no pain) to 10 (worst pain)."
+    },
+    {
+     "text": "A 5-year-old child who is awake and can point to pictures.",
+     "key": 1,
+     "why": "A child of about 3 years and older can point to a face that shows how much it hurts."
+    },
+    {
+     "text": "A 7-month-old infant who is crying after surgery and cannot speak.",
+     "key": 2,
+     "why": "The FLACC scale scores the infant's behaviour (face, legs, activity, cry and how easily the baby is comforted)."
+    },
+    {
+     "text": "An older adult with advanced dementia who cannot say whether she has pain, and who is moaning and grimacing during turning.",
+     "key": 3,
+     "why": "The PAINAD scale scores breathing, vocalization, facial expression, body language and consolability in a person who cannot report pain."
+    }
+   ],
+   "rationale": "Pain is what the client says it is, so a self-report is used whenever the client can give one. A scale that fits the client's age and ability is used each time, and the nurse reassesses the pain after any intervention. Behaviour scales are used when the client cannot report pain.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client who says that he has no pain is grimacing, guarding his abdomen and breathing shallowly after surgery. He says that he \"does not want to be a bother\". What should the nurse do?",
+   "options": [
+    "Accept his statement that he has no pain, and record that the client denies pain because his report is the most reliable source of information.",
+    "Tell him that he must be in pain, and give the next ordered dose of pain medicine without asking him, so that he is comfortable and rests.",
+    "Tell him that it is important to ask for pain medicine early, and that a client who waits becomes harder to treat, and then leave him to decide.",
+    "Ask him in a caring way about discomfort with different words, explain that pain control helps recovery, and use a pain scale and the signs that are seen."
+   ],
+   "optionRationales": [
+    "Incorrect. His words do not match his behaviour, and a client may hide pain for many reasons. His report matters, but the nurse also looks at what is seen.",
+    "Incorrect. The nurse should not assume or give a drug without assessing, and this ignores his own view. The nurse asks and assesses first.",
+    "Incorrect. This teaches but does not assess. The nurse still needs to find out how he feels at this moment and what is stopping him from asking.",
+    "Correct. Some clients under-report pain because of beliefs, culture or a wish not to bother others. The nurse uses open questions, explains and combines the report with observation."
+   ],
+   "key": 3,
+   "rationale": "Clients differ in how they feel and show pain, because of culture, beliefs, age, past experience and personality. The nurse does not assume that a quiet client has no pain, and does not judge. The nurse asks open questions, gives permission to report pain, and uses behaviour cues and a pain scale.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p07"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 4,
+   "stem": "A nurse is advising clients on complementary therapies. For each client, select whether the therapy is generally safe with the usual precautions or is contraindicated or needs the provider's approval first.",
+   "cols": [
+    "Generally safe with usual precautions",
+    "Contraindicated or needs the provider's approval"
+   ],
+   "rows": [
+    {
+     "text": "A client who takes warfarin wants to take ginkgo biloba capsules for memory.",
+     "key": 1,
+     "why": "Ginkgo may increase the risk of bleeding, and it can interact with warfarin. It needs the provider's approval and is usually avoided."
+    },
+    {
+     "text": "A client with a deep vein thrombosis of the calf asks for a deep-tissue massage of the leg.",
+     "key": 1,
+     "why": "Massage of a leg that has a clot may break the clot loose and cause a pulmonary embolism. It is contraindicated."
+    },
+    {
+     "text": "A client who is anxious before surgery asks to listen to relaxing music through headphones.",
+     "key": 0,
+     "why": "Music is low risk and may reduce anxiety and pain. It is safe with the usual precautions, such as checking that the client can still hear alarms and instructions."
+    },
+    {
+     "text": "A client who is feeling nauseated asks to try slow, deep breathing and a cool cloth on the forehead.",
+     "key": 0,
+     "why": "These measures carry no known risk and may help. The nurse also checks for a cause for the nausea."
+    }
+   ],
+   "rationale": "Many complementary therapies are safe, but some interact with drugs or are unsafe with certain conditions. The nurse asks about the products that a client uses, checks for contraindications (such as anticoagulants, clots, a low platelet count, pregnancy and allergies), shares the information with the provider and the pharmacist, and respects the client's choices.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p12"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 2,
+   "stem": "A nurse is applying a cold pack to a client's sprained ankle, as ordered, in the first day after the injury. Place the steps in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Ask the client to rate the pain again, and record the treatment and the result.",
+     "why": "The nurse evaluates the effect and documents it."
+    },
+    {
+     "text": "Cover the cold pack with a cloth or a pillowcase.",
+     "why": "A barrier protects the skin from frostbite and from tissue damage."
+    },
+    {
+     "text": "Remove the pack and check the skin for redness, blanching or blisters.",
+     "why": "The nurse checks that the skin has not been injured by the cold."
+    },
+    {
+     "text": "Check the order, assess the skin and the circulation of the ankle, and explain the treatment to the client.",
+     "why": "The nurse needs a baseline. Cold is used with caution if the circulation or the sensation is poor."
+    },
+    {
+     "text": "Apply the pack to the ankle and raise the foot on a pillow, for 15 to 20 minutes.",
+     "why": "Cold narrows the blood vessels and lowers swelling and pain. Treatment for longer than 20 minutes can cause the opposite effect and damage the skin."
+    }
+   ],
+   "key": [
+    3,
+    1,
+    4,
+    2,
+    0
+   ],
+   "rationale": "Cold is used in the first 24 to 48 hours after an injury to lower swelling and pain, and heat is used later to relax muscles and increase blood flow. In both, the nurse protects the skin, limits the time, checks the skin and sensation, and asks about the effect. Neither is used over areas with poor sensation or circulation without the provider's advice.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p11",
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p12"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 2,
+   "stem": "A nurse is planning comfort measures for several clients. For each problem, select whether heat or cold is usually the better choice.",
+   "mode": "sort",
+   "bins": [
+    "Heat",
+    "Cold"
+   ],
+   "items": [
+    {
+     "text": "A sprained ankle in the first 24 hours.",
+     "key": 1,
+     "why": "Cold lowers bleeding and swelling in the first day or two after an injury."
+    },
+    {
+     "text": "Stiff, aching muscles in the low back that have been tight for several days.",
+     "key": 0,
+     "why": "Heat widens the blood vessels and relaxes tight muscles."
+    },
+    {
+     "text": "Swelling of the cheek on the day after a tooth extraction.",
+     "key": 1,
+     "why": "Cold lowers swelling and pain."
+    },
+    {
+     "text": "Menstrual cramps.",
+     "key": 0,
+     "why": "Heat relaxes the smooth muscle of the uterus and eases the cramps."
+    },
+    {
+     "text": "A hot, red, swollen joint in an acute attack of gout.",
+     "key": 1,
+     "why": "Cold eases the pain and the inflammation. Heat may make the swelling worse."
+    },
+    {
+     "text": "A stiff shoulder before gentle stretching exercises.",
+     "key": 0,
+     "why": "Heat loosens the tissue before activity."
+    }
+   ],
+   "rationale": "Cold narrows the blood vessels, which reduces swelling, bleeding and pain, so it is used for new injuries. Heat widens the vessels and relaxes muscles, so it is used for stiffness and chronic pain. Both are applied with a barrier and for a limited time, and neither is used where the skin is damaged or the sensation is poor.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p13"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A nurse has used positioning, a cold pack and relaxation breathing for a client who has back pain, and reassesses the client one hour later. Select the findings that show that the comfort measures are not working well enough.",
+   "segments": [
+    {
+     "text": "The nurse finds that the client "
+    },
+    {
+     "text": "rates the pain as 8 out of 10, which is the same as before",
+     "key": true,
+     "why": "This shows that the measures are not working. The pain is unchanged, and the nurse reports and plans a change."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "is still grimacing and guarding the back when moving in bed",
+     "key": true,
+     "why": "Behaviour cues show that the client is still in pain."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "cannot sleep, and says that the pain keeps her awake",
+     "key": true,
+     "why": "Pain that interferes with rest means that the plan needs to be changed."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "now rates the pain as 3 out of 10, and says that this is acceptable",
+     "key": false,
+     "why": "This shows a good response. The pain is lower, and the client finds the level acceptable."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "has a relaxed face and breathes slowly and evenly",
+     "key": false,
+     "why": "Relaxed behaviour supports the report of reduced pain."
+    },
+    {
+     "text": ", and "
+    },
+    {
+     "text": "is able to turn in bed and sit up with less guarding",
+     "key": false,
+     "why": "Better movement is a functional sign of better comfort."
+    },
+    {
+     "text": "."
+    }
+   ],
+   "rationale": "Evaluating comfort measures means asking about the pain with the same scale as before, watching the client's behaviour and function, and comparing them with the goal. If the pain is not controlled, the nurse reports it and the plan is changed, which may include a drug that is ordered by the provider.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-comfort-07",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p02",
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p09"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with advanced chronic obstructive pulmonary disease who is still receiving active treatment asks, \"Does palliative care mean that you are giving up on me?\" What is the best response by the nurse?",
+   "options": [
+    "\"No. Palliative care focuses on comfort and quality of life, and it can be given along with your other treatments at any stage of a serious illness.\"",
+    "\"Palliative care and hospice care are the same thing. They are provided when treatment has stopped and the doctors think that there are only a few months left.\"",
+    "\"I understand that you are worried, but it is not something that you need to think about now. Let's concentrate on your treatment and keep positive.\"",
+    "\"That is a question for your doctor. I can't talk about palliative care, and I would suggest that you ask when you see the specialist next time.\""
+   ],
+   "optionRationales": [
+    "Correct. Palliative care is not only for the last days. It relieves symptoms such as breathlessness and supports the client and the family, alongside treatment that aims to control the disease.",
+    "Incorrect. Palliative care can start early, and it is not limited to the end of life. The nurse should not link it only to the last months.",
+    "Incorrect. This avoids her question and her concern. She asked for information, and the nurse can give it honestly.",
+    "Incorrect. The nurse can explain the basic idea and then pass on the question to the provider, instead of leaving the client without an answer."
+   ],
+   "key": 0,
+   "rationale": "Palliative care aims to relieve symptoms and to improve the quality of life of people with serious illness and their families, and can be given at any stage along with treatments that aim to control the disease. Note on regional practice: in Canada, \"hospice palliative care\" covers care from the time of diagnosis to the end of life, and \"hospice\" may mean a residential setting or a programme. In the US, \"hospice\" is a specific benefit that generally needs a prognosis of about 6 months and the end of curative treatment, and \"palliative care\" is used for care that may be given earlier. The nurse uses the terms in a way that fits the local services.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "The words \"palliative care\" and \"hospice\" are used differently in Canada and the US (for example, the US hospice benefit usually needs a prognosis of about 6 months and the end of curative treatment, whereas Canadian \"hospice palliative care\" may be given earlier and in many settings). Check the terms used where she will work."
+  },
+  {
+   "id": "q-bcc-comfort-08",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "teaching-learning",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client who is 2 days after abdominal surgery is afraid to cough and breathes shallowly because of pain. The nurse teaches the client to hold a pillow firmly against the incision while coughing and to use slow, deep breathing.",
+   "template": "Splinting the incision with a pillow reduces {1}, and slow, deep breathing helps to relieve pain by {2}.",
+   "blanks": [
+    {
+     "options": [
+      "the amount of air that enters the lungs when the client coughs",
+      "the pull on the wound and the pain that coughing causes",
+      "the need to take any pain medicine that has been ordered"
+     ],
+     "key": 1,
+     "why": "Support from a pillow limits the movement and the tension on the incision, so that the client can cough effectively and clear the lungs."
+    },
+    {
+     "options": [
+      "numbing the nerves that carry the pain signals",
+      "increasing the amount of carbon dioxide in the blood",
+      "reducing muscle tension and the stress response"
+     ],
+     "key": 2,
+     "why": "Slow, deep breathing relaxes the muscles and calms the nervous system, so that the pain seems less severe, and it also expands the lungs."
+    }
+   ],
+   "rationale": "Nonpharmacological measures work through different pathways: splinting reduces mechanical pull, relaxation lowers tension, heat and cold change blood flow and nerve signals, and distraction and music shift attention. They are used with medicine, and not as a replacement, when the pain is severe.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is helping clients to choose meals. Each client has told the nurse about their own dietary practice. For each meal, select whether it is appropriate or whether a different choice should be offered.",
+   "cols": [
+    "Appropriate choice",
+    "Offer a different choice"
+   ],
+   "rows": [
+    {
+     "text": "A client who says that she follows a vegetarian diet is offered vegetable and lentil curry with rice.",
+     "key": 0,
+     "why": "This meal contains no meat or fish and fits the client's stated diet."
+    },
+    {
+     "text": "A client who says that he eats only halal food is offered a breakfast of pork sausage and eggs.",
+     "key": 1,
+     "why": "Pork is not permitted in halal food. The nurse offers a suitable alternative and asks about other preferences."
+    },
+    {
+     "text": "A client who says that she follows a kosher diet is offered a cheeseburger.",
+     "key": 1,
+     "why": "Kosher rules do not allow meat and dairy to be eaten together. The nurse offers another meal and checks with the client about her practice."
+    },
+    {
+     "text": "A client who says that he does not eat beef for religious reasons is offered baked fish with vegetables.",
+     "key": 0,
+     "why": "This meal contains no beef and is suitable for him."
+    }
+   ],
+   "rationale": "Dietary practices differ between people, even within the same religion or culture, so the nurse asks each client what he or she eats and does not assume. The dietitian can help to plan meals that are acceptable and also meet the client's medical and nutritional needs, and the nurse documents the practice.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "A client who has had a stroke has difficulty swallowing (dysphagia). Which actions should the nurse take to prevent aspiration during meals? Select all that apply.",
+   "options": [
+    "Encourage the client to talk and to laugh during the meal, so that the mealtime is more enjoyable.",
+    "Give fluids and foods at the texture that the speech-language pathologist has ordered.",
+    "Give small amounts, at a slow pace, and wait until the client has swallowed before offering more.",
+    "Check the mouth for food that is held in the cheek (pocketing) after each mouthful.",
+    "Let the client lie back in bed to eat, so that the client is relaxed and tires less.",
+    "Sit the client fully upright, at 90 degrees, for meals and for 30 to 60 minutes afterwards.",
+    "Stay with the client during the meal, and stop at once if the client coughs, chokes or has a wet, gurgling voice.",
+    "Offer thin fluids through a straw, because this makes it easier for the client to drink."
+   ],
+   "optionRationales": [
+    "Incorrect. Talking while chewing and swallowing can allow food to enter the airway. The client eats with attention.",
+    "Correct. Some clients can swallow thickened fluids, and not thin ones, safely.",
+    "Correct. A slow pace and small amounts lower the risk that food stays in the throat.",
+    "Correct. Pocketed food can be aspirated later.",
+    "Incorrect. Lying back increases the risk of aspiration.",
+    "Correct. An upright position makes it easier for food to go down the esophagus and not into the airway.",
+    "Correct. Coughing, choking and a wet voice are signs of aspiration and need to be reported.",
+    "Incorrect. A straw can send a large amount of fluid to the throat too quickly, which raises the risk of aspiration."
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "rationale": "Aspiration can cause pneumonia. The nurse screens for swallowing problems before the client eats or drinks, sits the client upright, follows the swallowing assessment and diet texture ordered, supervises meals, checks the mouth after eating, and reports signs such as coughing, wet voice and fever.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p11"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A nurse is giving an intermittent tube feeding by gravity through a nasogastric tube, as ordered. Place the steps in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Flush the tube again, clamp it, and keep the head of the bed raised for 30 to 60 minutes.",
+     "why": "A flush stops the formula from blocking the tube, and the raised head helps to prevent reflux and aspiration."
+    },
+    {
+     "text": "Perform hand hygiene, and raise the head of the bed to at least 30 to 45 degrees.",
+     "why": "Hands are cleaned before handling a feeding, and an upright position lowers the risk of aspiration."
+    },
+    {
+     "text": "Check the order and the formula (name, expiry date and strength), and identify the client with two identifiers.",
+     "why": "The right formula is given to the right client, and the nurse checks that the product is safe to use."
+    },
+    {
+     "text": "Confirm that the tube is in the stomach, using the method in the facility's policy.",
+     "why": "Feeding into the lungs can be fatal, so the tube position is checked before anything is given."
+    },
+    {
+     "text": "Flush the tube with the ordered amount of water, and then give the feed slowly.",
+     "why": "A flush shows that the tube is open. A slow feed lowers the risk of nausea, vomiting and diarrhea."
+    }
+   ],
+   "key": [
+    2,
+    1,
+    3,
+    4,
+    0
+   ],
+   "rationale": "Safe tube feeding depends on the right formula, an upright position, confirmation that the tube is in the stomach, a slow feed, flushes and an upright position afterwards. The nurse stops the feeding and reports if the client coughs, vomits, becomes short of breath or has abdominal swelling.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p12"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client who is receiving a continuous tube feeding has had 6 watery stools in 12 hours. Which action should the nurse take first?",
+   "options": [
+    "Stop the tube feeding at once for the next 48 hours without a plan, and wait for the diarrhea to settle before the provider is told about it.",
+    "Check the rate and the formula (storage, hang time and contamination), review the medicines, and report to the provider and the dietitian.",
+    "Give an antidiarrheal medicine, whether or not it is ordered, because stopping the stools is the first priority and the client is losing fluid.",
+    "Dilute the formula with extra water, so that it is gentler on the bowel, and then increase the rate, so that the client gets the same amount."
+   ],
+   "optionRationales": [
+    "Incorrect. Stopping all nutrition without a plan harms the client, and the provider and the dietitian need to be told so that the cause can be found.",
+    "Correct. Common causes are a high rate, a contaminated or old formula, and medicines such as antibiotics or liquids that contain sorbitol. The cause is found and treated, and the team adjusts the plan.",
+    "Incorrect. The nurse does not give a drug without an order, and the cause (such as an infection) needs to be known before the diarrhea is treated.",
+    "Incorrect. Diluting the formula without an order changes the nutrition and may increase contamination. A higher rate may make the diarrhea worse."
+   ],
+   "key": 1,
+   "rationale": "Diarrhea is a common problem of tube feeding. The nurse looks for the cause: the rate, the formula and how long it has hung, contamination, medicines (antibiotics, sorbitol-containing liquids, laxatives) and infection (such as C. difficile), assesses fluid status and skin, and reports to the provider and the dietitian. The nurse does not stop the feeding or change the formula without an order.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p14",
+    "basic-care-comfort--nutrition-and-oral-hydration--p07"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "trend",
+   "difficulty": 3,
+   "stem": "A 68-year-old man with advanced lung disease is seen at the clinic every month. His height is 170 cm. The nurse looks at his record over 3 months to evaluate his nutritional status. For each measure, select the trend.",
+   "exhibit": {
+    "title": "Nutrition record",
+    "columns": [
+     "Measure",
+     "Month 1",
+     "Month 2",
+     "Month 3"
+    ],
+    "rows": [
+     [
+      "Weight, kg [lb]",
+      "70.0 [154.4]",
+      "67.0 [147.7]",
+      "63.5 [140.0]"
+     ],
+     [
+      "Meals eaten (%)",
+      "80",
+      "50",
+      "30"
+     ],
+     [
+      "Fluids (mL a day)",
+      "1800",
+      "1800",
+      "1750"
+     ],
+     [
+      "Walking (minutes a day)",
+      "30",
+      "20",
+      "10"
+     ]
+    ]
+   },
+   "cols": [
+    "Improving",
+    "No change",
+    "Worsening"
+   ],
+   "rows": [
+    {
+     "text": "Body weight",
+     "key": 2,
+     "why": "The client has lost 6.5 kg in 3 months, which is about 9% of his body weight. This is a significant loss and needs a nutrition assessment."
+    },
+    {
+     "text": "Meals eaten",
+     "key": 2,
+     "why": "The amount that the client eats has fallen from 80% to 30% of his meals. Breathlessness, tiredness and loss of appetite are common causes in lung disease."
+    },
+    {
+     "text": "Fluid intake",
+     "key": 1,
+     "why": "His fluid intake is steady and has not changed enough to be a concern."
+    },
+    {
+     "text": "Walking",
+     "key": 2,
+     "why": "The time spent walking has fallen from 30 to 10 minutes a day, which suggests that he is becoming weaker and less active."
+    }
+   ],
+   "rationale": "A loss of more than 5% of body weight in a month or more than about 10% in 6 months, with a falling intake, is a sign of malnutrition. In lung disease, the effort of breathing uses a lot of energy and breathlessness makes eating hard. The nurse reports the findings, and the dietitian plans smaller, more frequent meals and nutritional supplements.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p06"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "numeric",
+   "difficulty": 2,
+   "stem": "A client weighs 63.5 kg and is 170 cm tall. What is the client's body mass index (BMI)? BMI is the weight in kilograms divided by the height in metres squared. Round to one decimal place.",
+   "unit": "kg/m²",
+   "rounding": {
+    "decimals": 1,
+    "rule": "Round to one decimal place."
+   },
+   "key": 22,
+   "calc": {
+    "formula": "BMI = weight (kg) ÷ [height (m)]².",
+    "inputs": {
+     "weightKg": 63.5,
+     "heightCm": 170
+    },
+    "steps": [
+     {
+      "name": "heightM",
+      "label": "Change the height to metres",
+      "expr": "heightCm / 100",
+      "value": 1.7,
+      "show": "170 ÷ 100 = 1.7"
+     },
+     {
+      "name": "heightSquared",
+      "label": "Square the height",
+      "expr": "heightM * heightM",
+      "value": 2.8899999999999997,
+      "show": "1.7 × 1.7 = 2.89"
+     },
+     {
+      "name": "bmi",
+      "label": "Divide the weight by the squared height",
+      "expr": "weightKg / heightSquared",
+      "value": 21.972318339100347,
+      "show": "63.5 ÷ 2.89 = 21.9723"
+     }
+    ],
+    "result": "bmi"
+   },
+   "commonErrors": [
+    {
+     "expr": "weightKg / heightM",
+     "value": 37.352941,
+     "why": "forgot to square the height."
+    },
+    {
+     "expr": "weightKg / (heightCm * heightCm)",
+     "value": 0.002197,
+     "why": "used the height in centimetres and not in metres."
+    },
+    {
+     "expr": "weightKg / (heightM * 2)",
+     "value": 18.676471,
+     "why": "doubled the height and did not square it."
+    }
+   ],
+   "rationale": "BMI is a quick screen of nutritional status: 63.5 ÷ 1.7² = 22.0 kg/m², which is in the healthy range of 18.5 to 24.9. The BMI does not show the whole picture. The nurse also looks at weight loss over time, the intake, the body build and the signs of malnutrition.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-07",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p04"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dropdown",
+   "difficulty": 2,
+   "stem": "A client who has had vomiting and diarrhea for 2 days is drowsy and has not passed much urine.",
+   "template": "Signs of dehydration include {1}, and the nurse should {2}.",
+   "blanks": [
+    {
+     "options": [
+      "moist mucous membranes, pale dilute urine, a slow pulse and a high blood pressure",
+      "swelling of the feet and the ankles, a rapid weight gain and crackles in the lungs",
+      "dry mucous membranes, dark concentrated urine, a fast pulse and a low blood pressure"
+     ],
+     "key": 2,
+     "why": "Dehydration lowers the volume of the blood, so the mouth becomes dry, the urine is dark and scanty, the pulse is fast, and the blood pressure falls. The other findings describe fluid excess."
+    },
+    {
+     "options": [
+      "restrict the oral fluids until the vomiting has stopped for a full day",
+      "measure the intake and output and the weight, and report the findings to the provider",
+      "give salty snacks to help the body to retain water"
+     ],
+     "key": 1,
+     "why": "Intake, output and weight show how much fluid has been lost, and the provider orders oral or IV rehydration. Fluids are not withheld without an order, and salt would worsen the problem."
+    }
+   ],
+   "rationale": "The nurse monitors hydration by checking intake and output, daily weights, skin turgor, mucous membranes, the colour and amount of urine, the pulse and the blood pressure. Older adults and children dehydrate quickly, and confusion may be an early sign.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-nutr-08",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p09",
+    "basic-care-comfort--nutrition-and-oral-hydration--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with dysphagia has an order from the speech-language pathologist for puréed food and fluids thickened to a \"moderately thick\" level, using the IDDSI framework. The kitchen sends a tray with soft, mashed food and thin juice. What should the nurse do?",
+   "options": [
+    "Give the tray as it is, because mashed food is soft enough for the client, and watch the client closely while he is drinking the juice.",
+    "Thicken the juice with a spoonful of the food from the tray, and let the client choose which of the items on the tray he would like to have.",
+    "Hold the tray, and call the kitchen to send food and fluids at the ordered level, and check the order and the level before the client is given anything.",
+    "Give only the thin juice, because it contains the fewest solids, and wait to give the food until the dietitian can make a visit later in the week."
+   ],
+   "optionRationales": [
+    "Incorrect. Mashed food is not the same as puréed food, and thin fluids may enter the airway. Watching closely does not make the tray safe.",
+    "Incorrect. A nurse does not mix or choose textures by guesswork. The texture must match the order exactly, or the client may aspirate.",
+    "Correct. A texture that does not match the order is a safety risk. The nurse does not use the tray, and gets the correct texture before the client eats or drinks.",
+    "Incorrect. Thin fluids are the most likely to be aspirated. The client needs the ordered texture, and the dietitian is not needed to correct a tray."
+   ],
+   "key": 2,
+   "rationale": "Texture-modified diets must match the speech-language pathologist's order exactly. Note on regional practice: Canada has adopted the IDDSI framework (levels 0 to 7, such as \"moderately thick\" for level 3 fluids and \"puréed\" for level 4 food), which replaced older local names. Many US facilities still use the National Dysphagia Diet labels (such as \"puréed\" and \"honey-thick\"), so the terms do not always match. The nurse uses the order and the labels of her own facility, and asks if there is any doubt.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Canada adopted the International Dysphagia Diet Standardisation Initiative (IDDSI) levels, whereas many US facilities still use the older National Dysphagia Diet terms. Check the terms used where she will work."
+  },
+  {
+   "id": "q-bcc-hygiene-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p02",
+    "basic-care-comfort--personal-hygiene--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is assessing four pressure injuries on different clients. For each description, select the stage.",
+   "cols": [
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4"
+   ],
+   "rows": [
+    {
+     "text": "The skin is intact, with an area of redness that does not turn white when it is pressed.",
+     "key": 0,
+     "why": "Non-blanchable redness of intact skin is a stage 1 pressure injury."
+    },
+    {
+     "text": "There is a shallow, open area with a pink wound bed and no slough, and the skin has lost part of its thickness.",
+     "key": 1,
+     "why": "A partial-thickness loss of skin with a shallow pink or red bed is stage 2."
+    },
+    {
+     "text": "There is a full-thickness loss of skin, with fat visible in the wound, but no muscle or bone.",
+     "key": 2,
+     "why": "A full-thickness loss of skin with visible fat is stage 3."
+    },
+    {
+     "text": "There is a full-thickness loss of skin and tissue, and bone or tendon can be seen in the wound.",
+     "key": 3,
+     "why": "Exposed bone, tendon or muscle means that the injury has reached stage 4."
+    }
+   ],
+   "rationale": "Staging describes how deep the damage goes: stage 1 is intact skin with non-blanchable redness, stage 2 is a partial-thickness loss, stage 3 is a full-thickness loss with visible fat, and stage 4 shows muscle, tendon or bone. Note on regional practice: Wounds Canada and the US National Pressure Injury Advisory Panel both use the term \"pressure injury\" now, but the older term \"pressure ulcer\" and the older staging words are still found in some documents and some facility tools. Pressure injuries with slough or eschar that hides the depth are called unstageable, and a purple or maroon area of intact skin is a deep tissue pressure injury. The nurse uses the system of her facility, and does not \"back stage\" a healing wound.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Canadian and US practice now use the term \"pressure injury\" (the older term \"pressure ulcer\" is still found in some places and in some tools), and some facilities also use extra categories such as unstageable and deep tissue pressure injury. Check the terms used where she will work."
+  },
+  {
+   "id": "q-bcc-hygiene-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 2,
+   "stem": "A nurse is teaching a client who has type 2 diabetes about foot and mouth care. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Brush the teeth gently twice a day with a soft toothbrush and floss daily.",
+    "Use a heating pad on cold feet at night, so that they stay warm and comfortable.",
+    "Wear well-fitting shoes and clean, dry socks, and never walk barefoot.",
+    "See a dentist regularly, and report bleeding gums, mouth sores or a dry mouth.",
+    "Wash the feet daily in lukewarm water, dry them carefully, especially between the toes, and use a moisturizer on the dry skin, but not between the toes.",
+    "Look at both feet every day, including between the toes, for cuts, blisters, redness or sores.",
+    "Cut the corns and calluses off with a razor blade, to prevent pressure and sores.",
+    "Soak the feet in hot water each day, to improve the blood flow and to soften the skin."
+   ],
+   "optionRationales": [
+    "Correct. Gum disease is common and worse in diabetes, and good oral care reduces it.",
+    "Incorrect. A client who cannot feel heat well can be burned. Warm socks are safer.",
+    "Correct. Shoes and socks protect the feet from injury, and the client may not feel a stone or a splinter.",
+    "Correct. Dental infections raise the blood glucose and can be hard to treat.",
+    "Correct. Clean, dry skin lowers the risk of infection, and moisture between the toes can cause fungal infections.",
+    "Correct. A client with diabetes may not feel an injury, so looking each day finds problems early.",
+    "Incorrect. Self-treatment can cut the skin and cause infection. A podiatrist treats them.",
+    "Incorrect. A client with reduced sensation may burn the skin without noticing it, and soaking dries the skin."
+   ],
+   "key": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "rationale": "Clients with diabetes are at risk of foot ulcers and infections, because of reduced sensation and blood flow, and of gum disease. Daily inspection, gentle cleaning, drying, well-fitting footwear, no barefoot walking, regular dental care and quick reporting of a problem prevent serious complications.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-hygiene-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "culture-spirituality",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A client has died in the hospital, and death has been confirmed according to the policy. The death is not a coroner's case. Place the nurse's actions for postmortem care in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Attach the identification tags, cover the body as the policy says, and arrange for the transfer, allowing time with the body for the family.",
+     "why": "The body is identified correctly before it is moved, and the family is given time to say goodbye."
+    },
+    {
+     "text": "Remove the tubes and dressings as the policy says, clean the body and place clean linen and a clean gown.",
+     "why": "The body is cleaned with respect. Tubes and lines are removed unless the death is under investigation."
+    },
+    {
+     "text": "Perform hand hygiene, and put on gloves and other protective equipment as the precautions require.",
+     "why": "The body may still carry infection, so standard precautions continue after death."
+    },
+    {
+     "text": "Check the facility's policy and the orders, and find out whether the family has cultural or religious wishes for the care of the body.",
+     "why": "Practices differ, and some families wish to take part in the care or to have a religious leader present. The nurse asks and respects the wishes, within policy."
+    },
+    {
+     "text": "Place the body flat on the back with the head raised on a pillow, and close the eyes and the mouth gently.",
+     "why": "A raised head prevents the blood from collecting in the face and discolouring it, and the eyes and mouth are closed for dignity."
+    }
+   ],
+   "key": [
+    3,
+    2,
+    4,
+    1,
+    0
+   ],
+   "rationale": "Postmortem care is done with respect for the person and the family. Note on regional practice: in Canada, which professionals may pronounce death (in some provinces this includes registered nurses in certain settings), when the coroner or medical examiner must be called, and the rules for removing tubes and the handling of the body are set by provincial law and facility policy, and they differ from US state rules. The nurse does not remove tubes in a death that has to be referred to the coroner, and follows the policy and the family's wishes.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Who may pronounce death, when a death must be referred to a coroner or medical examiner, and the details of postmortem care differ by province and territory and by facility, and from US rules. Cultural and religious practices also vary. Check the policy where she will work."
+  },
+  {
+   "id": "q-bcc-hygiene-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p05",
+    "basic-care-comfort--personal-hygiene--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A nurse is giving a bed bath to a client who is embarrassed about needing help with personal care. Which action best maintains the client's dignity and privacy?",
+   "options": [
+    "Uncover the client completely and wash quickly from head to toe so that the bath is over soon, and then cover the client with a sheet when the bath has finished.",
+    "Leave the door open so that other staff can see that the nurse is busy and can help if needed, and keep the client's gown on for the whole bath.",
+    "Ask a family member who is visiting to do the bath, so that the client is not undressed by a stranger, and check the skin quickly afterwards.",
+    "Close the door and the curtain, expose only the part of the body that is being washed, and explain each step, and let the client do as much as possible."
+   ],
+   "optionRationales": [
+    "Incorrect. Full exposure is not necessary and causes embarrassment and chills. A quick bath does not make up for loss of privacy.",
+    "Incorrect. An open door reduces privacy, and a gown that stays on prevents the nurse from washing the skin and checking it.",
+    "Incorrect. The nurse should not hand over the care and the skin check. The client can choose to have a family member help, but this is not assumed.",
+    "Correct. Privacy, covering and explanation keep the client's dignity, and allowing the client to do what he or she can supports independence."
+   ],
+   "key": 3,
+   "rationale": "Dignity and privacy are part of every personal care activity. The nurse closes the door and the curtain, knocks before entering, exposes only the area that is being washed, uses a calm and respectful manner, offers choices (such as the time, the products and the gender of the caregiver, where possible), and respects cultural and religious needs.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-rest-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--rest-and-sleep--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 2,
+   "stem": "A client who has trouble falling asleep asks the nurse for advice. Which suggestions are part of good sleep hygiene? Select all that apply.",
+   "options": [
+    "Keep the bedroom dark, quiet and cool.",
+    "Avoid a large meal, heavy exercise and nicotine in the hours before bedtime.",
+    "Stay in bed and keep trying to sleep for as long as it takes, even if you are wide awake.",
+    "Go to bed and get up at the same time every day, including on days off.",
+    "Take a long nap in the late afternoon to make up for lost sleep.",
+    "Avoid caffeine, such as coffee, tea and cola, in the afternoon and the evening.",
+    "Have an alcoholic drink before bed to help to fall asleep.",
+    "Stop using phones, tablets and television about an hour before bed."
+   ],
+   "optionRationales": [
+    "Correct. A calm environment helps the body to prepare for sleep.",
+    "Correct. These stimulate the body or may cause discomfort at night.",
+    "Incorrect. Lying awake builds frustration. A person who cannot sleep after about 20 minutes gets up and does something calm until sleepy.",
+    "Correct. A regular schedule keeps the body clock steady.",
+    "Incorrect. A long nap late in the day makes it harder to fall asleep at night. A short nap early in the afternoon is better.",
+    "Correct. Caffeine stays in the body for many hours and makes it hard to fall asleep.",
+    "Incorrect. Alcohol may help a person to fall asleep, but it disrupts sleep later in the night and worsens breathing problems.",
+    "Correct. Screens and bright light make the brain more alert and delay sleep."
+   ],
+   "key": [
+    0,
+    1,
+    3,
+    5,
+    7
+   ],
+   "rationale": "Sleep hygiene means habits that support good sleep: a regular schedule, a comfortable room, no caffeine, nicotine or alcohol close to bedtime, a wind-down routine, no screens and exercise earlier in the day. A client with insomnia that lasts or with daytime sleepiness is referred to the provider.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-rest-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--rest-and-sleep--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is listening to clients who describe sleep problems. For each description, select the most likely sleep disorder.",
+   "cols": [
+    "Obstructive sleep apnea",
+    "Restless legs syndrome",
+    "Insomnia",
+    "Narcolepsy"
+   ],
+   "rows": [
+    {
+     "text": "A man who is overweight snores loudly, his wife has seen pauses in his breathing, and he falls asleep during the day.",
+     "key": 0,
+     "why": "Loud snoring, pauses in breathing and daytime sleepiness are the signs of obstructive sleep apnea, caused by collapse of the upper airway during sleep."
+    },
+    {
+     "text": "A woman has creeping, uncomfortable feelings in her legs and a strong urge to move them, which are worse in the evening and when she rests.",
+     "key": 1,
+     "why": "An urge to move the legs, with unpleasant sensations that are relieved by movement and worse at rest, is typical of restless legs syndrome."
+    },
+    {
+     "text": "A client takes more than an hour to fall asleep most nights, wakes often, and feels tired and irritable in the day.",
+     "key": 2,
+     "why": "Difficulty in falling or staying asleep, with daytime effects, is insomnia."
+    },
+    {
+     "text": "A student has sudden, irresistible sleep attacks during the day, even in the middle of a conversation.",
+     "key": 3,
+     "why": "Sudden attacks of sleep that cannot be resisted are a feature of narcolepsy."
+    }
+   ],
+   "rationale": "Knowing the common sleep disorders helps the nurse to recognize them, to report them and to teach. Obstructive sleep apnea is treated with weight loss, positional measures and continuous positive airway pressure (CPAP). Restless legs syndrome may be linked to low iron, some medicines and pregnancy. The provider decides on investigations and treatment.",
+   "needsReview": false
+  },
+  {
+   "id": "q-bcc-rest-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--rest-and-sleep--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client with pneumonia is exhausted because of frequent interruptions in the day and the night. Which plan will best promote rest?",
+   "options": [
+    "Wake the client every 2 hours throughout the night for vital signs, medicines and position changes, so that nothing is missed and the care is regular.",
+    "Cluster the care so that the client has periods of at least 90 minutes without interruption, and arrange the treatments around meals and rest.",
+    "Keep the room lit and busy during the day, and plan all of the care activities for the early morning, so that the client has a long afternoon free to sleep.",
+    "Give the sleeping tablet ordered as needed at the start of every night, so that the client sleeps and does not notice any of the care that is given."
+   ],
+   "optionRationales": [
+    "Incorrect. Frequent waking prevents deep sleep. Care that is not necessary at night is moved to the day or combined, where the client's condition allows.",
+    "Correct. Grouping care into fewer visits and planning uninterrupted periods lets the client complete sleep cycles and recover. The nurse still does what the client's condition requires.",
+    "Incorrect. A busy morning without rest tires the client, and a day with no activity leads to poor sleep at night.",
+    "Incorrect. A drug does not replace a plan to reduce interruptions, and sedatives may affect the breathing in a client with a lung illness."
+   ],
+   "key": 1,
+   "rationale": "Rest allows healing. The nurse plans care so that the client has periods of uninterrupted rest: care is grouped, treatments are timed around meals and sleep, noise and light are reduced at night, and unnecessary checks are avoided when the client is stable. The client's condition and the provider's orders come first.",
+   "needsReview": false
+  }
+ ]
+}

@@ -35,12 +35,16 @@ const T = {
   medAdmin: "pharmacological-parenteral--medication-administration", dose: "pharmacological-parenteral--dosage-calculations",
   dev: "health-promotion--developmental-stages-and-transitions", fluid: "physiological-adaptation--fluid-and-electrolyte-imbalances"
 };
-const BANK_FILES = ["management-of-care", "pharmacological-parenteral", "physiological-adaptation", "safety-infection-control", "reduction-risk-potential", "health-promotion", "psychosocial-integrity"]; // question banks in data/questions/
+const BANK_FILES = ["management-of-care", "pharmacological-parenteral", "physiological-adaptation", "safety-infection-control", "reduction-risk-potential", "health-promotion", "psychosocial-integrity", "basic-care-comfort"]; // question banks in data/questions/
 const BANK = BANK_FILES.flatMap(c => JSON.parse(fs.readFileSync(path.join(root, "data/questions/" + c + ".json"), "utf8")).questions);
 // The first topic that has no questions in any bank yet (used to test the "no questions" messages; it changes as banks are added).
 const HAS_Q = new Set([...JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")).questions.map(q => q.topic), ...BANK.map(q => q.topicId)]);
 const SYLL_ALL = JSON.parse(fs.readFileSync(path.join(root, "data/syllabus.json"), "utf8"));
-const emptyCat = SYLL_ALL.categories.find(c => c.topics.some(t => !HAS_Q.has(t.id))), emptyTopic = emptyCat.topics.find(t => !HAS_Q.has(t.id));
+// When every topic has questions (as now), the "no questions" screens are tested by taking one topic's questions out of the page for a moment.
+const emptyReal = SYLL_ALL.categories.find(c => c.topics.some(t => !HAS_Q.has(t.id))), SIMULATE_EMPTY = !emptyReal;
+const emptyCat = emptyReal || SYLL_ALL.categories[0], emptyTopic = emptyCat.topics.find(t => !HAS_Q.has(t.id)) || emptyCat.topics[0];
+const dropTopic = p => SIMULATE_EMPTY ? p.evaluate(id => { window.__dropped = []; for (let i = Q.length - 1; i >= 0; i--) if (Q[i].topic === id) window.__dropped.push(Q.splice(i, 1)[0]); }, emptyTopic.id) : null;
+const restoreTopic = p => SIMULATE_EMPTY ? p.evaluate(() => { (window.__dropped || []).forEach(q => Q.push(q)); window.__dropped = []; }) : null;
 // Answers one bank question correctly by tapping the screen (works for every question type).
 async function tapRight(p, q) {
   if (q.type === "mcq") await p.click(`#quiz .opt >> nth=${q.key}`);
@@ -365,10 +369,12 @@ const V5 = {
     check(await p.evaluate(() => !document.getElementById("sheet").offsetParent) && await p.evaluate(() => location.hash) === "#practice/drill", "the topic page closed and the quiz opened");
     // a topic with no questions
     await p.goto(U + "#learn/syllabus");
+    await dropTopic(p);
     if (!(await p.isVisible(`#c-${emptyCat.id} .topic`))) await p.click(`#c-${emptyCat.id} .head`);
     await p.click(`#c-${emptyCat.id} .tname:has-text("${emptyTopic.name}")`);
     check((await p.textContent("#sheetBody")).includes("No practice questions on this topic yet") && (await p.$$("#sheetBody .acts li")).length === (ACTS_FOR(emptyCat, emptyTopic.id)), "topic without questions says so and offers the category instead");
     await p.goBack();
+    await restoreTopic(p);
     // test plan overview + footer
     await p.waitForSelector("#sheet", { state: "hidden" });
     const info = await p.textContent("#planInfo");
@@ -515,9 +521,11 @@ const V5 = {
     check(allWork, "'Practise this topic' works for all 16 Management of Care topics and updates the Practice filter" + (why.length ? ": " + why.join(", ") : ""));
     // a topic with nothing yet does not start an empty quiz
     await p.goto(U + "#practice/drill");
+    await dropTopic(p);
     await p.evaluate(c => { qf = c; qt = ""; renderFilter(); }, emptyCat.id);
     await p.evaluate(([c, t]) => { qf = c; qt = t; startQuiz(); }, [emptyCat.id, emptyTopic.id]);
     check(await p.isVisible("#toast") && (await p.textContent("#toast")).includes("No questions"), "choosing a topic with no questions gives a message instead of an empty quiz");
+    await restoreTopic(p);
     check(p.errs.length === 0, "no console errors (practice filter)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
     await ctx.close();
   }

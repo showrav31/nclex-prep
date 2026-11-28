@@ -702,7 +702,7 @@
     },
     {
      "options": [
-      "assume the baby is normal, because the heart rate is good, and score again at 24 hours when the baby is on the ward",
+      "assume the baby is normal and score again at 24 hours",
       "start chest compressions at once",
       "dry and stimulate the baby, keep the baby warm, support the breathing if needed, and score again at 5 minutes"
      ],
@@ -931,7 +931,7 @@
     {
      "options": [
       "below the expected weight, and the nurse should report it for an assessment of growth and feeding",
-      "normal, because the birth weight has doubled, which is what is expected at this age, and the nurse should just recheck in 3 months",
+      "normal, because the birth weight has doubled",
       "above the expected weight, so the diet should be reduced"
      ],
      "key": 0,
@@ -1422,7 +1422,7 @@
     {
      "options": [
       "report it and arrange a fuller assessment, such as the PHQ-9, and ask directly about thoughts of self-harm",
-      "tell the client that the result is normal and repeat the screen at the next yearly visit, since a score of this kind needs no action now",
+      "tell the client that the result is normal and repeat the screen at the next yearly visit",
       "diagnose depression and ask the provider to start an antidepressant at once"
      ],
      "key": 0,
