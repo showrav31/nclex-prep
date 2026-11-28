@@ -292,3 +292,15 @@ body.timing .wrap{padding-bottom:calc(var(--nav) + 64px + env(safe-area-inset-bo
   .tabbar{justify-content:center}
   .tabbar button{flex:0 0 120px}
 }
+
+/* case studies: exhibit tabs that grow as the case unfolds */
+.casebox{border:1px solid var(--line);border-radius:12px;padding:10px;margin:10px 0;background:var(--subtle)}
+.ctabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.ctab{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 11px;min-height:38px;cursor:pointer}
+.ctab.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.ctab .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);margin-left:4px}
+.cbody{max-height:340px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.centry{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:.92rem}
+.centry.cnew{border-color:var(--amber)}
+.newtag{font-size:.7rem;font-weight:700;background:var(--asoft);color:var(--amber);border-radius:6px;padding:1px 6px;margin-left:4px}
+tr.cnew td,tr.cnew th{background:var(--asoft)}

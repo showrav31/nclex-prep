@@ -43,6 +43,7 @@ const LAB_RANGES = {
   glucose: [3.9, 5.6, "mmol/L"], urea: [2.5, 7.1, "mmol/L"], creatinine: [45, 110, "µmol/L"],
   platelets: [150, 400, "× 10⁹/L"], wbc: [4.0, 11.0, "× 10⁹/L"], hemoglobin: [120, 175, "g/L"],
   alt: [7, 55, "U/L"], ast: [10, 40, "U/L"], inr: [0.8, 1.2, ""], hba1c: [4.0, 6.0, "%"], bilirubin: [5, 21, "µmol/L"], albumin: [35, 50, "g/L"],
+  aptt: [25, 35, "seconds"], // activated partial thromboplastin time of a client who is not on heparin; the target on heparin is set by the hospital protocol and the laboratory reagent
   lithium: [0.6, 1.2, "mmol/L"], troponin: [0, 14, "ng/L"] // high-sensitivity troponin T: the 99th percentile limit depends on the assay, so a question must state the limit it uses
 };
 /* ---------- adult vital signs at rest (ranges differ a little between facilities; values near a limit are rejected as ambiguous) ---------- */

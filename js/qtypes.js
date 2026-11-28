@@ -205,7 +205,7 @@ function reviewHtml(q, z) {
   const banner = z.last ? "✔ Correct" : `✘ Not quite${z.pts.got > 0 && z.pts.max > 1 ? ` · partial credit ${z.pts.got}/${z.pts.max}` : ""}`;
   const items = whyItems(q), isNum = q.type === "numeric", slip = isNum && !z.last ? commonSlip(q, z.sel[0]) : null;
   return `<div class="rat"><b class="${z.last ? "ok" : "no"}">${banner}</b>${isNum ? `<br>Answer: <b>${fmtVal(q.key, q)} ${esc(q.unit)}</b>${slip ? `<br><i>Your answer is what you get if ${fmt(slip.why)}</i>` : ""}` : ""}<br>${fmt(q.rationale)}</div>` +
-    (items.length ? `<details class="whyall" ${z.last && !isNum ? "" : "open"}><summary>${isNum ? "Working and common slips" : "Why each choice is right or wrong"}</summary>${items.join("")}</details>` : "") +
+    (q.scoring ? `<p class="note">Points: ${z.pts.got} of ${z.pts.max}. Scoring: ${esc(q.scoring)}</p>` : "") + (items.length ? `<details class="whyall" ${z.last && !isNum ? "" : "open"}><summary>${isNum ? "Working and common slips" : "Why each choice is right or wrong"}</summary>${items.join("")}</details>` : "") +
     reviewEnd(q);
 }
 
@@ -214,9 +214,10 @@ function drawQ() {
   if (z.i >= z.list.length) return finishQuiz();
   const q = z.list[z.i], k = kindOf(q);
   if (z.selFor !== z.i) { z.sel = initSel(q); z.selFor = z.i; }
-  let h = `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
+  let h = z.mode === "case" ? caseMetaHtml(q, z) : `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
   h += reviewTop(q);
   h += `<div class="bar" style="margin:0 0 12px"><i style="width:${z.i / z.list.length * 100}%"></i></div><div class="stem">${fmt(q.stem)}</div>`;
+  if (q.case) h += `<div id="caseWrap">${caseTabsHtml(q, z)}</div>`; // js/cases.js
   if (q.exhibit) h += exhibitHtml(q.exhibit);
   h += `<p class="qhint">${TYPE_HINT[k]}</p>${BODY[k](q, z)}`;
   if (z.sub) h += reviewHtml(q, z) + `<div class="row"><button class="btn" onclick="nextQ()">${z.i + 1 < z.list.length ? "Next question →" : "See results"}</button></div>`;
@@ -251,6 +252,7 @@ function submitQ() {
   if (!isReady(q, z.sel)) return;
   const pts = scoreQ(q, z.sel), ok = pts.got === pts.max;
   z.sub = true; z.last = ok; z.pts = pts;
+  if (z.mode === "case") z.caseRes[z.i] = { got: pts.got, max: pts.max };
   if (ok) z.score++;
   const cid = catOf(q), st = S.stat[cid] || (S.stat[cid] = { n: 0, c: 0 });
   st.n++; if (ok) st.c++;

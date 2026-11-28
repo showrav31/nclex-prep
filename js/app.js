@@ -1,6 +1,7 @@
 /* NCLEX-RN Study — app logic. Content lives in data/*.json, saved progress in js/store.js. */
 
 let CATS = [], Q = [], PHASES = [], CAN = {}, REF = {}, GUIDE = {};
+let CASES = [], CASEQ = []; // case studies (js/cases.js): CASES[i].qs are the 6 questions of case i, CASEQ is every case question
 let CAT = {}, TOPIC = {}; // lookups by ID: CAT[catId], TOPIC[topicId] = {id, name, cat}
 const catOf = q => TOPIC[q.topic].cat;
 const $ = id => document.getElementById(id);
@@ -41,15 +42,17 @@ function onPop() { if (sheetOpen) return sheetGone(); show(); }
 const sheetHead = title => `<div class="sheet-head"><h3>${title}</h3><button class="btn ghost small" onclick="closeSheet()">Done</button></div>`;
 
 /* ---------- START-UP ---------- */
-const DATA = ["syllabus", "questions", "plan", "canada", "reference", "exam-guide"];
+const DATA = ["syllabus", "questions", "plan", "canada", "reference", "exam-guide", "casestudies"];
 /* Question banks per category (data/questions/<categoryId>.json). Add new files here AND to FILES in sw.js. */
 const QUESTION_FILES = ["questions/management-of-care", "questions/pharmacological-parenteral", "questions/physiological-adaptation", "questions/safety-infection-control", "questions/reduction-risk-potential", "questions/health-promotion", "questions/psychosocial-integrity", "questions/basic-care-comfort"];
 const getJson = f => fetch("data/" + f + ".json").then(r => { if (!r.ok) throw new Error(f); return r.json(); });
 Promise.all([Promise.all(DATA.map(getJson)), Promise.all(QUESTION_FILES.map(getJson))])
-  .then(([[syl, qs, plan, can, ref, guide], more]) => {
+  .then(([[syl, qs, plan, can, ref, guide, cs], more]) => {
     PHASES = plan.phases; CAN = can; REF = ref; GUIDE = guide;
     indexSyllabus(syl); // js/syllabus.js: CATS, CAT, TOPIC, ...
     Q = qs.questions.concat(...more.map(f => f.questions)).map(normQ).filter(q => TOPIC[q.topic]); // js/qtypes.js; skip any question whose topic was removed
+    CASES = cs.caseStudies.filter(c => c.questions.every(q => TOPIC[q.topicId]));
+    CASES.forEach(c => { c.qs = c.questions.map((raw, i) => Object.assign(normQ(raw), { case: { id: c.id, n: i + 1 } })); CASEQ.push(...c.qs); });
     start();
   })
   .catch(() => {
@@ -79,7 +82,7 @@ function openApp() {
 
 /* ---------- NAVIGATION (hash-based, so Android's Back button works) ---------- */
 const SCREENS = ["home", "learn", "practice", "progress", "more"];
-const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "cards", "mistakes"] };
+const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "cases", "cards", "mistakes"] };
 const curSub = { learn: "syllabus", practice: "drill" };
 let pendingScroll = null;
 
@@ -101,10 +104,11 @@ function show() {
     document.querySelectorAll(`#${screen} .seg button`).forEach(b => b.classList.toggle("on", b.dataset.sub === cur));
     if (cur === "notes") renderNotes();
     if (cur === "cards") renderCards();
+    if (cur === "cases") renderCases();
     if (cur === "mistakes") renderMistakes();
   }
   if (screen === "home") renderHome();
-  if (screen === "progress") { renderLog(); renderPhases(); renderWeek(); renderBadges(); }
+  if (screen === "progress") { renderLog(); renderCJAcc(); renderPhases(); renderWeek(); renderBadges(); }
   if (pendingScroll) { const el = pendingScroll; pendingScroll = null; el.scrollIntoView({ block: "start" }); }
   else window.scrollTo(0, 0);
 }
@@ -313,6 +317,7 @@ function runQuiz(list, opts) {
 $("qstart").onclick = () => startQuiz();
 
 function finishQuiz() {
+  if (QZ.mode === "case") return finishCase(); // js/cases.js
   const z = QZ, p = Math.round(z.score / z.list.length * 100);
   S.sessions.push({ d: dayKey(), q: z.list.length, c: z.score, cat: z.mode === "retry" ? "Mistakes" : z.cat ? CAT[z.cat].short : "All", cid: z.mode === "retry" ? "mistakes" : z.cat || "all" });
   let taskMsg = "";

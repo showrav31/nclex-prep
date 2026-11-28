@@ -19,11 +19,27 @@ function load() {
     JSON.parse(fs.readFileSync(path.join(root, "data/questions", f), "utf8")).questions.forEach(q => out.push({ q, legacy: false, file: f }));
   });
   JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")).questions.forEach(q => out.push({ q, legacy: true, file: "questions.json" }));
+  const cf = path.join(root, "data/casestudies.json");
+  if (fs.existsSync(cf)) JSON.parse(fs.readFileSync(cf, "utf8")).caseStudies.forEach(cs => cs.questions.forEach((q, i) => out.push({ q, legacy: false, file: "casestudies.json", cs, n: i + 1 })));
   return { cats, catOf, topicName, topicOrder, items: out };
 }
 
 // turns one question into plain-text fields
-function describe(q, legacy) {
+// the exhibits of a case-study question: what the question uses, written out as plain text
+function caseContext(cs, q) {
+  const bits = [`[Case study] ${plain(cs.title)}. ${plain(cs.client)} (${cs.group}, ${plain(cs.setting)}). Question ${q.caseStudy.step} of 6: ${q.cjStep}.`];
+  const all = {};
+  cs.tabs.forEach(t => (t.id === "vitals" ? t.rows : t.entries).forEach(e => { all[e.id] = { tab: t, e }; }));
+  (q.uses || []).forEach(id => {
+    const x = all[id]; if (!x) return;
+    const { tab, e } = x;
+    if (tab.id === "vitals") bits.push(`[${tab.label}] ${tab.columns.join(" | ")}\n${e.cells.join(" | ")}`);
+    else if (e.text) bits.push(`[${tab.label}] ${plain(e.title)}: ${plain(e.text)}`);
+    else bits.push(`[${tab.label}] ${plain(e.title)}\n${e.columns.join(" | ")}\n${e.rows.map(r => r.join(" | ")).join("\n")}`);
+  });
+  return bits.join("\n");
+}
+function describe(q, legacy, cs) {
   const key = legacy ? (q.type === "mcq" ? q.answer[0] : q.answer) : q.key;
   const f = { stem: plain(legacy ? q.stem : q.stem), options: "", key: "", why: "", rationale: plain(q.rationale), review: "", reason: "" };
   if (q.exhibit) {
@@ -76,15 +92,16 @@ function describe(q, legacy) {
     f.key = `${q.key} ${q.unit}`;
     f.why = "Working: " + q.calc.steps.map(s => `${plain(s.label)}: ${s.show}`).join("; ");
   }
+  if (cs) { f.stem = caseContext(cs, q) + "\n[Question] " + f.stem; f.key += "\nScoring: " + plain(q.scoring); }
   if (q.needsReview) { f.review = q.reviewKind === "clinical" ? "Clinical check (real doubt about the clinical answer)" : "Regional (NCLEX model: provincial rules may differ)"; f.reason = plain(q.reviewNote); }
   return f;
 }
 
 function build() {
   const { cats, catOf, topicName, topicOrder, items } = load();
-  const rows = items.map(({ q, legacy }) => {
+  const rows = items.map(({ q, legacy, cs }) => {
     const topicId = legacy ? q.topic : q.topicId, catId = topicId.split("--")[0], cat = catOf(catId);
-    return { id: q.id, catId, category: cat ? cat.name : catId, topicId, topic: topicName(topicId), type: q.type === "dragdrop" ? "dragdrop " + (q.mode || "") : q.type, needs: !!q.needsReview, f: describe(q, legacy), order: topicOrder[topicId] === undefined ? 99999 : topicOrder[topicId] };
+    return { id: q.id, catId, category: cat ? cat.name : catId, topicId, topic: topicName(topicId), type: q.type === "dragdrop" ? "dragdrop " + (q.mode || "") : q.type, needs: !!q.needsReview, f: describe(q, legacy, cs), order: topicOrder[topicId] === undefined ? 99999 : topicOrder[topicId] };
   });
   rows.sort((a, b) => (b.needs - a.needs) || (a.order - b.order) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   const counts = {}; cats.forEach(c => counts[c.id] = { name: c.name, total: 0, review: 0 });

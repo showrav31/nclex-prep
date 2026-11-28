@@ -240,10 +240,10 @@ function refText(q, ref) { // the text of the keyed answer that a check points t
   return undefined;
 }
 let interpretChecks = 0;
-function checkChecks(q, E) {
+function checkChecks(q, E, extra = []) {
   const checks = q.checks === undefined ? [] : q.checks;
   if (!Array.isArray(checks)) return E("checks must be a list");
-  const text = allText({ ...q, checks: undefined }).concat(compactTexts(q).map(c => c.text)).join(" \n ");
+  const text = allText({ ...q, checks: undefined }).concat(compactTexts(q).map(c => c.text), extra).join(" \n ");
   checks.forEach((c, i) => {
     interpretChecks++;
     const W = m => E(`checks[${i}] (${c.kind}): ${m}`);
@@ -306,17 +306,14 @@ function checkChecks(q, E) {
   strips.forEach(st => { if (!checks.some(c => (c.kind === "ecg" || c.kind === "ecg-action") && c.rhythm === st.rhythm && (st.ref === null || c.ref === st.ref))) E(`the ECG strip (${st.rhythm}${st.ref ? " at " + st.ref : ""}) has no ecg check tying it to the keyed answer`); });
 }
 
-bankFiles.forEach(f => {
-  const file = read("data/questions/" + f), cat = syl.categories.find(c => c.id === file.categoryId);
-  if (!cat || f !== file.categoryId + ".json") { errors.push(`data/questions/${f}: categoryId "${file.categoryId}" must be a real category and match the file name`); return; }
-  const perTopic = {}, firstPoints = {};
-  file.questions.forEach(q => {
+// Validates one question (used for the category banks and for the case studies). expectCat: the category the question must belong to; extra: more text that the checks may use (case-study exhibits).
+function validateQuestion(q, expectCat, extra = []) {
     const E = msg => errors.push(`question ${q.id || "(no id)"}: ${msg}`);
     bankTotal++;
     checkUnitPairs(q);
     id("question", q.id);
-    if (q.categoryId !== file.categoryId) E(`categoryId should be ${file.categoryId}`);
-    if (topicCat[q.topicId] !== file.categoryId) E(`topicId "${q.topicId}" is not a topic of ${file.categoryId}`);
+    if (q.categoryId !== expectCat) E(`categoryId should be ${expectCat}`);
+    if (topicCat[q.topicId] !== expectCat) E(`topicId "${q.topicId}" is not a topic of ${expectCat}`);
     if (!Array.isArray(q.secondaryTopicIds) || q.secondaryTopicIds.some(t => !topicCat[t] || t === q.topicId)) E("secondaryTopicIds must be real topics, different from topicId");
     const allowed = new Set([q.topicId, ...(q.secondaryTopicIds || [])]);
     if (!Array.isArray(q.learningPointIds) || !q.learningPointIds.length || new Set(q.learningPointIds).size !== q.learningPointIds.length) E("needs 1+ different learningPointIds");
@@ -346,10 +343,18 @@ bankFiles.forEach(f => {
       if (!cs || !/^cs-[a-z0-9]+(-[a-z0-9]+)*$/.test(cs.id) || !Number.isInteger(cs.step) || cs.step < 1 || cs.step > 6) E(`caseStudy needs {id: "cs-…", step: 1 to 6}`);
       else if (q.cjStep !== cjByOrder[cs.step]) E(`caseStudy step ${cs.step} must use cjStep "${cjByOrder[cs.step]}"`);
     }
-    checkChecks(q, E);
+    checkChecks(q, E, extra);
     const norm = String(q.stem).toLowerCase().replace(/\W+/g, " ").trim();
     if (stems.has(norm)) E(`same stem as ${stems.get(norm)}`); else stems.set(norm, q.id);
     if (ALL_TYPES.has(q.type)) checkTypeFields(q, E);
+}
+
+bankFiles.forEach(f => {
+  const file = read("data/questions/" + f), cat = syl.categories.find(c => c.id === file.categoryId);
+  if (!cat || f !== file.categoryId + ".json") { errors.push(`data/questions/${f}: categoryId "${file.categoryId}" must be a real category and match the file name`); return; }
+  const perTopic = {}, firstPoints = {};
+  file.questions.forEach(q => {
+    validateQuestion(q, file.categoryId);
     perTopic[q.topicId] = (perTopic[q.topicId] || 0) + 1;
     (firstPoints[q.topicId] = firstPoints[q.topicId] || new Set()).add((q.learningPointIds || [])[0]);
   });
@@ -376,6 +381,109 @@ bankFiles.forEach(f => {
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
 const files = JSON.parse(sw.match(/const FILES = (\[[\s\S]*?\]);/)[1].replace(/,\s*\]/, "]"));
 files.filter(f => f !== "./").forEach(f => { if (!fs.existsSync(path.join(root, f))) errors.push(`sw.js caches missing file ${f}`); });
+
+// ---- case studies (data/casestudies.json): unfolding cases with exhibit tabs; 6 questions each, one per clinical judgment step, in order
+const SCORING_TEXT = {
+  mcq: "All or nothing: 1 point for the right answer.",
+  sata: "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+  highlight: "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+  matrix: "1 point for each row that you answer correctly.", trend: "1 point for each row that you answer correctly.",
+  "dragdrop-sort": "1 point for each item that you place in the right group.", "dragdrop-order": "1 point for each item that you place in the right position.",
+  dropdown: "1 point for each drop-down box that you answer correctly.", bowtie: "1 point for each right choice out of 5. Wrong choices score 0.", numeric: "All or nothing: 1 point for the right number (within the rounding rule)."
+};
+const CASE_TABS = [["notes", "Nurses' notes"], ["vitals", "Vital signs"], ["labs", "Lab results"], ["orders", "Orders and medications"], ["history", "History and physical"]];
+const CASE_GROUPS = ["Pediatric", "Maternity", "Adult", "Older adult"];
+const caseCells = r => (Array.isArray(r) ? r : r.cells);
+// a header such as "Temp °C [°F]" with a cell "36.9 [98.4]" means "36.9 °C [98.4 °F]"
+function headerCompactTexts(columns, rows) {
+  const out = [];
+  columns.forEach((h, ci) => {
+    const m = /(\S+) \[([^\]\d][^\]]*)\]\s*$/.exec(h);
+    if (!m || ci === 0) return;
+    rows.forEach(r => { const mm = /^(-?\d+(?:\.\d+)?) \[(\d+(?:\.\d+)?)\]$/.exec(caseCells(r)[ci]); if (mm) out.push(`${mm[1]} ${m[1]} [${mm[2]} ${m[2]}]`); });
+  });
+  return out;
+}
+let caseCount = 0, caseQuestionCount = 0;
+const caseQuestionsAll = [];
+if (!fs.existsSync(path.join(root, "data/casestudies.json"))) errors.push("data/casestudies.json is missing");
+else {
+  const cf = read("data/casestudies.json");
+  if (!Array.isArray(cf.caseStudies) || cf.caseStudies.length < 12) errors.push("data/casestudies.json needs at least 12 case studies");
+  const groupsSeen = {};
+  (cf.caseStudies || []).forEach(cs => {
+    caseCount++;
+    const CE = m => errors.push(`case study ${cs.id || "(no id)"}: ${m}`);
+    id("case study", cs.id);
+    if (!/^cs-[a-z0-9]+(-[a-z0-9]+)*$/.test(cs.id || "")) CE(`id must look like "cs-…"`);
+    ["title", "client", "setting", "summary"].forEach(k => { if (!nonEmpty(cs[k])) CE(`needs ${k}`); });
+    if (!Number.isFinite(cs.age) || cs.age < 0 || cs.age > 110) CE("needs the client's age in years");
+    if (!CASE_GROUPS.includes(cs.group)) CE(`group must be one of ${CASE_GROUPS.join(", ")}`);
+    groupsSeen[cs.group] = (groupsSeen[cs.group] || 0) + 1;
+    // ---- the exhibit tabs
+    const exhibits = {}; // exhibit id -> {from, texts}
+    if (!Array.isArray(cs.tabs) || cs.tabs.map(t => t.id).join() !== CASE_TABS.map(t => t[0]).join()) CE(`tabs must be, in order: ${CASE_TABS.map(t => t[0]).join(", ")}`);
+    else cs.tabs.forEach((t, ti) => {
+      if (t.label !== CASE_TABS[ti][1]) CE(`tab "${t.id}" must be labelled "${CASE_TABS[ti][1]}"`);
+      const list = t.id === "vitals" ? t.rows : t.entries;
+      if (!Array.isArray(list) || !list.length) return CE(`tab "${t.id}" needs entries`);
+      if (t.id === "vitals" && (!Array.isArray(t.columns) || t.columns.length < 3)) CE("the vital signs tab needs columns");
+      let lastFrom = 0;
+      list.forEach(e => {
+        if (!e.id || exhibits[e.id]) return CE(`exhibit id "${e.id}" is missing or used twice`);
+        id("exhibit", e.id);
+        if (!Number.isInteger(e.from) || e.from < 1 || e.from > 6) CE(`exhibit "${e.id}": from must be 1 to 6 (the question at which it appears)`);
+        else if (e.from < lastFrom) CE(`tab "${t.id}": entries must be in the order that they appear (from)`);
+        lastFrom = e.from;
+        const texts = [];
+        if (t.id === "vitals") {
+          if (!Array.isArray(e.cells) || e.cells.length !== t.columns.length) CE(`exhibit "${e.id}": a vital signs row needs ${t.columns.length} cells`);
+          else texts.push(...e.cells);
+        } else {
+          if (!nonEmpty(e.title)) CE(`exhibit "${e.id}" needs a title`);
+          const table = Array.isArray(e.columns) && Array.isArray(e.rows) && e.rows.every(r => Array.isArray(r) && r.length === e.columns.length);
+          if (!(nonEmpty(e.text) || table)) CE(`exhibit "${e.id}" needs text or a table (columns and rows of the same width)`);
+          if ((e.columns || e.rows) && !table) CE(`exhibit "${e.id}": every row must be as wide as the columns`);
+          if (nonEmpty(e.text)) texts.push(e.title, e.text);
+          if (table) {
+            texts.push(e.title, ...e.columns, ...e.rows.flat(), ...compactTexts({ exhibit: { columns: e.columns, rows: e.rows } }).map(c => c.text), ...headerCompactTexts(e.columns, e.rows));
+            checkUnitPairs({ id: e.id, exhibit: { columns: e.columns, rows: e.rows } });
+            checkUnitPairs({ id: e.id, stem: headerCompactTexts(e.columns, e.rows).join(" ; ") });
+          }
+          if (nonEmpty(e.text)) checkUnitPairs({ id: e.id, stem: e.text });
+        }
+        exhibits[e.id] = { from: e.from, texts };
+      });
+      if (t.id === "vitals") { // vital signs rows: pairs through the column header
+        checkUnitPairs({ id: cs.id + " vitals", stem: headerCompactTexts(t.columns, t.rows).join(" ; ") });
+        t.rows.forEach(r => { exhibits[r.id].texts.push(...headerCompactTexts(t.columns, [r])); });
+      }
+    });
+    for (let n = 2; n <= 6; n++) if (!Object.values(exhibits).some(e => e.from === n)) CE(`no new information appears at question ${n} (the exhibits must grow as the case unfolds)`);
+    ["notes", "vitals", "history"].forEach(tid => { const t = (cs.tabs || []).find(x => x.id === tid), l = t && (t.rows || t.entries); if (l && !l.some(e => e.from === 1)) CE(`the ${tid} tab needs an entry for question 1`); });
+    // ---- the 6 questions
+    if (!Array.isArray(cs.questions) || cs.questions.length !== 6) return CE("needs exactly 6 questions");
+    let checksInCase = 0, pedsChecks = new Set();
+    cs.questions.forEach((q, i) => {
+      const n = i + 1, E = m => errors.push(`question ${q.id || "(no id)"}: ${m}`);
+      caseQuestionCount++; caseQuestionsAll.push(q);
+      if (q.cjStep !== cjByOrder[n]) E(`question ${n} of a case must use cjStep "${cjByOrder[n]}"`);
+      if (!q.caseStudy || q.caseStudy.id !== cs.id || q.caseStudy.step !== n) E(`caseStudy must be {id: "${cs.id}", step: ${n}}`);
+      if (!Array.isArray(q.uses) || !q.uses.length) E("uses must list the exhibits that the question depends on");
+      else q.uses.forEach(u => { if (!exhibits[u]) E(`uses "${u}" is not an exhibit of this case`); else if (exhibits[u].from > n) E(`uses "${u}", which only appears at question ${exhibits[u].from}`); });
+      const key = q.type === "dragdrop" ? "dragdrop-" + q.mode : q.type;
+      if (q.scoring !== SCORING_TEXT[key]) E(`scoring must state the scoring method for this type: "${SCORING_TEXT[key]}"`);
+      const extra = [cs.client, cs.summary].concat(...Object.values(exhibits).filter(e => e.from <= n).map(e => e.texts));
+      validateQuestion(q, topicCat[q.topicId], extra);
+      (q.checks || []).forEach(c => { checksInCase++; if (c.kind === "peds-vital") pedsChecks.add(c.name); });
+    });
+    if (checksInCase < 4) CE("needs at least 4 interpretation checks (lab, vital sign, ABG ...) that tie its numbers to the reference tables");
+    if (cs.age < 18) ["hr", "rr"].forEach(nm => { if (!pedsChecks.has(nm)) CE(`a pediatric case needs a peds-vital check for ${nm}`); });
+  });
+  if ((groupsSeen["Pediatric"] || 0) + (groupsSeen["Maternity"] || 0) + (groupsSeen["Older adult"] || 0) < 2) errors.push("at least 2 case studies must be pediatric, maternity or older adult");
+  if (!fs.readFileSync(path.join(root, "js/app.js"), "utf8").includes('"casestudies"')) errors.push("js/app.js DATA does not list casestudies");
+  if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes('"data/casestudies.json"')) errors.push("sw.js FILES does not list data/casestudies.json");
+}
 
 // ---- the review sheet for the clinical reviewer (review/) must match the banks: run "node tests/export-review-sheet.js" after changing any question
 {
@@ -404,6 +512,11 @@ fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json"
     if (q.type === "sata") apAdd("sata", f, { id: q.id, prefix: q.key.slice().sort((x, y) => x - y).every((k, i) => k === i) });
   });
 });
+caseQuestionsAll.forEach(q => {
+  if (q.type === "mcq") apAdd("mcq", "casestudies.json", { id: q.id, n: q.options.length, key: q.key, longest: isLongest(q.options.map(o => o.length), q.key) });
+  if (q.type === "dropdown") q.blanks.forEach((b, i) => apAdd("blanks", "casestudies.json", { id: q.id + " box " + (i + 1), n: b.options.length, key: b.key, longest: isStrictlyLongest(b.options.map(o => o.length), b.key) }));
+  if (q.type === "sata") apAdd("sata", "casestudies.json", { id: q.id, prefix: q.key.slice().sort((x, y) => x - y).every((k, i) => k === i) });
+});
 JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")).questions.forEach(q => {
   if (q.type === "mcq") apAdd("mcq", "questions.json", { id: q.id, n: q.options.length, key: q.answer[0], longest: isLongest(q.options.map(o => o.length), q.answer[0]) });
   if (q.type === "sata") apAdd("sata", "questions.json", { id: q.id, prefix: q.answer.slice().sort((x, y) => x - y).every((k, i) => k === i) });
@@ -430,5 +543,5 @@ if (sataPrefix > AP_SATA_PREFIX_MAX) errors.push(`answer pattern: in ${pct(sataP
 apLines.push(`select-all ${allSata.length}: right answers are the first options in ${pct(sataPrefix)}%`);
 
 if (errors.length) { console.error("✘ " + errors.join("\n✘ ")); process.exit(1); }
-console.log(`✔ data ok: ${counts.areas} areas, ${counts.categories} categories, ${counts.topics} topics, ${counts.learningPoints} learning points, ${counts.activityStatements} activity statements, ${counts.integratedProcesses} integrated processes, ${counts.clinicalJudgmentSteps} judgment steps; ${seen.size} unique ids; sw caches ${files.length} files; question banks: ${bankTotal} questions (${unitPairs} unit pairs, ${numericCount} calculations and ${interpretChecks} ABG / lab / ECG answers re-checked), ${needsReview.length} flagged needsReview`);
+console.log(`✔ data ok: ${counts.areas} areas, ${counts.categories} categories, ${counts.topics} topics, ${counts.learningPoints} learning points, ${counts.activityStatements} activity statements, ${counts.integratedProcesses} integrated processes, ${counts.clinicalJudgmentSteps} judgment steps; ${seen.size} unique ids; sw caches ${files.length} files; question banks: ${bankTotal} questions (including ${caseQuestionCount} in ${caseCount} case studies; ${unitPairs} unit pairs, ${numericCount} calculations and ${interpretChecks} ABG / lab / ECG answers re-checked), ${needsReview.length} flagged needsReview`);
 console.log("  answer patterns: " + apLines.filter(Boolean).join("\n  answer patterns: "));

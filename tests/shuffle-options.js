@@ -8,7 +8,7 @@
 const fs = require("fs"), path = require("path");
 const root = path.join(__dirname, "..");
 const args = process.argv.slice(2);
-const files = args.length ? args.map(f => path.resolve(f)) : [...fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).sort().map(f => path.join(root, "data/questions", f)), path.join(root, "data/questions.json")];
+const files = args.length ? args.map(f => path.resolve(f)) : [...fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).sort().map(f => path.join(root, "data/questions", f)), path.join(root, "data/questions.json"), path.join(root, "data/casestudies.json")];
 
 function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const hash = s => { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
@@ -27,9 +27,9 @@ const apply = (arr, order) => order.map(i => arr[i]);
 
 let changed = 0;
 for (const file of files) {
-  const raw = JSON.parse(fs.readFileSync(file, "utf8")), legacy = !raw.categoryId;
+  const raw = JSON.parse(fs.readFileSync(file, "utf8")), legacy = !raw.categoryId && !raw.caseStudies;
   const salt = path.basename(file);
-  const questions = raw.questions;
+  const questions = raw.caseStudies ? raw.caseStudies.flatMap(c => c.questions) : raw.questions;
   for (const q of questions) {
     const r = rng(hash(q.id));
     if (q.type === "mcq") {
