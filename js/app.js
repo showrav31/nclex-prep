@@ -82,7 +82,7 @@ function openApp() {
 
 /* ---------- NAVIGATION (hash-based, so Android's Back button works) ---------- */
 const SCREENS = ["home", "learn", "practice", "progress", "more"];
-const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "cases", "cards", "mistakes"] };
+const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "cases", "mock", "cards", "mistakes"] };
 const curSub = { learn: "syllabus", practice: "drill" };
 let pendingScroll = null;
 
@@ -105,6 +105,7 @@ function show() {
     if (cur === "notes") renderNotes();
     if (cur === "cards") renderCards();
     if (cur === "cases") renderCases();
+    if (cur === "mock") renderMock();
     if (cur === "mistakes") renderMistakes();
   }
   if (screen === "home") renderHome();

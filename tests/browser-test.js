@@ -26,7 +26,7 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 7;
+const LATEST = 8;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
@@ -47,16 +47,17 @@ const dropTopic = p => SIMULATE_EMPTY ? p.evaluate(id => { window.__dropped = []
 const restoreTopic = p => SIMULATE_EMPTY ? p.evaluate(() => { (window.__dropped || []).forEach(q => Q.push(q)); window.__dropped = []; }) : null;
 // Answers one bank question correctly by tapping the screen (works for every question type).
 async function tapRight(p, q) {
-  if (q.type === "mcq") await p.click(`#quiz .opt >> nth=${q.key}`);
-  else if (q.type === "sata") for (const k of q.key) await p.click(`#quiz .opt >> nth=${k}`);
-  else if (q.type === "matrix" || q.type === "trend" || (q.type === "dragdrop" && q.mode === "sort")) { const rows = q.rows || q.items; for (let ri = 0; ri < rows.length; ri++) await p.click(`#quiz input[name=m${ri}] >> nth=${rows[ri].key}`); }
-  else if (q.type === "dropdown") for (let bi = 0; bi < q.blanks.length; bi++) await p.click(`#quiz .bowpart >> nth=${bi} >> .opt >> nth=${q.blanks[bi].key}`);
-  else if (q.type === "highlight") { const idx = q.segments.map((s, i) => s.key !== undefined ? i : -1).filter(i => i >= 0); for (const i of q.segments.map((s, i) => s.key === true ? i : -1).filter(i => i >= 0)) await p.click(`#quiz .hlw >> nth=${idx.indexOf(i)}`); }
+  if (q.type === "mcq") await p.click(`${tapRight.root} .opt >> nth=${q.key}`);
+  else if (q.type === "sata") for (const k of q.key) await p.click(`${tapRight.root} .opt >> nth=${k}`);
+  else if (q.type === "matrix" || q.type === "trend" || (q.type === "dragdrop" && q.mode === "sort")) { const rows = q.rows || q.items; for (let ri = 0; ri < rows.length; ri++) await p.click(`${tapRight.root} input[name=m${ri}] >> nth=${rows[ri].key}`); }
+  else if (q.type === "dropdown") for (let bi = 0; bi < q.blanks.length; bi++) await p.click(`${tapRight.root} .bowpart >> nth=${bi} >> .opt >> nth=${q.blanks[bi].key}`);
+  else if (q.type === "highlight") { const idx = q.segments.map((s, i) => s.key !== undefined ? i : -1).filter(i => i >= 0); for (const i of q.segments.map((s, i) => s.key === true ? i : -1).filter(i => i >= 0)) await p.click(`${tapRight.root} .hlw >> nth=${idx.indexOf(i)}`); }
   else if (q.type === "numeric") await p.fill("#numIn", String(q.key));
   else if (q.type === "dragdrop") for (const ii of q.key) await p.getByText(q.items[ii].text, { exact: true }).click();
-  else if (q.type === "bowtie") { for (const k of q.actions.keys) await p.click(`#quiz .bowpart >> nth=0 >> .opt >> nth=${k}`); await p.click(`#quiz .bowpart >> nth=1 >> .opt >> nth=${q.condition.key}`); for (const k of q.parameters.keys) await p.click(`#quiz .bowpart >> nth=2 >> .opt >> nth=${k}`); }
+  else if (q.type === "bowtie") { for (const k of q.actions.keys) await p.click(`${tapRight.root} .bowpart >> nth=0 >> .opt >> nth=${k}`); await p.click(`${tapRight.root} .bowpart >> nth=1 >> .opt >> nth=${q.condition.key}`); for (const k of q.parameters.keys) await p.click(`${tapRight.root} .bowpart >> nth=2 >> .opt >> nth=${k}`); }
 }
 
+tapRight.root = "#quiz"; // the element that holds the question on screen (the mock exam uses #mockRun)
 const ACTS_FOR = (cat, id) => cat.activityStatements.filter(a => a.topicIds.includes(id)).length;
 // Progress as saved by v5 (study tools, but still the OLD topic ids). Rich on purpose: merged and unmatched topics.
 const V5 = {
@@ -273,7 +274,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 7, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 8, T.adv), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -750,6 +751,147 @@ const V5 = {
     await p.goto(U + "#progress"); await p.waitForSelector("#cjAcc");
     check((await p.textContent("#cjAcc")).includes("Play a case study"), "Progress invites her to play a case before there is any result");
     check(p.errs.length === 0, "no console errors (v6 migration)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // L2. Progress saved with case studies (schema v7) moves to v8 with a safety copy
+  {
+    const V7 = { v: 7, setup: true, name: "Seven", exam: "2028-07-01", minutes: 30, lv: { [T.adv]: 2 }, cases: { "cs-hf-overload": { n: 1, last: { at: "2026-11-27", got: 18, max: 23, steps: [] }, best: { at: "2026-11-27", got: 18, max: 23 } } }, mistakes: {}, days: {} };
+    const { ctx, p } = await page(V7);
+    await p.waitForSelector("#home.on");
+    const s = await state(p);
+    check(s.v === LATEST && s.lv[T.adv] === 2 && s.cases["cs-hf-overload"].best.got === 18, "v7 progress moves to v8 with the ratings and case results kept");
+    check(!!s.mocks && Object.keys(s.mocks).length === 0 && s.mockRun === null, "v8 adds an empty mock list and no exam in progress");
+    check(JSON.parse(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v7"))).v === 7, "a raw copy of the v7 data is kept (nclexDash2_backup_v7)");
+    check(p.errs.length === 0, "no console errors (v7 migration)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // M. Mock exam: start a mini mock at 360px, answer a few questions, reload, resume, finish; then the report, My mistakes, time rules
+  {
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Mock", exam: "2028-07-01" });
+    p.on("dialog", d => d.accept());
+    await p.waitForSelector("#home.on");
+    tapRight.root = "#mockRun";
+    const answerNow = async (wrong) => { // answers the question on screen (right, or deliberately wrong for the first multiple-choice question)
+      const q = await p.evaluate(() => JSON.parse(JSON.stringify(qById(S.mockRun.cur.id))));
+      try { if (wrong && q.type === "mcq") await p.click(`#mockRun .opt >> nth=${q.key === 0 ? 1 : 0}`, { timeout: 5000 }); else await tapRight(p, q); }
+      catch (e) { throw new Error(`could not answer ${q.id} (${q.type}) on screen: ${e.message.split("\n")[0]}`); }
+      return q;
+    };
+    const clickNext = async () => p.click('#mockRun button:has-text("Next")');
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mock.on #mockHome .item");
+    check((await p.$$("#mockHome .item button")).length === 2 && (await p.textContent("#mockHome")).includes("PRACTICE READINESS ESTIMATE"), "the Mock tab offers the full and the mini mock and says it is a practice estimate");
+    check(await noSideScroll(p), "the Mock tab has no sideways scroll at 360px");
+    check((await p.$$eval("#practiceTabs button", bs => bs.map(b => b.scrollWidth <= b.clientWidth + 1))).every(Boolean), "all 5 Practice tabs fit on a 360px screen");
+
+    // start the mini mock
+    await p.click('#mockHome button:has-text("Start mini mock")');
+    await p.waitForSelector("#mockRun .mockbar");
+    check((await p.textContent("#mockRun .mockbar")).includes("Question 1 of 25") && /0:4[45]:\d\d/.test(await p.textContent("#mkClock")), "the mini mock shows 'Question 1 of 25' and a 45-minute countdown");
+    check(await p.isDisabled("#qSubmit"), "Next is off until the question is answered (no skipping)");
+    const run0 = await p.evaluate(() => JSON.parse(JSON.stringify(S.mockRun)));
+    check(run0.cfg.max === 25 && run0.cfg.minutes === 45 && run0.sched.filter(x => x.k === "case").length === 6 && run0.sched.filter(x => x.pre).length === 4, "the saved plan has 25 questions, 1 case study (6 questions) and 4 pretest items");
+    const seenIds = [];
+    for (let i = 0; i < 3; i++) {
+      check(await noSideScroll(p), `question ${i + 1} has no sideways scroll`);
+      const q = await answerNow(false); seenIds.push(q.id);
+      const chrome = await p.evaluate(() => { const r = $("mockRun"); return { fb: r.querySelectorAll(".rat, .whyall, .opt.right, .opt.wrong, .qnote, .qreview").length, bar: r.querySelector(".mockbar").textContent, html: r.innerHTML.replace(/<div class="stem"[\s\S]*?<\/div>/, "") }; });
+      check(chrome.fb === 0 && !/score|correct|point/i.test(chrome.bar) && !/pretest|unscored/i.test(chrome.html), `question ${i + 1}: no score, no feedback and no sign of a pretest item`);
+      check(await p.$$eval("#mockRun button", bs => !bs.some(b => /previous|go back|back/i.test(b.textContent))), `question ${i + 1}: there is no way back`);
+      await clickNext();
+      await p.waitForFunction(n => S.mockRun && S.mockRun.items.length === n, i + 1);
+    }
+    check((await p.textContent("#mockRun .mockbar")).includes("Question 4 of 25"), "after Next the counter moves to question 4");
+    const before = await p.evaluate(() => ({ n: S.mockRun.items.length, el: S.mockRun.elapsed, cur: S.mockRun.cur.id }));
+    check(before.n === 3 && before.el > 0, "the exam in progress is saved with the clock (3 answered)");
+
+    // close the app (reload) and resume
+    await p.waitForTimeout(1200);
+    await p.reload(); await p.waitForSelector("#app:not([hidden]), #home.on");
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mockHome .item");
+    check((await p.textContent("#mockHome")).includes("Exam in progress") && (await p.textContent("#mockHome")).includes("3 questions answered"), "after a reload the Mock tab shows the exam in progress (3 answered)");
+    check((await p.$$eval("#mockHome .item button", bs => bs.filter(b => b.textContent.includes("Start")).every(b => b.disabled))), "a second exam cannot be started while one is in progress");
+    await p.click('#mockHome button:has-text("Continue")');
+    await p.waitForSelector("#mockRun .mockbar");
+    const after = await p.evaluate(() => ({ cur: S.mockRun.cur.id, n: S.mockRun.items.length, el: S.mockRun.elapsed, left: 45 * 60000 - (MK.base + Date.now() - MK.t0) }));
+    check(after.cur === before.cur && (await p.textContent("#mockRun .mockbar")).includes("Question 4 of 25"), "resuming shows the same question (4) again");
+    check(after.left <= 45 * 60000 - before.el && after.left > 45 * 60000 - before.el - 8000, `resuming keeps the right remaining time: the time the app was closed does not count (${Math.round(after.left / 1000)} s left, expected about ${Math.round((45 * 60000 - before.el) / 1000)} s)`);
+
+    // a break: the clock keeps running
+    const leftBefore = await p.evaluate(() => 45 * 60000 - (MK.base + Date.now() - MK.t0));
+    await p.click('#mockRun button:has-text("Break")');
+    check((await p.textContent("#mockRun")).includes("Break time") && !(await p.$("#mockRun .stem")), "the break hides the question");
+    await p.waitForTimeout(1500);
+    await p.click('#mockRun button:has-text("Back to the exam")');
+    await p.waitForSelector("#mockRun .stem");
+    const brk = await p.evaluate(() => ({ b: S.mockRun.breakMs, left: 45 * 60000 - (MK.base + Date.now() - MK.t0) }));
+    check(brk.b >= 1400 && brk.left <= leftBefore - 1400, `break time counts toward the 45 minutes (break ${Math.round(brk.b)} ms, clock ran ${Math.round(leftBefore - brk.left)} ms)`);
+
+    // finish: answer every question; the first multiple-choice one wrong on purpose
+    let wrongId = null, n = 3, caseSeen = 0, noScroll = true;
+    while (await p.evaluate(() => !!S.mockRun)) {
+      const isCase = await p.evaluate(() => !!(S.mockRun.cur && S.mockRun.cur.caseId));
+      if (isCase) { caseSeen++; for (const tb of ["Vital signs", "Lab results", "Orders and medications", "History and physical", "Nurses' notes"]) await p.click(`#caseWrap .ctab:has-text("${tb}")`); }
+      if (!(await noSideScroll(p))) noScroll = false;
+      const q = await answerNow(!wrongId);
+      if (!wrongId && q.type === "mcq") wrongId = q.id;
+      await clickNext(); n++;
+      await p.waitForFunction(k => !S.mockRun || S.mockRun.items.length >= k, n - 0, { timeout: 8000 }).catch(() => {});
+      if (n > 40) break;
+    }
+    check(noScroll && caseSeen === 6, `all 25 mini-mock questions drew without sideways scroll, including the 6 case-study questions with their tabs (${caseSeen} case questions)`);
+    await p.waitForSelector("#mockRun .mkbanner");
+    const st = await state(p), id = Object.keys(st.mocks)[0], rec = st.mocks[id];
+    check(Object.keys(st.mocks).length === 1 && st.mockRun === null && rec.n === 25 && rec.items.length === 25, "the finished mock is saved by id, with 25 answers, and the exam in progress is cleared");
+    check(rec.items.filter(x => x.cs).length === 6 && rec.items.filter(x => x.pre).length === 4 && new Set(rec.items.map(x => x.id)).size === 25, "it had exactly 6 case-study questions, 4 pretest items and no repeats");
+    check(rec.reason === "max" && typeof rec.th === "number" && typeof rec.pass === "boolean" && rec.used > 0 && rec.brk >= 1, "it ended by the maximum-length rule, with a level, a result, the time used and the break time");
+    const txt = await p.textContent("#mockRun");
+    check(txt.includes("PRACTICE READINESS ESTIMATE") && txt.includes("Not an NCLEX prediction") && txt.includes("not public"), "the report is labelled as a practice readiness estimate, and says the real algorithm is not public");
+    check((await p.$$("#mockRun svg.mkchart")).length === 2 && (await p.$("#mockRun polyline.mkline")) && (await p.$("#mockRun line.mkpass")), "the report has the level-over-time chart with the passing line, and the time chart");
+    const tables = await p.$$eval("#mockRun table.exh", ts => ts.map(t => t.rows.length));
+    check(tables.length === 3 && tables[0] === 9 && tables[1] >= 7 && tables[2] >= 3, "the report has the category (8 rows), clinical judgment step and question type tables: " + tables.join(", "));
+    const catRow = await p.$$eval("#mockRun table.exh:first-of-type tr", rs => rs.map(r => r.textContent.replace(/\s+/g, " ")));
+    check(txt.includes("Exam weight") && SYLL_ALL.categories.every(c => catRow.some(r => r.includes(c.weightMid + "%"))), "the category table shows each category's exam weight next to its share and score");
+    check(await noSideScroll(p), "the report has no sideways scroll at 360px");
+    check(wrongId && st.mistakes[wrongId] && rec.items.find(x => x.id === wrongId).g < 1 && (await p.$$("#mockRun details.whyall")).length === rec.items.filter(x => x.g < x.m).length, "every missed question is listed with its rationale, and was sent to My mistakes");
+    check(rec.items.filter(x => x.g === x.m).every(x => !st.mistakes[x.id] || st.mistakes[x.id].fixed !== false || x.id === wrongId), "right answers are not added to My mistakes");
+    check(st.sessions.some(x => x.cid === "mock" && x.q === 25), "the mock is added to the practice log");
+
+    // a second mini mock: no question from the first
+    await p.click('#mockRun button:has-text("Back to the mock list")');
+    await p.waitForSelector("#mockHome .item");
+    check((await p.textContent("#mockHistory")).includes("Your mocks") && (await p.$$("#mockHistory .item")).length === 1, "the finished mock is listed in the history");
+    await p.click('#mockHome button:has-text("Start mini mock")');
+    await p.waitForSelector("#mockRun .mockbar");
+    const second = await p.evaluate(() => { const s = S.mockRun, out = []; return { n: s.sched.length }; });
+    for (let i = 0; i < 25; i++) { await answerNow(false); await clickNext(); await p.waitForFunction(k => !S.mockRun || S.mockRun.items.length >= k, i + 1, { timeout: 8000 }).catch(() => {}); if (!(await p.evaluate(() => !!S.mockRun))) break; }
+    const st2 = await state(p), ids2 = Object.values(st2.mocks).sort((a, b) => a.at - b.at);
+    const first = new Set(ids2[0].items.map(x => x.id)), overlap = ids2[1].items.filter(x => first.has(x.id)).length;
+    check(ids2.length === 2 && overlap === 0, `the second mock repeats no question from the first (${overlap} repeats)`);
+
+    // time runs out before the minimum: counts as below the line
+    await p.click('#mockRun button:has-text("Back to the mock list")');
+    await p.click('#mockHome button:has-text("Start mini mock")'); await p.waitForSelector("#mockRun .mockbar");
+    await answerNow(false); await clickNext(); await p.waitForFunction(() => S.mockRun.items.length === 1);
+    await p.evaluate(() => { mockPersist(); S.mockRun.elapsed = 45 * 60000 - 2500; MK.base = S.mockRun.elapsed; MK.t0 = Date.now(); });
+    await p.waitForSelector("#mockRun .mkbanner", { timeout: 8000 });
+    const st3 = await state(p), r3 = Object.values(st3.mocks).sort((a, b) => b.at - a.at)[0];
+    check(r3.reason === "time-min" && r3.pass === false && r3.n === 1 && st3.mockRun === null && (await p.textContent("#mockRun")).includes("before the minimum"), "when the 45 minutes run out before the minimum is answered, the exam ends below the line");
+
+    // the full mock: official numbers on screen, and ending it early gives no result
+    await p.click('#mockRun button:has-text("Back to the mock list")');
+    await p.click('#mockHome button:has-text("Start full mock")'); await p.waitForSelector("#mockRun .mockbar");
+    const fr = await p.evaluate(() => JSON.parse(JSON.stringify(S.mockRun)));
+    check(fr.cfg.min === 85 && fr.cfg.max === 150 && fr.cfg.minutes === 300 && fr.sched.length === 150 && fr.sched.filter(x => x.k === "case").length === 18 && fr.sched.filter(x => x.pre).length === 15, "the full mock is planned with 85 to 150 questions, 5 hours, 3 case studies and 15 pretest items");
+    check(/Question 1$/.test((await p.textContent("#mockRun .mockbar")).trim().replace(/☕ Break/, "").replace(/⏱ [\d:]+/, "").trim()) && /[45]:[0-5]\d:\d\d/.test(await p.textContent("#mkClock")), "the full mock shows the question number and a 5-hour countdown");
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mockRun .mockbar");
+    await p.evaluate(() => mockQuit());
+    await p.waitForSelector("#mockHome .item");
+    const st4 = await state(p), q4 = Object.values(st4.mocks).sort((a, b) => b.at - a.at)[0];
+    check(st4.mockRun === null && q4.reason === "quit" && (await p.textContent("#mockHistory")).includes("Ended early"), "ending an exam early gives no result");
+    tapRight.root = "#quiz";
+    check(p.errs.length === 0, "no console errors (mock exam)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
     await ctx.close();
   }
 

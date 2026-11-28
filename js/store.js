@@ -6,7 +6,7 @@
    can be reordered, inserted or removed safely. Never reuse a deleted ID. */
 
 const KEY = "nclexDash2";
-const VERSION = 7;
+const VERSION = 8;
 
 const DEFAULTS = () => ({
   v: VERSION,
@@ -38,7 +38,10 @@ const DEFAULTS = () => ({
   // v6: official 2026 syllabus
   points: {},         // learning points ticked: learningPointId -> true
   // v7: case studies
-  cases: {}           // caseId -> {n: tries, last: {at, got, max, steps: [{got, max} x6]}, best: {at, got, max}}
+  cases: {},          // caseId -> {n: tries, last: {at, got, max, steps: [{got, max} x6]}, best: {at, got, max}}
+  // v8: mock exams (js/mock.js)
+  mocks: {},          // finished mocks by id: {id, mode, at, d, n, th, se, pass, reason, min, max, minutes, used, brk, items[]}
+  mockRun: null       // the mock exam in progress (engine state, see js/mockengine.js), or null
 });
 
 /* FROZEN: the content order used by versions 1–3, which saved progress by
@@ -360,7 +363,9 @@ function migrate(x, raw) {
   }
   // v6 -> v7: case study results. Nothing to convert: x.cases starts empty (see loadState).
   if (x.v < 7) { if (!x.cases || typeof x.cases !== "object" || Array.isArray(x.cases)) x.cases = {}; x.v = 7; }
-  // future: if (x.v < 8) { ...; x.v = 8; }
+  // v7 -> v8: mock exams. Nothing to convert: x.mocks starts empty and x.mockRun null (see loadState).
+  if (x.v < 8) { if (!x.mocks || typeof x.mocks !== "object" || Array.isArray(x.mocks)) x.mocks = {}; if (x.mockRun === undefined) x.mockRun = null; x.v = 8; }
+  // future: if (x.v < 9) { ...; x.v = 9; }
   return x;
 }
 
@@ -375,7 +380,7 @@ function loadState() {
   }
   const s = Object.assign(DEFAULTS(), x && typeof x === "object" ? migrate(x, raw) : {});
   const d = DEFAULTS();
-  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
+  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
   ["sessions", "myCards", "freeNotes"].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
   return s;
 }
