@@ -180,31 +180,31 @@
    "difficulty": 2,
    "stem": "An 82-year-old client who lives alone has fallen twice in 6 months. The client takes four medicines for blood pressure and a sleeping tablet. Which actions will help to prevent more falls? Select all that apply.",
    "options": [
-    "Check the blood pressure lying down and after standing.",
-    "Ask the provider and the pharmacist to review all the medicines, including the sleeping tablet.",
-    "Refer the client for a home safety assessment and for exercises to improve strength and balance.",
-    "Check the client's vision and the fit and grip of the shoes.",
     "Teach the client to get up slowly and to use a night light and a clear path.",
-    "Tell the client to stay in a chair as much as possible.",
+    "Refer the client for a home safety assessment and for exercises to improve strength and balance.",
     "Tell the client to hurry to the door and the telephone so that nobody has to wait.",
-    "Suggest removing the night light so that the client sleeps better."
+    "Check the client's vision and the fit and grip of the shoes.",
+    "Tell the client to stay in a chair as much as possible.",
+    "Ask the provider and the pharmacist to review all the medicines, including the sleeping tablet.",
+    "Suggest removing the night light so that the client sleeps better.",
+    "Check the blood pressure lying down and after standing."
    ],
    "optionRationales": [
-    "Correct. A drop in blood pressure on standing (orthostatic hypotension) is a common cause of falls, especially in a client who takes several blood-pressure medicines.",
-    "Correct. Sedatives and several blood-pressure drugs raise the risk of falls, and a review may allow doses to be lowered or drugs to be stopped.",
-    "Correct. Exercise programmes that train strength and balance lower the risk of falls, and the home check finds hazards.",
-    "Correct. Poor vision and unsafe footwear both increase the risk of falls.",
     "Correct. Slow changes of position and a lit, clear path reduce falls at night.",
-    "Incorrect. Staying still weakens the muscles and increases the risk of falls and of other problems. Safe activity is encouraged.",
+    "Correct. Exercise programmes that train strength and balance lower the risk of falls, and the home check finds hazards.",
     "Incorrect. Hurrying increases the risk of falls. A phone that is easy to reach (or a personal alarm) is a safer plan.",
-    "Incorrect. A dark path at night makes a fall more likely."
+    "Correct. Poor vision and unsafe footwear both increase the risk of falls.",
+    "Incorrect. Staying still weakens the muscles and increases the risk of falls and of other problems. Safe activity is encouraged.",
+    "Correct. Sedatives and several blood-pressure drugs raise the risk of falls, and a review may allow doses to be lowered or drugs to be stopped.",
+    "Incorrect. A dark path at night makes a fall more likely.",
+    "Correct. A drop in blood pressure on standing (orthostatic hypotension) is a common cause of falls, especially in a client who takes several blood-pressure medicines."
    ],
    "key": [
     0,
     1,
-    2,
     3,
-    4
+    5,
+    7
    ],
    "rationale": "Falls in older adults usually have more than one cause, so the plan deals with each one: blood pressure changes, medicines, strength and balance, vision, footwear and the home. The nurse does not restrict activity.",
    "needsReview": false
@@ -223,31 +223,31 @@
    "difficulty": 2,
    "stem": "A nurse teaches a woman who is 30 weeks pregnant about the warning signs that she must report right away. Which signs should the nurse include? Select all that apply.",
    "options": [
-    "Vaginal bleeding.",
+    "A leak of fluid from the vagina, or regular tightening of the uterus every 10 minutes or more often.",
+    "Occasional painless tightening of the uterus that eases when she changes position.",
     "A severe headache that does not go away, with blurred vision or spots before the eyes.",
     "Sudden swelling of the face and hands.",
-    "A clear decrease in the baby's movements.",
-    "A leak of fluid from the vagina, or regular tightening of the uterus every 10 minutes or more often.",
     "Mild ankle swelling that goes away overnight.",
-    "Occasional painless tightening of the uterus that eases when she changes position.",
-    "Heartburn after a large meal."
+    "Vaginal bleeding.",
+    "Heartburn after a large meal.",
+    "A clear decrease in the baby's movements."
    ],
    "optionRationales": [
-    "Correct. Bleeding in pregnancy may come from a placenta that has separated or is low-lying, and it needs urgent assessment.",
+    "Correct. Leaking fluid may mean that the membranes have ruptured, and regular contractions before 37 weeks may be preterm labour.",
+    "Incorrect. These are Braxton Hicks contractions, which are common and are not a sign of labour.",
     "Correct. These are signs of preeclampsia, which can lead to seizures and needs urgent care.",
     "Correct. Sudden swelling in the face and hands, especially with a headache, may be a sign of preeclampsia.",
-    "Correct. A change in fetal movement may be a sign that the baby is not getting enough oxygen.",
-    "Correct. Leaking fluid may mean that the membranes have ruptured, and regular contractions before 37 weeks may be preterm labour.",
     "Incorrect. Mild swelling of the feet and ankles at the end of the day is common in late pregnancy, and it goes down with rest.",
-    "Incorrect. These are Braxton Hicks contractions, which are common and are not a sign of labour.",
-    "Incorrect. Heartburn is common because of the pressure of the uterus and the hormones. Small meals and sitting upright help."
+    "Correct. Bleeding in pregnancy may come from a placenta that has separated or is low-lying, and it needs urgent assessment.",
+    "Incorrect. Heartburn is common because of the pressure of the uterus and the hormones. Small meals and sitting upright help.",
+    "Correct. A change in fetal movement may be a sign that the baby is not getting enough oxygen."
    ],
    "key": [
     0,
-    1,
     2,
     3,
-    4
+    5,
+    7
    ],
    "rationale": "Prenatal teaching helps a client to tell the common discomforts of pregnancy from the signs of danger: bleeding, a severe headache with visual changes, sudden swelling of the face and hands, less fetal movement, leaking fluid and regular contractions before term. She is told whom to call (her midwife or provider, or the emergency department after hours) and not to wait.",
    "needsReview": false
@@ -326,18 +326,18 @@
     }
    ],
    "options": [
-    "December 21, 2026",
-    "December 14, 2026",
-    "December 7, 2026",
-    "January 21, 2027"
+    "December 14, 2026 (9 months added, no days)",
+    "December 7, 2026 (7 days taken away)",
+    "December 21, 2026 (7 days and 9 months added)",
+    "January 21, 2027 (7 days and 10 months added)"
    ],
    "optionRationales": [
-    "Correct. Naegele's rule adds 7 days to the first day of the last menstrual period and counts back 3 months (or forward 9 months). March 14 plus 7 days is March 21, and 9 months later is December 21, 2026.",
     "Incorrect. This adds 9 months but forgets to add the 7 days.",
     "Incorrect. This subtracts the 7 days instead of adding them.",
+    "Correct. Naegele's rule adds 7 days to the first day of the last menstrual period and counts back 3 months (or forward 9 months). March 14 plus 7 days is March 21, and 9 months later is December 21, 2026.",
     "Incorrect. This adds 10 months and not 9."
    ],
-   "key": 0,
+   "key": 2,
    "rationale": "Naegele's rule is: first day of the last menstrual period, plus 7 days, minus 3 months, plus 1 year. It assumes a regular 28-day cycle, and the date may be changed after an early ultrasound. For example, on June 6, 2026 this client will be 12 weeks and 0 days pregnant.",
    "needsReview": false
   },
@@ -512,31 +512,31 @@
    "difficulty": 2,
    "stem": "A nurse is teaching a mother on the first day after birth about breastfeeding. Which statements should the nurse include? Select all that apply.",
    "options": [
-    "Feed the baby whenever he shows hunger cues, usually 8 to 12 times in 24 hours.",
-    "The baby's mouth should be wide open and cover the nipple and much of the areola, with the chin touching the breast.",
     "By about the fifth or sixth day the baby should have at least six wet diapers a day.",
     "Breast milk alone is recommended for the first 6 months, and breastfeeding can continue with solid foods after that.",
     "Ask the baby's provider about a vitamin D supplement for a breastfed baby.",
-    "Wake the baby to feed only every 4 hours by the clock.",
+    "The baby's mouth should be wide open and cover the nipple and much of the areola, with the chin touching the breast.",
+    "Pull the baby off the breast quickly when the baby is finished.",
     "Give water or formula between the feeds, to be sure that the baby has enough.",
-    "Pull the baby off the breast quickly when the baby is finished."
+    "Feed the baby whenever he shows hunger cues, usually 8 to 12 times in 24 hours.",
+    "Wake the baby to feed only every 4 hours by the clock."
    ],
    "optionRationales": [
-    "Correct. Frequent feeding builds up the milk supply and makes sure that the newborn gets enough.",
-    "Correct. A deep latch protects the nipples from pain and damage and lets the baby remove milk well.",
     "Correct. Wet diapers and the change in stool colour are the best signs that the baby is getting enough milk.",
     "Correct. This is the advice of Health Canada, the Canadian Paediatric Society and the World Health Organization.",
     "Correct. Breast milk has little vitamin D, and health organizations recommend a daily supplement for breastfed infants.",
-    "Incorrect. A newborn needs to be fed on cue and much more often than every 4 hours. A baby who sleeps too long is woken to feed.",
+    "Correct. A deep latch protects the nipples from pain and damage and lets the baby remove milk well.",
+    "Incorrect. This can injure the nipple. To end the feed, the mother breaks the suction by putting a clean finger in the corner of the baby's mouth.",
     "Incorrect. Extra water or formula fills the baby's stomach and reduces the demand for the breast, which lowers the milk supply. Supplements are given only for a medical reason.",
-    "Incorrect. This can injure the nipple. To end the feed, the mother breaks the suction by putting a clean finger in the corner of the baby's mouth."
+    "Correct. Frequent feeding builds up the milk supply and makes sure that the newborn gets enough.",
+    "Incorrect. A newborn needs to be fed on cue and much more often than every 4 hours. A baby who sleeps too long is woken to feed."
    ],
    "key": [
     0,
     1,
     2,
     3,
-    4
+    6
    ],
    "rationale": "Successful breastfeeding depends on frequent feeds on cue, a good latch and the signs that the baby is getting enough (wet diapers, stools and weight). The nurse also teaches the mother how to find help after discharge, such as a lactation consultant or a public health nurse.",
    "needsReview": false
@@ -684,11 +684,11 @@
    "blanks": [
     {
      "options": [
-      "6",
       "8",
+      "6",
       "4"
      ],
-     "key": 0,
+     "key": 1,
      "why": "The five parts are scored 0 to 2: appearance (colour) 1 for a pink body with blue extremities, pulse 2 for a rate above 100, grimace 1, activity 1 for some flexion, and respiration 1 for slow, irregular breathing. 1 + 2 + 1 + 1 + 1 = 6."
     },
     {
@@ -702,11 +702,11 @@
     },
     {
      "options": [
-      "dry and stimulate the baby, keep the baby warm, support the breathing if needed, and score again at 5 minutes",
-      "assume the baby is normal and score again at 24 hours",
-      "start chest compressions at once"
+      "assume the baby is normal, because the heart rate is good, and score again at 24 hours when the baby is on the ward",
+      "start chest compressions at once",
+      "dry and stimulate the baby, keep the baby warm, support the breathing if needed, and score again at 5 minutes"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Drying, warming and stimulating help a baby to breathe. The nurse supports the breathing as the neonatal resuscitation protocol says and scores again at 5 minutes. Compressions are for a heart rate below 60 despite good ventilation, and this baby's heart rate is well above that."
     }
    ],
@@ -819,20 +819,20 @@
    "blanks": [
     {
      "options": [
-      "preoperational",
       "sensorimotor",
-      "concrete operational"
+      "concrete operational",
+      "preoperational"
      ],
-     "key": 0,
+     "key": 2,
      "why": "A child of 2 to 7 years is in the preoperational stage. Thinking is magical and egocentric, and the child uses play and symbols (such as the teddy bear) to understand the world."
     },
     {
      "options": [
-      "initiative versus guilt",
       "trust versus mistrust",
+      "initiative versus guilt",
       "industry versus inferiority"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A preschooler plans and starts activities (initiative). Praising her efforts helps her to feel capable, while criticism can lead to guilt. Trust versus mistrust belongs to infancy and industry versus inferiority to school age."
     }
    ],
@@ -931,7 +931,7 @@
     {
      "options": [
       "below the expected weight, and the nurse should report it for an assessment of growth and feeding",
-      "normal, because the birth weight has doubled",
+      "normal, because the birth weight has doubled, which is what is expected at this age, and the nurse should just recheck in 3 months",
       "above the expected weight, so the diet should be reduced"
      ],
      "key": 0,
@@ -1092,18 +1092,18 @@
    "difficulty": 3,
    "stem": "The parents of a 3-year-old child who has just moved to Canada from Bangladesh bring a handwritten vaccination record from a health clinic in their country. What should the nurse do?",
    "options": [
-    "Review the record with the primary care provider or the public health unit, who will compare it with the provincial or territorial schedule and plan any missing doses.",
     "Tell the parents that the record cannot be used and that all vaccines must be started again.",
     "Give all the vaccines in the Canadian schedule at the next visit, whatever the child had before.",
-    "Tell the parents that the child does not need more vaccines because the child is now 3 years old."
+    "Tell the parents that the child does not need more vaccines because the child is now 3 years old.",
+    "Review the record with the primary care provider or the public health unit, who will compare it with the provincial or territorial schedule and plan any missing doses."
    ],
    "optionRationales": [
-    "Correct. Written records with dates and the names of the vaccines are generally accepted. A catch-up plan is made from the record and is based on the provincial or territorial schedule.",
     "Incorrect. Doses that are documented and valid do not need to be repeated, and repeating them wastes doses and exposes the child to extra injections.",
     "Incorrect. Catch-up schedules follow minimum ages and minimum intervals between doses, and are planned from what the child has already had.",
-    "Incorrect. A child of this age still needs the vaccines of the schedule that have not been given."
+    "Incorrect. A child of this age still needs the vaccines of the schedule that have not been given.",
+    "Correct. Written records with dates and the names of the vaccines are generally accepted. A catch-up plan is made from the record and is based on the provincial or territorial schedule."
    ],
-   "key": 0,
+   "key": 3,
    "rationale": "A child's vaccination record from another country is reviewed by a provider or the public health unit, who compare it with the local schedule and plan a catch-up. Note on regional practice: in Canada, routine immunization schedules and the catch-up rules are set by each province and territory (using the Canadian Immunization Guide), and they differ from each other and from the US (CDC) schedules in the ages and the number of doses. A clear, dated written record is generally accepted as proof of doses given.",
    "needsReview": true,
    "reviewKind": "regional",
@@ -1177,31 +1177,31 @@
    "difficulty": 2,
    "stem": "A nurse is planning a community talk about preventing the spread of respiratory infections. Which messages should the nurse include? Select all that apply.",
    "options": [
-    "Clean the hands often with soap and water or an alcohol-based hand rub.",
     "Cough or sneeze into a sleeve or a tissue, and then clean the hands.",
-    "Stay at home when you have a fever or feel sick.",
-    "Keep up to date with the recommended vaccines, including the yearly influenza vaccine.",
-    "Regularly clean the surfaces that are touched by many people.",
     "Take an antibiotic at the first sign of a cold to stop it spreading.",
+    "Keep up to date with the recommended vaccines, including the yearly influenza vaccine.",
+    "Clean the hands often with soap and water or an alcohol-based hand rub.",
+    "Regularly clean the surfaces that are touched by many people.",
     "Share water bottles with friends, if everyone seems healthy.",
+    "Stay at home when you have a fever or feel sick.",
     "Keep all the windows closed, to avoid cold air."
    ],
    "optionRationales": [
-    "Correct. Hand hygiene is the single most effective way to reduce the spread of infection.",
     "Correct. This stops the droplets from spreading, and a tissue is thrown away at once.",
-    "Correct. Staying away from work, school and other people while ill prevents spread to others.",
-    "Correct. Vaccination lowers the risk of illness and of passing the infection on.",
-    "Correct. Germs can survive on surfaces such as door handles and phones.",
     "Incorrect. Colds are caused by viruses, so antibiotics do not help, and they can cause harmful side effects and resistance.",
+    "Correct. Vaccination lowers the risk of illness and of passing the infection on.",
+    "Correct. Hand hygiene is the single most effective way to reduce the spread of infection.",
+    "Correct. Germs can survive on surfaces such as door handles and phones.",
     "Incorrect. Germs can spread before symptoms start, so cups and bottles should not be shared.",
+    "Correct. Staying away from work, school and other people while ill prevents spread to others.",
     "Incorrect. Fresh air and good ventilation lower the number of germs in the air."
    ],
    "key": [
     0,
-    1,
     2,
     3,
-    4
+    4,
+    6
    ],
    "rationale": "Community teaching on preventing infection focuses on actions that people can take: hand hygiene, respiratory etiquette, staying home when ill, vaccination, cleaning and ventilation. Antibiotics do not treat viral infections.",
    "needsReview": false
@@ -1271,18 +1271,18 @@
    "difficulty": 2,
    "stem": "A client who speaks very little English must learn how to inject insulin. The client's 12-year-old son offers to interpret. What is the nurse's best action?",
    "options": [
-    "Accept the son's offer, because he knows the family best.",
-    "Arrange a qualified health care interpreter (in person, by telephone or by video), and ask the client to show back how to inject the insulin.",
+    "Arrange a qualified health care interpreter (in person, by telephone or video), and ask the client to show back how to inject the insulin.",
+    "Accept the son's offer, because he knows the family best, the client trusts him more than a stranger, and it saves the time of arranging an interpreter.",
     "Speak slowly and loudly in English, and give a printed English leaflet.",
     "Teach the son how to inject the insulin, and have him teach his mother later."
    ],
    "optionRationales": [
-    "Incorrect. A child should not be asked to interpret health information. He may not know the medical words, and the client's privacy and his own well-being are at risk.",
     "Correct. A trained interpreter gives accurate information and protects confidentiality. Asking the client to demonstrate (teach-back) shows whether the teaching worked.",
+    "Incorrect. A child should not be asked to interpret health information. He may not know the medical words, and the client's privacy and his own well-being are at risk.",
     "Incorrect. Speaking louder does not help a person who does not understand the language, and a leaflet in a language that the client cannot read does not teach her.",
     "Incorrect. The client is the person who must be able to give her own insulin or to direct her care, and the nurse is responsible for teaching her."
    ],
-   "key": 1,
+   "key": 0,
    "rationale": "A communication barrier is removed with a qualified interpreter. Family members, and especially children, are not used for health teaching except in an emergency. The nurse also uses plain language, pictures and demonstration, and checks the client's understanding with teach-back.",
    "needsReview": false
   },
@@ -1300,18 +1300,18 @@
    "difficulty": 2,
    "stem": "A nurse teaches the parents of a healthy newborn about the newborn blood spot screening test (the heel-prick test). Which statement shows that the parents understand?",
    "options": [
-    "\"The test looks for rare conditions, such as phenylketonuria (PKU) and an underactive thyroid, so that treatment can start before harm occurs.\"",
     "\"The test is done only when the baby looks unwell.\"",
+    "\"The test looks for rare conditions, such as PKU and an underactive thyroid, so that treatment can start early.\"",
     "\"The blood must be taken before the baby has had a first feed.\"",
-    "\"A normal result means that my child will never get any illness.\""
+    "\"A normal result means that my child will never get any illness, so no further tests or visits are needed.\""
    ],
    "optionRationales": [
-    "Correct. These conditions often cause no signs at birth, but untreated they can cause serious damage, such as an intellectual disability. Early treatment, such as a special diet or thyroid hormone, prevents it.",
     "Incorrect. The babies who have these conditions usually look well at birth. That is why every baby is tested.",
+    "Correct. These conditions often cause no signs at birth, but untreated they can cause serious damage, such as an intellectual disability. Early treatment, such as a special diet or thyroid hormone, prevents it.",
     "Incorrect. For PKU the baby must have had protein feeds (milk) for a day or so, so that a high level of phenylalanine can show up.",
     "Incorrect. The test screens only for a limited list of conditions. A normal result does not rule out other conditions."
    ],
-   "key": 0,
+   "key": 1,
    "rationale": "Newborn screening finds babies with rare, treatable conditions before they have symptoms. PKU is caused by a lack of the enzyme that breaks down phenylalanine, which builds up and damages the brain, and a special diet prevents that harm. Note on regional practice: the list of conditions and the timing of the sample (usually after the baby has been feeding for at least 24 hours) differ between provinces and territories in Canada and between US states. The nurse follows the programme of her province.",
    "needsReview": true,
    "reviewKind": "regional",
@@ -1403,26 +1403,26 @@
    "blanks": [
     {
      "options": [
-      "5",
       "2",
-      "6"
+      "6",
+      "5"
      ],
-     "key": 0,
+     "key": 2,
      "why": "The scores of the two answers are added: 2 + 3 = 5. The total can range from 0 to 6."
     },
     {
      "options": [
-      "positive",
       "negative",
+      "positive",
       "inconclusive"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A total of 3 or more is a positive screen, which means that a fuller assessment is needed. A screening tool does not diagnose depression."
     },
     {
      "options": [
       "report it and arrange a fuller assessment, such as the PHQ-9, and ask directly about thoughts of self-harm",
-      "tell the client that the result is normal and repeat the screen at the next yearly visit",
+      "tell the client that the result is normal and repeat the screen at the next yearly visit, since a score of this kind needs no action now",
       "diagnose depression and ask the provider to start an antidepressant at once"
      ],
      "key": 0,
@@ -1489,31 +1489,31 @@
    "difficulty": 2,
    "stem": "A nurse reviews the lifestyle history of a 24-year-old client. Which findings are high-risk behaviours that need follow-up? Select all that apply.",
    "options": [
+    "Uses a tanning bed regularly.",
+    "Uses sunscreen and a hat when outdoors in the summer.",
     "Smokes or vapes nicotine every day.",
     "Has five or more drinks on one occasion about twice a month.",
-    "Uses a tanning bed regularly.",
     "Does not use a condom with new sexual partners.",
-    "Rides a motorcycle without a helmet.",
     "Always wears a seat belt in a car.",
-    "Uses sunscreen and a hat when outdoors in the summer.",
+    "Rides a motorcycle without a helmet.",
     "Goes for a yearly check-up with the primary care provider."
    ],
    "optionRationales": [
+    "Correct. Tanning beds give off ultraviolet radiation that raises the risk of skin cancer.",
+    "Incorrect. This is a protective behaviour that lowers the risk of skin cancer.",
     "Correct. Nicotine is addictive and damages the lungs and blood vessels, and vaping also carries risks.",
     "Correct. This is binge drinking, which carries risks of injury, violence, alcohol poisoning and addiction.",
-    "Correct. Tanning beds give off ultraviolet radiation that raises the risk of skin cancer.",
     "Correct. This raises the risk of sexually transmitted infections and of unplanned pregnancy.",
-    "Correct. A helmet greatly lowers the risk of a fatal head injury.",
     "Incorrect. This is a protective behaviour.",
-    "Incorrect. This is a protective behaviour that lowers the risk of skin cancer.",
+    "Correct. A helmet greatly lowers the risk of a fatal head injury.",
     "Incorrect. This is a healthy behaviour that helps to find problems early."
    ],
    "key": [
     0,
-    1,
     2,
     3,
-    4
+    4,
+    6
    ],
    "rationale": "Assessing lifestyle risks means asking about tobacco, alcohol, drugs, sexual practices, sun exposure, driving and safety habits in a non-judgmental way. The nurse identifies the behaviours that need follow-up and also recognizes the client's protective habits.",
    "needsReview": false
@@ -1532,18 +1532,18 @@
    "difficulty": 3,
    "stem": "A client tells the nurse that she has 5 standard drinks a week and asks whether that is risky. (A standard drink in Canada is 341 mL of 5% beer, 142 mL of 12% wine or 43 mL of 40% spirits.) According to Canada's Guidance on Alcohol and Health (2023), how should the nurse describe this level of drinking?",
    "options": [
-    "No risk, because it is less than one drink a day.",
     "A moderate risk. Three to six standard drinks a week carry a moderate risk of harm.",
-    "A low risk. Up to 14 standard drinks a week is considered low risk for women.",
+    "No risk, because it is less than one drink a day.",
+    "A low risk. Up to 14 standard drinks a week is considered low risk for women, and up to 15 for men.",
     "A very high risk that needs medical detoxification."
    ],
    "optionRationales": [
-    "Incorrect. The Canadian guidance says that no amount of alcohol is risk-free, and that the risk rises with the number of drinks.",
     "Correct. The guidance describes 0 drinks as the lowest risk, 1 to 2 drinks a week as a low risk, 3 to 6 drinks a week as a moderate risk, and 7 or more drinks a week as an increasingly high risk.",
+    "Incorrect. The Canadian guidance says that no amount of alcohol is risk-free, and that the risk rises with the number of drinks.",
     "Incorrect. A limit of this kind belongs to earlier guidelines. The 2023 Canadian guidance describes 1 to 2 drinks a week as low risk.",
     "Incorrect. This level of drinking is not described as very high risk, and there is no sign of dependence in this history."
    ],
-   "key": 1,
+   "key": 0,
    "rationale": "The nurse helps the client to see how her drinking compares with current guidance, in a non-judgmental way, and asks what she thinks about it. Note on regional practice: Canada's 2023 guidance describes risk by the number of standard drinks a week (1 to 2 is low risk, 3 to 6 is moderate, and 7 or more is increasingly high), which is much lower than the older Canadian low-risk limits and the US dietary guidance (up to 1 drink a day for women and 2 for men). Pregnancy, medicines and some illnesses make any alcohol unsafe.",
    "needsReview": true,
    "reviewKind": "regional",
@@ -1612,20 +1612,20 @@
    "blanks": [
     {
      "options": [
-      "half",
       "a quarter",
-      "two thirds"
+      "two thirds",
+      "half"
      ],
-     "key": 0,
+     "key": 2,
      "why": "The plate in Canada's Food Guide is half vegetables and fruit, a quarter whole grain foods and a quarter protein foods."
     },
     {
      "options": [
-      "water",
       "fruit juice",
+      "water",
       "sports drinks"
      ],
-     "key": 0,
+     "key": 1,
      "why": "Water is the drink of choice. Juice and sports drinks contain a lot of sugar."
     },
     {
@@ -1639,11 +1639,11 @@
     },
     {
      "options": [
-      "7 to 9 hours",
       "4 to 5 hours",
-      "11 to 12 hours"
+      "11 to 12 hours",
+      "7 to 9 hours"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Adults aged 18 to 64 should have about 7 to 9 hours of good-quality sleep, with regular bed and wake-up times. Older adults need 7 to 8 hours."
     }
    ],
@@ -1667,18 +1667,18 @@
    "difficulty": 3,
    "stem": "A 38-year-old woman who smokes 20 cigarettes a day asks for a combined estrogen–progestin contraceptive pill. Which response by the nurse is best?",
    "options": [
-    "Explain that smoking, especially after the age of 35, raises the risk of blood clots, heart attack and stroke with combined hormonal contraception, and discuss other options, such as an intrauterine device or a progestin-only method, and help to quit.",
     "Tell her that combined pills are safe for all women who are not pregnant.",
     "Advise her to cut down to 10 cigarettes a day and then take the pill.",
-    "Tell her that the only safe choice is to avoid sex."
+    "Tell her that the only safe choice is to avoid sex.",
+    "Explain that smoking, especially after the age of 35, raises the risk of blood clots, heart attack and stroke with combined hormonal contraception, and discuss other options, such as an intrauterine device or a progestin-only method, and help to quit."
    ],
    "optionRationales": [
-    "Correct. This protects the client and respects her wish for contraception. A copper IUD, a levonorgestrel intrauterine system or progestin-only methods do not carry the same risk, and the nurse supports smoking cessation.",
     "Incorrect. Smoking is an important exception, and the risk rises with age and with the number of cigarettes.",
     "Incorrect. Cutting down does not remove the risk, and she is still at risk of clots and of cardiovascular disease.",
-    "Incorrect. Several safe and effective methods are available, and she should be offered options."
+    "Incorrect. Several safe and effective methods are available, and she should be offered options.",
+    "Correct. This protects the client and respects her wish for contraception. A copper IUD, a levonorgestrel intrauterine system or progestin-only methods do not carry the same risk, and the nurse supports smoking cessation."
    ],
-   "key": 0,
+   "key": 3,
    "rationale": "Contraindications to a contraceptive method are found by asking about smoking, age, blood pressure, clots, migraine with aura and medicines. Note on regional practice: the US medical eligibility criteria place smokers of 35 years or older in the highest-risk category for combined hormonal contraception, and Canadian (SOGC) guidance also advises against it for smokers over 35 and for heavy smokers, with some difference in the way that the risk is graded. The provider decides, and the nurse supports an informed choice and smoking cessation.",
    "needsReview": true,
    "reviewKind": "regional",
@@ -1817,8 +1817,8 @@
    "stem": "A client who takes sertraline for depression tells the nurse that she has started St. John's wort, bought at a health food store, \"to feel better\". What is the nurse's best response?",
    "options": [
     "Tell her that a natural product is safe to take with prescription medicines.",
-    "Explain that the combination can cause a dangerous reaction (serotonin syndrome), and ask her to talk to her provider or pharmacist before continuing, without stopping the sertraline on her own.",
-    "Suggest that she takes the herb and the sertraline at different times of the day.",
+    "Explain that the combination can cause serotonin syndrome, and that she should talk to her provider or pharmacist before continuing.",
+    "Suggest that she takes the herb and the sertraline at different times of the day, for example in the morning and at bedtime, so that they do not meet in the stomach.",
     "Suggest that she doubles the dose of sertraline so that it works better with the herb."
    ],
    "optionRationales": [
@@ -1845,31 +1845,31 @@
    "difficulty": 2,
    "stem": "A nurse is planning the discharge of a 76-year-old client who lives alone, has heart failure and has just started insulin. Which assessments will help to decide whether the client can manage at home? Select all that apply.",
    "options": [
-    "Vision and hand strength to read the insulin pen and to give the dose.",
+    "Whether the client plays cards on Saturdays.",
     "Understanding of the medicines, the diet, the daily weights and the warning signs.",
-    "Help available from family, friends or home care, and access to a telephone.",
-    "The layout of the home, such as stairs, bathroom access and the kitchen.",
-    "Transportation to appointments and the means to buy medicines and food.",
+    "Vision and hand strength to read the insulin pen and to give the dose.",
     "The client's job before retirement.",
+    "Help available from family, friends or home care, and access to a telephone.",
+    "Transportation to appointments and the means to buy medicines and food.",
     "The name of the client's former family doctor.",
-    "Whether the client plays cards on Saturdays."
+    "The layout of the home, such as stairs, bathroom access and the kitchen."
    ],
    "optionRationales": [
-    "Correct. A client who cannot see the markings or work the pen cannot give the dose safely.",
+    "Incorrect. This is not related to safety at home, unless it is a sign of the client's social support.",
     "Correct. A client with heart failure and diabetes must understand several tasks, and teach-back shows how much has been understood.",
-    "Correct. Support at home and a way to call for help affect safety.",
-    "Correct. The home must allow the client to move safely and to prepare meals.",
-    "Correct. Missed appointments and unaffordable medicines are common causes of readmission.",
+    "Correct. A client who cannot see the markings or work the pen cannot give the dose safely.",
     "Incorrect. This does not affect whether the client can manage care at home.",
+    "Correct. Support at home and a way to call for help affect safety.",
+    "Correct. Missed appointments and unaffordable medicines are common causes of readmission.",
     "Incorrect. This does not affect the ability to manage care at home. The current provider's contact is what matters.",
-    "Incorrect. This is not related to safety at home, unless it is a sign of the client's social support."
+    "Correct. The home must allow the client to move safely and to prepare meals."
    ],
    "key": [
-    0,
     1,
     2,
-    3,
-    4
+    4,
+    5,
+    7
    ],
    "rationale": "The nurse looks at what the client can do (vision, strength, memory, understanding), the support that is available, the home and the practical resources, and plans the care and the referrals, such as home care, to fill the gaps. A plan that does not fit the client's real situation will fail.",
    "needsReview": false
@@ -1926,18 +1926,18 @@
    "difficulty": 2,
    "stem": "The daughter who cares for her mother with advanced dementia tells the nurse that she is exhausted, sleeps badly and feels guilty when she thinks about taking time off. What is the nurse's best response?",
    "options": [
-    "Acknowledge her feelings, explain that caregiver strain is common, and connect her with respite care, a caregiver support group and home care services.",
-    "Tell her that a good daughter puts her mother's needs before her own.",
+    "Tell her that a good daughter puts her mother's needs before her own, and that her own rest can wait until her mother has passed.",
     "Suggest that she stops talking about her feelings, so that she does not upset her mother.",
+    "Acknowledge her feelings, explain that caregiver strain is common, and connect her with respite care and a caregiver support group.",
     "Tell her that she should place her mother in long-term care at once."
    ],
    "optionRationales": [
-    "Correct. The caregiver's own health and well-being affect the care of the person with dementia. Respite and support help her to keep going, and also help her mother.",
     "Incorrect. This increases the guilt and the risk of burnout and is not therapeutic.",
     "Incorrect. Her feelings are a sign that she needs help, and she should be encouraged to talk about them.",
+    "Correct. The caregiver's own health and well-being affect the care of the person with dementia. Respite and support help her to keep going, and also help her mother.",
     "Incorrect. The decision is hers and her family's, and the nurse offers information and support without pressure."
    ],
-   "key": 0,
+   "key": 2,
    "rationale": "Caregivers are at risk of stress, depression and ill health. The nurse recognises the signs, asks about the caregiver's own health and sleep, teaches stress management, and connects her with the community supports that are available, such as respite care, day programmes, support groups and provincial home and community care programmes.",
    "needsReview": false
   },

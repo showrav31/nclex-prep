@@ -153,30 +153,30 @@
    "stem": "The nurse is measuring a blood pressure on the upper arm of a seated adult client. Which actions will give an accurate reading? Select all that apply.",
    "options": [
     "Let the client sit quietly for about 5 minutes with the back supported and the feet flat on the floor.",
-    "Support the arm so that the middle of the cuff is at the level of the heart.",
-    "Choose a cuff whose bladder fits the size of the client's upper arm.",
-    "Place the cuff on the bare skin and not over clothing.",
+    "Let the client's arm hang by the side during the measurement.",
     "Ask the client not to talk during the measurement.",
+    "Choose a cuff whose bladder fits the size of the client's upper arm.",
+    "Support the arm so that the middle of the cuff is at the level of the heart.",
+    "Place the cuff on the bare skin and not over clothing.",
     "Use a small cuff on a large arm so that it fits snugly.",
-    "Take the blood pressure on the arm that has a dialysis fistula.",
-    "Let the client's arm hang by the side during the measurement."
+    "Take the blood pressure on the arm that has a dialysis fistula."
    ],
    "optionRationales": [
     "Correct. Activity, a full bladder, crossed legs and an unsupported back can all raise the reading.",
-    "Correct. An arm that hangs below the heart gives a falsely high reading, and an arm held above the heart gives a falsely low reading.",
-    "Correct. The cuff must fit. A cuff that is too small gives a falsely high reading, and one that is too large gives a falsely low reading.",
-    "Correct. Clothing between the cuff and the arm can change the reading, and a pushed-up sleeve that squeezes the arm can raise it.",
+    "Incorrect. An arm below heart level gives a falsely high reading.",
     "Correct. Talking can raise the blood pressure.",
+    "Correct. The cuff must fit. A cuff that is too small gives a falsely high reading, and one that is too large gives a falsely low reading.",
+    "Correct. An arm that hangs below the heart gives a falsely high reading, and an arm held above the heart gives a falsely low reading.",
+    "Correct. Clothing between the cuff and the arm can change the reading, and a pushed-up sleeve that squeezes the arm can raise it.",
     "Incorrect. A cuff that is too small for the arm gives a falsely high reading.",
-    "Incorrect. A cuff on a fistula arm can damage the access. The other arm is used.",
-    "Incorrect. An arm below heart level gives a falsely high reading."
+    "Incorrect. A cuff on a fistula arm can damage the access. The other arm is used."
    ],
    "key": [
     0,
-    1,
     2,
     3,
-    4
+    4,
+    5
    ],
    "rationale": "A blood pressure that is measured wrongly leads to wrong decisions. The client rests first, sits with the back supported and the feet flat, the arm is supported at heart level, the cuff fits and is on bare skin, and there is no talking. An arm with a dialysis access, a mastectomy with lymph node removal, or an IV infusion is avoided.",
    "needsReview": false
@@ -200,20 +200,20 @@
    "blanks": [
     {
      "options": [
-      "rise, with a widening pulse pressure",
       "fall, with a narrowing pulse pressure",
+      "rise, with a widening pulse pressure",
       "stay the same"
      ],
-     "key": 0,
+     "key": 1,
      "why": "The body raises the blood pressure to keep blood flowing into the brain against the higher pressure. The systolic pressure rises more than the diastolic, so the pulse pressure widens."
     },
     {
      "options": [
-      "slow down (bradycardia)",
       "speed up (tachycardia)",
-      "become very irregular and rapid"
+      "become very irregular and rapid",
+      "slow down (bradycardia)"
      ],
-     "key": 0,
+     "key": 2,
      "why": "The high pressure in the vessels triggers a reflex that slows the heart. A heart rate that falls while the blood pressure rises is a late and dangerous sign."
     },
     {
@@ -555,18 +555,18 @@
    "difficulty": 2,
    "stem": "A woman at 36 weeks of gestation has a nonstress test. In 20 minutes the tracing shows a baseline fetal heart rate of 140 beats/min with normal variability, two accelerations that rise 15 beats/min above the baseline and last 15 seconds, and no decelerations. How should the nurse interpret the test?",
    "options": [
-    "The test is reactive (normal), which is reassuring, and the result is reported to the provider.",
-    "The test is nonreactive, and the client needs an immediate cesarean birth.",
+    "The test is nonreactive, and the client needs an immediate cesarean birth to protect the baby from harm.",
     "The test is nonreactive, because fewer than three accelerations were seen.",
-    "The test is inconclusive, and the nurse should continue it for 2 more hours."
+    "The test is inconclusive, and the nurse should continue it for 2 more hours.",
+    "The test is reactive (normal), which is reassuring, and the result is reported to the provider."
    ],
    "optionRationales": [
-    "Correct. A reactive test has a normal baseline and at least two accelerations of 15 beats/min lasting 15 seconds in 20 minutes. It shows that the fetus has an intact nervous system and is well oxygenated.",
     "Incorrect. A nonreactive result would need more testing and not an immediate birth, and this tracing is not nonreactive.",
     "Incorrect. Two accelerations are enough. Three is not the rule.",
-    "Incorrect. The criteria for a reactive test have been met. A tracing that does not meet the criteria is usually continued for a further 20 minutes, and is not continued for hours."
+    "Incorrect. The criteria for a reactive test have been met. A tracing that does not meet the criteria is usually continued for a further 20 minutes, and is not continued for hours.",
+    "Correct. A reactive test has a normal baseline and at least two accelerations of 15 beats/min lasting 15 seconds in 20 minutes. It shows that the fetus has an intact nervous system and is well oxygenated."
    ],
-   "key": 0,
+   "key": 3,
    "rationale": "A nonstress test looks at the fetal heart rate for accelerations with fetal movement. At 32 weeks or more it is reactive when there are at least two accelerations of 15 beats/min lasting at least 15 seconds in 20 minutes. Note on regional practice: Canadian (SOGC) guidelines call a tracing like this normal and use the terms atypical and abnormal in place of nonreactive. The nurse reports the result to the provider using the terms used by the facility.",
    "needsReview": true,
    "reviewKind": "regional",
@@ -687,7 +687,7 @@
     {
      "options": [
       "no food or drink except water for at least 8 hours before the blood is drawn",
-      "no food or drink for 24 hours before the blood is drawn",
+      "no food or drink of any kind for 24 hours before the blood is drawn, including water and medicines",
       "a high-carbohydrate meal 2 hours before the blood is drawn"
      ],
      "key": 0,
@@ -695,11 +695,11 @@
     },
     {
      "options": [
-      "does not need fasting and shows the average glucose over the last 2 to 3 months",
       "needs fasting and shows the glucose of the last hour",
-      "needs a 24-hour urine collection and shows the glucose of the day"
+      "does not need fasting and shows the average glucose over the last 2 to 3 months",
+      "needs a 24-hour urine collection and shows the glucose of the day, and must be done first thing in the morning"
      ],
-     "key": 0,
+     "key": 1,
      "why": "HbA1c is the share of hemoglobin that has glucose attached, and it reflects the average glucose over the life of the red cells, about 2 to 3 months. It can be drawn at any time of day."
     }
    ],
@@ -766,31 +766,31 @@
    "difficulty": 2,
    "stem": "A client with a suspected lung infection must give a sputum specimen for culture. Which instructions and actions are correct? Select all that apply.",
    "options": [
-    "Collect the sample in the early morning, before the client eats, and before antibiotics are started if possible.",
-    "Have the client rinse the mouth with plain water first.",
-    "Ask the client to take a few deep breaths and cough deeply from the chest.",
     "Use a sterile container, close the lid right away, label it and take it promptly to the laboratory.",
+    "Collect the sample in the early morning, before the client eats, and before antibiotics are started if possible.",
     "Wear gloves, and a mask or other protection as the precautions for the suspected infection require.",
     "Ask the client to spit saliva from the mouth into the container.",
+    "Have the client rinse the mouth with plain water first.",
     "Have the client use an antiseptic mouthwash before the collection.",
+    "Ask the client to take a few deep breaths and cough deeply from the chest.",
     "Leave the sample at the nurses' station until the end of the shift."
    ],
    "optionRationales": [
-    "Correct. Secretions collect overnight, and the antibiotics can stop the germs from growing in the culture.",
-    "Correct. Rinsing removes food and many of the germs from the mouth, so that the sample comes from the lungs.",
-    "Correct. A deep cough brings up sputum from the lower airways. A shallow cough brings up only saliva.",
     "Correct. A sterile container stops contamination, and a delay allows germs to grow or die, which can alter the result.",
+    "Correct. Secretions collect overnight, and the antibiotics can stop the germs from growing in the culture.",
     "Correct. Coughing produces droplets and aerosols, so the nurse follows the precautions that apply.",
     "Incorrect. Saliva is not sputum, and the sample is rejected by the laboratory because it grows mouth germs.",
+    "Correct. Rinsing removes food and many of the germs from the mouth, so that the sample comes from the lungs.",
     "Incorrect. Mouthwash can kill germs in the sample and affect the culture result. Plain water is used.",
+    "Correct. A deep cough brings up sputum from the lower airways. A shallow cough brings up only saliva.",
     "Incorrect. A sample that waits for hours is not accurate."
    ],
    "key": [
     0,
     1,
     2,
-    3,
-    4
+    4,
+    6
    ],
    "rationale": "A good sputum specimen comes from deep in the lungs and is collected, labelled and transported so that the laboratory can find the true cause of the infection. The nurse teaches the steps and the reason for each step.",
    "needsReview": false
@@ -846,20 +846,20 @@
    "blanks": [
     {
      "options": [
-      "low, at 2.8 mmol/L [2.8 mEq/L], and falling",
       "normal, at 2.8 mmol/L [2.8 mEq/L]",
-      "high, at 2.8 mmol/L [2.8 mEq/L], and rising"
+      "high, at 2.8 mmol/L [2.8 mEq/L], and rising",
+      "low, at 2.8 mmol/L [2.8 mEq/L], and falling"
      ],
-     "key": 0,
+     "key": 2,
      "why": "The normal range is 3.5 to 5.0 mmol/L, so a value of 2.8 is low. The trend of 3.8, 3.2 and 2.8 is falling. The loop diuretic is the likely cause, because it increases the loss of potassium in the urine."
     },
     {
      "options": [
+      "continue the usual medicines and recheck the potassium next week, because a small fall is expected with this drug",
       "report it to the provider promptly and expect an order for potassium replacement and a heart rhythm check",
-      "continue the usual medicines and recheck the potassium next week",
       "teach the client to eat fewer foods that contain potassium"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A low potassium raises the risk of dangerous heart rhythms, and it makes digoxin toxicity more likely. The muscle weakness is a sign of hypokalemia. The provider needs to know now, and a client on digoxin may need the rhythm monitored."
     }
    ],
@@ -923,31 +923,31 @@
    "difficulty": 2,
    "stem": "Which clients are at high risk for aspiration? Select all that apply.",
    "options": [
-    "A client who had a stroke, has a weak gag reflex and coughs when swallowing thin liquids.",
-    "A client who receives continuous tube feedings and lies flat in bed.",
-    "A client who is drowsy after moderate sedation for a colonoscopy.",
-    "A client with advanced dementia who eats quickly and coughs during meals.",
     "A client who has a decreased level of consciousness after a seizure.",
+    "A client who had a stroke, has a weak gag reflex and coughs when swallowing thin liquids.",
     "An alert client on the second day after an appendectomy who is eating while sitting upright.",
-    "An alert client with a healed forearm fracture who eats lunch in a chair.",
-    "A client who walks the hallway with a physiotherapist and sips water between walks."
+    "A client who walks the hallway with a physiotherapist and sips water between walks.",
+    "A client who is drowsy after moderate sedation for a colonoscopy.",
+    "A client who receives continuous tube feedings and lies flat in bed.",
+    "A client with advanced dementia who eats quickly and coughs during meals.",
+    "An alert client with a healed forearm fracture who eats lunch in a chair."
    ],
    "optionRationales": [
-    "Correct. A weak swallow and a weak gag allow food, liquid and saliva to enter the airway.",
-    "Correct. Lying flat allows the stomach contents to flow back into the throat. The head of the bed is kept raised during feeding.",
-    "Correct. A sedated client has weaker protective reflexes and may vomit or have secretions in the airway.",
-    "Correct. A client with dementia may forget how to chew and swallow, and coughing during meals is a sign that food is entering the airway.",
     "Correct. A client who cannot protect the airway is at risk of aspirating saliva and vomit.",
+    "Correct. A weak swallow and a weak gag allow food, liquid and saliva to enter the airway.",
     "Incorrect. The client is awake, has normal swallowing and is positioned upright. The risk is low.",
-    "Incorrect. A healed fracture does not affect swallowing, and the client is alert and upright.",
-    "Incorrect. The client is alert and upright, with no sign of a swallowing problem."
+    "Incorrect. The client is alert and upright, with no sign of a swallowing problem.",
+    "Correct. A sedated client has weaker protective reflexes and may vomit or have secretions in the airway.",
+    "Correct. Lying flat allows the stomach contents to flow back into the throat. The head of the bed is kept raised during feeding.",
+    "Correct. A client with dementia may forget how to chew and swallow, and coughing during meals is a sign that food is entering the airway.",
+    "Incorrect. A healed fracture does not affect swallowing, and the client is alert and upright."
    ],
    "key": [
     0,
     1,
-    2,
-    3,
-    4
+    4,
+    5,
+    6
    ],
    "rationale": "Aspiration risk comes from a weak swallow, a lowered level of consciousness, sedation, feeding tubes and lying flat. The nurse identifies clients at risk and then lowers the risk by keeping the head of the bed raised, checking swallowing before oral intake, and keeping suction ready.",
    "needsReview": false
@@ -1141,18 +1141,18 @@
     }
    ],
    "options": [
-    "The strip shows premature ventricular contractions (PVCs). Assess the client, the vital signs and the groin, and report the new ectopic beats to the provider.",
-    "The strip shows atrial fibrillation. Prepare for rate control as ordered.",
+    "The strip shows atrial fibrillation. Check the client's pulse, prepare for rate control as ordered and ask the provider to review the client.",
+    "The strip shows premature ventricular contractions (PVCs). Assess the client and the groin, and report the new ectopic beats.",
     "The strip shows normal sinus rhythm. No action is needed.",
     "The strip shows ventricular fibrillation. Start CPR and call for a defibrillator."
    ],
    "optionRationales": [
-    "Correct. A wide, early beat that is followed by a pause is a PVC. New PVCs after a catheterization can come from irritation of the heart or from low potassium or magnesium, and the provider must know.",
     "Incorrect. Atrial fibrillation has no P waves and is irregularly irregular throughout. This strip has a regular underlying rhythm with occasional early wide beats.",
+    "Correct. A wide, early beat that is followed by a pause is a PVC. New PVCs after a catheterization can come from irritation of the heart or from low potassium or magnesium, and the provider must know.",
     "Incorrect. There are early, wide beats that do not belong to normal sinus rhythm, and new rhythm changes after catheterization need to be reported.",
     "Incorrect. Ventricular fibrillation is a chaotic tracing with no identifiable complexes. This client is awake and has a pulse and a normal blood pressure."
    ],
-   "key": 0,
+   "key": 1,
    "rationale": "A heart rhythm change after cardiac catheterization may come from irritation of the heart muscle, from ischemia, or from an electrolyte problem. The nurse checks the client, the vital signs, the access site and the pulses, and reports new ectopic beats. A client with frequent PVCs, runs of beats, chest pain or low blood pressure needs urgent help.",
    "needsReview": false
   },
@@ -1174,17 +1174,17 @@
    "blanks": [
     {
      "options": [
-      "sitting upright and leaning forward over a bedside table, with the arms and feet supported",
-      "lying flat on the back with the arms at the sides",
-      "lying on the unaffected side with the head of the bed down"
+      "lying flat on the back with the arms at the sides and the head of the bed lowered, to keep the client still",
+      "lying on the unaffected side with the head of the bed down",
+      "sitting upright and leaning forward over a bedside table, with the arms and feet supported"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Leaning forward widens the spaces between the ribs and lets the fluid collect at the base of the lung where the needle is placed. A client who is flat cannot be positioned correctly and may become short of breath."
     },
     {
      "options": [
       "a pneumothorax, with sudden shortness of breath, falling oxygen saturation and decreased breath sounds on the treated side",
-      "hyperglycemia and a fruity breath odour",
+      "hyperglycemia and a fruity breath odour, caused by the fluid that was removed from the chest during the procedure and the stress",
       "urinary retention and a full bladder"
      ],
      "key": 0,
@@ -1208,18 +1208,18 @@
    "difficulty": 3,
    "stem": "A client with cirrhosis has just had a paracentesis in which 6 L of ascitic fluid was removed. Before the procedure the blood pressure was 134/82 mmHg. Twenty minutes later the client feels dizzy, the blood pressure is 94/56 mmHg and the heart rate is 112 beats/min. What should the nurse do first?",
    "options": [
-    "Help the client to sit upright and drink extra fluids by mouth.",
-    "Help the client to lie flat, recheck the vital signs, check the puncture site and notify the provider, and expect an order for IV albumin.",
+    "Help the client to sit upright, give extra fluids to drink by mouth, and recheck the blood pressure and the heart rate again in one hour.",
     "Give an extra dose of the prescribed diuretic to prevent the fluid from coming back.",
+    "Help the client to lie flat, recheck the vital signs, check the puncture site and notify the provider, and expect an order for IV albumin.",
     "Remove the dressing and press on the abdomen to drain out any remaining fluid."
    ],
    "optionRationales": [
     "Incorrect. Sitting upright can lower the blood pressure further, and oral fluids do not replace the lost volume quickly enough.",
-    "Correct. Removal of a large amount of fluid can cause a shift of fluid and a fall in the circulating volume. Lying flat helps the blood pressure, and albumin is given to draw fluid back into the blood vessels.",
     "Incorrect. A diuretic would reduce the circulating volume further.",
+    "Correct. Removal of a large amount of fluid can cause a shift of fluid and a fall in the circulating volume. Lying flat helps the blood pressure, and albumin is given to draw fluid back into the blood vessels.",
     "Incorrect. Pressing on the abdomen can cause more fluid loss and injury, and the dressing protects the puncture site."
    ],
-   "key": 1,
+   "key": 2,
    "rationale": "A large-volume paracentesis can cause hypotension and shock from the fluid shift, and a fall in kidney function. The nurse monitors the vital signs, the urine output and the puncture site. Clients who have more than about 5 L of fluid removed are usually given IV albumin as the provider orders.",
    "needsReview": false
   },
@@ -1238,31 +1238,31 @@
    "difficulty": 2,
    "stem": "A client returns to the unit 1 hour after a lumbar puncture. Which actions should the nurse include in the plan of care? Select all that apply.",
    "options": [
-    "Keep the client lying flat for the length of time that the provider has ordered.",
-    "Encourage the client to drink extra fluids if there is no restriction.",
     "Check the movement, strength and sensation of both legs, and ask about numbness or tingling.",
-    "Check the puncture site for bleeding or leaking of clear fluid.",
-    "Ask about headache, neck stiffness and fever, and report them.",
-    "Raise the head of the bed to 90 degrees so that the client can eat.",
     "Restrict fluids to lower the risk of leaking.",
-    "Get the client up to walk to the bathroom straight away."
+    "Check the puncture site for bleeding or leaking of clear fluid.",
+    "Keep the client lying flat for the length of time that the provider has ordered.",
+    "Get the client up to walk to the bathroom straight away.",
+    "Encourage the client to drink extra fluids if there is no restriction.",
+    "Raise the head of the bed to 90 degrees so that the client can eat.",
+    "Ask about headache, neck stiffness and fever, and report them."
    ],
    "optionRationales": [
-    "Correct. Lying flat lowers the pressure at the puncture site and helps to prevent a headache from leakage of cerebrospinal fluid.",
-    "Correct. Fluids help the body to replace cerebrospinal fluid and lower the risk of a headache.",
     "Correct. A change in sensation or strength in the legs may mean nerve irritation or bleeding near the spinal cord.",
-    "Correct. Leakage of cerebrospinal fluid or blood can be a sign of a complication.",
-    "Correct. A mild headache is common, but a severe one, or one with fever and a stiff neck, may be an infection (meningitis).",
-    "Incorrect. Sitting upright increases the risk of a headache while the client is meant to be flat.",
     "Incorrect. Fluids are encouraged, not restricted, unless another condition limits them.",
-    "Incorrect. The client stays flat for the ordered time and uses a bedpan or urinal."
+    "Correct. Leakage of cerebrospinal fluid or blood can be a sign of a complication.",
+    "Correct. Lying flat lowers the pressure at the puncture site and helps to prevent a headache from leakage of cerebrospinal fluid.",
+    "Incorrect. The client stays flat for the ordered time and uses a bedpan or urinal.",
+    "Correct. Fluids help the body to replace cerebrospinal fluid and lower the risk of a headache.",
+    "Incorrect. Sitting upright increases the risk of a headache while the client is meant to be flat.",
+    "Correct. A mild headache is common, but a severe one, or one with fever and a stiff neck, may be an infection (meningitis)."
    ],
    "key": [
     0,
-    1,
     2,
     3,
-    4
+    5,
+    7
    ],
    "rationale": "After a lumbar puncture the nurse watches for headache, infection, bleeding, leakage of cerebrospinal fluid and nerve problems in the legs. The length of time that the client lies flat depends on the provider's order and the policy of the facility.",
    "needsReview": false
@@ -1346,59 +1346,59 @@
    "condition": {
     "prompt": "The client is most likely to have",
     "options": [
-     "respiratory depression (hypoventilation)",
      "malignant hyperthermia",
      "anaphylaxis",
      "pulmonary embolism",
-     "hypoglycemia"
+     "hypoglycemia",
+     "respiratory depression (hypoventilation)"
     ],
-    "key": 0,
+    "key": 4,
     "optionRationales": [
-     "Correct. Opioids and benzodiazepines slow the breathing. A slow rate, low oxygen saturation and difficulty in waking the client fit this.",
      "Incorrect. Malignant hyperthermia causes a high temperature and rigid muscles, and it happens during or just after anesthesia with certain agents.",
      "Incorrect. Anaphylaxis causes hives, swelling, wheezing and low blood pressure.",
      "Incorrect. A pulmonary embolism causes chest pain, fast breathing and a fast pulse rather than a slow rate and drowsiness.",
-     "Incorrect. Hypoglycemia can cause drowsiness, but it does not explain the very slow breathing."
+     "Incorrect. Hypoglycemia can cause drowsiness, but it does not explain the very slow breathing.",
+     "Correct. Opioids and benzodiazepines slow the breathing. A slow rate, low oxygen saturation and difficulty in waking the client fit this."
     ]
    },
    "actions": {
     "prompt": "Which two actions should the nurse take first? (select 2)",
     "options": [
-     "Stimulate the client, open the airway and give oxygen",
-     "Call for help and prepare the reversal agents that are ordered (naloxone for the opioid, flumazenil for the benzodiazepine)",
      "Give another dose of midazolam to calm the client",
+     "Stimulate the client, open the airway and give oxygen",
      "Let the client sleep and check again in an hour",
-     "Give a 1 litre IV fluid bolus"
+     "Give a 1 litre IV fluid bolus",
+     "Call for help and prepare the reversal agents that are ordered (naloxone for the opioid, flumazenil for the benzodiazepine)"
     ],
     "keys": [
-     0,
-     1
+     1,
+     4
     ],
     "optionRationales": [
-     "Correct. Airway, breathing and oxygen are the first priority.",
-     "Correct. The effects of the drugs can be reversed, and help is needed in case the airway has to be supported.",
      "Incorrect. More sedative would slow the breathing further.",
+     "Correct. Airway, breathing and oxygen are the first priority.",
      "Incorrect. A client with a breathing rate of 8 and a low oxygen saturation cannot be left.",
-     "Incorrect. The problem is the breathing, and a fluid bolus does not treat it."
+     "Incorrect. The problem is the breathing, and a fluid bolus does not treat it.",
+     "Correct. The effects of the drugs can be reversed, and help is needed in case the airway has to be supported."
     ]
    },
    "parameters": {
     "prompt": "Which two parameters should the nurse monitor? (select 2)",
     "options": [
      "Respiratory rate and oxygen saturation",
-     "Level of consciousness (sedation level)",
      "Bowel sounds",
+     "Level of consciousness (sedation level)",
      "Urine ketones",
      "Pedal pulses"
     ],
     "keys": [
      0,
-     1
+     2
     ],
     "optionRationales": [
      "Correct. These show if the breathing is improving or getting worse.",
-     "Correct. A client who is waking up is improving, and one who is getting more sleepy is getting worse. The effect of the reversal agents may wear off before the effect of the sedative does.",
      "Incorrect. Bowel sounds are not related to this problem.",
+     "Correct. A client who is waking up is improving, and one who is getting more sleepy is getting worse. The effect of the reversal agents may wear off before the effect of the sedative does.",
      "Incorrect. Ketones are not related to this problem.",
      "Incorrect. Pedal pulses are not related to this problem."
     ]
@@ -1424,60 +1424,60 @@
    "condition": {
     "prompt": "The client is most likely to have",
     "options": [
-     "malignant hyperthermia",
      "sepsis",
      "anaphylaxis",
      "pulmonary embolism",
+     "malignant hyperthermia",
      "hypovolemic shock"
     ],
-    "key": 0,
+    "key": 3,
     "optionRationales": [
-     "Correct. A rapid rise in carbon dioxide, a fast heart rate, muscle rigidity and a rising temperature during an anesthetic with these drugs are the signs of malignant hyperthermia.",
      "Incorrect. Sepsis develops over hours and does not cause rigid muscles or a rapid rise in end-tidal carbon dioxide.",
      "Incorrect. Anaphylaxis causes hives, wheezing and low blood pressure, not rigid muscles.",
      "Incorrect. A pulmonary embolism causes a fall in the end-tidal carbon dioxide.",
+     "Correct. A rapid rise in carbon dioxide, a fast heart rate, muscle rigidity and a rising temperature during an anesthetic with these drugs are the signs of malignant hyperthermia.",
      "Incorrect. Hypovolemic shock causes low blood pressure and does not cause muscle rigidity."
     ]
    },
    "actions": {
     "prompt": "Which two actions should be done first? (select 2)",
     "options": [
-     "Stop the triggering anesthetic agents and call for help (the malignant hyperthermia team)",
-     "Prepare and give dantrolene as ordered",
      "Give acetaminophen and recheck the temperature in an hour",
      "Cover the client with warm blankets",
-     "Give a beta-blocker for the fast heart rate"
+     "Stop the triggering anesthetic agents and call for help (the malignant hyperthermia team)",
+     "Give a beta-blocker for the fast heart rate",
+     "Prepare and give dantrolene as ordered"
     ],
     "keys": [
-     0,
-     1
+     2,
+     4
     ],
     "optionRationales": [
-     "Correct. Stopping the trigger and getting help is the first step. The breathing is supported with 100% oxygen and a high flow.",
-     "Correct. Dantrolene is the specific drug. It stops the uncontrolled release of calcium in the muscle.",
      "Incorrect. Antipyretics do not work in malignant hyperthermia, because the heat comes from the muscles and not from the brain's thermostat.",
      "Incorrect. The client is overheated and needs cooling.",
-     "Incorrect. The heart rate is a result of the problem, and a beta-blocker does not treat it."
+     "Correct. Stopping the trigger and getting help is the first step. The breathing is supported with 100% oxygen and a high flow.",
+     "Incorrect. The heart rate is a result of the problem, and a beta-blocker does not treat it.",
+     "Correct. Dantrolene is the specific drug. It stops the uncontrolled release of calcium in the muscle."
     ]
    },
    "parameters": {
     "prompt": "Which two parameters should be monitored? (select 2)",
     "options": [
-     "Core temperature and end-tidal carbon dioxide",
-     "Serum potassium, heart rhythm and the colour and amount of urine",
      "Bowel sounds",
+     "Core temperature and end-tidal carbon dioxide",
      "Pain score",
+     "Serum potassium, heart rhythm and the colour and amount of urine",
      "Capillary refill of the toes"
     ],
     "keys": [
-     0,
-     1
+     1,
+     3
     ],
     "optionRationales": [
-     "Correct. These show how severe the crisis is, and how well the treatment is working.",
-     "Correct. Muscle breakdown releases potassium and myoglobin, which can cause heart rhythm problems and kidney injury (dark urine).",
      "Incorrect. Bowel sounds are not a priority in this emergency.",
+     "Correct. These show how severe the crisis is, and how well the treatment is working.",
      "Incorrect. The client is anesthetised and the pain score is not a priority.",
+     "Correct. Muscle breakdown releases potassium and myoglobin, which can cause heart rhythm problems and kidney injury (dark urine).",
      "Incorrect. Capillary refill of the toes is not the key parameter here."
     ]
    },
@@ -1531,18 +1531,18 @@
     }
    ],
    "options": [
-    "Give the next heparin dose as scheduled, because the platelet count is expected to recover.",
     "Hold the next heparin dose and notify the provider at once, because heparin-induced thrombocytopenia may be present.",
+    "Give the next heparin dose as scheduled, because the platelet count is expected to recover once the surgery has healed.",
     "Ask the provider for a platelet transfusion to treat the low count.",
     "Apply a heating pad to the calf and encourage the client to walk more."
    ],
    "optionRationales": [
-    "Incorrect. The platelet count has fallen by more than half, and the client has signs of a clot. Heparin may be the cause, and giving more could make the problem worse.",
     "Correct. A platelet count that falls by more than 50% about 5 to 10 days after heparin is started, with a new clot, is typical of heparin-induced thrombocytopenia. Heparin is stopped, and another type of anticoagulant is ordered.",
+    "Incorrect. The platelet count has fallen by more than half, and the client has signs of a clot. Heparin may be the cause, and giving more could make the problem worse.",
     "Incorrect. In this condition the platelets are being used up in clots, so giving platelets can increase the risk of clotting.",
     "Incorrect. A calf that may have a deep vein thrombosis must not be massaged or heated, because a clot can break off and travel to the lungs."
    ],
-   "key": 1,
+   "key": 0,
    "rationale": "Heparin-induced thrombocytopenia is an immune reaction that lowers the platelets and increases clotting. The nurse knows the typical pattern (a fall of more than half, usually 5 to 10 days after the start), recognises the signs of a new clot, and reports at once. Heparin, including heparin flushes, is stopped as ordered.",
    "needsReview": false
   },
@@ -1631,16 +1631,16 @@
    "options": [
     "Push the bowel gently back into the abdomen and apply a dry dressing.",
     "Ask the client to stand up and walk to the treatment room.",
-    "Stay with the client and call for help, place the client in a low Fowler's position with the knees bent, and cover the bowel with sterile dressings moistened with normal saline.",
-    "Give the client a drink of water and wait for the surgeon to make rounds."
+    "Give the client a drink of water and wait for the surgeon to make rounds.",
+    "Stay with the client and call for help, place the client in a low Fowler's position with the knees bent, and cover the bowel with sterile dressings moistened with normal saline."
    ],
    "optionRationales": [
     "Incorrect. The nurse does not try to push the bowel back, because this can injure it and spread infection.",
     "Incorrect. Standing and walking increases the pressure in the abdomen and can push out more bowel.",
-    "Correct. This is an emergency (evisceration). The client must not be left alone. The position lowers the strain on the incision, and the moist, sterile dressing keeps the bowel from drying out. The surgeon is notified at once.",
-    "Incorrect. The client needs emergency surgery and must not eat or drink."
+    "Incorrect. The client needs emergency surgery and must not eat or drink.",
+    "Correct. This is an emergency (evisceration). The client must not be left alone. The position lowers the strain on the incision, and the moist, sterile dressing keeps the bowel from drying out. The surgeon is notified at once."
    ],
-   "key": 2,
+   "key": 3,
    "rationale": "Wound dehiscence is the partial or total opening of a surgical wound, and evisceration is when organs come out through it. The risk is increased by coughing, straining, obesity, poor nutrition and infection. The nurse stays with the client, calls for help, covers the wound with a sterile, saline-moistened dressing, positions the client with the knees bent and keeps the client NPO for surgery.",
    "needsReview": false
   },
@@ -1658,29 +1658,29 @@
    "difficulty": 3,
    "stem": "A nurse checks the right leg 2 hours after a cardiac catheterization through the right femoral artery. Which findings suggest that the blood flow to the leg is impaired? Select all that apply.",
    "options": [
-    "The right foot is pale and cool compared with the left foot.",
-    "The right dorsalis pedis pulse is weak or cannot be felt, and it was strong before the test.",
     "The client reports numbness and tingling in the right foot.",
     "The capillary refill in the right toes is more than 3 seconds.",
-    "The client has increasing pain in the right leg.",
     "The right foot is warm and pink with a pulse as strong as before the procedure.",
-    "There is a small, flat bruise of about 2 cm at the puncture site and the site is soft."
+    "There is a small, flat bruise of about 2 cm at the puncture site and the site is soft.",
+    "The right foot is pale and cool compared with the left foot.",
+    "The right dorsalis pedis pulse is weak or cannot be felt, and it was strong before the test.",
+    "The client has increasing pain in the right leg."
    ],
    "optionRationales": [
-    "Correct. A pale, cool limb means that less blood is reaching it.",
-    "Correct. A pulse that is weaker than the baseline or than the other leg suggests an arterial blockage or a bleed.",
     "Correct. Nerves are sensitive to low blood flow, so numbness is an early warning sign.",
     "Correct. A slow refill shows slow flow in the small vessels.",
-    "Correct. New pain in a limb after an arterial procedure may be caused by an arterial occlusion or a hematoma pressing on the vessels.",
     "Incorrect. This is the expected finding and shows good blood flow.",
-    "Incorrect. A small, flat bruise is expected, and a soft site with no growth shows no active bleeding."
+    "Incorrect. A small, flat bruise is expected, and a soft site with no growth shows no active bleeding.",
+    "Correct. A pale, cool limb means that less blood is reaching it.",
+    "Correct. A pulse that is weaker than the baseline or than the other leg suggests an arterial blockage or a bleed.",
+    "Correct. New pain in a limb after an arterial procedure may be caused by an arterial occlusion or a hematoma pressing on the vessels."
    ],
    "key": [
     0,
     1,
-    2,
-    3,
-    4
+    4,
+    5,
+    6
    ],
    "rationale": "After an arterial procedure the nurse checks the six Ps: pain, pallor, pulselessness, paresthesia, paralysis and poikilothermia (coolness), and compares both legs. A change from the baseline is reported at once, and the site is checked for bleeding and a hematoma.",
    "needsReview": false
@@ -1723,27 +1723,27 @@
    "blanks": [
     {
      "options": [
-      "10",
       "7",
+      "10",
       "13"
      ],
-     "key": 0,
+     "key": 1,
      "why": "The scores are added: eye opening 2 + verbal response 3 + motor response 5 = 10. The scale runs from 3 to 15."
     },
     {
      "options": [
-      "moderate",
       "mild",
-      "severe"
+      "severe",
+      "moderate"
      ],
-     "key": 0,
+     "key": 2,
      "why": "A score of 13 to 15 is a mild impairment, 9 to 12 is moderate and 8 or less is severe."
     },
     {
      "options": [
       "repeat the neurological checks often and report a fall in the score at once",
       "check again in 8 hours",
-      "record the score and tell the family that it is normal"
+      "record the score and tell the family that it is normal for a head injury and needs no more checks today"
      ],
      "key": 0,
      "why": "A score of 10 is not normal, and a fall of 2 or more points is an urgent change. Frequent checks (for example, hourly) and an immediate report show a change early."
@@ -1910,31 +1910,31 @@
    "difficulty": 2,
    "stem": "A nurse is assessing a client with a surgical wound that is healing slowly. Which factors can delay wound healing? Select all that apply.",
    "options": [
-    "Poor nutrition, with a low protein intake.",
-    "Diabetes with a high blood glucose.",
-    "Smoking.",
-    "A wound infection.",
-    "Long-term use of a corticosteroid.",
-    "An adequate intake of protein and fluids.",
     "A clean wound that is kept moist with a suitable dressing.",
-    "Regular changes of position that keep pressure off the area."
+    "Smoking.",
+    "Poor nutrition, with a low protein intake.",
+    "A wound infection.",
+    "Regular changes of position that keep pressure off the area.",
+    "Long-term use of a corticosteroid.",
+    "Diabetes with a high blood glucose.",
+    "An adequate intake of protein and fluids."
    ],
    "optionRationales": [
-    "Correct. Protein, vitamin C and other nutrients are needed to build new tissue.",
-    "Correct. A high glucose damages small blood vessels and weakens the white blood cells, which delays healing and increases infection.",
-    "Correct. Nicotine narrows the blood vessels, so less oxygen reaches the wound.",
-    "Correct. An infection uses up the body's resources and damages the new tissue.",
-    "Correct. Corticosteroids slow the formation of new tissue and weaken the immune response.",
-    "Incorrect. Good nutrition and hydration help healing.",
     "Incorrect. A moist, clean wound environment helps new cells to move across the wound.",
-    "Incorrect. Reducing pressure improves the blood flow and helps healing."
+    "Correct. Nicotine narrows the blood vessels, so less oxygen reaches the wound.",
+    "Correct. Protein, vitamin C and other nutrients are needed to build new tissue.",
+    "Correct. An infection uses up the body's resources and damages the new tissue.",
+    "Incorrect. Reducing pressure improves the blood flow and helps healing.",
+    "Correct. Corticosteroids slow the formation of new tissue and weaken the immune response.",
+    "Correct. A high glucose damages small blood vessels and weakens the white blood cells, which delays healing and increases infection.",
+    "Incorrect. Good nutrition and hydration help healing."
    ],
    "key": [
-    0,
     1,
     2,
     3,
-    4
+    5,
+    6
    ],
    "rationale": "Healing needs oxygen, nutrients, a good blood supply and an immune response. Poor nutrition, diabetes, smoking, infection, poor circulation, corticosteroids, older age and pressure all delay it. The nurse identifies the factors that can be changed and teaches the client about them.",
    "needsReview": false
@@ -2025,20 +2025,20 @@
    "blanks": [
     {
      "options": [
-      "an x-ray",
       "the sound of air that is injected over the stomach",
-      "bubbles seen when the end of the tube is put into water"
+      "bubbles seen when the end of the tube is put into water",
+      "an x-ray"
      ],
-     "key": 0,
+     "key": 2,
      "why": "An x-ray is the best way to confirm that the tube tip is in the stomach before it is first used. Listening for air (\"whoosh\") is not reliable. Bubbles in water do not show that the tube is not in the lungs, because a tube in the airway can also give bubbles."
     },
     {
      "options": [
+      "only that the client is not coughing and that the feed has not been stopped by the pump",
       "the external length marking and the pH of the aspirate, as the facility's policy says",
-      "only that the client is not coughing",
       "only the date on which the tube was inserted"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A change in the external mark may mean that the tube has moved. The pH of the stomach aspirate is acidic, which shows that the tip is in the stomach. The nurse stops and calls the provider if the check does not give a clear result."
     }
    ],
@@ -2062,30 +2062,30 @@
    "stem": "A client is going home with an indwelling urinary catheter. Which instructions should the nurse include? Select all that apply.",
    "options": [
     "Wash the hands before and after handling the catheter or the bag.",
-    "Keep the drainage bag below the level of the bladder and off the floor.",
-    "Secure the catheter tubing to the thigh so that it does not pull.",
-    "Drink fluids as the provider advises (usually about 2 to 3 L a day unless the provider has limited fluids).",
-    "Report fever, chills, cloudy or foul-smelling urine, pain in the side or back, or no urine draining.",
     "Disconnect the catheter from the bag each day to rinse the bag with bleach.",
+    "Report fever, chills, cloudy or foul-smelling urine, pain in the side or back, or no urine draining.",
+    "Drink fluids as the provider advises (usually about 2 to 3 L a day unless the provider has limited fluids).",
     "Lift the bag above the level of the bladder when walking, to keep it out of the way.",
-    "Drink less fluid to reduce the leaking around the catheter."
+    "Drink less fluid to reduce the leaking around the catheter.",
+    "Secure the catheter tubing to the thigh so that it does not pull.",
+    "Keep the drainage bag below the level of the bladder and off the floor."
    ],
    "optionRationales": [
     "Correct. Hand hygiene is the most important way to prevent a catheter-associated urinary tract infection.",
-    "Correct. A bag that is higher than the bladder lets urine flow back, and a bag on the floor picks up germs.",
-    "Correct. Pulling can injure the urethra and can let germs in.",
-    "Correct. Fluids keep the urine flowing, which flushes the system.",
-    "Correct. These may be signs of an infection or a blocked catheter.",
     "Incorrect. Every disconnection allows germs to enter. The closed system is kept closed.",
+    "Correct. These may be signs of an infection or a blocked catheter.",
+    "Correct. Fluids keep the urine flowing, which flushes the system.",
     "Incorrect. Urine can flow back into the bladder, and this increases the risk of infection.",
-    "Incorrect. Less fluid makes the urine concentrated, which increases the risk of infection and blockage. Leaking is reported to the provider."
+    "Incorrect. Less fluid makes the urine concentrated, which increases the risk of infection and blockage. Leaking is reported to the provider.",
+    "Correct. Pulling can injure the urethra and can let germs in.",
+    "Correct. A bag that is higher than the bladder lets urine flow back, and a bag on the floor picks up germs."
    ],
    "key": [
     0,
-    1,
     2,
     3,
-    4
+    6,
+    7
    ],
    "rationale": "Catheter-associated urinary tract infection is one of the most common healthcare-related infections. The client and the family are taught hand hygiene, keeping the system closed, the position of the bag, securing the tube, fluids, and the signs that need a call to the provider or the community nurse.",
    "needsReview": false
@@ -2203,31 +2203,31 @@
    "difficulty": 2,
    "stem": "A nurse has started a peripheral IV line in a client's forearm for IV antibiotics. Which instructions should the nurse give the client? Select all that apply.",
    "options": [
-    "Tell the nurse if you feel pain, burning, redness or swelling at the site.",
+    "Hold the arm in a bent position all day to keep the line safe.",
     "Tell the nurse if the dressing is wet, loose or coming off.",
-    "Ask for help before getting up, and take the pole with you so that the tubing does not catch.",
-    "Do not change the clamp or the pump settings yourself.",
-    "Tell the nurse if the pump alarms or if the bag looks empty.",
-    "Pull on the tubing now and then to check that it is working.",
+    "Tell the nurse if you feel pain, burning, redness or swelling at the site.",
     "Keep quiet about redness at the site, because it is normal and will go away.",
-    "Hold the arm in a bent position all day to keep the line safe."
+    "Do not change the clamp or the pump settings yourself.",
+    "Pull on the tubing now and then to check that it is working.",
+    "Tell the nurse if the pump alarms or if the bag looks empty.",
+    "Ask for help before getting up, and take the pole with you so that the tubing does not catch."
    ],
    "optionRationales": [
-    "Correct. These may be signs of phlebitis or infiltration, and the line must be removed or checked.",
+    "Incorrect. Prolonged bending can kink the catheter and block the flow. The arm should be kept in a comfortable position and movement should not be forced.",
     "Correct. A wet or loose dressing allows germs to enter and the catheter to move.",
-    "Correct. This prevents the tubing from pulling out and prevents falls.",
-    "Correct. A change in the flow rate can give too much or too little of the medicine.",
-    "Correct. The alarms warn of blockages and empty bags, and the nurse will fix them.",
-    "Incorrect. Pulling can dislodge the catheter and injure the vein.",
+    "Correct. These may be signs of phlebitis or infiltration, and the line must be removed or checked.",
     "Incorrect. Redness is a warning sign and is always reported.",
-    "Incorrect. Prolonged bending can kink the catheter and block the flow. The arm should be kept in a comfortable position and movement should not be forced."
+    "Correct. A change in the flow rate can give too much or too little of the medicine.",
+    "Incorrect. Pulling can dislodge the catheter and injure the vein.",
+    "Correct. The alarms warn of blockages and empty bags, and the nurse will fix them.",
+    "Correct. This prevents the tubing from pulling out and prevents falls."
    ],
    "key": [
-    0,
     1,
     2,
-    3,
-    4
+    4,
+    6,
+    7
    ],
    "rationale": "A client who understands the IV line helps to keep it safe. The nurse teaches the client to report pain, redness, swelling, leaking, a wet dressing and alarms, not to adjust the equipment, and to take care when moving around.",
    "needsReview": false

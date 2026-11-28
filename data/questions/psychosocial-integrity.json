@@ -1,0 +1,2710 @@
+{
+ "categoryId": "psychosocial-integrity",
+ "quotas": {
+  "psychosocial-integrity--abuse-or-neglect": 4,
+  "psychosocial-integrity--behavioral-interventions": 4,
+  "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder": 5,
+  "psychosocial-integrity--coping-mechanisms": 4,
+  "psychosocial-integrity--crisis-intervention": 3,
+  "psychosocial-integrity--cultural-awareness-cultural-influences-on-health": 3,
+  "psychosocial-integrity--end-of-life-care": 3,
+  "psychosocial-integrity--family-dynamics": 3,
+  "psychosocial-integrity--grief-and-loss": 4,
+  "psychosocial-integrity--mental-health-concepts": 8,
+  "psychosocial-integrity--religious-and-spiritual-influences-on-health": 3,
+  "psychosocial-integrity--sensory-perceptual-alterations": 3,
+  "psychosocial-integrity--stress-management": 3,
+  "psychosocial-integrity--support-systems": 2,
+  "psychosocial-integrity--therapeutic-communication": 5,
+  "psychosocial-integrity--therapeutic-environment": 3
+ },
+ "questions": [
+  {
+   "id": "q-psy-abuse-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A 6-year-old child is brought to the emergency department with a broken forearm. Read the nurse's note and select the findings that raise a concern about possible child abuse.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "The caregiver says that the child fell from a sofa, but the type of break does not match this explanation.",
+     "key": true,
+     "why": "This raises concern. An injury that does not fit the explanation is one of the most important warning signs."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The family waited two days before seeking care.",
+     "key": true,
+     "why": "This raises concern. A delay in seeking care for a significant injury is a warning sign, although there can be innocent reasons that the nurse asks about without blame."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The child has bruises in different stages of healing on the back and the upper arms.",
+     "key": true,
+     "why": "This raises concern. Bruises of different ages in places that are not usually hurt in play suggest repeated injury."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The caregiver stays at the bedside and asks about pain relief for the child.",
+     "key": false,
+     "why": "This is not a warning sign. Concern for the child's comfort is expected, and most caregivers who stay and ask questions are not abusive."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The child's immunizations are up to date.",
+     "key": false,
+     "why": "This is not a warning sign. It does not suggest that the child is at risk of abuse."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The child answers questions in a quiet voice but makes eye contact with the nurse.",
+     "key": false,
+     "why": "This is not a warning sign on its own. Children react to a hospital in many ways, and the nurse looks at the whole picture."
+    }
+   ],
+   "rationale": "The nurse looks for a pattern: an injury that does not fit the history, a delay in seeking care, injuries of different ages and the child's behaviour, and documents what is seen and heard in objective words. Note on regional practice: in Canada, everyone, and professionals in particular, must report a suspicion that a child may be in need of protection to the child welfare agency (for example, a children's aid society), as provincial and territorial law says, and the nurse does not have to be certain. In the US, mandated reporting laws are set by each state. The nurse reports the suspicion, and does not investigate or confront the family.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Duty to report a child who may be in need of protection is set by provincial and territorial child welfare law, and the agency to call differs. Check the rules and the agency in the province where she will work."
+  },
+  {
+   "id": "q-psy-abuse-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is learning about risk factors for abuse. For each risk factor, select the type of abuse it is most closely linked with.",
+   "cols": [
+    "Child abuse",
+    "Intimate partner violence",
+    "Abuse of an older adult"
+   ],
+   "rows": [
+    {
+     "text": "A parent who was abused in childhood, is isolated and has very little support.",
+     "key": 0,
+     "why": "A history of being abused, social isolation, stress and a lack of support are well-known risk factors for the abuse of children."
+    },
+    {
+     "text": "A partner who controls the money, checks the other person's phone and cuts off contact with friends.",
+     "key": 1,
+     "why": "Controlling and isolating behaviour (coercive control) is a core feature of intimate partner violence and often comes before physical violence."
+    },
+    {
+     "text": "A person with dementia who depends on a worn-out family caregiver for all personal care.",
+     "key": 2,
+     "why": "Dependence, cognitive impairment and caregiver stress or burnout raise the risk of abuse and neglect of an older adult."
+    },
+    {
+     "text": "A baby who was born early and who cries for long periods.",
+     "key": 0,
+     "why": "Infants and children who are very demanding to care for, such as premature babies, are at higher risk of abuse, especially when the caregiver is stressed."
+    }
+   ],
+   "rationale": "Risk factors do not mean that abuse is happening, but they tell the nurse where to look more closely and when to ask screening questions in private. Examples are caregiver stress, isolation, substance use, a history of violence, dependence, and a partner who controls the other's money and contacts.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-abuse-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p05",
+    "psychosocial-integrity--abuse-or-neglect--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A woman comes to the emergency department with injuries and says that she fell. Her partner insists on staying in the room and answers every question for her. What should the nurse do first?",
+   "options": [
+    "Ask the partner to describe what happened, so the nurse can compare his story with the woman's account of the injuries afterwards, and then decide what to do.",
+    "Tell the partner that the nurse is concerned about abuse and ask him to leave, so the woman can talk freely about her injuries now.",
+    "Arrange to see the woman alone, giving a routine reason such as a standard test, so that she can be asked about her safety in private.",
+    "Ask the woman in front of her partner whether she is being hurt at home, so that her answer is documented with a witness present."
+   ],
+   "optionRationales": [
+    "Incorrect. Questioning the partner in front of her may put her at greater risk and gives him control of the information.",
+    "Incorrect. A direct accusation can put the woman in danger once she goes home and may stop her from ever speaking up.",
+    "Correct. A private conversation is the safest way to ask about violence. A routine reason avoids alerting the partner and protects her from more harm.",
+    "Incorrect. She is unlikely to answer honestly with her partner present, and the question may put her at risk of harm later."
+   ],
+   "key": 2,
+   "rationale": "Screening for intimate partner violence is done in private, in a calm and non-judgmental way, and the client's safety comes first. The nurse documents the findings in the client's own words, offers a safety plan and resources, and does not confront the partner. Note on regional practice: in most Canadian provinces and territories an adult's report of intimate partner violence is not reported to the police without the client's consent, although some rules apply to weapon injuries, to children who are at risk and to specific situations, whereas some US states have mandatory reporting laws. The nurse follows the facility's policy and provincial law.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Reporting of violence against an adult differs by province and territory (for example, some require reporting of gunshot or stab wounds, and most do not require reporting of intimate partner violence without the client's consent). Check the rules where she will work."
+  },
+  {
+   "id": "q-psy-abuse-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p03",
+    "psychosocial-integrity--abuse-or-neglect--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A nurse suspects that an older adult with a pressure injury and a poor nutritional state is being neglected at home. Place the nurse's actions in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Talk with the client in private, ask open questions and record what is seen and said in objective words.",
+     "why": "A private and non-judgmental interview gives the most reliable information. Objective notes (and the client's own quotes) are the basis of a report."
+    },
+    {
+     "text": "Check the client's immediate medical needs and make sure that the client is safe now.",
+     "why": "The client's health and safety come first, before any other step."
+    },
+    {
+     "text": "Report the concern to the agency named in the law and policy, and arrange a safe discharge plan with services.",
+     "why": "The legal duty is met, and a safe plan makes sure that the client does not go back to the same risk without help."
+    },
+    {
+     "text": "Tell the provider and the charge nurse or supervisor about the concern.",
+     "why": "The team needs to know so that a plan can be made and the report can be made in the correct way."
+    }
+   ],
+   "key": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "rationale": "The order is to protect the client, gather facts, inform the team and then report and plan for safety. Note on regional practice: some Canadian provinces and territories have adult protection laws and agencies, and some require reporting only for residents of care homes, while in the US most states have adult protective services with their own reporting rules. The nurse does not need proof to report, and she documents facts and not opinions.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "The agency and the duty to report abuse of an adult differ by province and territory (some have adult protection laws, and some require reporting only in care homes). Check the rules and the agency where she will work."
+  },
+  {
+   "id": "q-psy-behav-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A client on a mental health unit is pacing, clenching his fists and speaking in a loud voice. For each nurse response, select whether it is therapeutic or not therapeutic.",
+   "cols": [
+    "Therapeutic",
+    "Not therapeutic"
+   ],
+   "rows": [
+    {
+     "text": "\"I can see that you are upset. Let's go to a quieter place and talk.\"",
+     "key": 0,
+     "why": "This recognizes the client's feeling in a calm voice and lowers the stimulation. It offers help and a safe choice."
+    },
+    {
+     "text": "\"Calm down right now, or I will call security.\"",
+     "key": 1,
+     "why": "A command with a threat makes a client who is already tense feel cornered, and it may increase the aggression."
+    },
+    {
+     "text": "Stand close to the client with arms folded, and look directly in his eyes.",
+     "key": 1,
+     "why": "Standing close and a fixed stare may feel threatening. The nurse keeps a safe distance, stays at an angle and keeps the posture relaxed."
+    },
+    {
+     "text": "Speak slowly in a low voice, and stay at a safe distance with an open path to the exit.",
+     "key": 0,
+     "why": "A calm voice, a respectful distance and a clear exit route for both the client and the nurse protect everyone's safety."
+    }
+   ],
+   "rationale": "De-escalation begins when the nurse sees early signs of agitation, such as pacing, a raised voice and clenched fists. The nurse stays calm, uses a low voice and short sentences, respects personal space, offers choices and reduces stimulation, and does not argue, threaten or touch the client without need.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-behav-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p06",
+    "psychosocial-integrity--behavioral-interventions--p02"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "dragdrop",
+   "difficulty": 4,
+   "stem": "A client on a psychiatric unit becomes more agitated and begins to threaten other clients. Place the nurse's actions in the order that follows the principle of the least restrictive measure.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Offer a PRN medication that is ordered for agitation, and ask the client to accept it.",
+     "why": "If the behaviour is not settling, a voluntary medication is the next measure, and the client's agreement is sought."
+    },
+    {
+     "text": "Call the team for a show of support, with a leader who speaks for the group.",
+     "why": "More staff in view may help the client to regain control. A single leader avoids confusion."
+    },
+    {
+     "text": "Use verbal de-escalation in a calm voice, and offer to move to a quieter area.",
+     "why": "The least restrictive measure comes first. Many clients settle when the nurse is calm and the surroundings are less stimulating."
+    },
+    {
+     "text": "Use seclusion or restraint only if there is an imminent danger and an order is given, with continuous observation.",
+     "why": "This is the last resort, used only for as long as the danger lasts, with continuous observation and a documented, regular review."
+    },
+    {
+     "text": "Offer the client a choice, such as time alone or a walk with a staff member, and take other clients away from the area.",
+     "why": "Offering choices gives the client some control, and moving others protects them and reduces the audience."
+    }
+   ],
+   "key": [
+    2,
+    4,
+    0,
+    1,
+    3
+   ],
+   "rationale": "Seclusion and restraint are last resorts that are used only when there is an imminent danger and less restrictive measures have failed or cannot be used. Note on regional practice: in Canada, provincial mental health legislation and facility policy (many facilities have restraint-minimization policies) define when and how these measures are used and how they are reviewed, while the US federal rules set order time limits and a face-to-face evaluation within one hour. The nurse follows the policy of her facility, observes the client continuously, and reviews the need as soon as the danger is over.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Seclusion and restraint rules, including who can order them, time limits and reporting, depend on the provincial mental health act and the policy of the facility, and differ from US rules (for example, the US one-hour face-to-face evaluation). Check the rules where she will work."
+  },
+  {
+   "id": "q-psy-behav-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is part of a team that is planning behaviour management for several clients. For each description, select the technique that is being used.",
+   "cols": [
+    "Limit setting",
+    "Token system",
+    "Extinction (ignoring a behaviour)"
+   ],
+   "rows": [
+    {
+     "text": "Staff tell a client that she may use the unit telephone for ten minutes each hour, and every staff member applies the same rule.",
+     "key": 0,
+     "why": "A clear, specific and consistently applied rule is limit setting. The team's consistency is important, especially for clients who test limits or split staff."
+    },
+    {
+     "text": "A client earns a ticket each time he completes a self-care task. A number of tickets can be exchanged for a walk off the unit.",
+     "key": 1,
+     "why": "A token system rewards the target behaviour right away with a token, which later buys a reward."
+    },
+    {
+     "text": "Staff do not respond to a client's loud, attention-seeking comments, but give attention as soon as the client speaks in a calm voice.",
+     "key": 2,
+     "why": "Withdrawing attention from a behaviour that it was reinforcing is extinction. It is used with giving attention for the wanted behaviour. It is not used for unsafe behaviour."
+    },
+    {
+     "text": "The nurse tells a client that throwing objects is not allowed and that it will lead to a break away from the group, and then follows through.",
+     "key": 0,
+     "why": "Naming the behaviour, the expectation and the consequence, and applying it consistently, is limit setting."
+    }
+   ],
+   "rationale": "Behavioural techniques work best when the whole team is consistent. Limit setting names the behaviour, the expectation and the consequence. A token system gives a quick reward for a target behaviour. Extinction removes the attention that keeps a harmless behaviour going, while the wanted behaviour gets praise and attention.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-behav-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "sata",
+   "difficulty": 2,
+   "stem": "A client who has panic attacks tells the nurse that she feels her anxiety rising during a group session. Which actions should the nurse take to help the client to decrease anxiety? Select all that apply.",
+   "options": [
+    "Ask her to take part in a lively group activity to distract her.",
+    "Tell the client not to worry, because there is nothing to be afraid of.",
+    "Help the client to name the triggers and to practise coping skills, such as grounding, when she is calm.",
+    "Guide the client through slow breathing, in through the nose and out through pursed lips.",
+    "Move the client to a quiet area with less stimulation.",
+    "Encourage the client to describe what she is feeling and thinking, once she has calmed.",
+    "Stay with the client and speak in a calm voice, using short and simple sentences.",
+    "Give a long and detailed explanation of the causes of anxiety while she is anxious."
+   ],
+   "optionRationales": [
+    "Incorrect. More stimulation and attention on her may increase the panic. A quiet place is more helpful.",
+    "Incorrect. This dismisses her feelings and does not help. The feeling is real to her.",
+    "Correct. Skills are learned when the client is calm, so that they can be used when anxiety rises.",
+    "Correct. Slow breathing lowers the heart rate and the feeling of panic and gives the client a skill to use later.",
+    "Correct. Noise, lights and crowds raise anxiety, and a quiet area helps the client to settle.",
+    "Correct. Putting feelings into words helps the client to understand the triggers, and it is done when she can think clearly.",
+    "Correct. The presence of a calm nurse reduces fear, and a person with high anxiety can only take in short, simple messages.",
+    "Incorrect. A client who is very anxious cannot take in a long explanation. Teaching is done later, when she is calm."
+   ],
+   "key": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rationale": "The first aim is to lower the client's anxiety: the nurse stays calm, stays with the client, lowers the stimulation and teaches a simple skill such as slow breathing. Later, when the client is calm, the nurse helps her to find the triggers and to practise coping skills.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-chem-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p03",
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p06"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "trend",
+   "difficulty": 4,
+   "stem": "A 52-year-old client who drinks heavily every day was admitted 12 hours ago, and his last drink was 24 hours ago. The nurse monitors him with the Clinical Institute Withdrawal Assessment for Alcohol, revised (CIWA-Ar), and checks the vital signs. For each measure, select the trend.",
+   "exhibit": {
+    "title": "Alcohol withdrawal monitoring",
+    "columns": [
+     "Measure",
+     "08:00",
+     "12:00",
+     "16:00",
+     "20:00"
+    ],
+    "rows": [
+     [
+      "CIWA-Ar score",
+      "8",
+      "14",
+      "19",
+      "24"
+     ],
+     [
+      "Heart rate (per minute)",
+      "88",
+      "102",
+      "114",
+      "124"
+     ],
+     [
+      "Blood pressure (mmHg)",
+      "138/88",
+      "148/94",
+      "160/100",
+      "172/104"
+     ],
+     [
+      "Temperature, °C [°F]",
+      "36.8 [98.2]",
+      "37.1 [98.8]",
+      "37.1 [98.8]",
+      "37.2 [99.0]"
+     ]
+    ]
+   },
+   "checks": [
+    {
+     "kind": "vital",
+     "name": "hr",
+     "value": 124,
+     "flag": "high"
+    },
+    {
+     "kind": "vital",
+     "name": "temp",
+     "value": 37.2,
+     "flag": "normal"
+    }
+   ],
+   "cols": [
+    "Improving",
+    "No change",
+    "Worsening"
+   ],
+   "rows": [
+    {
+     "text": "CIWA-Ar score",
+     "key": 2,
+     "why": "A rising score means that the withdrawal symptoms (tremor, sweating, anxiety, agitation, nausea and disturbed thinking) are getting worse and that the client needs treatment."
+    },
+    {
+     "text": "Heart rate",
+     "key": 2,
+     "why": "A heart rate that rises from 88 to 124 beats/min is high. It is a sign of the overactivity of the nervous system in withdrawal."
+    },
+    {
+     "text": "Blood pressure",
+     "key": 2,
+     "why": "A blood pressure that climbs to 172/104 mmHg is another sign of the overactive nervous system, and it needs to be reported."
+    },
+    {
+     "text": "Temperature",
+     "key": 1,
+     "why": "The temperature is within the normal range and has not changed. It is watched because a fever may appear in severe withdrawal."
+    }
+   ],
+   "rationale": "Alcohol withdrawal can progress from tremor and anxiety to seizures and delirium tremens, which can be fatal. A rising CIWA-Ar score, a fast heart rate and a rising blood pressure show that the withdrawal is getting worse, and the nurse reports it right away. The provider orders a benzodiazepine, usually by a symptom-triggered protocol (for example, lorazepam or diazepam), thiamine, fluids and seizure precautions. A quiet, calm room and frequent reassessment are part of the care.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-chem-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p06",
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "bowtie",
+   "difficulty": 3,
+   "stem": "A nurse finds a client who uses opioids unresponsive on the floor of the washroom. The respiratory rate is 4 breaths/min, the oxygen saturation is 78%, and the pupils are very small. The client is blue around the lips.",
+   "checks": [
+    {
+     "kind": "vital",
+     "name": "rr",
+     "value": 4,
+     "flag": "low"
+    },
+    {
+     "kind": "vital",
+     "name": "spo2",
+     "value": 78,
+     "flag": "low"
+    }
+   ],
+   "condition": {
+    "prompt": "The client is most likely to have",
+    "options": [
+     "alcohol withdrawal delirium",
+     "a stimulant overdose with agitation",
+     "an opioid overdose with respiratory depression",
+     "a panic attack with hyperventilation",
+     "hypoglycemia from insulin"
+    ],
+    "key": 2,
+    "optionRationales": [
+     "Incorrect. Delirium tremens causes agitation, a fast heart rate and hallucinations, not slow breathing.",
+     "Incorrect. A stimulant overdose causes a fast heart rate, wide pupils and agitation, and not slow, shallow breathing.",
+     "Correct. Slow breathing, a low oxygen saturation, very small pupils and a loss of consciousness are the signs of an opioid overdose.",
+     "Incorrect. A panic attack causes fast breathing in an awake person.",
+     "Incorrect. Hypoglycemia can cause unresponsiveness, but it does not explain the very slow breathing and tiny pupils."
+    ]
+   },
+   "actions": {
+    "prompt": "Which two actions should the nurse take first? (select 2)",
+    "options": [
+     "Give a benzodiazepine to calm the client down",
+     "Wait and check the client again in 15 minutes",
+     "Give a stimulant to wake the client",
+     "Call for help and start rescue breathing with oxygen",
+     "Give naloxone as ordered or per the facility's protocol"
+    ],
+    "keys": [
+     3,
+     4
+    ],
+    "optionRationales": [
+     "Incorrect. A sedative would make the breathing worse.",
+     "Incorrect. A client who is blue and breathing 4 times a minute can stop breathing within minutes.",
+     "Incorrect. A stimulant does not reverse an opioid and can add to the harm.",
+     "Correct. The airway and the breathing come first. Help is called, and the breaths are given with oxygen until the client can breathe.",
+     "Correct. Naloxone reverses the effect of the opioid. More than one dose may be needed, because the opioid may last longer than the naloxone."
+    ]
+   },
+   "parameters": {
+    "prompt": "Which two parameters should the nurse monitor? (select 2)",
+    "options": [
+     "Serum potassium level",
+     "Bowel sounds",
+     "Respiratory rate and oxygen saturation",
+     "Urine specific gravity",
+     "Level of consciousness"
+    ],
+    "keys": [
+     2,
+     4
+    ],
+    "optionRationales": [
+     "Incorrect. This is not the priority in an overdose.",
+     "Incorrect. Bowel sounds are not a priority in an overdose.",
+     "Correct. These show if the breathing is improving, and if the naloxone is working.",
+     "Incorrect. This is not a priority in an overdose.",
+     "Correct. A client who is waking up is improving. A client who is falling asleep again may need another dose, because naloxone wears off sooner than many opioids."
+    ]
+   },
+   "rationale": "An opioid overdose is an emergency: the breathing slows and then stops. The nurse calls for help, supports the breathing and gives naloxone, and watches closely because the client can become sleepy again. In Canada, naloxone is available without a prescription, and the Good Samaritan Drug Overdose Act protects people who call for help in an overdose from some drug-possession charges.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-chem-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is assessing four clients in the emergency department. For each set of findings, select the most likely substance problem.",
+   "cols": [
+    "Opioid withdrawal",
+    "Opioid overdose",
+    "Alcohol withdrawal",
+    "Stimulant intoxication"
+   ],
+   "rows": [
+    {
+     "text": "Yawning, a runny nose, goosebumps, muscle aches, diarrhea and wide pupils. The client is awake and very uncomfortable.",
+     "key": 0,
+     "why": "These flu-like signs, with wide pupils, are typical of opioid withdrawal. It is very unpleasant, but it is not usually life-threatening."
+    },
+    {
+     "text": "The client is very drowsy, and the breathing is slow and shallow. The pupils are very small.",
+     "key": 1,
+     "why": "Drowsiness, slow breathing and pinpoint pupils are the signs of opioid toxicity."
+    },
+    {
+     "text": "Tremor, sweating, anxiety and a fast pulse, starting 8 hours after the last drink. The client is at risk of seizures.",
+     "key": 2,
+     "why": "These are the early signs of alcohol withdrawal, which can progress to seizures and delirium tremens."
+    },
+    {
+     "text": "A fast heart rate, a high blood pressure, wide pupils, agitation, suspicion and a very reduced need for sleep after using cocaine.",
+     "key": 3,
+     "why": "These signs of an overactive sympathetic nervous system, with agitation and paranoia, fit stimulant intoxication. The nurse watches the heart and the temperature, and keeps the environment calm."
+    }
+   ],
+   "rationale": "Alcohol and sedative withdrawal can be fatal and need medical care. Opioid withdrawal is very unpleasant but rarely fatal, and opioid toxicity threatens the breathing. Stimulant intoxication may cause heart rhythm problems, a high temperature, seizures and a risk of violence. The nurse assesses the airway, the breathing and the circulation first.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-chem-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p04",
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p07"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client who has an opioid use disorder is starting buprenorphine-naloxone and says, \"I'm just swapping one drug for another.\" Which response by the nurse is the most therapeutic?",
+   "options": [
+    "\"You are wrong to see it that way. This is an approved medicine, and you should simply be grateful that you are getting it.\"",
+    "\"Many clients feel that way at first, but you will not have to take it for longer than a few weeks, so it does not matter.\"",
+    "\"If you feel that way, it would be better to stop and try to get through withdrawal on your own with willpower and support.\"",
+    "\"It is understandable to wonder about that. This medicine reduces cravings and withdrawal, and it lowers the risk of overdose while you work on other parts of your life.\""
+   ],
+   "optionRationales": [
+    "Incorrect. This dismisses the client's concern and judges the client. It is likely to end the conversation and may lead to the client stopping the treatment.",
+    "Incorrect. This is not accurate. Many clients benefit from long-term treatment, and the plan is made with the provider. It also minimizes what the client said.",
+    "Incorrect. Stopping suddenly leads to a high risk of relapse and overdose, and willpower alone is not a safe treatment for opioid use disorder.",
+    "Correct. The nurse takes the concern seriously, gives accurate information and shows that treatment with an opioid agonist is a recognized treatment that supports recovery and safety."
+   ],
+   "key": 3,
+   "rationale": "Opioid agonist treatment (buprenorphine-naloxone or methadone) is an evidence-based first-line treatment that reduces cravings, withdrawal, opioid use and the risk of death. Note on regional practice: Canadian guidance supports it as first-line care without a requirement to stop using, and access, funding, dosing programmes and prescribing rules differ between provinces and territories, whereas the US also has special rules for methadone clinics. The nurse listens to the client's concerns, gives accurate information and supports the client without judgment.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Canadian guidelines (such as those of the Canadian Research Initiative in Substance Misuse) support opioid agonist treatment as first-line care and do not require abstinence. Practice, funding and access differ by province. Check the programme where she will work."
+  },
+  {
+   "id": "q-psy-chem-05",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p08",
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client who injects drugs and does not want to stop asks the nurse how to stay safer. Which response is consistent with a harm reduction approach in Canada?",
+   "options": [
+    "\"Thank you for telling me. You can get sterile supplies and naloxone, never use alone if you can, and use a supervised consumption site if one is near you.\"",
+    "\"I can only help you if you agree to stop using drugs completely, and I can give you information about a treatment programme that needs abstinence and has a waiting list.\"",
+    "\"Using drugs is illegal and risky, so I am not able to give you any information on safer use, and I suggest that you talk to the police.\"",
+    "\"I understand that you want to keep using, so I suggest that you reuse your needles only with people who you trust to avoid wasting supplies.\""
+   ],
+   "optionRationales": [
+    "Correct. Harm reduction meets the client where he is. Sterile supplies, naloxone, not using alone and supervised consumption sites lower the risk of infection and death, and they keep the client in contact with health care.",
+    "Incorrect. Harm reduction does not require abstinence as a condition for care. This approach can make the client stop returning for help.",
+    "Incorrect. This is judgmental and unhelpful, and the nurse has no role in turning a client in to the police for drug use.",
+    "Incorrect. Sharing or reusing needles spreads infections such as HIV and hepatitis C, even among people who trust each other."
+   ],
+   "key": 0,
+   "rationale": "Harm reduction is a respectful approach that lowers the harms of drug use without requiring abstinence. Note on regional practice: Canada supports harm reduction through supervised consumption sites, take-home naloxone, sterile supply programmes and other services, which differ by province and city, and which are not permitted in most US states. The nurse is non-judgmental, gives accurate information, and keeps treatment and support open to the client at any time.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Supervised consumption sites, drug-checking services and access to safer supply differ by province, and some are not legal in the US. Check the services and policies where she will work."
+  },
+  {
+   "id": "q-psy-cope-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is assessing how clients cope with a major life change. For each behaviour, select whether it is adaptive or maladaptive coping.",
+   "cols": [
+    "Adaptive coping",
+    "Maladaptive coping"
+   ],
+   "rows": [
+    {
+     "text": "A woman who has just been told that her marriage is ending talks with a friend and goes for a walk each day.",
+     "key": 0,
+     "why": "Talking to a supportive person and exercising help a person to manage stress and are constructive."
+    },
+    {
+     "text": "A man whose job was cut drinks alcohol every evening to stop thinking about it.",
+     "key": 1,
+     "why": "Using alcohol to avoid painful feelings can lead to dependence and does not solve the problem."
+    },
+    {
+     "text": "A mother whose husband is ill asks her sister to help with the children while she goes to the hospital.",
+     "key": 0,
+     "why": "Asking for help and using supports is adaptive. It lets her to meet both needs."
+    },
+    {
+     "text": "A student who failed an exam stays in his room for weeks, stops answering calls and stops eating regularly.",
+     "key": 1,
+     "why": "Withdrawal and the neglect of basic needs are maladaptive, and they may be a sign of depression that needs assessment."
+    }
+   ],
+   "rationale": "Adaptive coping reduces stress and lets a person to keep functioning: using supports, problem-solving, exercise, relaxation and humour. Maladaptive coping, such as substance use, withdrawal, aggression and avoiding the problem, may bring temporary relief but causes more harm. The nurse supports the client's adaptive strengths and offers help for the rest.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-cope-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p03",
+    "psychosocial-integrity--coping-mechanisms--p07"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A client has just been told that he has schizophrenia. Read the nurse's note. Select the statements that show a defense mechanism that may interfere with treatment.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "\"There is nothing wrong with me. The doctors have made a mistake.\"",
+     "key": true,
+     "why": "This is denial. The client refuses to accept the diagnosis, and this can lead to refusing treatment."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "\"I have not slept much because of my exams. That is why I am hearing things.\"",
+     "key": true,
+     "why": "This is rationalization. The client makes a logical-sounding excuse for the symptoms in order to avoid facing the illness."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "\"I want to know what this medicine will do and how long it will take to work.\"",
+     "key": false,
+     "why": "This is a constructive response. The client is asking questions and is taking part in the treatment."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "\"I am scared, but I would like to talk to the support group that you mentioned.\"",
+     "key": false,
+     "why": "This is a healthy response. The client names his fear and seeks support."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "\"I will be on my own, but I have a sister who says that she will come with me to the clinic.\"",
+     "key": false,
+     "why": "This is a constructive response. The client is using his support system."
+    }
+   ],
+   "rationale": "Defense mechanisms are ways of protecting oneself from painful feelings. Denial and rationalization are common after a diagnosis of a mental illness. They are normal at first, but if they last they can lead the client to refuse treatment. The nurse accepts the feelings without arguing, gives information gently and builds trust, and supports the constructive reactions.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-cope-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p06"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "dropdown",
+   "difficulty": 2,
+   "stem": "A woman who has lost her hair during chemotherapy looks at herself in the mirror and says, \"I look like a stranger. I don't want anyone to see me.\"",
+   "template": "The nurse's best response is to {1}, and a helpful next step is to {2}.",
+   "blanks": [
+    {
+     "options": [
+      "acknowledge her feelings, saying that these changes can be very upsetting, and invite her to say more",
+      "tell her that hair grows back and that the important thing is to be alive, and that she should be grateful for the treatment",
+      "suggest that she should not look in the mirror until her treatment is over"
+     ],
+     "key": 0,
+     "why": "Acknowledging the feeling and inviting her to talk shows respect. Reassurance that is given too soon can sound as if her feelings do not matter, and avoiding the mirror does not help her to adjust."
+    },
+    {
+     "options": [
+      "tell her that a wig is the only way to look normal again",
+      "offer information on wigs, scarves, and a support group, and let her decide what suits her",
+      "ask her family to avoid commenting on her looks, so that she is not embarrassed, and to change the subject if she raises it"
+     ],
+     "key": 1,
+     "why": "Practical choices give her some control and she decides what suits her. A single solution does not fit everyone, and ignoring the issue within the family does not help her to talk about it."
+    }
+   ],
+   "rationale": "A change in body image, such as hair loss, amputation or a scar, is a loss, and the client may grieve. The nurse listens, accepts the client's feelings, offers practical options and support groups, encourages the client to look at the change when ready, and notices signs of depression.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-cope-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p08",
+    "psychosocial-integrity--coping-mechanisms--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A woman's husband had a stroke, and she has had to take over the family's finances and the care of the home. Which statement shows that she is adapting well to her new role?",
+   "options": [
+    "\"I do not want to ask anyone for help. I must do everything myself because I am the only one who can do it correctly.\"",
+    "\"I am tired all the time, and I wish that things would go back to the way they were before the stroke happened to us.\"",
+    "\"It is hard, but my sons are helping with the bills, and I have learned how to manage the accounts, and I am going to a caregiver group.\"",
+    "\"My husband should be able to look after the finances. I am just keeping things in order until he is better again.\""
+   ],
+   "optionRationales": [
+    "Incorrect. Refusing help and taking on everything leads to exhaustion and is a sign that she is not adapting well, and her own health is at risk.",
+    "Incorrect. This shows her sadness and wish for the past. It is understandable, but it does not show that she has adapted to the new situation.",
+    "Correct. She accepts the change, uses her supports, has learned new skills and looks after her own needs, which are signs of a successful adaptation to the new role.",
+    "Incorrect. This suggests that she is not accepting that the change may be permanent, so she is still in the process of adapting."
+   ],
+   "key": 2,
+   "rationale": "Adapting to a role change means accepting the change, accepting help, learning the new skills and looking after one's own needs. The nurse evaluates the client's words and actions, and supports caregivers by connecting them with resources and respite.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-crisis-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A client in the emergency department is waiting to be seen. Read the nurse's note and select the findings that suggest a risk of violence.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "The client is pacing in the hallway and clenching his fists.",
+     "key": true,
+     "why": "This is a warning sign. Pacing and clenched fists show building tension and agitation."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "He says in a loud voice that he will \"make someone pay\" if he is kept waiting.",
+     "key": true,
+     "why": "This is a warning sign. A threat has to be taken seriously, and the nurse acts to keep everyone safe and asks for help."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "His wife says that he was violent at home last week and that he has been drinking.",
+     "key": true,
+     "why": "This is a warning sign. A recent history of violence and intoxication are two of the strongest predictors of violence."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client answers questions in a low voice and agrees to sit down.",
+     "key": false,
+     "why": "This is a calm and cooperative behaviour and lowers the concern about violence."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client is wearing a coat and carrying a bag of groceries.",
+     "key": false,
+     "why": "This does not suggest violence. The nurse follows the policy of the facility for searching bags and for the safety of the area."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client asks how long the wait will be and says that he is worried about his daughter.",
+     "key": false,
+     "why": "This is a normal worry. The nurse answers honestly, and the calm tone is a reassuring finding."
+    }
+   ],
+   "rationale": "The nurse assesses for violence by looking at the client's behaviour (pacing, clenched fists, loud and threatening speech), the history (past violence), substance use and the situation. When a risk is present, the nurse stays at a safe distance with a clear exit, keeps a calm tone, asks for help early and follows the facility's safety policy.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-crisis-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p02",
+    "psychosocial-integrity--crisis-intervention--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which client is most likely to be experiencing a crisis, as the term is used in crisis intervention?",
+   "options": [
+    "A client who has had mild sadness for many years, but who goes to work and has a stable routine and a good support system.",
+    "A client who plans to move to another city next year and is thinking about how to tell the family, and talks about it calmly.",
+    "A client with a long history of chronic pain who is again asking for a review of the pain plan and who is otherwise functioning well and managing at home with the usual supports.",
+    "A client who lost a job and a home within one week, cannot sleep, cannot think clearly and finds that his usual coping skills do not work."
+   ],
+   "optionRationales": [
+    "Incorrect. This describes a long-standing problem that the client manages. It is not a sudden state in which the usual coping fails.",
+    "Incorrect. This is a planned change that the client is managing with coping skills in place, and it is not an overwhelming event.",
+    "Incorrect. This is a chronic problem that the client is handling with the usual coping skills. It is not a sudden state of overwhelming distress.",
+    "Correct. A crisis is a sudden, short-term state of distress when an event overwhelms a person's usual coping, usually lasting 4 to 6 weeks."
+   ],
+   "key": 3,
+   "rationale": "A crisis occurs when a person faces a hazardous event or a situation that cannot be handled with the usual coping skills, which brings a state of tension, disorganization and distress. It is time-limited and an opportunity for change. The nurse assesses the event, the client's perception, the supports and the coping skills, and checks for any risk of harm to the client or others.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-crisis-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p03",
+    "psychosocial-integrity--crisis-intervention--p05"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A client whose spouse died suddenly yesterday is brought to the clinic. She is crying, cannot make decisions and says that she cannot cope. Place the nurse's crisis intervention actions in the priority order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Stay with her, listen and let her describe what happened and how she feels.",
+     "why": "A calm and present nurse helps to lower her distress, and expressing feelings helps her to start to organize her thoughts."
+    },
+    {
+     "text": "Arrange follow-up, and give her the number of a crisis line and the details of the counselling services.",
+     "why": "Follow-up and resources help her recovery after she leaves, and she knows where to go if she feels worse. In Canada, 9-8-8 is the national suicide crisis helpline."
+    },
+    {
+     "text": "Work with her to make a short, realistic plan for the next few days and to choose the first step.",
+     "why": "Small, concrete steps are possible when thinking is disorganized, and they restore a sense of control."
+    },
+    {
+     "text": "Make sure that she is safe, and ask directly whether she has any thoughts of harming herself.",
+     "why": "Safety comes first in any crisis. Asking directly about self-harm does not make it more likely, and it allows a plan for safety."
+    },
+    {
+     "text": "Help her to identify the people and the resources that can support her now.",
+     "why": "A person in crisis needs support. Naming family, friends, faith community and services gives her a way to meet her immediate needs."
+    }
+   ],
+   "key": [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   "rationale": "Crisis intervention is short-term, practical and focused on the present: safety first, then support, the identification of resources, a simple plan and follow-up. The nurse does not try to solve all the client's problems, and does not give false reassurance.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-cult-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p04"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client speaks Bengali and very little English. A qualified interpreter was used during the consent discussion for a procedure. Which documentation best shows that the client's language needs were met?",
+   "options": [
+    "\"Client's husband explained the procedure to the client in Bengali. Client nodded and signed the consent form in the presence of the nurse, who also signed as the witness at the bedside.\"",
+    "\"Qualified Bengali interpreter (name and ID) used by telephone. Procedure explained, and client repeated the main points in her own words and gave consent.\"",
+    "\"Client appears to understand the procedure, as she was calm and cooperative. Consent form signed and placed in the chart for the procedure.\"",
+    "\"Written information in English was given to the client, who said that she would read it with her adult daughter at home before the procedure.\""
+   ],
+   "optionRationales": [
+    "Incorrect. A family member is not a qualified interpreter, and a nod does not show understanding. The record does not show that the language need was met.",
+    "Correct. This records who interpreted, how, and that understanding was checked with teach-back. It shows that the client's language needs were met.",
+    "Incorrect. Appearing to understand is not enough. There is no record of how the information was given or whether it was understood.",
+    "Incorrect. Information that the client cannot read does not meet her language need, and the consent is not informed without understanding."
+   ],
+   "key": 1,
+   "rationale": "When a client has a limited command of the language of care, the nurse uses a qualified health care interpreter, not family members, and documents the interpreter, the way that the interpreter was used (in person, by telephone or video), and how understanding was checked. Note on regional practice: in Canada, provincial and regional health authorities provide interpreter services in different ways, and a client's right to language access arises from human rights law and facility policy, while in the US federal law requires language access in health programmes that receive federal funds. The nurse follows the policy of her facility.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Access to professional interpreters and the rules for documenting them differ by province, health authority and facility (some use telephone and video services, and some have staff interpreters). Check the services and the policy where she will work."
+  },
+  {
+   "id": "q-psy-cult-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p02",
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A First Nations client who is admitted to the hospital asks to have an Elder visit and to take part in a smudging ceremony. The nurse knows that some clients have had harmful experiences in the health care system. What is the best response?",
+   "options": [
+    "\"Thank you for telling me. I will find out about our policy, and work with the Indigenous health liaison to arrange the Elder's visit and a safe way for smudging.\"",
+    "\"We have a policy against open flames and smoke in the hospital, so that is not possible. We can give you a chapel visit instead if you wish.\"",
+    "\"I will ask the doctor if your Elder can visit, but I would like to know first if you are sure that you do not want to speak with the hospital chaplain instead, who is available at any time of day.\"",
+    "\"I will do what I can, but I need to remind you that other patients on the unit may not like smoke, so I would suggest that you do not do it.\""
+   ],
+   "optionRationales": [
+    "Correct. This respects the client, shows that the nurse will act and uses the hospital's Indigenous services. It reflects cultural safety, where the client decides if care feels safe, and it recognizes the effect of past harm.",
+    "Incorrect. Refusing without exploring options ignores the client's needs and may repeat harm that Indigenous people have experienced. Many hospitals have ways to accommodate smudging.",
+    "Incorrect. This puts a barrier in the way, and offers a substitute that was not requested. It does not respect the client's own choice.",
+    "Incorrect. This discourages the client and puts the comfort of others first without exploring ways to arrange a safe space."
+   ],
+   "key": 0,
+   "rationale": "Cultural safety means that the client decides whether care feels respectful and safe, and the nurse reflects on his or her own power, bias and the history of colonization, residential schools and racism in the health care system. Trauma-informed care means that the nurse assumes that the client may have experienced harm, and offers choice and control. Note on regional practice: this is a Canadian expectation (supported by the Truth and Reconciliation Commission's Calls to Action in health), and it has no direct equivalent in the NCLEX. Hospital policies on smudging and on Elder and Indigenous health liaison services differ, and the nurse works with the liaison and the policy to accommodate the client's request.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Policies on smudging and traditional medicine, and Indigenous health liaison services, differ by hospital and province. Cultural safety and trauma-informed care are Canadian practice expectations (for example, the Truth and Reconciliation Commission's Calls to Action on health). Check the policy where she will work."
+  },
+  {
+   "id": "q-psy-cult-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p01",
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is caring for a client who recently arrived from another country. For each statement or action by the nurse, select whether it is culturally respectful.",
+   "cols": [
+    "Culturally respectful",
+    "Not culturally respectful"
+   ],
+   "rows": [
+    {
+     "text": "The nurse asks the client how she wishes to be addressed and who she would like to be involved in decisions about her care.",
+     "key": 0,
+     "why": "Asking about the client's own preferences respects her identity and her family roles. These differ between families, even within the same culture."
+    },
+    {
+     "text": "The nurse assumes that all clients from the same country follow the same religious and dietary rules.",
+     "key": 1,
+     "why": "This is stereotyping. People within a culture vary a great deal, so the nurse asks each client about her own beliefs."
+    },
+    {
+     "text": "The nurse asks, \"Is there anything about your beliefs or customs that I should know to care for you well?\"",
+     "key": 0,
+     "why": "An open question invites the client to share and shows respect. It is a core part of a cultural assessment."
+    },
+    {
+     "text": "The nurse tells the client that her traditional herbal tea is not effective and should be stopped.",
+     "key": 1,
+     "why": "Dismissing a practice shows disrespect and may stop the client from sharing information. The nurse asks about the ingredients, checks for interactions with her medicines and works out a plan with the provider."
+    }
+   ],
+   "rationale": "Cultural awareness starts with learning about the client as an individual, not by assuming. The nurse asks open questions, respects the practices that are not harmful, checks the practices that could affect treatment, and uses interpreters when needed.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-eol-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p02",
+    "psychosocial-integrity--end-of-life-care--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "A client with advanced amyotrophic lateral sclerosis (ALS) in a Canadian hospital tells the nurse, \"I'm afraid of choking to death. I want to know about medical assistance in dying.\" What is the nurse's best response?",
+   "options": [
+    "\"I do not think that you are at that stage yet, and many clients find that their fears ease. I suggest that we do not discuss this until you are worse, and I will make a note in your chart to review it then.\"",
+    "\"I can't talk about this subject because of my own beliefs, and I would ask you not to raise it with the nurses who work on this unit.\"",
+    "\"Thank you for telling me. Can you tell me more about your fears? I will let your provider know that you want information, so that the right team can speak with you.\"",
+    "\"I can arrange it for you, as it is available to any client with a serious illness. I will contact the provider to start the paperwork today.\""
+   ],
+   "optionRationales": [
+    "Incorrect. This dismisses the question and delays the client's access to information about options and to symptom care, and it is not the nurse's role to decide.",
+    "Incorrect. A nurse may have a conscientious objection but must not abandon the client or refuse to pass on the request. The client is entitled to information.",
+    "Correct. The nurse listens without judging, explores the fears and passes on the request so that a provider and the MAID assessment team can give the information and assess the client. The client is not left alone.",
+    "Incorrect. Eligibility is decided by independent assessments by qualified practitioners, and not by the nurse. This promises something that the nurse cannot decide."
+   ],
+   "key": 2,
+   "rationale": "A client's request about dying is taken seriously and heard without judgment, and the nurse explores the fears (such as choking, pain and loss of control) and makes sure that symptom care and palliative care are offered. Note on regional practice: medical assistance in dying (MAID) is legal across Canada under the Criminal Code, and eligibility is decided by two independent assessors (physicians or nurse practitioners). Provinces, territories and nursing colleges set out the role of the nurse and the process for conscientious objection, which requires that the client is not abandoned. MAID is different from palliative sedation and from stopping treatment. It is legal only in some US states, and the NCLEX does not test it.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Medical assistance in dying is governed by the Criminal Code of Canada and by provincial and territorial rules and by college guidance for nurses (including conscientious objection and the role of nurses). It is legal in only some US states. Check the policy and the college guidance where she will work."
+  },
+  {
+   "id": "q-psy-eol-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p05"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client with advanced cancer is in the last days of life, and the focus is on comfort. For each nursing action, select whether it is appropriate or not appropriate.",
+   "cols": [
+    "Appropriate",
+    "Not appropriate"
+   ],
+   "rows": [
+    {
+     "text": "Give the opioid that is ordered for pain and shortness of breath on a regular schedule, and give the extra doses that are ordered if needed.",
+     "key": 0,
+     "why": "Comfort is the goal. Opioids are given as ordered for pain and breathlessness, and the fear that they will hasten death should not lead the nurse to withhold them. Good symptom control does not shorten life when the doses are titrated."
+    },
+    {
+     "text": "Place a feeding tube so that the client does not become dehydrated.",
+     "key": 1,
+     "why": "At the end of life the body no longer needs or can use food and fluids, and a tube can cause discomfort and aspiration. Mouth care is used for comfort."
+    },
+    {
+     "text": "Moisten the lips and the mouth, and reposition the client gently for comfort.",
+     "key": 0,
+     "why": "The mouth becomes dry as the client breathes through the mouth and drinks less. Regular mouth care and gentle repositioning give comfort."
+    },
+    {
+     "text": "Tell the family not to speak to the client, as the client can no longer hear.",
+     "key": 1,
+     "why": "Hearing is thought to be one of the last senses to go, so the family is encouraged to speak and to touch, and to say what they wish to say."
+    },
+    {
+     "text": "Explain to the family that changes in breathing, cool and mottled limbs and less intake are expected as death comes closer.",
+     "key": 0,
+     "why": "Knowing what to expect lowers the family's fear and helps them to stay with the dying person."
+    }
+   ],
+   "rationale": "Comfort care aims to relieve pain, breathlessness, anxiety, dry mouth and other symptoms, to protect dignity and to support the family. Palliative sedation, which is used for symptoms that cannot be relieved in other ways, is different from medical assistance in dying, because its aim is to relieve suffering and not to end life. Hospice and palliative care teams can offer support at home, in a hospice or in hospital.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-eol-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client is dying, and his daughter is at the bedside. She asks the nurse, \"Is he in pain? How much longer will this go on?\" What is the best response?",
+   "options": [
+    "\"I really can't say how much longer it will be. You should speak to the doctor, who will be able to give you a better estimate than I can.\"",
+    "\"Please try not to worry. He is in good hands and is not suffering, so you should take a break and go home to get some rest.\"",
+    "\"It could be a few hours or a few days. The pain medicine is working and I will keep checking, so please focus on spending time with him, and I will let you know if anything changes in his condition.\"",
+    "\"I'm checking his comfort often and giving his medicine as ordered. His breathing may change, and I'll stay with you and explain what's happening.\""
+   ],
+   "optionRationales": [
+    "Incorrect. This leaves her without support. The nurse can explain what is expected and what is being done, and the nurse should not only pass her on to someone else.",
+    "Incorrect. This gives false reassurance and sends her away. She may want to stay, and the nurse has not checked his comfort or her wishes.",
+    "Incorrect. A vague time frame and a general reassurance do not tell her what she may see. The nurse should explain the changes and offer support, and not tell her what to do.",
+    "Correct. This answers her question about pain honestly, prepares her for what she may see, and offers support. It does not claim to know the time of death."
+   ],
+   "key": 3,
+   "rationale": "Family members of a dying client need honest information, reassurance that the client is comfortable, an explanation of the expected changes and emotional support. The nurse stays with the family, offers the services of a spiritual care provider or a social worker and respects their wishes about being present. Support continues after the death, with bereavement resources.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-fam-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--family-dynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--family-dynamics--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is teaching parents about discipline for a 4-year-old child. For each approach, select whether it is an appropriate way to discipline a child or whether the nurse should advise against it.",
+   "cols": [
+    "Appropriate",
+    "Advise against"
+   ],
+   "rows": [
+    {
+     "text": "A brief time-out of about one minute for each year of age, in a quiet place, after a calm warning.",
+     "key": 0,
+     "why": "A short, predictable time-out gives the child a chance to calm down without harm. It is used consistently, and the child is welcomed back with praise for good behaviour."
+    },
+    {
+     "text": "Consistently praising wanted behaviour and giving clear, simple rules.",
+     "key": 0,
+     "why": "Positive attention for good behaviour is one of the most effective ways to shape behaviour, and clear rules help the child to know what to expect."
+    },
+    {
+     "text": "Spanking the child when the child does not listen.",
+     "key": 1,
+     "why": "Physical punishment is not recommended. The Canadian Paediatric Society and other child health organizations advise against it, because it can lead to more aggression, fear and injury, and it does not teach the child what to do instead."
+    },
+    {
+     "text": "Shouting and calling the child names when the child makes a mistake.",
+     "key": 1,
+     "why": "Name-calling and shouting harm the child's self-esteem and the relationship, and they are a form of emotional abuse if frequent."
+    }
+   ],
+   "rationale": "The nurse assesses the way that parents use discipline in a non-judgmental way and teaches positive methods: clear rules, consistency, praise, time-outs and natural consequences. Physical punishment, threats and humiliation are not recommended, and signs that a child is being harmed are reported according to the child protection law.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-fam-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--family-dynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--family-dynamics--p05",
+    "psychosocial-integrity--family-dynamics--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "The mother of a newborn tells the nurse that her 3-year-old, who was toilet trained, has started wetting himself and asking for a bottle since the baby came home. What is the best advice?",
+   "options": [
+    "\"Regression is a common and temporary response to a new sibling. Give him extra one-to-one time, praise his big-boy behaviour and involve him in helping with the baby.\"",
+    "\"This kind of behaviour needs to be corrected firmly, so I suggest that you tell him that big boys don't act like babies and withdraw his privileges until the behaviour stops completely and he has apologized to you.\"",
+    "\"A bit of regression is common, but it is best to have the doctor give him a full check, and for the time being keep him away from the baby.\"",
+    "\"It is best to ignore it completely, and give your attention to the baby as much as you need to, because he will grow out of it when he is ready.\""
+   ],
+   "optionRationales": [
+    "Correct. Regression is a normal response to the stress of a change in the family. Attention, praise and involvement help him to feel secure and to take part in the new family structure.",
+    "Incorrect. Shaming a child can increase his insecurity, and so make the regression last longer.",
+    "Incorrect. Keeping him away from the baby increases his jealousy and sense of being pushed out. A check is not needed for this kind of regression unless there are other signs.",
+    "Incorrect. Ignoring the child's needs can increase his distress and the behaviour. He needs attention and reassurance as well."
+   ],
+   "key": 0,
+   "rationale": "A new baby changes the roles and routines of the whole family. Older children often show regression, clinging, jealousy or aggression. The nurse teaches parents to expect it and to respond with reassurance, one-to-one time, praise for mature behaviour and a role in the care of the baby.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-fam-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--family-dynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--family-dynamics--p01",
+    "psychosocial-integrity--family-dynamics--p06"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A nurse is meeting a family whose 10-year-old child was recently diagnosed with type 1 diabetes. Read the nurse's note and select the findings that are stressors that may affect how the family functions.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "The father lost his job last month, and the family is worried about the cost of supplies.",
+     "key": true,
+     "why": "This is a stressor. Financial strain makes it harder for a family to meet the child's care needs."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The parents disagree openly about who is responsible for checking the child's glucose.",
+     "key": true,
+     "why": "This is a stressor. Conflict about the care of the child can cause tension, inconsistent care and distress for the child."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The 14-year-old sibling says, \"Everything is about my brother now,\" and has stopped coming home after school.",
+     "key": true,
+     "why": "This is a stressor. Siblings of children with chronic illness often feel neglected and may act out or withdraw."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The child's grandmother lives nearby and offers to look after the child twice a week.",
+     "key": false,
+     "why": "This is a strength and a support, and not a stressor. The nurse supports and uses it."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The family has attended the diabetes teaching sessions and brings all the questions in writing.",
+     "key": false,
+     "why": "This is a strength that shows that the family is engaged."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The child's school nurse has agreed to help with glucose checks during the school day.",
+     "key": false,
+     "why": "This is a resource that helps the family and the child."
+    }
+   ],
+   "rationale": "A chronic illness in a child affects the whole family. The nurse assesses the stressors (such as money, conflict, the needs of siblings and exhaustion) and the strengths (extended family, school, community services) and helps the family to make a plan, with referrals where needed.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-grief-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p03",
+    "psychosocial-integrity--grief-and-loss--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A nurse is caring for clients who are facing a serious loss. For each client's statement, select the stage of grief that it best shows, using Kübler-Ross's model.",
+   "cols": [
+    "Denial",
+    "Anger",
+    "Bargaining",
+    "Depression",
+    "Acceptance"
+   ],
+   "rows": [
+    {
+     "text": "\"The tests must be wrong. I'm sure that I'll be back to normal in a few weeks.\"",
+     "key": 0,
+     "why": "Refusing to believe the loss is denial. It protects the person while the reality sinks in."
+    },
+    {
+     "text": "\"Why me? The doctors let this happen, and you nurses don't care!\" (said in a raised voice)",
+     "key": 1,
+     "why": "Strong feelings directed at others, including the staff, are typical of anger. The nurse does not take it personally and listens."
+    },
+    {
+     "text": "\"If I pray every day and eat only healthy food, maybe I'll live to see my granddaughter's wedding.\"",
+     "key": 2,
+     "why": "Trying to make a deal in order to postpone the loss is bargaining."
+    },
+    {
+     "text": "\"I've said my goodbyes and settled my affairs. I'm at peace with this.\"",
+     "key": 4,
+     "why": "A calm acknowledgment of the loss is acceptance."
+    }
+   ],
+   "rationale": "Kübler-Ross described five common reactions to loss: denial, anger, bargaining, depression and acceptance. People do not go through them in a fixed order, and may go back and forth, and some do not experience all of them. Worden's tasks of mourning (accepting the reality, working through the pain, adjusting to a world without the person and finding a lasting connection) are another way of looking at grief. The nurse accepts each reaction without judgment.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-grief-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "sata",
+   "difficulty": 2,
+   "stem": "A woman's husband has been given a terminal diagnosis and a prognosis of a few months. She is crying and says she feels guilty that she is already grieving. Which nursing actions support anticipatory grieving? Select all that apply.",
+   "options": [
+    "Listen without hurrying, and allow her to cry.",
+    "Suggest that she keeps busy and avoids talking about the future.",
+    "Involve her in his care in ways that she chooses, and help her to plan for what lies ahead.",
+    "Offer information about a social worker, a spiritual care provider, a support group and palliative care services.",
+    "Tell her to stay strong in front of her husband so that she does not upset him.",
+    "Reassure her that he may beat the odds, so that she does not need to grieve.",
+    "Tell her that grieving before the loss is normal and is not a sign of giving up on him.",
+    "Encourage her to share memories, and to tell her husband what she wants him to know."
+   ],
+   "optionRationales": [
+    "Correct. Presence and acceptance are the most helpful things that a nurse can offer.",
+    "Incorrect. Avoiding the subject prevents her from preparing and from using the time that is left.",
+    "Correct. Taking part gives her a sense of purpose and control, and planning reduces fear of the unknown.",
+    "Correct. These resources give her support during the illness and after the death.",
+    "Incorrect. Hiding feelings isolates both of them, and it stops them from sharing the time that they have.",
+    "Incorrect. This gives false hope and avoids the reality that she is facing.",
+    "Correct. Anticipatory grief is a healthy reaction that lets her to start to adjust to the loss and to say what she needs to say.",
+    "Correct. Reminiscing and saying thank you, sorry and goodbye are part of closing the relationship in a healthy way."
+   ],
+   "key": [
+    0,
+    2,
+    3,
+    6,
+    7
+   ],
+   "rationale": "Anticipatory grief begins before an expected death. It can include sadness, fear, anger, guilt and a wish to complete unfinished matters, and it does not replace grief after the death. The nurse gives honest information, supports the expression of feelings, involves the family in care, and links them to resources.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-grief-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p05",
+    "psychosocial-integrity--grief-and-loss--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 4,
+   "stem": "A woman's husband died 14 months ago. She comes to the clinic with trouble sleeping. Read the nurse's note and select the findings that suggest complicated (prolonged) grief that needs further assessment.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "She says that she still feels intense longing for him almost every day and cannot accept that he is gone.",
+     "key": true,
+     "why": "This suggests prolonged grief. Intense, persistent longing and difficulty accepting the death a year or more after the loss are core features."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She has stopped seeing friends, no longer goes to work, and has trouble caring for herself.",
+     "key": true,
+     "why": "This suggests a serious impairment in functioning, which is an important sign that the grief is complicated."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She says that life has no meaning and that sometimes she wishes she could be with him.",
+     "key": true,
+     "why": "This needs urgent attention. Thoughts of not wanting to live may be present, and the nurse asks directly about thoughts of suicide and arranges a safety assessment."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She says that she feels sad on his birthday and on their wedding anniversary.",
+     "key": false,
+     "why": "Sadness on anniversaries is common and expected, even years after a loss."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She talks about him often and enjoys looking at their photographs.",
+     "key": false,
+     "why": "Remembering the person with warmth is a healthy part of grieving."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She has returned to her part-time job and has started a weekly walk with a neighbour.",
+     "key": false,
+     "why": "Returning to usual activities and rebuilding contact with others is a sign of adjustment."
+    }
+   ],
+   "rationale": "Grief is a normal response and has no fixed length. Grief that is very intense and disabling after a year or more, with persistent longing, avoidance, loss of purpose or thoughts of suicide, is called complicated or prolonged grief and needs further assessment and support. The nurse always asks directly about suicide when a client says that she wishes to die.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-grief-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p04",
+    "psychosocial-integrity--grief-and-loss--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A couple whose baby was stillborn are about to go home from the hospital. Which action by the nurse best supports their adjustment to the loss?",
+   "options": [
+    "Tell them that they can try for another baby soon, and that they should focus on this for the future rather than the baby that they lost, because most couples find that this helps them to move on faster.",
+    "Offer memory-making choices such as holding the baby, and photographs, and give them information on bereavement counselling and a support group before they leave.",
+    "Advise them that it is best not to talk about the baby with other people, so that they do not upset the family and friends.",
+    "Reassure them that most couples are fine within a few weeks, and that they will not need any special services after they get home."
+   ],
+   "optionRationales": [
+    "Incorrect. This minimizes their loss. The baby cannot be replaced, and they need time to grieve this child.",
+    "Correct. Choices that create memories help many parents. Information on counselling and peer support gives them resources for the weeks ahead, when the grief becomes more intense.",
+    "Incorrect. Encouraging silence isolates them. Talking about the baby and their feelings is part of healthy grieving.",
+    "Incorrect. Grief after the loss of a baby is often long-lasting, and false reassurance prevents them from seeking help when they need it."
+   ],
+   "key": 1,
+   "rationale": "Parents who lose a baby need acknowledgment of the baby as a person, choices about seeing and holding the baby and creating memories, the chance to name the baby and to take part in rituals, and information about resources, such as bereavement counselling, peer support groups and their faith community. The nurse avoids phrases that minimize the loss.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A 78-year-old woman is brought to the clinic by her daughter. Read the nurse's note and select the findings that suggest impaired cognition.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "The client could not remember her daughter's name during the interview.",
+     "key": true,
+     "why": "This is a sign of impaired memory. Forgetting the names of close family members is not a normal part of aging."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Her daughter says that she has been wearing the same soiled clothes for several days and no longer bathes.",
+     "key": true,
+     "why": "A decline in personal hygiene and self-care is a common sign of cognitive impairment."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She got lost on the way home from the corner shop that she has used for years.",
+     "key": true,
+     "why": "Getting lost in a familiar place is a sign of impaired memory and orientation."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Her daughter found her purse in the refrigerator last week.",
+     "key": true,
+     "why": "Putting objects in unusual places shows impaired judgment and memory."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She makes eye contact and answers questions in a polite and friendly way.",
+     "key": false,
+     "why": "This is a social skill that is often kept in the early stages of dementia, and does not rule out impairment."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Her blood pressure is 128/78 mmHg and her heart rate is 76 beats/min.",
+     "key": false,
+     "why": "These vital signs are normal and do not show cognitive impairment. The nurse still looks for treatable causes, such as medicines, infection and low thyroid function."
+    }
+   ],
+   "rationale": "Signs of impaired cognition include memory loss that affects daily life, difficulty with familiar tasks, getting lost, poor judgment, changes in personal care and trouble with words. The nurse looks for reversible causes (such as delirium, depression, medicines, infection and vitamin B12 or thyroid problems) and arranges a full assessment.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is reviewing the findings of five clients on a mental health unit. For each description, select the condition that it fits best.",
+   "cols": [
+    "Major depression",
+    "Mania (bipolar disorder)",
+    "Schizophrenia",
+    "Post-traumatic stress disorder",
+    "Anorexia nervosa"
+   ],
+   "rows": [
+    {
+     "text": "For three weeks the client has had a low mood nearly every day, has lost interest in her usual activities, wakes at 4 a.m. and says that she is worthless.",
+     "key": 0,
+     "why": "A low mood, loss of interest, sleep change and feelings of worthlessness, lasting at least two weeks, are the core features of major depression."
+    },
+    {
+     "text": "The client has slept 2 hours a night for 4 days, talks very fast, plans to start several businesses and has spent a month's pay in one day.",
+     "key": 1,
+     "why": "A decreased need for sleep, fast speech, grandiose plans and reckless spending are the signs of a manic episode."
+    },
+    {
+     "text": "The client hears voices commenting on his actions, believes that the television sends him special messages, and has a flat expression.",
+     "key": 2,
+     "why": "Hallucinations, delusions and a flat affect are typical of schizophrenia."
+    },
+    {
+     "text": "Two months after a serious car crash, the client has nightmares and intrusive memories, avoids driving and is easily startled.",
+     "key": 3,
+     "why": "Re-experiencing the trauma, avoidance and increased arousal after a traumatic event are the features of post-traumatic stress disorder."
+    },
+    {
+     "text": "The client has a body mass index of 15 kg/m², fears gaining weight, restricts food and sees herself as overweight.",
+     "key": 4,
+     "why": "An intense fear of weight gain, food restriction, and a distorted body image with a low body weight are features of anorexia nervosa."
+    }
+   ],
+   "rationale": "Recognizing the main features helps the nurse to assess, to report and to plan care. The nurse does not diagnose: that is the provider's role. The nurse reports the findings accurately and assesses the safety of the client and others, including the risk of suicide, which is raised in each of these conditions.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is listening to clients on a mental health unit. For each statement or behaviour, select the defense mechanism.",
+   "cols": [
+    "Denial",
+    "Displacement",
+    "Rationalization",
+    "Projection"
+   ],
+   "rows": [
+    {
+     "text": "A client with a positive biopsy says, \"The laboratory has mixed up my results with someone else's.\"",
+     "key": 0,
+     "why": "Refusing to accept a painful reality is denial."
+    },
+    {
+     "text": "A man who was criticized by his supervisor shouts at his wife and kicks the dog when he gets home.",
+     "key": 1,
+     "why": "Shifting an emotion from the real target (the supervisor) to a safer one (his wife and dog) is displacement."
+    },
+    {
+     "text": "A client who was caught drinking on the unit says, \"I only had a few sips, and everybody drinks to relax.\"",
+     "key": 2,
+     "why": "Giving an acceptable-sounding reason to excuse behaviour is rationalization."
+    },
+    {
+     "text": "A client who feels intense hostility toward his roommate says, \"My roommate hates me and is trying to get me in trouble.\"",
+     "key": 3,
+     "why": "Attributing one's own unacceptable feelings to another person is projection."
+    }
+   ],
+   "rationale": "Defense mechanisms are unconscious ways of reducing anxiety. They are used by everyone and are healthy when they help the person to cope, and harmful when they take the place of facing a problem. The nurse recognizes them, does not argue with them and helps the client to build healthier ways to cope.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p04",
+    "psychosocial-integrity--mental-health-concepts--p08"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with schizophrenia has stopped taking his oral antipsychotic medicine. He says, \"It makes me feel like a zombie and I can't sit still.\" Which action by the nurse is best?",
+   "options": [
+    "Tell him that he must keep taking the medicine because without it he will become unwell again and have to be admitted to the hospital.",
+    "Thank him for telling you, ask about his experience in more detail, and report the side effects to the provider so that the treatment can be reviewed.",
+    "Explain that sedation and restlessness are normal for this type of drug and will pass if he waits for a few weeks to get used to them.",
+    "Document that the client is non-adherent and tell the family that they need to make sure that he takes the medicine each day as prescribed."
+   ],
+   "optionRationales": [
+    "Incorrect. A warning like this does not address his concerns and may feel like a threat. The client may then stop talking about his experience of the drug.",
+    "Correct. The nurse takes the concern seriously and assesses the side effects. Many clients stop their medicines because of side effects, and the provider can change the dose or the drug, or consider a long-acting injection.",
+    "Incorrect. Restlessness (akathisia) can be a serious side effect that needs to be assessed, and it may not pass. It should not be minimized.",
+    "Incorrect. Labelling the client and handing the task to the family does not address the reasons for stopping, and it may damage trust."
+   ],
+   "key": 1,
+   "rationale": "Non-adherence to antipsychotic medicine is common. The nurse asks open questions without blame, to find out the reasons (side effects, beliefs, cost, forgetting, lack of insight), assesses for side effects such as akathisia and reports them. The provider can adjust the treatment, and options such as a long-acting injection may help. The client's own goals are part of the plan.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-05",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p05",
+    "psychosocial-integrity--mental-health-concepts--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 4,
+   "stem": "A 28-year-old woman is admitted after telling her sister that she \"can't go on\". Read the nurse's note and select the findings that raise her immediate risk of suicide.",
+   "segments": [
+    {
+     "text": "Nurse's note: "
+    },
+    {
+     "text": "When asked directly, the client says that she has thought about ending her life and has a plan.",
+     "key": true,
+     "why": "This raises the risk. A current plan, especially with a clear time and available means, is a key warning sign. The nurse asks directly and calmly."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She made a suicide attempt two years ago.",
+     "key": true,
+     "why": "A previous attempt is one of the strongest predictors of a future attempt."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She has been giving away her belongings and saying goodbye to friends.",
+     "key": true,
+     "why": "Giving away possessions and saying goodbye are warning signs that the person is preparing."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She lost her job and her relationship last month, and says that nothing will ever get better.",
+     "key": true,
+     "why": "A recent loss with strong hopelessness raises the risk."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "She says that she is looking forward to her niece's birthday party next month.",
+     "key": false,
+     "why": "Looking forward to a future event is a protective factor, although it does not remove the risk."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Her sister lives nearby and says that she will stay with her after discharge.",
+     "key": false,
+     "why": "A close and supportive person is a protective factor."
+    }
+   ],
+   "rationale": "A suicide risk assessment looks at thoughts, a plan, access to means, previous attempts, hopelessness, losses, substance use and protective factors. The nurse asks directly and calmly, keeps the client safe (with the level of observation that the provider orders and the policy sets), removes dangerous items and tells the team. In Canada, 9-8-8 is the national suicide crisis helpline. Involuntary assessment and admission rules differ by province, and the nurse follows the provincial mental health act and the facility policy.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-06",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p07",
+    "psychosocial-integrity--mental-health-concepts--p04"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 4,
+   "stem": "A client takes haloperidol, an antipsychotic. For each finding, select the side effect or complication that it best describes.",
+   "cols": [
+    "Acute dystonia",
+    "Akathisia",
+    "Parkinsonism",
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome"
+   ],
+   "rows": [
+    {
+     "text": "Two days after the first dose, the client has a painful, sustained spasm of the neck muscles and the eyes roll upward.",
+     "key": 0,
+     "why": "A sudden, sustained muscle spasm of the neck, jaw or eyes early in treatment is acute dystonia. It is an emergency that is treated with an anticholinergic drug, as ordered."
+    },
+    {
+     "text": "The client cannot sit still, paces constantly and says that she feels restless inside.",
+     "key": 1,
+     "why": "An inner feeling of restlessness and a need to move is akathisia. It is often mistaken for anxiety or agitation."
+    },
+    {
+     "text": "The client has a shuffling walk, a stiff mask-like face, and a tremor of the hands at rest.",
+     "key": 2,
+     "why": "A shuffling walk, rigidity and a resting tremor are the signs of drug-induced parkinsonism."
+    },
+    {
+     "text": "After several years of treatment, the client makes lip-smacking and tongue-darting movements that he cannot control.",
+     "key": 3,
+     "why": "Involuntary movements of the face and tongue after long-term use are tardive dyskinesia, which may be permanent. The nurse reports early signs."
+    },
+    {
+     "text": "The client has a temperature of 40.1 °C [104.2 °F], severe muscle rigidity, a rapidly changing blood pressure and confusion.",
+     "key": 4,
+     "why": "A high fever, severe rigidity, unstable vital signs and an altered mental state are the signs of neuroleptic malignant syndrome, a life-threatening emergency. The drug is stopped, and urgent care is needed."
+    }
+   ],
+   "rationale": "Antipsychotics that block dopamine can cause movement problems (acute dystonia, akathisia, parkinsonism and tardive dyskinesia) and, rarely, neuroleptic malignant syndrome. The nurse assesses the client regularly, for example with a movement rating scale, teaches the client and the family about the early signs, and reports them to the provider right away.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-07",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [
+    "reduction-risk-potential--laboratory-values"
+   ],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p08",
+    "psychosocial-integrity--mental-health-concepts--p07"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "dropdown",
+   "difficulty": 4,
+   "stem": "A client with bipolar disorder takes lithium. At a clinic visit he has a coarse tremor, vomiting, diarrhea and an unsteady walk. His serum lithium level is 1.6 mmol/L [1.6 mEq/L]. The therapeutic range is 0.6 to 1.2 mmol/L.",
+   "checks": [
+    {
+     "kind": "lab",
+     "name": "lithium",
+     "value": 1.6,
+     "flag": "high",
+     "ref": "blanks.0"
+    }
+   ],
+   "template": "The lithium level is {1}, so the nurse should {2}.",
+   "blanks": [
+    {
+     "options": [
+      "within the therapeutic range, with some of the common side effects of the drug",
+      "low, below the therapeutic range, with signs of relapse",
+      "high, above the therapeutic range, with signs of toxicity"
+     ],
+     "key": 2,
+     "why": "The level of 1.6 mmol/L is above the therapeutic range of 0.6 to 1.2 mmol/L, and a coarse tremor, vomiting, diarrhea and an unsteady walk are signs of lithium toxicity."
+    },
+    {
+     "options": [
+      "withhold the next dose, notify the provider at once, and ask about fluid and salt intake and recent illness",
+      "give the next dose with food, to reduce the stomach upset, and have the level checked again next month",
+      "tell the client to drink less fluid and to cut salt out of his diet, to lower the amount of lithium in his blood"
+     ],
+     "key": 0,
+     "why": "Lithium toxicity is an emergency that can cause seizures and kidney damage. The next dose is held, and the provider is told. Dehydration, a low-sodium diet, vomiting and diarrhea raise lithium levels, so a client must keep a steady fluid and salt intake."
+    }
+   ],
+   "rationale": "Lithium has a narrow therapeutic range, so blood levels, kidney and thyroid function are monitored. Early signs of toxicity (a fine tremor, nausea, diarrhea) can progress to a coarse tremor, confusion, unsteady walk and seizures. The nurse teaches the client to keep a steady intake of fluid and salt, and to report vomiting, diarrhea, fever or heavy sweating, and not to stop the medicine without advice.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-mh-08",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p09",
+    "psychosocial-integrity--mental-health-concepts--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An 82-year-old widower has a poor appetite, sleeps badly, stopped attending his place of worship and says, \"I'm just a burden to everyone.\" Which nursing action is the priority?",
+   "options": [
+    "Reassure him that these changes are a normal part of getting older and that he will feel better when the warm weather arrives and he is out more.",
+    "Ask the provider for a sleeping tablet, because getting a better night's sleep should help his appetite and his mood to improve as well.",
+    "Arrange for him to eat his meals in the dining room with the other clients, so that his appetite improves and he is not alone as much.",
+    "Screen him for depression with a tool such as the Geriatric Depression Scale, and ask him directly about thoughts of harming himself or ending his life."
+   ],
+   "optionRationales": [
+    "Incorrect. Depression is not a normal part of aging, and this explanation delays the assessment and treatment of a client who may be at risk.",
+    "Incorrect. Sleeping tablets do not treat depression and can raise the risk of falls and confusion in older adults. A full assessment is needed first.",
+    "Incorrect. Social contact may help, but it does not replace an assessment of depression and the risk of suicide.",
+    "Correct. Depression is common and treatable in older adults, and it carries a high risk of suicide. A screening tool and a direct question on safety are the first steps."
+   ],
+   "key": 3,
+   "rationale": "Depression in older adults may appear as poor appetite, poor sleep, irritability, aches and withdrawal, and not only as sadness. It may be mistaken for dementia or \"normal aging\". Older men have the highest rates of suicide, so the nurse screens for depression, asks directly about suicidal thoughts and reports the findings to the provider.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-rel-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p03",
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client who is Muslim tells the nurse that she needs to pray at set times during the day while she is in hospital. What is the best response by the nurse?",
+   "options": [
+    "\"We can ask the chaplain to say a prayer for you at the bedside, which most clients find very comforting during a hospital stay, and the chaplain is available at the bedside every day.\"",
+    "\"The care times are fixed on the unit, so I suggest that you pray when you are not busy with treatments or when the unit is quiet.\"",
+    "\"Thank you for telling me. I will plan your care around your prayer times where possible, and help you to find privacy and the direction to face.\"",
+    "\"Hospital rooms are shared, so it is easier if you do not pray in the room. You can say your prayers in your mind instead of aloud.\""
+   ],
+   "optionRationales": [
+    "Incorrect. A chaplain's prayer is not what she asked for. She wishes to carry out her own prayers, and the nurse should not substitute something else.",
+    "Incorrect. A rigid answer shows that her needs are not important. Many care times can be changed, and she should be asked about them.",
+    "Correct. This respects her beliefs and makes a practical plan. Care is adjusted where possible, and she is offered privacy and the means to pray.",
+    "Incorrect. Telling her to change her religious practice puts the convenience of others ahead of her needs, and is not respectful."
+   ],
+   "key": 2,
+   "rationale": "Spiritual and religious practices are often a source of strength during illness. The nurse asks about the client's needs, respects the client's beliefs, adjusts care and the environment where possible, and calls in a spiritual care provider if the client wants one. The nurse does not impose her own beliefs and does not make assumptions.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-rel-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is assessing clients with serious illness. For each statement, select whether it suggests spiritual distress or spiritual well-being.",
+   "cols": [
+    "Spiritual distress",
+    "Spiritual well-being"
+   ],
+   "rows": [
+    {
+     "text": "\"Why is God punishing me? I have lost my faith, and I feel empty.\"",
+     "key": 0,
+     "why": "Questioning the meaning of the illness, a sense of being punished and a loss of faith are signs of spiritual distress."
+    },
+    {
+     "text": "\"My prayers and my community give me peace as I go through chemotherapy.\"",
+     "key": 1,
+     "why": "The client draws strength and meaning from faith and community, which is a sign of spiritual well-being."
+    },
+    {
+     "text": "\"I don't see the point of anything any more. I cannot find a reason to go on.\"",
+     "key": 0,
+     "why": "A loss of meaning and hope is a sign of spiritual distress. The nurse also assesses for depression and for thoughts of self-harm."
+    },
+    {
+     "text": "\"I feel at peace, and I am glad that my priest is coming to visit me tomorrow.\"",
+     "key": 1,
+     "why": "The client has a sense of peace and a source of support, which are signs of well-being."
+    }
+   ],
+   "rationale": "Spiritual distress is a loss of meaning, hope or connection that may come with illness. The nurse listens without judgment, does not argue about beliefs, offers to contact the client's spiritual leader or the hospital's spiritual care team, and watches for signs of depression and suicide.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-rel-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p02",
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A nurse is using the FICA tool to take a spiritual history. For each question, select the part of the tool that it belongs to.",
+   "cols": [
+    "Faith or beliefs",
+    "Importance and influence",
+    "Community",
+    "Address in care"
+   ],
+   "rows": [
+    {
+     "text": "\"Do you consider yourself spiritual or religious? What gives your life meaning?\"",
+     "key": 0,
+     "why": "The F asks about the client's faith, beliefs or sources of meaning."
+    },
+    {
+     "text": "\"How important are your beliefs to you? Do they influence how you cope with illness and the decisions that you make?\"",
+     "key": 1,
+     "why": "The I asks how important the beliefs are and how they affect the client's health and decisions."
+    },
+    {
+     "text": "\"Are you part of a spiritual or religious community, and does it support you?\"",
+     "key": 2,
+     "why": "The C asks about the client's community and supports."
+    },
+    {
+     "text": "\"How would you like me to address these needs in your care?\"",
+     "key": 3,
+     "why": "The A asks how the nurse and the team can include the client's spiritual needs in the plan of care."
+    }
+   ],
+   "rationale": "A spiritual assessment tool such as FICA (Faith, Importance, Community, Address in care) gives the nurse a respectful way to ask. The client's answers are used to plan care, such as time for prayer, dietary needs, rituals and a visit from a spiritual leader.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-sens-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--sensory-perceptual-alterations--p04",
+    "psychosocial-integrity--sensory-perceptual-alterations--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client with schizophrenia tells the nurse that he hears voices. For each response by the nurse, select whether it is therapeutic or not therapeutic.",
+   "cols": [
+    "Therapeutic",
+    "Not therapeutic"
+   ],
+   "rows": [
+    {
+     "text": "\"I know that the voices are real to you, but I do not hear them. That sounds frightening. What are they saying?\"",
+     "key": 0,
+     "why": "The nurse accepts the client's experience, states her own reality calmly and asks what the voices say, because the voices may command him to harm himself or others."
+    },
+    {
+     "text": "\"Those voices are not real. You need to stop listening to them.\"",
+     "key": 1,
+     "why": "Arguing about the reality of hallucinations can damage trust and does not stop them."
+    },
+    {
+     "text": "\"Yes, I can hear them too. They seem to be quite loud today.\"",
+     "key": 1,
+     "why": "Agreeing with a hallucination reinforces it and is dishonest."
+    },
+    {
+     "text": "\"Let's go to the lounge and listen to some music together.\"",
+     "key": 0,
+     "why": "A reality-based distraction can decrease the voices for some clients. It is offered after the nurse has assessed what the voices are saying and has checked that there is no risk."
+    }
+   ],
+   "rationale": "The nurse cares for a client who is hallucinating in a calm, non-judgmental way. She does not argue or agree. She says that she does not share the experience, finds out what the voices say (especially commands to harm self or others), assesses safety, and uses reality-based diversion and a quiet environment.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-sens-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--sensory-perceptual-alterations--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client has just lost most of his vision because of a retinal detachment and is being admitted to a hospital room. Which action should the nurse take first?",
+   "options": [
+    "Introduce yourself by name when you enter, explain what you are doing, and orient him to the room, the bed, the call bell and the washroom by touch.",
+    "Move the furniture in the room to make a clear path, and then explain it to the client at the end of the admission when there is more time.",
+    "Start the admission paperwork with the questions, because he can answer just as well as other clients, and orient him to the room later.",
+    "Ask his family to stay with him at all times, so that they can describe the room and help him whenever he needs to move around."
+   ],
+   "optionRationales": [
+    "Correct. Speaking first, and explaining, avoids startling him. Orienting him by touch to the room, the call bell and the washroom lets him to move safely and independently.",
+    "Incorrect. Moving things before orienting him can lead to a fall, and an explanation that comes at the end leaves him disoriented and afraid in the meantime.",
+    "Incorrect. Delaying his orientation leaves him anxious and unsafe in an unfamiliar place, and his safety and comfort come first.",
+    "Incorrect. Family can help, but the nurse is responsible for orienting the client and for his safety. It may also take away his independence."
+   ],
+   "key": 0,
+   "rationale": "A client with a visual loss needs to be told who is present, what is happening and where things are. The nurse always announces herself, describes the room, keeps the furniture in the same place, tells the client before touching, offers an arm for guiding and encourages independence.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-sens-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--sensory-perceptual-alterations--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "A client reports that she hears a voice that criticizes her. The nurse wants to understand what triggers the experience. Which information should the nurse gather? Select all that apply.",
+   "options": [
+    "What the voice says, and whether it commands the client to do anything.",
+    "What was happening just before the voice started, and what the client was doing.",
+    "The time of day and the place where the voice is heard most often.",
+    "Whether the client has a favourite television show.",
+    "Whether the client has any plans for the weekend.",
+    "How the client felt just before (for example, stressed, lonely or anxious) and how well the client has slept.",
+    "What the client's neighbours think about the voices.",
+    "Whether the client has used alcohol or other substances, and whether she has taken her medicines."
+   ],
+   "optionRationales": [
+    "Correct. The content of the voices, and especially any commands to harm, is critical to safety.",
+    "Correct. Events and activities that come before the symptom may be triggers, and the nurse can help to avoid or manage them.",
+    "Correct. Patterns of time and place can show triggers, such as being alone at night.",
+    "Incorrect. This does not help to identify the triggers of the symptom unless it is linked to when the voice occurs.",
+    "Incorrect. This is unrelated to the question of what triggers the voice.",
+    "Correct. Stress, loneliness and poor sleep can make symptoms worse.",
+    "Incorrect. This is not a reliable source about the client's experience, and it can breach privacy.",
+    "Correct. Substances and missed medicines can trigger or worsen hallucinations."
+   ],
+   "key": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "rationale": "Knowing when, where and under what circumstances a symptom appears helps the nurse and the client to find triggers and strategies. The nurse asks open and non-judgmental questions, records the answers, and always asks what the voices say, so that any command to harm self or others is found.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-stress-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--stress-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--stress-management--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 2,
+   "stem": "A nurse is admitting a client who will have surgery in the morning. The client says, \"I'm fine.\" Select the findings that are nonverbal cues to stress or anxiety.",
+   "segments": [
+    {
+     "text": "The nurse notices that the client "
+    },
+    {
+     "text": "keeps clenching her jaw and fidgeting with the sheet",
+     "key": true,
+     "why": "Muscle tension and restless movements are common signs of stress."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "breathes quickly and shallowly while talking",
+     "key": true,
+     "why": "Fast, shallow breathing is a physical sign of anxiety."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "avoids eye contact and looks at the door",
+     "key": true,
+     "why": "Avoiding eye contact and looking for a way out can show discomfort or fear."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "speaks in a calm and steady voice",
+     "key": false,
+     "why": "A calm voice does not suggest stress. The nurse looks at the whole picture."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "answers questions fully and asks about the morning routine",
+     "key": false,
+     "why": "Asking questions and taking part shows engagement, although it can also be a way to cope with worry."
+    },
+    {
+     "text": ", and "
+    },
+    {
+     "text": "has a relaxed posture, with her hands resting in her lap",
+     "key": false,
+     "why": "A relaxed posture is not a cue to stress."
+    },
+    {
+     "text": "."
+    }
+   ],
+   "rationale": "A client may say \"I'm fine\" while the body shows stress. The nurse looks for cues such as muscle tension, restlessness, fast breathing, a fast pulse, sweating and avoiding eye contact, and gently asks about the client's feelings. The nurse compares the cues with the words and responds to what she sees.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-stress-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--stress-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--stress-management--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "dragdrop",
+   "difficulty": 2,
+   "stem": "A nurse is teaching a client diaphragmatic (belly) breathing to reduce stress. Place the steps in the correct order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Breathe in slowly through the nose, so that the abdomen rises more than the chest.",
+     "why": "This shows that the diaphragm is being used, which gives a deeper breath."
+    },
+    {
+     "text": "Use the skill whenever stress or anxiety starts to rise.",
+     "why": "After practice, the client can use the technique during stress to lower the symptoms."
+    },
+    {
+     "text": "Repeat for several minutes, and practise once or twice a day.",
+     "why": "The skill improves with practice and works best when the client is already used to it before stress rises."
+    },
+    {
+     "text": "Sit or lie in a comfortable position, and put one hand on the chest and one hand on the abdomen.",
+     "why": "A comfortable position and a hand on the belly let the client feel the movement of the breathing."
+    },
+    {
+     "text": "Breathe out slowly through the mouth, with the lips pursed, and feel the abdomen fall.",
+     "why": "A slow breath out, longer than the breath in, helps to activate the body's relaxation response."
+    }
+   ],
+   "key": [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   "rationale": "Relaxation techniques such as diaphragmatic breathing, progressive muscle relaxation, guided imagery and meditation lower the physical response to stress. The nurse teaches the steps, asks the client to demonstrate, and encourages regular practice, before the stress is at its peak.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-stress-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--stress-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--stress-management--p03",
+    "psychosocial-integrity--stress-management--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client on a busy surgical unit says that she cannot sleep because of the noise and the frequent interruptions at night. Which intervention best reduces her environmental stress?",
+   "options": [
+    "Group her care activities to allow long periods of rest, dim the lights, lower the volume of alarms and the staff's voices, and close her door.",
+    "Ask the client to wear earplugs, and to turn off her call bell at night so that it does not wake her if the staff are on a round.",
+    "Offer an extra sleeping tablet at the start of the night, so that she is asleep before the unit becomes noisy and she is less likely to wake, and will sleep through the noise.",
+    "Move the client to the room at the end of the hall near the nurses' station, so that it is easier for the staff to check on her."
+   ],
+   "optionRationales": [
+    "Correct. Clustering care, lowering light and noise, and closing the door lowers stimulation and allows her to rest, which reduces stress.",
+    "Incorrect. A call bell must be within reach so that she can summon help, and the nurse should reduce the noise and not shift the burden to the client.",
+    "Incorrect. Medicine is not the first choice. The nurse should first reduce the stressors in the environment.",
+    "Incorrect. A room near the nurses' station is usually busier and noisier, and this may increase the problem."
+   ],
+   "key": 0,
+   "rationale": "Hospital noise, light, interruptions and unfamiliar surroundings are stressors that interfere with sleep and healing. The nurse reduces them by grouping care, lowering noise and lights at night, offering earplugs and an eye mask if the client wishes, and keeping the environment calm.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-supp-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--support-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--support-systems--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "The daughter of a client with Alzheimer disease asks how she can plan care at home as the disease progresses. Which advice should the nurse give first?",
+   "options": [
+    "Move her mother into a long-term care home as soon as possible, because a person with dementia cannot be cared for safely in a family home.",
+    "Try to reason with her mother whenever she is confused, by correcting her and giving her the facts to remind her of what is really happening.",
+    "Let her mother make all of her own decisions, without help, so that she keeps her independence, and do not interfere in her daily life.",
+    "Keep a regular daily routine, make the home safe, arrange an identification bracelet for wandering, and contact the local Alzheimer Society for support."
+   ],
+   "optionRationales": [
+    "Incorrect. Many people with dementia live at home for years with support. The decision is the family's, and the nurse gives information and options.",
+    "Incorrect. Correcting a person who has dementia often increases distress. The caregiver is taught to respond calmly and to redirect.",
+    "Incorrect. As the disease progresses, the client needs more help and supervision for safety. Independence is supported within safe limits.",
+    "Correct. A steady routine and a safe home reduce confusion and injury, an identification bracelet helps to find a person who wanders, and community supports such as the Alzheimer Society help the caregiver."
+   ],
+   "key": 3,
+   "rationale": "A person with impaired cognition does best with a predictable routine, a safe and simple environment, clear and calm communication, and supervision for safety. The family needs education, community supports (such as the Alzheimer Society), respite care, and a plan for the future, including decisions about substitute decision-makers.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-supp-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--support-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--support-systems--p02",
+    "psychosocial-integrity--support-systems--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client has been diagnosed with a serious illness and has to choose between two treatments. For each nurse statement, select whether it supports the client's involvement in the decision or does not.",
+   "cols": [
+    "Supports involvement",
+    "Does not support involvement"
+   ],
+   "rows": [
+    {
+     "text": "\"I'll explain both options, including the benefits and the risks. What matters most to you as you think about this?\"",
+     "key": 0,
+     "why": "Giving balanced information and asking about the client's values supports a shared decision."
+    },
+    {
+     "text": "\"The doctor has already decided which treatment is best, so you do not need to worry about the choice.\"",
+     "key": 1,
+     "why": "This takes away the client's role. The client has the right to take part in decisions about her own care."
+    },
+    {
+     "text": "\"Would you like your sister to be here when we talk about this? Who else do you want to involve?\"",
+     "key": 0,
+     "why": "Asking who the client wants to include respects her choice of support, and her family relationships."
+    },
+    {
+     "text": "\"Most people choose the first option, so I think that is what you will want.\"",
+     "key": 1,
+     "why": "This steers the client and ignores her own values. The right choice is the one that fits her."
+    }
+   ],
+   "rationale": "Clients who are involved in decisions are more satisfied and adhere better to treatment. The nurse gives clear information, checks understanding, asks about values and preferences, supports the client's chosen helpers and respects the decision, and checks how the client feels about the diagnosis and the plan.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-comm-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "matrix",
+   "difficulty": 2,
+   "stem": "A client says to the nurse, \"I'm so scared about the operation tomorrow.\" For each response by the nurse, select whether it is therapeutic or not therapeutic.",
+   "cols": [
+    "Therapeutic",
+    "Not therapeutic"
+   ],
+   "rows": [
+    {
+     "text": "\"You sound frightened. Can you tell me more about what worries you most?\"",
+     "key": 0,
+     "why": "This reflects the feeling and invites the client to say more, which is an open and supportive response."
+    },
+    {
+     "text": "\"Don't worry, everything will be fine. This is a routine operation.\"",
+     "key": 1,
+     "why": "False reassurance dismisses the client's feelings and may stop her from talking."
+    },
+    {
+     "text": "\"Why are you scared? There is no reason to be.\"",
+     "key": 1,
+     "why": "A \"why\" question can sound like a challenge, and telling her that she should not feel scared rejects her feelings."
+    },
+    {
+     "text": "\"Everyone is nervous before an operation, so you are not alone.\"",
+     "key": 1,
+     "why": "Telling her that others feel the same may sound as if her fear is not important, and it does not invite her to say more about her own fear."
+    },
+    {
+     "text": "\"I'll stay with you for a few minutes. What would help you to feel more prepared?\"",
+     "key": 0,
+     "why": "Offering presence and asking what she needs shows that the nurse cares and helps her to identify her needs."
+    }
+   ],
+   "rationale": "Therapeutic communication techniques include open-ended questions, reflection, clarification, active listening, silence and offering presence. Non-therapeutic responses include false reassurance, giving advice too soon, \"why\" questions, changing the subject, judging and disagreeing. The nurse focuses on the client's feelings.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-comm-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p05",
+    "psychosocial-integrity--therapeutic-communication--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A nurse is learning about therapeutic communication techniques. For each statement, select the technique that the nurse is using.",
+   "mode": "sort",
+   "bins": [
+    "Reflection",
+    "Clarification",
+    "Open-ended question"
+   ],
+   "items": [
+    {
+     "text": "\"You seem sad when you talk about going home.\"",
+     "key": 0,
+     "why": "Reflection names the feeling that the nurse sees in the client, and invites the client to confirm or to explain."
+    },
+    {
+     "text": "\"It sounds as though you feel left out by your family.\"",
+     "key": 0,
+     "why": "This restates the feeling that the client has expressed, in the nurse's own words."
+    },
+    {
+     "text": "\"I'm not sure that I understand. Do you mean that you have not been sleeping, or that you don't want to sleep?\"",
+     "key": 1,
+     "why": "Clarification makes sure that the nurse has understood the client correctly."
+    },
+    {
+     "text": "\"Let me check that I heard you correctly. You said that the pain comes mainly at night?\"",
+     "key": 1,
+     "why": "This confirms the meaning and gives the client a chance to correct it."
+    },
+    {
+     "text": "\"What has been on your mind since you came in?\"",
+     "key": 2,
+     "why": "An open-ended question cannot be answered with yes or no, and lets the client choose what to talk about."
+    },
+    {
+     "text": "\"How have you been feeling about the diagnosis?\"",
+     "key": 2,
+     "why": "This invites the client to describe her feelings in her own words."
+    }
+   ],
+   "rationale": "Reflection, clarification and open-ended questions encourage clients to put their feelings into words. Reflection mirrors the feeling, clarification checks the meaning, and open-ended questions invite the client to say more. These techniques show that the nurse is listening and caring.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-comm-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "communication-documentation",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client has expressive aphasia after a stroke. He understands what is said but has trouble finding words.",
+   "template": "The nurse should ask {1}, and should {2} before expecting an answer.",
+   "blanks": [
+    {
+     "options": [
+      "long, open-ended questions that need a full explanation, spoken quickly so that he does not lose track",
+      "short, simple questions that can be answered with yes or no, and use gestures or a picture board",
+      "questions that are directed to his family, because they can answer for him and save his effort"
+     ],
+     "key": 1,
+     "why": "A client with expressive aphasia understands, so the nurse uses short and simple questions, with yes or no where possible, and with gestures and pictures to help him to express himself. Long, fast questions are hard to answer, and speaking about him as if he were not there is disrespectful."
+    },
+    {
+     "options": [
+      "repeat the question loudly and several times until he answers, so that he knows how important it is",
+      "fill the silence with a new question to keep him talking",
+      "allow extra time, and wait patiently without finishing his sentences"
+     ],
+     "key": 2,
+     "why": "Waiting patiently shows respect and lets him to find the words. Shouting does not help a client who can hear, and more questions add to the pressure."
+    }
+   ],
+   "rationale": "The nurse assesses how each client communicates and what he needs: time, a quiet place, glasses or hearing aids, pictures, writing, an interpreter. The client is treated as an adult, and the nurse speaks to him and not about him.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-comm-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p03",
+    "psychosocial-integrity--therapeutic-communication--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client has just been told that her biopsy shows cancer. She is silent and looks at the floor. Which action by the nurse is the most therapeutic?",
+   "options": [
+    "Fill the silence by explaining the staging of the cancer and the treatment options, so that she has useful information to think about.",
+    "Leave the room so that she has privacy, and ask a family member to come in and to talk to her about how she is feeling about the news.",
+    "Sit down near her, remain silent for a few moments and then say, \"I'll stay with you for as long as you need. I'm here when you want to talk.\"",
+    "Tell her that many people who are diagnosed with cancer go on to live a long life, and that she should try to think positively about it, because a good attitude can improve the outcome."
+   ],
+   "optionRationales": [
+    "Incorrect. A client who has just heard a diagnosis is not ready to take in details. Speaking now overwhelms her and interrupts her need to process.",
+    "Incorrect. Leaving her alone at this point may increase her sense of isolation. The nurse can offer presence and privacy together.",
+    "Correct. Silence and a caring presence give her time to take in the news. The nurse offers support, and lets her decide when to talk.",
+    "Incorrect. This is false reassurance and moves the focus away from her own feelings."
+   ],
+   "key": 2,
+   "rationale": "Silence is a therapeutic tool. It gives the client time to think and feel, and shows that the nurse is comfortable with the client's feelings. The nurse stays present, watches the client's nonverbal cues, and lets the client lead. Information is given later, when the client is ready.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-comm-05",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p06",
+    "psychosocial-integrity--therapeutic-communication--p04"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse has taught a client how to use an inhaler. Which client response best shows that the communication was effective?",
+   "options": [
+    "The client nods while the nurse is explaining the steps, smiles and says that she understands everything that she has been told.",
+    "The client explains, in her own words, how she will use the inhaler, and then demonstrates each of the steps correctly.",
+    "The client asks the nurse to give her the written leaflet and says that she will read it carefully when she gets home this evening.",
+    "The client does not ask any questions during the session, and thanks the nurse at the end for being so kind and taking the time."
+   ],
+   "optionRationales": [
+    "Incorrect. Nodding and saying \"I understand\" are not reliable evidence. Many clients agree to avoid embarrassment, and understanding must be shown.",
+    "Correct. Teach-back (explaining in her own words and demonstrating) shows that the message was understood and can be used, which is the best test of effective communication.",
+    "Incorrect. A request for a leaflet does not show that she understood the teaching. The nurse has not checked her understanding.",
+    "Incorrect. Having no questions does not show understanding, and it may mean that she was confused or too shy to ask."
+   ],
+   "key": 1,
+   "rationale": "Communication is effective when the message is understood. The nurse checks by asking the client to explain and to demonstrate (teach-back), which is not a test of the client but of how well the nurse explained. If the client has not understood, the nurse tries a different way, such as plain language, pictures or an interpreter.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-env-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-environment--p01"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "nursing-process",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A nurse is assessing the inpatient mental health unit for factors that may interfere with clients' recovery. Select the findings that are external factors that may interfere with recovery.",
+   "segments": [
+    {
+     "text": "The nurse notes that "
+    },
+    {
+     "text": "a loud television is on in the lounge until midnight",
+     "key": true,
+     "why": "Noise at night interferes with sleep, and a lack of sleep worsens most mental health conditions."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "one client's family argues loudly with her during every visit",
+     "key": true,
+     "why": "Family conflict during visits is an external stressor that may disturb the client and others."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "the hallway lights are kept bright all night",
+     "key": true,
+     "why": "Constant bright light disrupts sleep and the sense of safety."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "a quiet room is available for clients who need less stimulation",
+     "key": false,
+     "why": "This supports recovery and is part of a therapeutic environment."
+    },
+    {
+     "text": ", "
+    },
+    {
+     "text": "daily group sessions are held on a regular schedule",
+     "key": false,
+     "why": "A predictable routine and structured activities support recovery."
+    },
+    {
+     "text": ", and "
+    },
+    {
+     "text": "the nurses use first names and take time to talk with the clients",
+     "key": false,
+     "why": "This builds trust and supports a therapeutic relationship."
+    },
+    {
+     "text": "."
+    }
+   ],
+   "rationale": "A therapeutic environment (milieu) is safe, predictable, calm and respectful. The nurse looks for the factors that interfere with recovery, such as noise, constant light, conflict, a lack of privacy, and stressful visits, and acts on them, for example by setting quiet hours and visiting rules.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-env-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-environment--p02"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 4,
+   "stem": "A charge nurse is assigning rooms on a mental health unit. For each client, select the best room assignment to support the therapeutic milieu and safety.",
+   "cols": [
+    "Private room close to the nurses' station",
+    "Shared room with a stable roommate",
+    "Quiet private room away from the busy areas"
+   ],
+   "rows": [
+    {
+     "text": "A client who was admitted for suicidal thoughts and who is on close observation.",
+     "key": 0,
+     "why": "The client needs frequent observation and quick access to staff, so a private room that is close to the nurses' station is chosen."
+    },
+    {
+     "text": "A client with depression who is improving, has no safety concerns and has been feeling lonely.",
+     "key": 1,
+     "why": "A client who is improving and has no safety risk may benefit from company in a shared room with a stable roommate."
+    },
+    {
+     "text": "A client who is very anxious and who is overwhelmed by noise and crowds, but who has no risk of harm.",
+     "key": 2,
+     "why": "A quiet room, away from busy areas, lowers the stimulation that increases the anxiety."
+    }
+   ],
+   "rationale": "Room assignments are made to protect safety and to support recovery. Clients at risk of self-harm or violence need close observation and usually a private room near the staff. Clients who are sensitive to stimulation need quiet, and stable clients may gain from company. The assignment is reviewed as the client's condition changes.",
+   "needsReview": false
+  },
+  {
+   "id": "q-psy-env-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-environment--p03",
+    "psychosocial-integrity--therapeutic-environment--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 4,
+   "stem": "A client has been admitted involuntarily to a psychiatric unit in a Canadian hospital and says, \"You can't keep me here! I have rights!\" Which response by the nurse is the most appropriate?",
+   "options": [
+    "\"You have rights, and I'll make sure that you are given a written notice of why you are here, how to speak with a lawyer and how to ask for a review.\"",
+    "\"The doctor decided that you must stay, and you have no right to leave while you are here, so I suggest that you just accept it.\"",
+    "\"You are right that you do have rights, but you will need to wait until the doctor makes rounds on Monday before anyone can explain them.\"",
+    "\"I understand that you are upset. It would be best not to discuss this until you have calmed down and are willing to cooperate with the team, and then we can talk about your rights.\""
+   ],
+   "optionRationales": [
+    "Correct. Under provincial mental health acts, an involuntary client has the right to be told the reasons, to have a lawyer and to ask for a review by a board. The nurse makes sure that these rights are given to him.",
+    "Incorrect. This is not accurate, because involuntary clients keep important rights, and it ignores the client's request for information.",
+    "Incorrect. A client must be told of the reasons for detention and of his rights promptly, and the nurse should not leave him without information for days.",
+    "Incorrect. Delaying the client's rights until he cooperates is not acceptable. His rights do not depend on his behaviour."
+   ],
+   "key": 0,
+   "rationale": "A client who is admitted involuntarily keeps his rights, which include being told the reasons, having access to a lawyer or rights adviser, being able to appeal to a review board and being treated in the least restrictive way. Note on regional practice: in Canada, involuntary admission is governed by provincial and territorial mental health acts (for example, forms, criteria such as danger to self or others or inability to care for self, time limits for the first assessment, and the review board process differ), while in the US each state has its own commitment laws. The nurse follows the act in force and the policy of the facility, and treats the client with respect.",
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Involuntary admission is governed by each province's or territory's mental health act (for example, the criteria, the forms, the time limits, and the rights of review are different). US rules are set by each state. Check the act where she will work."
+  }
+ ]
+}

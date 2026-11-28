@@ -16,17 +16,17 @@
    "stem": "A nurse is completing the admission assessment for a 72-year-old client with heart failure. The client says, \"My daughter knows what I want if I can't speak for myself, and she has papers that say she can decide for me.\" Which action should the nurse take next?",
    "options": [
     "Record in the chart that the client has a health care agent and continue the admission assessment.",
-    "Ask the client what the papers are called and what they say, and ask for a copy to be placed in the record.",
     "Tell the client that the daughter has no authority until a lawyer has reviewed the papers.",
-    "Ask the client to complete the facility's advance directive form today because the old papers may not be valid."
+    "Ask the client to complete the facility's advance directive form today because the old papers may not be valid.",
+    "Ask the client what the papers are called and what they say, and ask for a copy to be placed in the record."
    ],
    "optionRationales": [
     "Incorrect. The nurse has not seen the papers, so it is not known whether an agent was named, who it is, or what authority the agent has. Charting it as fact could lead staff to ask the wrong person to decide.",
-    "Correct. Assessing what the client knows, then getting the document, lets the team confirm the type of directive, who the agent is and what wishes are written down.",
     "Incorrect. The nurse does not decide the legal validity of the papers, and this statement could upset the client. Documents are reviewed under facility policy.",
-    "Incorrect. This assumes the existing papers are invalid without checking them and pressures the client. Offering information is fine, but it should not replace reviewing what the client already has."
+    "Incorrect. This assumes the existing papers are invalid without checking them and pressures the client. Offering information is fine, but it should not replace reviewing what the client already has.",
+    "Correct. Assessing what the client knows, then getting the document, lets the team confirm the type of directive, who the agent is and what wishes are written down."
    ],
-   "key": 1,
+   "key": 3,
    "rationale": "The first step is to assess what the client has and understands, then obtain the document so the team can follow the client's wishes. Assumptions and pressure are not appropriate.",
    "needsReview": false
   },
@@ -44,25 +44,25 @@
    "difficulty": 3,
    "stem": "A client who was just diagnosed with advanced chronic obstructive pulmonary disease asks the nurse what an advance directive is. Which statements should the nurse include in the teaching? Select all that apply.",
    "options": [
-    "It lets you state which treatments you would or would not want if you cannot speak for yourself.",
-    "You can name a person to make health care decisions for you if you lose the ability to decide.",
-    "You can change or cancel it at any time while you are able to make your own decisions.",
-    "It must be completed with a lawyer to be valid.",
     "Once you sign it, you will not receive any treatment at all.",
-    "There is no need to give a copy to your care team or your family."
+    "You can name a person to make health care decisions for you if you lose the ability to decide.",
+    "It must be completed with a lawyer to be valid.",
+    "There is no need to give a copy to your care team or your family.",
+    "You can change or cancel it at any time while you are able to make your own decisions.",
+    "It lets you state which treatments you would or would not want if you cannot speak for yourself."
    ],
    "optionRationales": [
-    "Correct. This is the main purpose of a living will / advance care plan.",
-    "Correct. A health care agent (substitute decision-maker) can be named in a directive.",
-    "Correct. A capable client can revise or revoke a directive whenever they wish.",
-    "Incorrect. A lawyer is usually not required. Requirements such as witnesses depend on local law, and the social worker or facility can provide the correct form.",
     "Incorrect. A directive describes the treatments a client does and does not want. Comfort measures, pain relief and wanted treatments continue.",
-    "Incorrect. A directive cannot guide care if the team and family do not know it exists or where it is kept."
+    "Correct. A health care agent (substitute decision-maker) can be named in a directive.",
+    "Incorrect. A lawyer is usually not required. Requirements such as witnesses depend on local law, and the social worker or facility can provide the correct form.",
+    "Incorrect. A directive cannot guide care if the team and family do not know it exists or where it is kept.",
+    "Correct. A capable client can revise or revoke a directive whenever they wish.",
+    "Correct. This is the main purpose of a living will / advance care plan."
    ],
    "key": [
-    0,
     1,
-    2
+    4,
+    5
    ],
    "rationale": "Teaching about advance directives covers their purpose, naming an agent and the client's right to change them, and encourages the client to share copies with the care team and family.",
    "needsReview": false
@@ -85,7 +85,7 @@
     {
      "options": [
       "ask the provider to review the directive and write a code status order that matches it",
-      "assume the client is a full code until a family member confirms the directive",
+      "assume the client is a full code until a family member confirms the directive and the provider has seen it",
       "tell the client that the directive does not apply in hospital"
      ],
      "key": 0,
@@ -94,7 +94,7 @@
     {
      "options": [
       "document the directive and the code status in the plan of care and report it at handoff",
-      "keep the directive in the client's belongings so that it stays private",
+      "keep the directive in the client's belongings so that it stays private and is not seen by staff who do not need it",
       "ask the family to decide whether the directive should be followed"
      ],
      "key": 0,
@@ -166,18 +166,18 @@
    "difficulty": 2,
    "stem": "A client scheduled for knee surgery tomorrow tells the nurse, \"I'm not sure I want this operation, but the surgeon said it is my best option.\" The client has already signed the consent form. What is the nurse's best action?",
    "options": [
-    "Remind the client that the form is signed and that the operating room is booked.",
-    "Tell the client that surgeons know best and that most clients do well.",
+    "Remind the client that the form is already signed and that the operating room is booked for the morning, so the plan should go ahead.",
     "Tell the surgeon about the client's concerns and ask the surgeon to speak with the client before the surgery.",
+    "Tell the client that surgeons know best and that most clients do well.",
     "Cancel the surgery in the scheduling system."
    ],
    "optionRationales": [
     "Incorrect. A signed form does not end the client's right to change their mind. This response pressures the client.",
-    "Incorrect. This is false reassurance and dismisses the client's concerns.",
     "Correct. As the client's advocate, the nurse makes sure the concerns reach the provider so the client can ask questions, hear the options again and make an informed decision.",
+    "Incorrect. This is false reassurance and dismisses the client's concerns.",
     "Incorrect. Cancelling a procedure is not the nurse's role. The client decides whether to go ahead, and the nurse makes sure the client's concerns are heard."
    ],
-   "key": 2,
+   "key": 1,
    "rationale": "Advocacy means making sure the client's voice is heard and that the client has the information needed to decide, without taking the decision away from the client.",
    "needsReview": false
   },
@@ -195,25 +195,25 @@
    "difficulty": 3,
    "stem": "A 56-year-old client with newly diagnosed stage III colon cancer tells the nurse that she wants to try changes to her diet and does not want chemotherapy. Which actions by the nurse respect the client's right to decide while supporting her? Select all that apply.",
    "options": [
-    "Ask the client what she understands about her diagnosis and the treatment options.",
+    "Document the client's decision and the reasons she gave.",
+    "Give accurate information about the options, including benefits and risks, without pressure.",
     "Tell the oncologist about the client's decision so the options can be discussed again.",
     "Tell the client that refusing chemotherapy is irresponsible.",
-    "Give accurate information about the options, including benefits and risks, without pressure.",
     "Ask the family to persuade the client to accept chemotherapy.",
-    "Document the client's decision and the reasons she gave."
+    "Ask the client what she understands about her diagnosis and the treatment options."
    ],
    "optionRationales": [
-    "Correct. Finding out what the client understands shows what information she still needs.",
+    "Correct. Documentation keeps the whole team informed of the client's wishes.",
+    "Correct. Clients can only make informed decisions when the information is accurate and balanced.",
     "Correct. The provider can explain benefits and risks, and the plan can be reviewed together.",
     "Incorrect. Judging the client is not therapeutic and does not respect her right to decide.",
-    "Correct. Clients can only make informed decisions when the information is accurate and balanced.",
     "Incorrect. Using family to pressure a capable client undermines her autonomy.",
-    "Correct. Documentation keeps the whole team informed of the client's wishes."
+    "Correct. Finding out what the client understands shows what information she still needs."
    ],
    "key": [
     0,
     1,
-    3,
+    2,
     5
    ],
    "rationale": "The nurse supports informed decision-making by exploring understanding, giving balanced information, involving the provider and documenting, while respecting the client's decision.",
@@ -353,18 +353,18 @@
    "difficulty": 2,
    "stem": "The registered nurse (RN) is making assignments for the day shift. Which client is the most appropriate to assign to an unregulated care provider (UCP)?",
    "options": [
+    "A client 3 days after knee replacement who is stable and needs help to bathe and walk to the bathroom.",
     "A client admitted 1 hour ago with chest pain who needs a baseline assessment and a 12-lead electrocardiogram.",
     "A client receiving the first unit of a blood transfusion who needs frequent monitoring.",
-    "A client 3 days after knee replacement who is stable and needs help to bathe and walk to the bathroom.",
     "A client with a new tracheostomy who needs suctioning and teaching about home care."
    ],
    "optionRationales": [
+    "Correct. Hygiene and mobility help for a stable client with predictable needs is within a UCP's skills. The RN remains accountable and supervises.",
     "Incorrect. A new, possibly unstable condition needs the assessment and judgment of an RN.",
     "Incorrect. Watching for transfusion reactions requires nursing assessment and judgment, especially at the start.",
-    "Correct. Hygiene and mobility help for a stable client with predictable needs is within a UCP's skills. The RN remains accountable and supervises.",
     "Incorrect. Airway care and teaching require a regulated nurse, and the airway can become unstable quickly."
    ],
-   "key": 2,
+   "key": 0,
    "rationale": "Tasks are assigned to UCPs for stable clients with predictable outcomes. Assessment, teaching, unstable clients and tasks needing nursing judgment stay with the RN.",
    "needsReview": false
   },
@@ -382,24 +382,24 @@
    "difficulty": 4,
    "stem": "Which statements by a registered nurse show correct use of the rights of delegation? Select all that apply.",
    "options": [
-    "\"I will ask the UCP to measure and record the vital signs of this stable client and to report any value outside the range I gave.\"",
-    "\"I'm short of time, so I'll delegate the task even though the UCP has not been trained to do it.\"",
     "\"I will check with the LPN at midday to see how the dressing changes are going.\"",
+    "\"I will explain what to do, how and by when, and what to report.\"",
+    "\"I'm short of time, so I'll delegate the task even though the UCP has not been trained to do it.\"",
     "\"The UCP did this task on another unit, so I don't need to check that she is competent here.\"",
     "\"I delegated the teaching about a new insulin regimen to the UCP.\"",
-    "\"I will explain what to do, how and by when, and what to report.\""
+    "\"I will ask the UCP to measure and record the vital signs of this stable client and to report any value outside the range I gave.\""
    ],
    "optionRationales": [
-    "Correct. This is the right task, for the right circumstances, with the right direction and communication.",
-    "Incorrect. The right person must have the competence for the task. Lack of time does not make an untrained delegation safe.",
     "Correct. This is the right supervision and evaluation.",
+    "Correct. This is the right direction and communication.",
+    "Incorrect. The right person must have the competence for the task. Lack of time does not make an untrained delegation safe.",
     "Incorrect. The RN confirms competence and what the facility allows. Prior experience elsewhere is not enough.",
     "Incorrect. Teaching new content requires nursing knowledge and judgment and cannot be delegated to a UCP.",
-    "Correct. This is the right direction and communication."
+    "Correct. This is the right task, for the right circumstances, with the right direction and communication."
    ],
    "key": [
     0,
-    2,
+    1,
     5
    ],
    "rationale": "The rights of delegation include the right task, circumstances, person, direction/communication and supervision/evaluation. The RN stays accountable for the outcome.",
@@ -516,18 +516,18 @@
    "difficulty": 2,
    "stem": "A 78-year-old client who lives alone is being discharged home tomorrow after hip fracture repair and will use a walker. Which nurse action best prepares the client for discharge?",
    "options": [
-    "Give the client the printed instructions and ask the client to read them at home.",
-    "Review the discharge instructions with the client, and ask the client to explain them back and to show safe walker use.",
+    "Give the client the printed instructions and a telephone number to call, and ask the client to read them carefully at home before the first follow-up visit.",
     "Tell the client that the case manager will arrange everything, so no teaching is needed.",
+    "Review the discharge instructions with the client, and ask the client to explain them back and to show safe walker use.",
     "Review the instructions with the client's neighbour because the client seems tired."
    ],
    "optionRationales": [
     "Incorrect. Reading alone does not confirm understanding, and the client may have questions that cannot be answered at home.",
-    "Correct. Teach-back and demonstration confirm that the client understands and can perform the skills.",
     "Incorrect. The case manager coordinates services, but the nurse still teaches the client about the care.",
+    "Correct. Teach-back and demonstration confirm that the client understands and can perform the skills.",
     "Incorrect. The client is the learner, and sharing information with a neighbour needs the client's permission. Teaching can be broken into shorter sessions instead."
    ],
-   "key": 1,
+   "key": 2,
    "rationale": "Discharge teaching should be individualized to the client and verified with teach-back or demonstration.",
    "needsReview": false
   },
@@ -545,26 +545,26 @@
    "difficulty": 3,
    "stem": "An 84-year-old client who lives alone will be discharged after a mild stroke that left mild left-sided weakness. The client's goal is to stay independent at home. Which resources should the nurse explore with the client and the team? Select all that apply.",
    "options": [
-    "Home care nursing and personal-support services",
     "An occupational therapy home safety assessment",
+    "Home care nursing and personal-support services",
+    "Advice to avoid all daily activities so that falls cannot happen",
     "A community meal delivery program",
     "Immediate placement in a long-term care home without discussing it with the client",
-    "A personal emergency response (medical alert) device",
-    "Advice to avoid all daily activities so that falls cannot happen"
+    "A personal emergency response (medical alert) device"
    ],
    "optionRationales": [
-    "Correct. These can support medications, monitoring and personal care at home.",
     "Correct. It identifies hazards and equipment that allow safe independence.",
+    "Correct. These can support medications, monitoring and personal care at home.",
+    "Incorrect. Avoiding all activity causes weakness and loss of independence. The goal is safe activity.",
     "Correct. It helps maintain nutrition if shopping and cooking are difficult.",
     "Incorrect. The client's goal is independence, and the client has the right to take part in the decision.",
-    "Correct. It lets a client who lives alone call for help quickly after a fall or new symptoms.",
-    "Incorrect. Avoiding all activity causes weakness and loss of independence. The goal is safe activity."
+    "Correct. It lets a client who lives alone call for help quickly after a fall or new symptoms."
    ],
    "key": [
     0,
     1,
-    2,
-    4
+    3,
+    5
    ],
    "rationale": "Case management explores resources that help the client reach the goal of independence safely, while involving the client in each decision.",
    "needsReview": false
@@ -594,11 +594,11 @@
     },
     {
      "options": [
-      "report the findings and work with the provider and the wound care nurse to revise the plan",
       "wait another week before reporting the changes",
-      "document that the client is not following the plan"
+      "document that the client is not following the plan and ask the nurse on the next shift to follow up, as the client is not cooperating",
+      "report the findings and work with the provider and the wound care nurse to revise the plan"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Evaluating and updating the plan involves reporting the findings and collaborating with the team. Waiting delays treatment, and blaming the client is not supported by the data."
     }
    ],
@@ -687,17 +687,17 @@
    "stem": "A competent client who is scheduled to receive a blood transfusion tells the nurse, \"I don't want the blood.\" The nurse has already explained the benefits. What should the nurse do first?",
    "options": [
     "Start the transfusion because the provider ordered it.",
-    "Ask about the reasons for refusing, make sure the client understands the risks of refusing, and then notify the provider.",
-    "Ask the client's family to persuade the client to accept the transfusion.",
-    "Document the refusal and tell the client that no other care will be given."
+    "Ask the client's family to speak to the client and persuade the client to accept the transfusion, since the provider ordered it for the client's own good.",
+    "Document the refusal and tell the client that no other care will be given.",
+    "Ask about the reasons for refusing, make sure the client understands the risks of refusing, and then notify the provider."
    ],
    "optionRationales": [
     "Incorrect. A competent client has the right to refuse treatment. Giving a treatment against the client's wishes is a violation of the client's rights.",
-    "Correct. The nurse respects the refusal, checks that the decision is informed and makes sure the provider knows so that the options and plan can be reviewed.",
     "Incorrect. Using family to pressure a competent client undermines the client's autonomy.",
-    "Incorrect. Refusing one treatment does not mean the client loses other care, and the provider must be told."
+    "Incorrect. Refusing one treatment does not mean the client loses other care, and the provider must be told.",
+    "Correct. The nurse respects the refusal, checks that the decision is informed and makes sure the provider knows so that the options and plan can be reviewed."
    ],
-   "key": 1,
+   "key": 3,
    "rationale": "Competent clients have the right to refuse treatment. The nurse explores the reasons, confirms understanding of the consequences, informs the provider and documents.",
    "needsReview": false
   },
@@ -715,26 +715,26 @@
    "difficulty": 2,
    "stem": "A nurse is orienting a newly admitted client to the unit. Which client rights should the nurse include? Select all that apply.",
    "options": [
+    "To be told that they must accept every treatment that is ordered",
+    "To receive any medication they request, whenever they request it",
+    "To have privacy and the confidentiality of their health information protected",
     "To receive respectful care that is free from discrimination",
     "To ask to see their health record and request a copy, following facility policy",
-    "To refuse a treatment and be told what could happen if they refuse",
-    "To have privacy and the confidentiality of their health information protected",
-    "To be told that they must accept every treatment that is ordered",
-    "To receive any medication they request, whenever they request it"
+    "To refuse a treatment and be told what could happen if they refuse"
    ],
    "optionRationales": [
+    "Incorrect. Competent clients can decline treatments.",
+    "Incorrect. Medications are given on a provider's order and when safe and appropriate.",
+    "Correct. Privacy and confidentiality are basic rights.",
     "Correct. All clients have the right to respectful care.",
     "Correct. Clients have a right of access to their own health information.",
-    "Correct. Refusal and information about the consequences are part of informed decision-making.",
-    "Correct. Privacy and confidentiality are basic rights.",
-    "Incorrect. Competent clients can decline treatments.",
-    "Incorrect. Medications are given on a provider's order and when safe and appropriate."
+    "Correct. Refusal and information about the consequences are part of informed decision-making."
    ],
    "key": [
-    0,
-    1,
     2,
-    3
+    3,
+    4,
+    5
    ],
    "rationale": "Client rights include respectful care, access to their record, the right to refuse treatment with information about the consequences, and privacy.",
    "needsReview": false
@@ -803,11 +803,11 @@
    "blanks": [
     {
      "options": [
+      "explain that insulin is the only option and that he must agree, because it is the safest treatment for his condition and the provider has ordered it",
       "explore the client's concerns and give information about the options, including lifestyle changes and medicines other than insulin",
-      "explain that insulin is the only option and that he must agree",
       "tell the client that he has no choice in his care"
      ],
-     "key": 0,
+     "key": 1,
      "why": "Discussing options with the client respects his right to take part in decisions. Type 2 diabetes can often be treated with lifestyle changes and other medicines, so insulin is not the only option. Telling him he must agree or has no choice violates his rights."
     },
     {
@@ -837,18 +837,18 @@
    "difficulty": 3,
    "stem": "A client who had a total knee replacement yesterday has a provider order: \"Out of bed to chair three times daily.\" The physiotherapist's note says: \"Client to stay on bedrest until the surgeon reviews today's knee x-ray.\" What should the nurse do first?",
    "options": [
-    "Follow the provider's order because it is an order.",
-    "Follow the physiotherapist's note because it was written most recently.",
     "Clarify the conflicting instructions with the provider and the physiotherapist before getting the client up.",
+    "Follow the provider's order as it is written, because orders from a provider always take priority over the notes of other team members.",
+    "Follow the physiotherapist's note because it was written most recently.",
     "Ask the client which instruction the client prefers."
    ],
    "optionRationales": [
+    "Correct. Reviewing the plan across disciplines means resolving conflicts before acting so the client stays safe and care is consistent.",
     "Incorrect. The conflict could mean new information has changed the plan, and getting the client up could cause harm.",
     "Incorrect. The physiotherapist's note is not a replacement for the provider's order.",
-    "Correct. Reviewing the plan across disciplines means resolving conflicts before acting so the client stays safe and care is consistent.",
     "Incorrect. The client cannot be expected to resolve a conflict between the team's instructions."
    ],
-   "key": 2,
+   "key": 0,
    "rationale": "The nurse reviews the plan of care for consistency across disciplines and clarifies conflicts with the people involved before acting.",
    "needsReview": false
   },
@@ -866,26 +866,26 @@
    "difficulty": 3,
    "stem": "A nurse is giving report to the pharmacist about a client who is about to start warfarin. Which information is significant to share? Select all that apply.",
    "options": [
-    "Current prescription medicines, over-the-counter products and herbal supplements",
     "Known drug allergies",
-    "The most recent INR (international normalized ratio) result and any history of bleeding",
-    "How much leafy green vegetable (a source of vitamin K) the client usually eats",
     "The client's religion",
-    "The names of the client's visitors this week"
+    "The names of the client's visitors this week",
+    "Current prescription medicines, over-the-counter products and herbal supplements",
+    "How much leafy green vegetable (a source of vitamin K) the client usually eats",
+    "The most recent INR (international normalized ratio) result and any history of bleeding"
    ],
    "optionRationales": [
-    "Correct. The pharmacist needs this to check for drug interactions with warfarin.",
     "Correct. Allergies are essential for medication safety.",
-    "Correct. The baseline INR and bleeding history affect dosing and risk.",
-    "Correct. Vitamin K intake affects how warfarin works.",
     "Incorrect. This does not affect the medication review unless it affects treatment choices the client has stated.",
-    "Incorrect. This is not relevant to the medication review and is private information."
+    "Incorrect. This is not relevant to the medication review and is private information.",
+    "Correct. The pharmacist needs this to check for drug interactions with warfarin.",
+    "Correct. Vitamin K intake affects how warfarin works.",
+    "Correct. The baseline INR and bleeding history affect dosing and risk."
    ],
    "key": [
     0,
-    1,
-    2,
-    3
+    3,
+    4,
+    5
    ],
    "rationale": "Information shared with another discipline should be relevant to the question being asked. For warfarin, that includes interacting medicines, allergies, INR, bleeding risk and diet.",
    "needsReview": false
@@ -962,20 +962,20 @@
    "blanks": [
     {
      "options": [
-      "request an interdisciplinary team conference",
       "wait until discharge day to share the concerns",
+      "request an interdisciplinary team conference",
       "ask each discipline to contact the family separately"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A client with complex needs and conflicting instructions needs the whole team together. Waiting for discharge is too late, and separate calls to the family add to the confusion."
     },
     {
      "options": [
-      "agree on common goals and a coordinated plan of care",
       "decide which discipline is responsible for the mistake",
-      "write separate plans with no shared goals"
+      "write separate plans with no shared goals",
+      "agree on common goals and a coordinated plan of care"
      ],
-     "key": 0,
+     "key": 2,
      "why": "A conference allows the team to agree on shared goals. Assigning blame does not help the client, and separate plans are what caused the conflict."
     }
    ],
@@ -997,17 +997,17 @@
    "stem": "Two unregulated care providers (UCPs) argue loudly in the hallway about who should answer a call light. Clients can hear them. What should the charge nurse do first?",
    "options": [
     "Write up both UCPs for disciplinary action right away.",
-    "Ignore the argument because they will probably settle it themselves.",
-    "Announce a new assignment sheet at the next report.",
-    "Ask both to step into a private area and have each describe the problem calmly."
+    "Ignore the argument for now, because the two of them will probably settle it between themselves once they have cooled down.",
+    "Ask both to step into a private area and have each describe the problem calmly.",
+    "Announce a new assignment sheet at the next report."
    ],
    "optionRationales": [
     "Incorrect. Discipline may be needed later, but jumping to it skips the chance to understand the problem and solve it.",
     "Incorrect. Ignoring conflict allows it to continue and disturbs clients.",
-    "Incorrect. This does not stop the present conflict and may not address its cause.",
-    "Correct. Moving the conflict away from clients and letting each person speak starts the process of understanding and resolving it."
+    "Correct. Moving the conflict away from clients and letting each person speak starts the process of understanding and resolving it.",
+    "Incorrect. This does not stop the present conflict and may not address its cause."
    ],
-   "key": 3,
+   "key": 2,
    "rationale": "The first step in managing conflict is to stop disruption in front of clients and give each person a chance to describe the problem in private.",
    "needsReview": false
   },
@@ -1026,24 +1026,24 @@
    "stem": "A new graduate nurse asks about the roles of the health care team. Which statements are accurate? Select all that apply.",
    "options": [
     "The charge nurse coordinates assignments and helps resolve staffing problems during the shift.",
-    "The case manager helps plan discharge and arranges community services.",
+    "The RN remains accountable for the outcome of care that the RN delegates.",
     "The unregulated care provider is responsible for developing the nursing care plan.",
-    "The pharmacist reviews medication orders for dosing and interactions.",
     "The social worker is responsible for prescribing medications.",
-    "The RN remains accountable for the outcome of care that the RN delegates."
+    "The case manager helps plan discharge and arranges community services.",
+    "The pharmacist reviews medication orders for dosing and interactions."
    ],
    "optionRationales": [
     "Correct. This is a core role of the charge nurse.",
-    "Correct. Case managers coordinate care transitions and resources.",
+    "Correct. Delegation does not remove the RN's accountability.",
     "Incorrect. Planning care is an RN responsibility.",
-    "Correct. Pharmacists check orders for safety.",
     "Incorrect. Social workers help with psychosocial and community needs and do not prescribe medications.",
-    "Correct. Delegation does not remove the RN's accountability."
+    "Correct. Case managers coordinate care transitions and resources.",
+    "Correct. Pharmacists check orders for safety."
    ],
    "key": [
     0,
     1,
-    3,
+    4,
     5
    ],
    "rationale": "Knowing each team member's role allows the nurse to assign, refer and delegate correctly.",
@@ -1223,23 +1223,23 @@
    "stem": "During orientation, the nurse asks a new graduate to explain confidentiality. Which statements show understanding? Select all that apply.",
    "options": [
     "\"I will only open the records of clients I'm caring for or have a work reason to review.\"",
+    "\"I can give lab results to a neighbour who calls and says they are a close friend.\"",
     "\"I will log off the computer whenever I leave the workstation.\"",
-    "\"I can talk about a client's diagnosis in the elevator if I don't use the name.\"",
     "\"I can look at a coworker's health record if I'm worried about them.\"",
     "\"I will share information with a client's family only with the client's permission or as policy allows.\"",
-    "\"I can give lab results to a neighbour who calls and says they are a close friend.\""
+    "\"I can talk about a client's diagnosis in the elevator if I don't use the name.\""
    ],
    "optionRationales": [
     "Correct. Access is limited to what is needed for care or work.",
+    "Incorrect. A caller is not entitled to the information without the client's consent.",
     "Correct. This prevents others from seeing client information.",
-    "Incorrect. Others may overhear, and details can identify the client.",
     "Incorrect. Access without a work reason is a breach, even with good intentions.",
     "Correct. Sharing depends on consent and policy.",
-    "Incorrect. A caller is not entitled to the information without the client's consent."
+    "Incorrect. Others may overhear, and details can identify the client."
    ],
    "key": [
     0,
-    1,
+    2,
     4
    ],
    "rationale": "Staff confidentiality knowledge includes need-to-know access, protecting screens and public conversations, and sharing information only with consent or according to policy.",
@@ -1374,18 +1374,18 @@
    "difficulty": 2,
    "stem": "A client is being transferred from the emergency department to a medical unit. Which action by the sending nurse best supports a safe transfer?",
    "options": [
+    "Give a verbal report to the receiving nurse in a structured format, and send the transfer form and the current medication list with the client.",
     "Send the client to the unit with the chart and ask the porter to give the report to the unit clerk.",
     "Wait to give report until the client is settled so that the receiving nurse can ask questions then.",
-    "Give the client's family a summary and ask them to tell the receiving nurse.",
-    "Give a verbal report to the receiving nurse in a structured format, and send the transfer form and the current medication list with the client."
+    "Give the client's family a summary and ask them to tell the receiving nurse."
    ],
    "optionRationales": [
+    "Correct. A structured, nurse-to-nurse report with written documents supports continuity of care.",
     "Incorrect. Report must go from nurse to nurse, so questions can be asked and the information is understood.",
     "Incorrect. The receiving nurse needs key information before or when the client arrives, so care is not delayed.",
-    "Incorrect. Family members may leave out or misunderstand important details, and this is not a safe way to hand over care.",
-    "Correct. A structured, nurse-to-nurse report with written documents supports continuity of care."
+    "Incorrect. Family members may leave out or misunderstand important details, and this is not a safe way to hand over care."
    ],
-   "key": 3,
+   "key": 0,
    "rationale": "A safe transfer includes a structured verbal report between nurses and written documents that go with the client.",
    "needsReview": false
   },
@@ -1415,11 +1415,11 @@
     },
     {
      "options": [
-      "0.125 mg",
       ".125 mg",
-      "0.1250 mg"
+      "0.1250 mg",
+      "0.125 mg"
      ],
-     "key": 0,
+     "key": 2,
      "why": "A leading zero is used before a decimal point, because \".125\" could be misread as 125. A trailing zero is not used, because it can make a dose look 10 times larger when the decimal point is missed."
     }
    ],
@@ -1481,26 +1481,26 @@
    "difficulty": 4,
    "stem": "At the start of the day shift, the night nurse reports: \"The potassium result of 3.1 mmol/L [3.1 mEq/L] came back at 05:30. I paged the provider twice and have not had a callback. The client also asked to see the chaplain.\" Which actions should the day nurse take? Select all that apply.",
    "options": [
+    "Ask the client about the request and arrange a visit from the chaplain.",
+    "Assume the night nurse resolved the issues before leaving.",
     "Contact the provider again about the potassium result and document the communication.",
     "Use the chain of command if the provider still does not respond in a timely way.",
     "Wait for the provider to call back because the night shift already paged.",
-    "Ask the client about the request and arrange a visit from the chaplain.",
-    "Document the follow-up actions and who was notified.",
-    "Assume the night nurse resolved the issues before leaving."
+    "Document the follow-up actions and who was notified."
    ],
    "optionRationales": [
+    "Correct. A client request is also an unresolved issue to be followed up.",
+    "Incorrect. The report states that the issues are not resolved.",
     "Correct. The abnormal laboratory result is an unresolved issue and needs a response.",
     "Correct. If a provider cannot be reached for an abnormal result, escalate according to policy.",
     "Incorrect. Waiting leaves a low potassium level unaddressed. The new nurse takes over the responsibility to follow up.",
-    "Correct. A client request is also an unresolved issue to be followed up.",
-    "Correct. Documentation supports continuity and shows what was done.",
-    "Incorrect. The report states that the issues are not resolved."
+    "Correct. Documentation supports continuity and shows what was done."
    ],
    "key": [
     0,
-    1,
+    2,
     3,
-    4
+    5
    ],
    "rationale": "Handoff often includes unresolved issues. The receiving nurse follows up on them, escalates when needed and documents.",
    "needsReview": false
@@ -1595,55 +1595,55 @@
    "condition": {
     "prompt": "Condition most likely experienced by the client",
     "options": [
-     "Hypovolemic shock from hemorrhage",
      "Surgical site infection",
+     "Hypovolemic shock from hemorrhage",
      "Pulmonary embolism"
     ],
-    "key": 0,
+    "key": 1,
     "optionRationales": [
-     "Correct. Low blood pressure, fast heart rate, cool clammy skin, low urine output and a blood-soaked dressing point to blood loss.",
      "Incorrect. Infection causes fever and takes days to develop, not 6 hours after surgery with bright red bleeding.",
+     "Correct. Low blood pressure, fast heart rate, cool clammy skin, low urine output and a blood-soaked dressing point to blood loss.",
      "Incorrect. A pulmonary embolism would cause sudden shortness of breath and chest pain. It does not explain the blood-soaked dressing."
     ]
    },
    "actions": {
     "prompt": "Actions the nurse should take (select 2)",
     "options": [
-     "Notify the surgeon immediately using SBAR.",
-     "Make sure two large-bore IV lines are in place and prepare for fluid or blood product replacement.",
      "Give the prescribed oral analgesic and reassess in 1 hour.",
      "Help the client to walk to improve circulation.",
-     "Apply a warm compress to the abdomen."
+     "Apply a warm compress to the abdomen.",
+     "Notify the surgeon immediately using SBAR.",
+     "Make sure two large-bore IV lines are in place and prepare for fluid or blood product replacement."
     ],
     "keys": [
-     0,
-     1
+     3,
+     4
     ],
     "optionRationales": [
-     "Correct. Hemorrhage needs urgent provider intervention.",
-     "Correct. Fluid or blood replacement needs reliable IV access.",
      "Incorrect. Waiting an hour delays treatment of a life-threatening problem, and an oral drug is not appropriate for a client in shock.",
      "Incorrect. Activity increases oxygen demand and bleeding risk, and could cause collapse.",
-     "Incorrect. A warm compress does not treat bleeding and could increase blood flow to the area."
+     "Incorrect. A warm compress does not treat bleeding and could increase blood flow to the area.",
+     "Correct. Hemorrhage needs urgent provider intervention.",
+     "Correct. Fluid or blood replacement needs reliable IV access."
     ]
    },
    "parameters": {
     "prompt": "Parameters the nurse should monitor (select 2)",
     "options": [
+     "Bowel sounds",
      "Blood pressure and heart rate",
      "Urine output each hour",
-     "Bowel sounds",
      "Range of motion of the legs",
      "Appetite and meal intake"
     ],
     "keys": [
-     0,
-     1
+     1,
+     2
     ],
     "optionRationales": [
+     "Incorrect. Bowel sounds are not a priority in shock.",
      "Correct. These show whether circulation is improving or getting worse.",
      "Correct. Urine output reflects organ perfusion and the response to fluids.",
-     "Incorrect. Bowel sounds are not a priority in shock.",
      "Incorrect. Leg movement is not the focus of this problem.",
      "Incorrect. Appetite is not a priority while the client is in shock."
     ]
@@ -1789,18 +1789,18 @@
    "difficulty": 4,
    "stem": "A client with terminal cancer asks the nurse, \"Am I dying? Please tell me the truth.\" The client's adult children ask the nurse not to tell their parent the prognosis. Which response by the nurse is most consistent with the nursing code of ethics?",
    "options": [
-    "Follow the family's request so that the client is not upset.",
+    "Follow the family's request and say nothing about the diagnosis to the client, so that the client is not upset and the family keeps its trust in the team.",
     "Tell the client the prognosis directly, even though the provider has not discussed it.",
-    "Ask what the client wants to know, tell the provider so that honest information can be given, and offer to support the family during the discussion.",
-    "Refuse to care for the client until the family and the client agree."
+    "Refuse to care for the client until the family and the client agree.",
+    "Ask what the client wants to know, tell the provider so that honest information can be given, and offer to support the family during the discussion."
    ],
    "optionRationales": [
     "Incorrect. A client has the right to honest information about their own condition.",
     "Incorrect. The provider is responsible for discussing the diagnosis and prognosis. The nurse should not bypass this.",
-    "Correct. This respects the client's autonomy and right to the truth, involves the provider and supports the family.",
-    "Incorrect. Refusing care is abandonment and does not solve the problem."
+    "Incorrect. Refusing care is abandonment and does not solve the problem.",
+    "Correct. This respects the client's autonomy and right to the truth, involves the provider and supports the family."
    ],
-   "key": 2,
+   "key": 3,
    "rationale": "The code of ethics supports respect for the client's autonomy, honesty and support for families. The nurse makes sure the provider provides the information the client wants.",
    "needsReview": false
   },
@@ -1818,18 +1818,18 @@
    "difficulty": 3,
    "stem": "Which situations present an ethical dilemma for the nurse? Select all that apply.",
    "options": [
-    "A competent client refuses life-saving treatment, and the family begs the nurse to convince the client to accept it.",
-    "A client asks for a glass of water and the nurse brings it.",
     "Two critically ill clients both need the last available intensive care bed.",
+    "A client asks for a glass of water and the nurse brings it.",
+    "The family of a client who has lost capacity and has no directive disagrees about stopping a ventilator.",
     "A nurse gives a scheduled vitamin dose 15 minutes early.",
-    "The family of a client who has lost capacity and has no directive disagrees about stopping a ventilator."
+    "A competent client refuses life-saving treatment, and the family begs the nurse to convince the client to accept it."
    ],
    "optionRationales": [
-    "Correct. Respecting autonomy conflicts with the wish to prevent harm.",
-    "Incorrect. This is a routine request with no conflict of values.",
     "Correct. Fair distribution of a limited resource is an issue of justice.",
+    "Incorrect. This is a routine request with no conflict of values.",
+    "Correct. Competing values and unclear wishes create a dilemma that needs an ethics process.",
     "Incorrect. This is routine practice within the allowed time window.",
-    "Correct. Competing values and unclear wishes create a dilemma that needs an ethics process."
+    "Correct. Respecting autonomy conflicts with the wish to prevent harm."
    ],
    "key": [
     0,
@@ -1912,7 +1912,7 @@
     {
      "options": [
       "the plan respects the client's known values and the client's care needs are being met",
-      "only the family is satisfied with the plan",
+      "only the family and the nurses are satisfied with the plan, and the client has not been asked about it again",
       "the ethics committee has met"
      ],
      "key": 0,
@@ -1920,11 +1920,11 @@
     },
     {
      "options": [
-      "bring the concerns back to the ethics committee or the manager for review",
       "stop discussing the issue to avoid conflict",
-      "change the plan without consulting the team"
+      "change the plan without consulting the team",
+      "bring the concerns back to the ethics committee or the manager for review"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Unresolved concerns are escalated through the proper process. Avoiding the topic leaves the client at risk, and changing the plan alone bypasses the team."
     }
    ],
@@ -1946,17 +1946,17 @@
    "stem": "A 78-year-old client with advanced dementia cannot understand the risks and benefits of a planned, non-emergency feeding tube insertion. The client has no written advance directive. Who is the most appropriate person to give consent?",
    "options": [
     "The client, after the nurse explains the procedure again.",
-    "The nurse who is caring for the client.",
     "The substitute decision-maker identified under local law and facility policy.",
-    "The provider who will perform the procedure."
+    "The nurse who is caring for the client.",
+    "The provider who will perform the procedure, because the provider has the legal responsibility for the surgery."
    ],
    "optionRationales": [
     "Incorrect. The client lacks the capacity to understand, so consent from the client would not be informed.",
-    "Incorrect. Nurses do not consent on behalf of clients.",
     "Correct. When a client cannot consent, the legally authorized substitute decision-maker gives consent for the client.",
+    "Incorrect. Nurses do not consent on behalf of clients.",
     "Incorrect. The provider explains the procedure and obtains consent, but cannot consent on the client's behalf."
    ],
-   "key": 2,
+   "key": 1,
    "rationale": "When a client lacks capacity, the legally authorized substitute decision-maker (identified through law and facility policy) gives informed consent. Provincial rules may differ: in Canada, who may act as substitute decision-maker, and in what order, is set by provincial or territorial law and facility policy.",
    "needsReview": true,
    "reviewKind": "regional",
@@ -1978,24 +1978,24 @@
    "options": [
     "The client has the capacity to understand the information.",
     "The client is told the nature and purpose of the procedure.",
-    "The client is told the risks, benefits and alternatives, including no treatment.",
     "The client's decision is voluntary and free from pressure.",
+    "The nurse gives a personal opinion on which option is best, in place of the provider's explanation.",
     "The form is signed while the client is sedated.",
-    "The nurse gives a personal opinion on which option is best, in place of the provider's explanation."
+    "The client is told the risks, benefits and alternatives, including no treatment."
    ],
    "optionRationales": [
     "Correct. Without capacity, the client cannot give informed consent.",
     "Correct. The client must know what will be done and why.",
-    "Correct. This information is needed to make a choice.",
     "Correct. Consent given under pressure is not valid.",
+    "Incorrect. The provider explains the options. The nurse's personal opinion is not part of informed consent.",
     "Incorrect. A sedated client cannot understand or decide.",
-    "Incorrect. The provider explains the options. The nurse's personal opinion is not part of informed consent."
+    "Correct. This information is needed to make a choice."
    ],
    "key": [
     0,
     1,
     2,
-    3
+    5
    ],
    "rationale": "Valid informed consent requires capacity, adequate information on the procedure, risks, benefits and alternatives, and a voluntary decision.",
    "needsReview": false
@@ -2066,17 +2066,17 @@
    "blanks": [
     {
      "options": [
-      "the consent form and the bowel preparation instructions in Bengali, where available",
       "a shorter version of the English form",
-      "the client's visitor to translate the instructions"
+      "the consent form and the bowel preparation instructions in Bengali, where available",
+      "the client's visitor to translate the instructions, because the visitor speaks both languages and is at the bedside"
      ],
-     "key": 0,
+     "key": 1,
      "why": "Written materials in the client's language, when available, help the client understand. A shorter English form does not solve the language barrier, and a visitor may translate inaccurately."
     },
     {
      "options": [
       "a qualified interpreter to be present when the procedure is explained",
-      "the client to sign first and ask questions later",
+      "the client to sign first and ask questions later, so that the procedure is not delayed in the morning",
       "the client to read the English form alone"
      ],
      "key": 0,
@@ -2100,18 +2100,18 @@
    "difficulty": 2,
    "stem": "A nurse wants to know the current best practice for preventing catheter-associated urinary tract infections on the unit. Which resource is the best source?",
    "options": [
-    "A coworker's description of how she has always done it.",
     "The facility's policy and a current clinical practice guideline based on research evidence.",
+    "A coworker's detailed description of how she has always done it on this unit and of the good results that she has seen over many years.",
     "A news article about hospital infections.",
     "A post on an online forum for nurses."
    ],
    "optionRationales": [
-    "Incorrect. Habit is not evidence and may be out of date.",
     "Correct. Policies and evidence-based guidelines give current, reliable direction.",
+    "Incorrect. Habit is not evidence and may be out of date.",
     "Incorrect. News articles may be incomplete or inaccurate and are not clinical guidance.",
     "Incorrect. Forum posts are personal opinions without review for accuracy."
    ],
-   "key": 1,
+   "key": 0,
    "rationale": "Quality client care is supported by evidence-based research, current guidelines and facility policies and procedures.",
    "needsReview": false
   },
@@ -2132,24 +2132,24 @@
    "stem": "Which actions follow facility rules for accessing electronic health records? Select all that apply.",
    "options": [
     "Viewing the records only of clients the nurse is assigned to or has a work reason to review.",
-    "Locking the screen when stepping away from the computer.",
     "Logging in with the nurse's own username and password.",
     "Sharing a password with a student nurse who needs access for a short time.",
+    "Reporting suspected unauthorized access to the manager or the privacy officer.",
     "Looking up the record of a friend admitted to another unit to see how the friend is doing.",
-    "Reporting suspected unauthorized access to the manager or the privacy officer."
+    "Locking the screen when stepping away from the computer."
    ],
    "optionRationales": [
     "Correct. Access is limited to what is needed for care.",
-    "Correct. This prevents others from viewing client information.",
     "Correct. Individual log-ins make every entry traceable to the person who made it.",
     "Incorrect. Passwords are never shared. Students should use their own authorized access.",
+    "Correct. Suspected breaches must be reported.",
     "Incorrect. Access without a work reason is a breach, even if the nurse means well.",
-    "Correct. Suspected breaches must be reported."
+    "Correct. This prevents others from viewing client information."
    ],
    "key": [
     0,
     1,
-    2,
+    3,
     5
    ],
    "rationale": "Facility rules limit record access to care-related reasons, require individual log-ins and screen security, and require reporting suspected misuse.",
@@ -2276,18 +2276,18 @@
    "difficulty": 4,
    "stem": "The charge nurse asks a newly licensed RN to give a chemotherapy drug. The nurse has not completed the facility's required chemotherapy education and competency check. What should the nurse do?",
    "options": [
-    "Give the drug under the charge nurse's supervision because the charge nurse is responsible.",
-    "Decline to give the drug until the education and competency check are complete, explain why, and ask for another arrangement.",
+    "Give the drug under the charge nurse's supervision, because the charge nurse is responsible for the unit and for the competence of the staff.",
     "Give the drug after reading the label carefully.",
-    "Ask an unregulated care provider to give the drug."
+    "Ask an unregulated care provider to give the drug.",
+    "Decline to give the drug until the education and competency check are complete, explain why, and ask for another arrangement."
    ],
    "optionRationales": [
     "Incorrect. The nurse remains accountable for acts she performs. Without the required education and competency, the task is unsafe.",
-    "Correct. Recognizing one's own limitations and using resources protects the client and the nurse.",
     "Incorrect. Careful reading does not replace the required education and competency.",
-    "Incorrect. A UCP cannot give chemotherapy. Passing the task on is unsafe."
+    "Incorrect. A UCP cannot give chemotherapy. Passing the task on is unsafe.",
+    "Correct. Recognizing one's own limitations and using resources protects the client and the nurse."
    ],
-   "key": 1,
+   "key": 3,
    "rationale": "Nurses must practise within their competence and legal scope. When asked to do something they are not prepared for, they decline the task, explain why and seek help.",
    "needsReview": false
   },
@@ -2305,25 +2305,25 @@
    "difficulty": 3,
    "stem": "A community clinic nurse follows legal reporting requirements. Reporting rules are set by law and differ between provinces, territories and states, so the nurse follows local law and policy. Which situations typically require a report to the proper authority? Select all that apply.",
    "options": [
-    "A 6-year-old child with unexplained bruises in different stages of healing and a changing story from the caregiver.",
+    "A client with a common cold.",
     "A client diagnosed with active tuberculosis.",
     "A confirmed case of measles.",
-    "A client with a common cold.",
-    "A client with seasonal allergies.",
-    "A client with well-controlled hypertension."
+    "A client with well-controlled hypertension.",
+    "A 6-year-old child with unexplained bruises in different stages of healing and a changing story from the caregiver.",
+    "A client with seasonal allergies."
    ],
    "optionRationales": [
-    "Correct. Suspected child abuse or neglect must be reported.",
+    "Incorrect. A common cold is not a reportable condition.",
     "Correct. Tuberculosis is a reportable communicable disease.",
     "Correct. Measles is a reportable communicable disease.",
-    "Incorrect. A common cold is not a reportable condition.",
-    "Incorrect. This is not a reportable condition.",
-    "Incorrect. Hypertension is not a reportable condition."
+    "Incorrect. Hypertension is not a reportable condition.",
+    "Correct. Suspected child abuse or neglect must be reported.",
+    "Incorrect. This is not a reportable condition."
    ],
    "key": [
-    0,
     1,
-    2
+    2,
+    4
    ],
    "rationale": "Nurses must report conditions that the law requires, such as suspected child abuse or neglect and certain communicable diseases.",
    "needsReview": false
@@ -2394,20 +2394,20 @@
    "blanks": [
     {
      "options": [
+      "put the items in the client's pocket and tell no one, so that they stay with the client at all times",
       "list the valuables with another staff member as a witness and document them",
-      "put the items in the client's pocket and tell no one",
       "give the wallet to the first family member who asks"
      ],
-     "key": 0,
+     "key": 1,
      "why": "A witnessed list and documentation protect the client and the staff. Items left unrecorded can go missing, and giving valuables to someone who asks is not safe or authorized."
     },
     {
      "options": [
-      "secure them according to facility policy, for example in a locked safe, and document the transfer or give a receipt",
-      "leave them at the bedside where they are easy to find",
-      "take the ring home for safekeeping"
+      "leave them at the bedside, where they are easy to find, and remind the client to look after them during the stay in the hospital",
+      "take the ring home for safekeeping",
+      "secure them according to facility policy, for example in a locked safe, and document the transfer or give a receipt"
      ],
-     "key": 0,
+     "key": 2,
      "why": "Following policy for secure storage protects the client's property. Leaving items at the bedside risks loss, and taking items home is theft."
     }
    ],
@@ -2429,17 +2429,17 @@
    "stem": "Which is an example of a performance (quality) improvement activity?",
    "options": [
     "Blaming the nurse involved in a client fall and giving a warning.",
+    "Reviewing the unit's fall data, finding a pattern and testing a new hourly rounding process.",
     "Giving a client's morning medications as ordered.",
-    "Completing a client's morning hygiene.",
-    "Reviewing the unit's fall data, finding a pattern and testing a new hourly rounding process."
+    "Completing a client's morning hygiene."
    ],
    "optionRationales": [
     "Incorrect. Quality improvement looks at processes and systems. Blaming one person does not fix the cause.",
+    "Correct. Collecting data, identifying a problem and testing a change are quality improvement activities.",
     "Incorrect. This is routine care, not an improvement activity.",
-    "Incorrect. This is routine care, not an improvement activity.",
-    "Correct. Collecting data, identifying a problem and testing a change are quality improvement activities."
+    "Incorrect. This is routine care, not an improvement activity."
    ],
-   "key": 3,
+   "key": 1,
    "rationale": "Performance improvement uses data to find problems in care processes, tests changes and measures the results.",
    "needsReview": false
   },
@@ -2457,25 +2457,25 @@
    "difficulty": 3,
    "stem": "A nurse notices that near-miss medication errors have happened three times this month because two look-alike vials are stored side by side. Which actions are appropriate? Select all that apply.",
    "options": [
-    "Report each event through the facility's event reporting system without blaming anyone.",
-    "Tell the manager or the patient safety lead about the pattern.",
-    "Suggest storing the vials apart and adding warning labels.",
     "Rearrange the storage alone and tell nobody.",
+    "Report each event through the facility's event reporting system without blaming anyone.",
+    "Suggest storing the vials apart and adding warning labels.",
     "Say nothing because no client was harmed.",
-    "Post the name of the nurse who made the near miss on the unit board."
+    "Post the name of the nurse who made the near miss on the unit board.",
+    "Tell the manager or the patient safety lead about the pattern."
    ],
    "optionRationales": [
-    "Correct. Reports allow the organization to see patterns and fix the cause.",
-    "Correct. Repeated events should be brought to the people who can change the process.",
-    "Correct. Practical suggestions help prevent future errors.",
     "Incorrect. Changes made without a process or communication may cause new problems.",
+    "Correct. Reports allow the organization to see patterns and fix the cause.",
+    "Correct. Practical suggestions help prevent future errors.",
     "Incorrect. Near misses are warnings, and reporting them prevents harm.",
-    "Incorrect. Quality improvement is not about blame, and this breaches confidentiality and a just culture."
+    "Incorrect. Quality improvement is not about blame, and this breaches confidentiality and a just culture.",
+    "Correct. Repeated events should be brought to the people who can change the process."
    ],
    "key": [
-    0,
     1,
-    2
+    2,
+    5
    ],
    "rationale": "Nurses report care issues, including near misses, to the appropriate personnel so that the system can be improved.",
    "needsReview": false
@@ -2611,17 +2611,17 @@
    "stem": "A client's venous leg ulcer has not improved after 6 weeks of standard dressings. The nurse thinks a wound care specialist is needed. What is the nurse's best next step?",
    "options": [
     "Tell the client to arrange a private appointment with a wound clinic.",
-    "Discuss the findings with the provider and get an order for a referral to the wound care specialist, following facility policy.",
     "Send the client to the clinic without an order.",
+    "Discuss the findings with the provider and get an order for a referral to the wound care specialist, following facility policy.",
     "Wait until the ulcer gets worse before asking for help."
    ],
    "optionRationales": [
     "Incorrect. The nurse should arrange the referral through the care team so care is coordinated.",
-    "Correct. The nurse assesses the need for the referral and obtains the necessary order.",
     "Incorrect. Many referrals require an order, and sending without one may not be accepted.",
+    "Correct. The nurse assesses the need for the referral and obtains the necessary order.",
     "Incorrect. Waiting delays treatment and risks complications."
    ],
-   "key": 1,
+   "key": 2,
    "rationale": "When a client needs more specialized help, the nurse assesses the need, discusses it with the provider and obtains the order needed for the referral.",
    "needsReview": false
   },
@@ -2640,25 +2640,25 @@
    "stem": "A nurse prepares a referral for home nursing visits after a client's discharge. Which items should be included? Select all that apply.",
    "options": [
     "A completed referral form that states the reason for the referral.",
-    "The current medication list and allergies.",
     "The discharge summary with the client's care needs, such as wound care instructions.",
-    "The client's contact details and consent to share information.",
+    "The current medication list and allergies.",
+    "Unrelated records from a pregnancy 30 years ago.",
     "The nurse's personal notes about an unrelated disagreement between family members.",
-    "Unrelated records from a pregnancy 30 years ago."
+    "The client's contact details and consent to share information."
    ],
    "optionRationales": [
     "Correct. The receiving service needs to know why the client is being referred.",
-    "Correct. This is needed for safe home care.",
     "Correct. It tells the receiving service what care to provide.",
-    "Correct. The agency must be able to reach the client, and information is shared with consent.",
+    "Correct. This is needed for safe home care.",
+    "Incorrect. Only information relevant to the referral should be shared.",
     "Incorrect. Personal and unrelated information does not belong in a referral.",
-    "Incorrect. Only information relevant to the referral should be shared."
+    "Correct. The agency must be able to reach the client, and information is shared with consent."
    ],
    "key": [
     0,
     1,
     2,
-    3
+    5
    ],
    "rationale": "A referral includes the documents the receiving service needs, and only what is relevant, with the client's consent.",
    "needsReview": false

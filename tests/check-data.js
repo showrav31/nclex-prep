@@ -377,5 +377,47 @@ const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
 const files = JSON.parse(sw.match(/const FILES = (\[[\s\S]*?\]);/)[1].replace(/,\s*\]/, "]"));
 files.filter(f => f !== "./").forEach(f => { if (!fs.existsSync(path.join(root, f))) errors.push(`sw.js caches missing file ${f}`); });
 
+// ---- answer patterns: a student must not be able to score by guessing "the longest one" or "always B".
+// Single-answer questions are the mcq questions (new format and the older data/questions.json). For the whole bank, and for every file with at least
+// AP_FILE_MIN of them, the right answer may sit in the same position (A, B, C ...) in at most 40% of the questions, and may be the longest option
+// (a tie for longest counts) in at most 40%. Every drop-down box is checked the same way (for length only a strictly longest option counts). Select-all-that-apply questions must not always have
+// the right answers as the first options. Fix a failing file with "node tests/shuffle-options.js <file>" (positions) or by rewording options (length).
+const AP_MAX = 0.4, AP_FILE_MIN = 10, AP_SATA_PREFIX_MAX = 0.4;
+const apPools = { mcq: {}, blanks: {}, sata: {} };
+const apAdd = (pool, src, item) => { (apPools[pool][src] = apPools[pool][src] || []).push(item); };
+const isLongest = (lens, key) => lens[key] >= Math.max(...lens);
+const isStrictlyLongest = (lens, key) => lens.every((l, i) => i === key || lens[key] > l); // drop-down boxes: a tie does not count (number boxes such as "5 / 6 / 8" tie by nature)
+fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).forEach(f => {
+  JSON.parse(fs.readFileSync(path.join(root, "data/questions", f), "utf8")).questions.forEach(q => {
+    if (q.type === "mcq") apAdd("mcq", f, { id: q.id, n: q.options.length, key: q.key, longest: isLongest(q.options.map(o => o.length), q.key) });
+    if (q.type === "dropdown") q.blanks.forEach((b, i) => apAdd("blanks", f, { id: q.id + " box " + (i + 1), n: b.options.length, key: b.key, longest: isStrictlyLongest(b.options.map(o => o.length), b.key) }));
+    if (q.type === "sata") apAdd("sata", f, { id: q.id, prefix: q.key.slice().sort((x, y) => x - y).every((k, i) => k === i) });
+  });
+});
+JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")).questions.forEach(q => {
+  if (q.type === "mcq") apAdd("mcq", "questions.json", { id: q.id, n: q.options.length, key: q.answer[0], longest: isLongest(q.options.map(o => o.length), q.answer[0]) });
+  if (q.type === "sata") apAdd("sata", "questions.json", { id: q.id, prefix: q.answer.slice().sort((x, y) => x - y).every((k, i) => k === i) });
+});
+const pct = x => Math.round(x * 100);
+function apCheck(label, items, withLength) {
+  if (!items.length) return "";
+  const maxN = Math.max(...items.map(i => i.n)), share = [];
+  for (let p = 0; p < maxN; p++) share.push(items.filter(i => i.key === p).length / items.length);
+  share.forEach((sh, p) => { if (sh > AP_MAX) errors.push(`answer pattern (${label}): the right answer is option ${"ABCDE"[p]} in ${pct(sh)}% of ${items.length} questions (limit ${pct(AP_MAX)}%); run tests/shuffle-options.js`); });
+  const lg = items.filter(i => i.longest).length / items.length;
+  if (withLength && lg > AP_MAX) errors.push(`answer pattern (${label}): the right answer is the longest option in ${pct(lg)}% of ${items.length} questions (limit ${pct(AP_MAX)}%); make some wrong options as long and as detailed as the right one`);
+  return `${label} ${items.length}: ` + share.map((sh, p) => "ABCDE"[p] + " " + pct(sh) + "%").join(" ") + `, longest is right ${pct(lg)}%`;
+}
+const apLines = [];
+const allMcq = Object.values(apPools.mcq).flat(), allBlanks = Object.values(apPools.blanks).flat();
+apLines.push(apCheck("whole bank, multiple choice", allMcq, true));
+Object.entries(apPools.mcq).forEach(([f, items]) => { if (items.length >= AP_FILE_MIN) apLines.push(apCheck(f + ", multiple choice", items, true)); });
+apLines.push(apCheck("whole bank, drop-down boxes", allBlanks, true));
+Object.entries(apPools.blanks).forEach(([f, items]) => { if (items.length >= AP_FILE_MIN) apLines.push(apCheck(f + ", drop-down boxes", items, true)); });
+const allSata = Object.values(apPools.sata).flat(), sataPrefix = allSata.filter(i => i.prefix).length / (allSata.length || 1);
+if (sataPrefix > AP_SATA_PREFIX_MAX) errors.push(`answer pattern: in ${pct(sataPrefix)}% of ${allSata.length} select-all questions the right answers are the first options (limit ${pct(AP_SATA_PREFIX_MAX)}%); run tests/shuffle-options.js`);
+apLines.push(`select-all ${allSata.length}: right answers are the first options in ${pct(sataPrefix)}%`);
+
 if (errors.length) { console.error("✘ " + errors.join("\n✘ ")); process.exit(1); }
 console.log(`✔ data ok: ${counts.areas} areas, ${counts.categories} categories, ${counts.topics} topics, ${counts.learningPoints} learning points, ${counts.activityStatements} activity statements, ${counts.integratedProcesses} integrated processes, ${counts.clinicalJudgmentSteps} judgment steps; ${seen.size} unique ids; sw caches ${files.length} files; question banks: ${bankTotal} questions (${unitPairs} unit pairs, ${numericCount} calculations and ${interpretChecks} ABG / lab / ECG answers re-checked), ${needsReview.length} flagged needsReview`);
+console.log("  answer patterns: " + apLines.filter(Boolean).join("\n  answer patterns: "));
