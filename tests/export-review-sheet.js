@@ -1,0 +1,131 @@
+// Exports every question to a readable review sheet for a clinical reviewer (not part of the app):
+//   node tests/export-review-sheet.js     writes review/question-review.md and review/question-review.csv
+// Questions marked needsReview come first. The columns "Reviewer verdict" and "Comments" are left empty for the reviewer.
+// tests/check-data.js fails when these files are out of date, so run this script after any change to the question banks.
+const fs = require("fs"), path = require("path");
+const root = path.join(__dirname, "..");
+
+const plain = s => String(s == null ? "" : s).replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/\*\*/g, "").trim();
+const L = i => "ABCDEFGH"[i];
+
+function load() {
+  const syl = JSON.parse(fs.readFileSync(path.join(root, "data/syllabus.json"), "utf8"));
+  const cats = syl.categories.map(c => ({ id: c.id, name: c.name, topics: c.topics }));
+  const catOf = id => cats.find(c => c.id === id);
+  const topicName = id => { for (const c of cats) { const t = c.topics.find(t => t.id === id); if (t) return t.name; } return id; };
+  const topicOrder = {}; cats.forEach((c, ci) => c.topics.forEach((t, ti) => { topicOrder[t.id] = ci * 100 + ti; }));
+  const out = [];
+  fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).sort().forEach(f => {
+    JSON.parse(fs.readFileSync(path.join(root, "data/questions", f), "utf8")).questions.forEach(q => out.push({ q, legacy: false, file: f }));
+  });
+  JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")).questions.forEach(q => out.push({ q, legacy: true, file: "questions.json" }));
+  return { cats, catOf, topicName, topicOrder, items: out };
+}
+
+// turns one question into plain-text fields
+function describe(q, legacy) {
+  const key = legacy ? (q.type === "mcq" ? q.answer[0] : q.answer) : q.key;
+  const f = { stem: plain(legacy ? q.stem : q.stem), options: "", key: "", why: "", rationale: plain(q.rationale), review: "", reason: "" };
+  if (q.exhibit) {
+    const e = q.exhibit, bits = [];
+    if (e.title) bits.push(plain(e.title));
+    if (e.text) bits.push(plain(e.text));
+    if (e.columns) bits.push(e.columns.join(" | ") + "\n" + e.rows.map(r => r.join(" | ")).join("\n"));
+    if (e.ecg) bits.push(`ECG strip: ${e.ecg.rhythm}, rate ${e.ecg.rate}`);
+    f.stem += "\n[Exhibit] " + bits.join("\n");
+  }
+  const opts = list => list.map((o, i) => `${L(i)}. ${plain(o)}`).join("\n");
+  const whys = (list, why) => list.map((o, i) => `${L(i)}. ${plain(why[i])}`).join("\n");
+  if (q.type === "mcq") {
+    const options = legacy ? q.options : q.options;
+    f.options = opts(options); f.key = L(key);
+    if (q.optionRationales) f.why = whys(options, q.optionRationales);
+  } else if (q.type === "sata") {
+    f.options = opts(q.options); f.key = key.slice().sort((a, b) => a - b).map(L).join(", ");
+    if (q.optionRationales) f.why = whys(q.options, q.optionRationales);
+  } else if (q.type === "matrix" || q.type === "trend") {
+    const rows = q.rows.map(r => ({ text: plain(r.text), key: legacy ? r.answer : r.key, why: plain(r.why || "") }));
+    f.options = "Choose one column for each row.\nColumns: " + q.cols.map((c, i) => `${L(i)}. ${plain(c)}`).join(" | ") + "\nRows:\n" + rows.map((r, i) => `${i + 1}. ${r.text}`).join("\n");
+    f.key = rows.map((r, i) => `${i + 1} → ${L(r.key)}`).join("; ");
+    f.why = rows.map((r, i) => `${i + 1}. ${r.why}`).join("\n");
+  } else if (q.type === "dropdown") {
+    f.options = "Sentence: " + plain(q.template) + "\n" + q.blanks.map((b, i) => `Box ${i + 1}: ` + b.options.map((o, j) => `${L(j)}. ${plain(o)}`).join(" | ")).join("\n");
+    f.key = q.blanks.map((b, i) => `Box ${i + 1} → ${L(b.key)}`).join("; ");
+    f.why = q.blanks.map((b, i) => `Box ${i + 1}: ${plain(b.why)}`).join("\n");
+  } else if (q.type === "highlight") {
+    let n = 0;
+    f.options = q.segments.map(s => s.key === undefined ? plain(s.text) : `[${++n}] ${plain(s.text)}`).join(" ").replace(/\s+/g, " ") + "\n(Selectable statements are numbered.)";
+    n = 0; const right = [], why = [];
+    q.segments.forEach(s => { if (s.key === undefined) return; n++; if (s.key) right.push(n); why.push(`${n}. ${s.key ? "(select) " : "(do not select) "}${plain(s.why)}`); });
+    f.key = "Select: " + right.join(", "); f.why = why.join("\n");
+  } else if (q.type === "dragdrop" && q.mode === "order") {
+    f.options = "Shown in this (mixed) order:\n" + q.items.map((it, i) => `${i + 1}. ${plain(it.text)}`).join("\n");
+    f.key = "Correct order:\n" + q.key.map((idx, pos) => `${pos + 1}. ${plain(q.items[idx].text)}`).join("\n");
+    f.why = q.key.map((idx, pos) => `${pos + 1}. ${plain(q.items[idx].why)}`).join("\n");
+  } else if (q.type === "dragdrop") {
+    f.options = "Groups: " + q.bins.map((b, i) => `${L(i)}. ${plain(b)}`).join(" | ") + "\nItems:\n" + q.items.map((it, i) => `${i + 1}. ${plain(it.text)}`).join("\n");
+    f.key = q.items.map((it, i) => `${i + 1} → ${L(it.key)}`).join("; ");
+    f.why = q.items.map((it, i) => `${i + 1}. ${plain(it.why)}`).join("\n");
+  } else if (q.type === "bowtie") {
+    const part = (name, p, keys) => `${name} — ${plain(p.prompt)}\n` + p.options.map((o, i) => `${L(i)}. ${plain(o)}`).join("\n");
+    f.options = [part("Condition", q.condition), part("Actions", q.actions), part("Parameters", q.parameters)].join("\n\n");
+    f.key = `Condition: ${L(q.condition.key)}; Actions: ${q.actions.keys.map(L).join(", ")}; Parameters: ${q.parameters.keys.map(L).join(", ")}`;
+    f.why = [["Condition", q.condition], ["Actions", q.actions], ["Parameters", q.parameters]].map(([n, p]) => p.optionRationales.map((w, i) => `${n} ${L(i)}. ${plain(w)}`).join("\n")).join("\n");
+  } else if (q.type === "numeric") {
+    f.options = `(The student types a number. Unit: ${q.unit}. ${plain(q.rounding.rule)})`;
+    f.key = `${q.key} ${q.unit}`;
+    f.why = "Working: " + q.calc.steps.map(s => `${plain(s.label)}: ${s.show}`).join("; ");
+  }
+  if (q.needsReview) { f.review = q.reviewKind === "clinical" ? "Clinical check (real doubt about the clinical answer)" : "Regional (NCLEX model: provincial rules may differ)"; f.reason = plain(q.reviewNote); }
+  return f;
+}
+
+function build() {
+  const { cats, catOf, topicName, topicOrder, items } = load();
+  const rows = items.map(({ q, legacy }) => {
+    const topicId = legacy ? q.topic : q.topicId, catId = topicId.split("--")[0], cat = catOf(catId);
+    return { id: q.id, catId, category: cat ? cat.name : catId, topicId, topic: topicName(topicId), type: q.type === "dragdrop" ? "dragdrop " + (q.mode || "") : q.type, needs: !!q.needsReview, f: describe(q, legacy), order: topicOrder[topicId] === undefined ? 99999 : topicOrder[topicId] };
+  });
+  rows.sort((a, b) => (b.needs - a.needs) || (a.order - b.order) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const counts = {}; cats.forEach(c => counts[c.id] = { name: c.name, total: 0, review: 0 });
+  rows.forEach(r => { counts[r.catId].total++; if (r.needs) counts[r.catId].review++; });
+  const total = rows.length, reviewTotal = rows.filter(r => r.needs).length;
+
+  // ---- Markdown
+  const md = [];
+  md.push("# Question review sheet", "", "Generated from the question banks by `node tests/export-review-sheet.js`. Do not edit this file by hand: write the verdict and comments in your own copy or in the CSV file.", "");
+  md.push("For each question, fill in **Reviewer verdict** (for example: Agree / Change / Remove) and **Comments**.", "", "## Number of questions", "", "| Category | Questions | Marked for review |", "| --- | ---: | ---: |");
+  cats.forEach(c => md.push(`| ${c.name} | ${counts[c.id].total} | ${counts[c.id].review} |`));
+  md.push(`| **All categories** | **${total}** | **${reviewTotal}** |`, "");
+  const block = r => {
+    const f = r.f, lines = [`### ${r.id}`, "", `- **Category:** ${r.category}`, `- **Topic:** ${r.topic}`, `- **Type:** ${r.type.trim()}`];
+    if (r.needs) lines.push(`- **Needs review:** ${f.review}`, `- **Reason:** ${f.reason}`);
+    const field = (name, text) => { lines.push("", `**${name}**`, "", ...text.split("\n").map(l => (l ? "> " + l : ">"))); };
+    field("Stem", f.stem); field("Options", f.options); field("Key (right answer)", f.key); field("Rationale", f.rationale);
+    if (f.why) field("Why each choice", f.why);
+    lines.push("", "**Reviewer verdict:** ", "", "**Comments:** ", "", "---", "");
+    return lines.join("\n");
+  };
+  md.push(`## Marked for review (${reviewTotal})`, "");
+  rows.filter(r => r.needs).forEach(r => md.push(block(r)));
+  md.push(`## All other questions (${total - reviewTotal})`, "");
+  rows.filter(r => !r.needs).forEach(r => md.push(block(r)));
+
+  // ---- CSV (UTF-8 with a byte order mark so that Excel opens the accents and symbols correctly)
+  const cell = s => '"' + String(s).replace(/"/g, '""') + '"';
+  const header = ["id", "category", "topic", "type", "stem", "options", "key", "why each choice", "rationale", "needs review", "reason", "reviewer verdict", "comments"];
+  const csv = [header.map(cell).join(",")].concat(rows.map(r => [r.id, r.category, r.topic, r.type.trim(), r.f.stem, r.f.options, r.f.key, r.f.why, r.f.rationale, r.f.review, r.f.reason, "", ""].map(cell).join(","))).join("\r\n") + "\r\n";
+  return { md: md.join("\n") + "\n", csv: "﻿" + csv, counts, total, reviewTotal };
+}
+
+module.exports = { build };
+
+if (require.main === module) {
+  const r = build(), dir = path.join(root, "review");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "question-review.md"), r.md);
+  fs.writeFileSync(path.join(dir, "question-review.csv"), r.csv);
+  Object.values(r.counts).forEach(c => console.log(String(c.total).padStart(4), c.name + (c.review ? `  (${c.review} marked for review)` : "")));
+  console.log(String(r.total).padStart(4), "questions in all, of which", r.reviewTotal, "are marked for review");
+  console.log("wrote review/question-review.md and review/question-review.csv");
+}

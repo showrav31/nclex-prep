@@ -687,7 +687,7 @@
     {
      "options": [
       "no food or drink except water for at least 8 hours before the blood is drawn",
-      "no food or drink of any kind for 24 hours before the blood is drawn, including water and medicines",
+      "no food or drink for 24 hours before the blood is drawn",
       "a high-carbohydrate meal 2 hours before the blood is drawn"
      ],
      "key": 0,
@@ -855,7 +855,7 @@
     },
     {
      "options": [
-      "continue the usual medicines and recheck the potassium next week, because a small fall is expected with this drug",
+      "continue the usual medicines and recheck the potassium next week",
       "report it to the provider promptly and expect an order for potassium replacement and a heart rhythm check",
       "teach the client to eat fewer foods that contain potassium"
      ],
@@ -1184,7 +1184,7 @@
     {
      "options": [
       "a pneumothorax, with sudden shortness of breath, falling oxygen saturation and decreased breath sounds on the treated side",
-      "hyperglycemia and a fruity breath odour, caused by the fluid that was removed from the chest during the procedure and the stress",
+      "hyperglycemia and a fruity breath odour",
       "urinary retention and a full bladder"
      ],
      "key": 0,

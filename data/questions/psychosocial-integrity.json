@@ -799,7 +799,7 @@
     {
      "options": [
       "acknowledge her feelings, saying that these changes can be very upsetting, and invite her to say more",
-      "tell her that hair grows back and that the important thing is to be alive, and that she should be grateful for the treatment",
+      "tell her that hair grows back and that the important thing is to be alive",
       "suggest that she should not look in the mirror until her treatment is over"
      ],
      "key": 0,
@@ -1869,7 +1869,7 @@
    "blanks": [
     {
      "options": [
-      "within the therapeutic range, with some of the common side effects of the drug",
+      "within the therapeutic range, with side effects",
       "low, below the therapeutic range, with signs of relapse",
       "high, above the therapeutic range, with signs of toxicity"
      ],

@@ -326,7 +326,7 @@
     {
      "options": [
       "the product and unit number, the start and end times, the volume given, and the vital signs before, during and after",
-      "only that the blood was given without problems and that the client agreed to the transfusion at the start of the shift this morning",
+      "only that the blood was given without problems",
       "the donor's name and address"
      ],
      "key": 0,
@@ -1003,7 +1003,7 @@
     {
      "options": [
       "report the result and adjust the infusion according to the heparin protocol or the provider's order",
-      "stop the infusion and give protamine sulfate, as a precaution, until the next blood test result comes back",
+      "stop the infusion and give protamine sulfate",
       "keep the rate the same and recheck in 24 hours"
      ],
      "key": 0,

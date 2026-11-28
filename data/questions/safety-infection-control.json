@@ -226,7 +226,7 @@
     {
      "options": [
       "surgical safety checklist, including a time-out (pause) in which the client, procedure and site are confirmed aloud",
-      "instrument and sponge count that is done by the scrub nurse and the circulating nurse in the operating room before the wound is closed",
+      "instrument and sponge count",
       "post-operative hand-over report"
      ],
      "key": 0,
@@ -1583,7 +1583,7 @@
    "blanks": [
     {
      "options": [
-      "apply wrist restraints to protect the IV line, because the client has already pulled at it and the line is needed for treatment",
+      "apply wrist restraints to protect the IV line",
       "try less restrictive measures, such as a sitter or family member at the bedside, covering the IV site, a low bed and toileting",
       "ask for a sedative so that the client is quiet"
      ],
@@ -1592,7 +1592,7 @@
     },
     {
      "options": [
-      "whenever the nurse feels that it is easier to look after the client, and the client is not following the instructions that the nurse has given several times",
+      "whenever the nurse feels that it is easier to look after the client",
       "after less restrictive measures have failed, with the order or authorisation that the law and policy require, and for the shortest time needed",
       "for the whole admission, so that it does not have to be reviewed"
      ],
