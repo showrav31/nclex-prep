@@ -26,6 +26,8 @@ const Adapt = (() => {
   const daysBetween = (a, b) => Math.round((utc(b) - utc(a)) / 864e5); // b - a
   const weekday = d => new Date(utc(d)).getUTCDay(); // 0 = Sunday
   const pct = x => Math.round(x * 100);
+  const weekStart = d => addDays(d, -((weekday(d) + 6) % 7)); // the Monday of that day's week
+  const lastWeekEnd = d => addDays(weekStart(d), -1);         // the Sunday before that day's week
 
   /* ---------- weakness score ---------- */
   const catAccuracy = st => ((st && st.c || 0) + CAT_K * PRIOR_ACC) / ((st && st.n || 0) + CAT_K);
@@ -138,7 +140,8 @@ const Adapt = (() => {
   }
 
   /* ---------- weekly review (Sunday) ---------- */
-  /* daily: {"YYYY-MM-DD": {n, c, g, cats: {catId: [n, c]}}}. "This week" = the 7 days ending today, compared with the 7 days before. */
+  /* daily: {"YYYY-MM-DD": {n, c, g, cats: {catId: [n, c]}}}. "This week" = the 7 days ending `today` (the app passes the Sunday that ended the last full
+   Monday-to-Sunday week), compared with the 7 days before. */
   function weekly(daily, today, minutesByDay) {
     const sum = (from, to) => {
       const r = { n: 0, c: 0, days: 0, g: 0, min: 0, cats: {} };
@@ -161,6 +164,6 @@ const Adapt = (() => {
     return { now, prev, improved: improved.sort(byDelta), slipped: slipped.sort(byDelta).reverse(), steady };
   }
 
-  return { PRIOR_ACC, PRIOR_K, CAT_K, REVIEW_STEPS, PHASE_Q, WEAK_ONLY, catAccuracy, uncertainty, rank, reason, nextReview, dueIds, phaseIndex, target, split, pickQuestions, quotas, placement, weekly, addDays, daysBetween, weekday };
+  return { PRIOR_ACC, PRIOR_K, CAT_K, REVIEW_STEPS, PHASE_Q, WEAK_ONLY, catAccuracy, uncertainty, rank, reason, nextReview, dueIds, phaseIndex, target, split, pickQuestions, quotas, placement, weekly, addDays, daysBetween, weekday, weekStart, lastWeekEnd };
 })();
 if (typeof module === "object" && module.exports) module.exports = Adapt;

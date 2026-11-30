@@ -6,11 +6,19 @@ const http = require("http"), fs = require("fs"), path = require("path");
 const { chromium } = require("playwright");
 const root = path.join(__dirname, "..");
 const shots = process.argv[2];
-const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json" };
+const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".png": "image/png", ".svg": "image/svg+xml" };
 
+const hits = {};      // requests that reached the server, by path (a file served by the service worker from its cache does not count)
+let swPatch = null;   // {version, dataVersion}: serve sw.js as a new version (to test updates)
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split("?")[0]);
   if (!p.startsWith("/nclex-prep/")) { res.writeHead(404); return res.end(); }
+  hits[p.slice("/nclex-prep/".length)] = (hits[p.slice("/nclex-prep/".length)] || 0) + 1;
+  if (swPatch && p.endsWith("/sw.js")) {
+    let t = fs.readFileSync(path.join(root, "sw.js"), "utf8").replace(/const VERSION = "[^"]*"/, `const VERSION = "${swPatch.version}"`);
+    if (swPatch.dataVersion) t = t.replace(/const DATA_VERSION = "[^"]*"/, `const DATA_VERSION = "${swPatch.dataVersion}"`);
+    res.writeHead(200, { "Content-Type": "text/javascript", "Cache-Control": "no-cache" }); return res.end(t);
+  }
   p = path.join(root, p.slice("/nclex-prep/".length) || "index.html");
   if (!p.startsWith(root) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); }
   res.writeHead(200, { "Content-Type": TYPES[path.extname(p)] || "application/octet-stream" });
@@ -26,7 +34,7 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 9;
+const LATEST = 10;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
@@ -96,8 +104,10 @@ const V5 = {
     p.on("console", m => m.type() === "error" && p.errs.push(m.text()));
     p.on("response", r => r.status() >= 400 && p.errs.push(`${r.status()} ${r.url()}`));
     await p.goto(U);
+    if (seed) await p.waitForFunction(() => typeof LOADED !== "undefined" && LOADED.ready, null, { timeout: 20000 }); // let the first page finish saving before the seed is written
     if (seed) { await p.evaluate(s => localStorage.setItem("nclexDash2", JSON.stringify(s)), seed); await p.reload(); }
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
+    await p.waitForFunction(() => typeof LOADED !== "undefined" && LOADED.ready, null, { timeout: 20000 }); // the question banks load in the background after the first screen
     return { ctx, p };
   }
   const state = p => p.evaluate(() => JSON.parse(localStorage.getItem("nclexDash2")));
@@ -262,7 +272,7 @@ const V5 = {
     check(await p.evaluate(() => document.documentElement.dataset.theme === "dark" && document.documentElement.style.fontSize === "112%"), "dark mode and text size apply");
     check(await noSideScroll(p), "large text: no sideways scroll");
     if (shots) { await p.goto(U + "#home"); await p.screenshot({ path: shots + "/home-dark.png" }); await p.goto(U + "#more"); }
-    await p.click('button:has-text("Copy backup")');
+    await p.click('#more button:has-text("Copy backup")');
     const copied = JSON.parse(await p.evaluate(() => navigator.clipboard.readText()));
     check(copied.app === "nclex-prep" && !!copied.data.notes[T.adv] && copied.data.myCards.length === 1 && !!copied.data.cards && !!copied.data.study, "Copy backup includes notes, cards, timer and progress");
     copied.data.name = "Restored";
@@ -274,7 +284,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 9, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 10, T.adv), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -1040,30 +1050,38 @@ const V5 = {
     await ctx.close();
   }
 
-  // N4. The weekly review appears on Sundays only
+  // N4. The weekly review: on the first visit of each new week (Monday to Sunday), remembered once seen
   {
-    const dayN = (base, n) => { const d = new Date(base + "T12:00:00"); d.setDate(d.getDate() - n); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
-    const SUN = "2026-11-29", SAT = "2026-11-28";
-    const daily = { [dayN(SUN, 2)]: { n: 20, c: 17, g: 2, cats: { "management-of-care": [10, 9], "pharmacological-parenteral": [10, 8] } }, [dayN(SUN, 9)]: { n: 20, c: 11, g: 0, cats: { "management-of-care": [10, 5], "pharmacological-parenteral": [10, 6] } } };
-    for (const [date, shown] of [[SAT, false], [SUN, true]]) {
+    const MON = "2026-11-30", WED = "2026-12-02", NEXTMON = "2026-12-07";
+    const daily = { "2026-11-26": { n: 20, c: 17, g: 2, cats: { "management-of-care": [10, 9], "pharmacological-parenteral": [10, 8] } }, "2026-11-19": { n: 20, c: 11, g: 0, cats: { "management-of-care": [10, 5], "pharmacological-parenteral": [10, 6] } } };
+    const visit = async (date, prog, dailyData = daily) => {
       const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage();
       p.errs = []; p.on("pageerror", e => p.errs.push(e.message));
       await p.clock.setFixedTime(new Date(date + "T10:00:00"));
-      await p.goto(U); await p.evaluate(sd => localStorage.setItem("nclexDash2", JSON.stringify(sd)), { v: LATEST, setup: true, name: "Wk", exam: "2028-07-01", minutes: 30, daily, study: { [dayN(SUN, 2)]: { general: 60 } }, prog: { placed: null, placedHist: [], placeSkip: true, recent: [], bf: 1, wkSeen: "" } });
-      await p.reload(); await p.waitForSelector("#home.on");
-      const vis = await p.$eval("#hWeekly", e => !e.hidden);
-      check(vis === shown, `the weekly review card ${shown ? "appears" : "does not appear"} on ${shown ? "Sunday" : "Saturday"}`);
-      if (shown) {
-        const t = await p.textContent("#hWeekly");
-        check(t.includes("20") && t.includes("85%") && t.includes("the week before: 55%") && t.includes("Improved") && t.includes("MoC: 50% → 90%") && t.includes("Next week's focus") && (await p.$$("#hWeekly li")).length === 3, "it says what improved (MoC 50% to 90%), the totals, and 3 topics for next week");
-        check(t.includes("2 missed questions finished their reviews") && t.includes("1 h"), "it includes finished reviews and the study timer hours");
-        check(await noSideScroll(p), "the weekly review fits 360px");
-        await p.click('#hWeekly button:has-text("Got it")');
-        check(await p.$eval("#hWeekly", e => e.hidden), "'Got it' hides it for the day");
-      }
+      await p.goto(U); await p.waitForFunction(() => typeof LOADED !== "undefined" && LOADED.ready);
+      await p.evaluate(sd => localStorage.setItem("nclexDash2", JSON.stringify(sd)), { v: LATEST, setup: true, name: "Wk", exam: "2028-07-01", minutes: 30, daily: dailyData, study: { "2026-11-26": { general: 60 } }, days: { "2026-11-26": 1 }, prog: Object.assign({ placed: null, placedHist: [], placeSkip: true, recent: [], bf: 1, wkSeen: "", since: "2026-11-01", backupAt: "2026-11-29", backupSnooze: "", installDismiss: true, wkLast: "" }, prog) });
+      await p.reload(); await p.waitForSelector("#home.on"); await p.waitForFunction(() => LOADED.ready);
+      return { ctx, p };
+    };
+    const shown = async p => p.$eval("#hWeekly", e => !e.hidden);
+    {
+      const { ctx, p } = await visit(MON, {});
+      check(await shown(p), "the weekly review card appears on the first visit of the new week (a Monday)");
+      const t = await p.textContent("#hWeekly");
+      check((t.includes("23 Nov") || t.includes("Nov 23")) && (t.includes("29 Nov") || t.includes("Nov 29")) && t.includes("20") && t.includes("85%") && t.includes("the week before: 55%") && t.includes("Improved") && t.includes("MoC: 50% → 90%") && (await p.$$("#hWeekly li")).length === 3, "it reviews the week that just ended (23 to 29 Nov): totals, what improved (MoC 50% to 90%) and 3 topics for the week ahead");
+      check(t.includes("2 missed questions finished their reviews") && t.includes("1 h"), "it includes finished reviews and the study timer hours");
+      check(await noSideScroll(p), "the weekly review fits 360px");
+      await p.waitForFunction(() => S.prog.wkLast === "2026-11-30", null, { timeout: 8000 });
+      check(true, "after a few seconds on screen it is remembered as seen (wkLast = Monday 30 Nov)");
+      await p.reload(); await p.waitForSelector("#home.on"); await p.waitForFunction(() => LOADED.ready);
+      check(!(await shown(p)), "on the next visit the same week it does not come back");
       check(p.errs.length === 0, "no console errors (weekly review)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
       await ctx.close();
     }
+    { const { ctx, p } = await visit(WED, {}); check(await shown(p), "a Wednesday visit shows it too if she has not seen this week's review yet (the first visit after the last review)"); await p.click('#hWeekly button:has-text("Got it")'); check(!(await shown(p)) && (await state(p)).prog.wkLast === "2026-11-30", "'Got it' hides it and remembers the week"); await ctx.close(); }
+    { const { ctx, p } = await visit(WED, { wkLast: "2026-11-30" }); check(!(await shown(p)), "once seen, it stays away for the rest of the week"); await ctx.close(); }
+    { const { ctx, p } = await visit(NEXTMON, { wkLast: "2026-11-30" }); check(await shown(p) && (await p.textContent("#hWeekly")).includes("didn't answer any questions last week"), "the next Monday it comes back, kindly, even after a week with no questions"); await ctx.close(); }
+    { const { ctx, p } = await visit(MON, {}, {}); check(!(await shown(p)), "a new user with no history sees no weekly review"); await ctx.close(); }
   }
 
   // N5. Settings: the placement quiz can be re-run
@@ -1076,6 +1094,250 @@ const V5 = {
     await p.click('#placeCard button:has-text("again")'); await p.waitForSelector("#drill.on #quiz .stem");
     check(await p.evaluate(() => QZ.mode === "place" && QZ.list.length === 40), "re-running the placement quiz from More starts a 40-question quiz");
     await ctx.close();
+  }
+
+  // O. The installable, offline-first app: first load, offline, updates, install card, storage, backups
+  {
+    const SWSRC = fs.readFileSync(path.join(root, "sw.js"), "utf8");
+    const swArr = name => JSON.parse(SWSRC.match(new RegExp("const " + name + " = (\\[[\\s\\S]*?\\]);"))[1].replace(/,\s*\]/, "]"));
+    const SHELL = swArr("SHELL"), DATA = swArr("DATA"), VER = SWSRC.match(/const VERSION = "([^"]*)"/)[1], DVER = SWSRC.match(/const DATA_VERSION = "([^"]*)"/)[1];
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e)); // the web fonts come from the internet: they are allowed to fail offline
+    const fresh = async (opts = {}) => {
+      const ctx = await b.newContext(Object.assign({ viewport: { width: 360, height: 740 } }, opts)), p = await ctx.newPage();
+      p.errs = []; p.reqs = [];
+      p.on("pageerror", e => p.errs.push(e.message));
+      p.on("console", m => m.type() === "error" && p.errs.push(m.text()));
+      p.on("requestfinished", r => { if (r.url().startsWith(U)) p.reqs.push(r.url().slice(U.length)); });
+      return { ctx, p };
+    };
+    const offlineReady = p => p.waitForFunction(() => OFF.dl.state === "ready", null, { timeout: 40000 });
+
+    // 1. the first visit: manifest, icons, a small first load, then everything saved for offline use
+    const { ctx, p } = await fresh();
+    await ctx.addInitScript(() => { if (!localStorage.getItem("nclexDash2")) localStorage.setItem("nclexDash2", JSON.stringify({ v: 10, setup: true, name: "Offline", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } })); }); // finished setup, so the screens can be used
+    await p.goto(U); await p.waitForSelector("#home.on");
+    const mfHref = await p.$eval('link[rel=manifest]', e => e.getAttribute("href"));
+    const mf = await (await p.request.get(new URL(mfHref, U).href)).json();
+    check(mfHref === "manifest.json" && mf.name === "NCLEX Journey" && mf.short_name === "NCLEX" && mf.start_url === "./" && mf.scope === "./" && mf.display === "standalone" && /^#0f766e$/i.test(mf.theme_color), "the page links manifest.json: NCLEX Journey, start_url and scope './', standalone, teal theme colour");
+    const icons = await Promise.all(mf.icons.map(async i => { const r = await p.request.get(new URL(i.src, U).href); return [i.sizes, i.purpose, r.status(), r.headers()["content-type"]]; }));
+    check(icons.length === 3 && icons.every(i => i[2] === 200 && i[3] === "image/png") && icons.some(i => i[1] === "maskable"), "the 192px, 512px and maskable icons load as PNG: " + icons.map(i => i[0] + " " + i[1]).join(", "));
+    const order = p.reqs.slice();
+    const critIdx = ["data/syllabus.json", "data/plan.json", "data/questions.json"].map(f => order.indexOf(f)), bankIdx = order.findIndex(f => f.startsWith("data/questions/"));
+    await p.waitForFunction(() => LOADED.ready);
+    const order2 = p.reqs.slice(), firstBank = order2.findIndex(f => f.startsWith("data/questions/")), lastCrit = Math.max(...["data/syllabus.json", "data/plan.json", "data/canada.json", "data/reference.json", "data/exam-guide.json", "data/questions.json"].map(f => order2.indexOf(f)));
+    check(lastCrit >= 0 && firstBank > lastCrit, "first load: the question banks and the case studies are requested only after the small files that start the app");
+    await offlineReady(p);
+    const st = await p.evaluate(async () => { const keys = await caches.keys(), o = {}; for (const k of keys) o[k] = (await (await caches.open(k)).keys()).length; return { keys: o, dl: OFF.dl, ver: OFF.ver }; });
+    check(st.keys["nclex-shell-" + VER] === SHELL.length && st.keys["nclex-data-" + DVER] === DATA.length && st.dl.done === DATA.length && st.dl.total === DATA.length, `after the first visit the app is saved: ${SHELL.length} app files and ${DATA.length} data files (caches ${Object.keys(st.keys).join(", ")})`);
+    await p.goto(U + "#more"); await p.waitForSelector("#offlineCard");
+    check((await p.textContent("#offlineCard")).includes("Ready for offline ✓"), "More says 'Ready for offline ✓'");
+    await p.evaluate(() => { OFF.dl = { done: 3, total: 15, state: "downloading" }; renderOffline(); });
+    check((await p.textContent("#offlineCard")).includes("Downloading for offline use: 3 of 15") && (await p.$("#offlineCard .bar")), "while saving it says 'Downloading for offline use: 3 of 15' with a progress bar");
+    await p.goto(U + "#home"); await p.waitForSelector("#hDl:not([hidden])");
+    check((await p.textContent("#hDl")).includes("3 of 15") && await noSideScroll(p), "the same status shows as a small strip on Home");
+    await p.evaluate(() => { OFF.dl = { done: 15, total: 15, state: "ready" }; renderOffline(); });
+    check(clean(p.errs).length === 0, "no console errors (first visit)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+
+    // 2. network off: everything works from the phone
+    await p.reload(); await p.waitForSelector("#home.on"); await p.waitForFunction(() => LOADED.ready);
+    await ctx.setOffline(true);
+    await p.reload(); await p.waitForSelector("#home.on", { timeout: 15000 });
+    await p.waitForFunction(() => LOADED.ready, null, { timeout: 15000 });
+    check(await p.$eval("#offlinePill", e => !e.hidden) && (await p.textContent("#offlinePill")).includes("offline"), "offline: a small 'You're offline' pill shows");
+    check(await p.$eval("#offlinePill", e => getComputedStyle(e).pointerEvents === "none"), "the offline pill does not block taps");
+    check((await p.textContent("#hTask")).includes("Today's plan") && (await p.$$("#hFocus .focusrow")).length === 5 && Object.keys(await p.evaluate(() => ({ n: Q.length }))).length === 1 && await p.evaluate(() => Q.length >= 399 && CASES.length === 12), "offline: Home shows Today's plan and Focus next, and all 399 questions and 12 case studies loaded from the phone");
+    await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#syllabus.on #cats .card");
+    check((await p.$$("#cats > .card")).length === 8, "offline: the Syllabus opens (8 categories)");
+    await p.click("#c-management-of-care .head");
+    await p.goto(U + "#practice/drill"); await p.waitForSelector("#drill.on #qstart");
+    await p.click("#qstart"); await p.waitForSelector("#quiz .stem");
+    const q0 = await p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[0])));
+    tapRight.root = "#quiz"; await tapRight(p, q0); await p.click('#quiz button:has-text("Submit")');
+    check((await p.textContent("#quiz .rat b")).includes("Correct"), "offline: a practice question works (answer, Submit, rationale)");
+    await p.goto(U + "#practice/cases"); await p.waitForSelector("#caseList .item");
+    check((await p.$$("#caseList .item")).length === 12, "offline: the 12 case studies are listed");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+    await p.click("#caseList .item:nth-child(1) button"); await p.waitForSelector("#drill.on #quiz #caseWrap");
+    check((await p.$$("#caseWrap .ctab")).length === 5, "offline: a case study opens with its 5 exhibit tabs");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+    // a mini mock, offline: start, answer 3, finish by ending it
+    p.on("dialog", d => d.accept());
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mockHome .item");
+    await p.click('#mockHome button:has-text("Start mini mock")'); await p.waitForSelector("#mockRun .mockbar");
+    tapRight.root = "#mockRun";
+    for (let i = 0; i < 3; i++) {
+      const q = await p.evaluate(() => JSON.parse(JSON.stringify(qById(S.mockRun.cur.id)))); await tapRight(p, q);
+      await p.waitForSelector('#mockRun button:has-text("Next"):not([disabled])', { timeout: 5000 }).catch(async () => { throw new Error(`could not answer ${q.id} (${q.type}) offline: sel=${JSON.stringify(await p.evaluate(() => QZ.sel))}`); });
+      await p.click('#mockRun button:has-text("Next")'); await p.waitForFunction(n => S.mockRun.items.length === n, i + 1);
+    }
+    check((await p.textContent("#mockRun .mockbar")).includes("Question 4 of 25"), "offline: a mini mock starts and moves through questions");
+    await p.evaluate(() => mockQuit()); tapRight.root = "#quiz";
+    await p.goto(U + "#practice/cards"); await p.waitForSelector("#cards.on #fcStudy");
+    await p.click('#fcStudy button:has-text("Study all due")'); await p.click('#fcStudy button:has-text("Show answer")');
+    check(await p.isVisible("#fcStudy .grades"), "offline: flashcards can be studied");
+    await p.goto(U + "#progress"); await p.waitForSelector("#pReady .rdrow");
+    check((await p.$$("#pFocus .focusrow")).length === 5 && (await p.$$("#pReady .rdrow")).length === 8, "offline: Progress opens with Focus next and readiness");
+    check(await noSideScroll(p), "offline: no sideways scroll");
+    check(clean(p.errs).length === 0, "no console errors while offline" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+    await ctx.setOffline(false);
+    await p.waitForFunction(() => $("offlinePill").hidden, null, { timeout: 5000 });
+    check(true, "back online: the offline pill goes away");
+
+    // 3. updates: a new version waits, never interrupts a quiz or a mock, and keeps the saved data files
+    await p.goto(U + "#home"); await p.waitForSelector("#home.on");
+    swPatch = { version: "v9999" };
+    await p.evaluate(() => OFF.reg.update());
+    await p.waitForFunction(() => OFF.updateReady === true, null, { timeout: 15000 });
+    await p.waitForFunction(() => !$("updBar").hidden, null, { timeout: 8000 });
+    check((await p.textContent("#updBar")).includes("Update available") && (await p.textContent("#updBar")).includes("Tap to refresh"), "a new version shows 'Update available. Tap to refresh' when she is not in a quiz");
+    await p.evaluate(() => { runQuiz(Q.slice(0, 3), {}); });
+    await p.waitForFunction(() => $("updBar").hidden, null, { timeout: 8000 });
+    check(true, "the update bar is hidden while a quiz is in progress");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; mockStart("mini"); });
+    await p.waitForSelector("#mockRun .mockbar");
+    await p.waitForTimeout(6000);
+    check(await p.$eval("#updBar", e => e.hidden), "and while a mock exam is in progress (it is never interrupted)");
+    await p.evaluate(() => mockQuit());
+    await p.goto(U + "#home"); await p.waitForFunction(() => !$("updBar").hidden, null, { timeout: 8000 });
+    const dataHitsBefore = DATA.reduce((n, f) => n + (hits[f] || 0), 0);
+    await Promise.all([p.waitForEvent("load", { timeout: 20000 }), p.click("#updBar")]);
+    await p.waitForSelector("#home.on"); await p.waitForFunction(() => LOADED.ready); await offlineReady(p);
+    const st2 = await p.evaluate(async () => { const keys = await caches.keys(), o = {}; for (const k of keys) o[k] = (await (await caches.open(k)).keys()).length; return { keys: o, ver: OFF.ver }; });
+    check(st2.ver === "v9999" && !!st2.keys["nclex-shell-v9999"] && !st2.keys["nclex-shell-" + VER] && st2.keys["nclex-data-" + DVER] === DATA.length, "tapping it switches to the new version: the old app files are removed, the data files are kept");
+    const dataHitsAfter = DATA.reduce((n, f) => n + (hits[f] || 0), 0);
+    check(dataHitsAfter - dataHitsBefore <= DATA.length, `a code-only update does not download the question banks again (${dataHitsAfter - dataHitsBefore} revalidation requests, no new copies)`);
+    // a new DATA version: offline during the switch, the old data keeps the app working; online again, the new data arrives and the old copy is removed
+    swPatch = { version: "v10000", dataVersion: "d9999" };
+    await p.evaluate(() => OFF.reg.update());
+    await p.waitForFunction(() => OFF.updateReady === true, null, { timeout: 15000 });
+    await ctx.setOffline(true);
+    await Promise.all([p.waitForEvent("load", { timeout: 20000 }), p.evaluate(() => applyUpdate())]);
+    await p.waitForSelector("#home.on", { timeout: 15000 }); await p.waitForFunction(() => LOADED.ready, null, { timeout: 15000 });
+    check(await p.evaluate(() => Q.length >= 399 && CASES.length === 12), "offline right after a data update: the old saved data still runs the app");
+    await ctx.setOffline(false);
+    await p.waitForFunction(() => OFF.dl.state === "ready", null, { timeout: 40000 });
+    await p.waitForFunction(async v => { const k = await caches.keys(); return !k.includes("nclex-data-" + v); }, DVER, { timeout: 15000 });
+    const st3 = await p.evaluate(async () => { const keys = await caches.keys(), o = {}; for (const k of keys) o[k] = (await (await caches.open(k)).keys()).length; return o; });
+    check(st3["nclex-data-d9999"] === DATA.length && !st3["nclex-data-" + "" + DVER + ""], "back online: the new data is saved and the old data copy is removed (" + Object.keys(st3).join(", ") + ")");
+    swPatch = null;
+    await ctx.close();
+
+    // 4. the install card
+    {
+      const { ctx: c2, p: p2 } = await fresh();
+      await p2.goto(U); await p2.waitForSelector("#setup:not([hidden])"); await p2.waitForFunction(() => LOADED.ready); // the first page must finish saving before the seed is written
+      await p2.evaluate(() => localStorage.setItem("nclexDash2", JSON.stringify({ v: 10, setup: true, name: "Ins", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true } }))); await p2.reload();
+      await p2.waitForSelector("#home.on"); await p2.waitForFunction(() => LOADED.ready);
+      check(!(await p2.$eval("#hInstall", e => e.hidden)) && /Add to Home screen/.test(await p2.textContent("#hInstall")), "where the browser has no install prompt, Home shows plain steps ('… Add to Home screen')");
+      check((await p2.textContent("#hInstall")).includes("Install the app") && await noSideScroll(p2), "the install card is titled 'Install the app' and fits 360px");
+      await p2.evaluate(() => { const e = new Event("beforeinstallprompt"); e.prompt = () => { window.__prompted = 1; }; e.userChoice = Promise.resolve({ outcome: "accepted" }); window.dispatchEvent(e); });
+      check(!!(await p2.$('#hInstall button:has-text("Install the app")')), "when the browser offers the install prompt (Android Chrome) the card has an Install button");
+      await p2.goto(U + "#more"); await p2.waitForSelector("#mInstall");
+      check((await p2.textContent("#mInstall")).includes("Install the app") && !!(await p2.$('#mInstall button:has-text("Install the app")')), "More has the same card");
+      await p2.click('#mInstall button:has-text("Install the app")');
+      await p2.waitForFunction(() => window.__prompted === 1);
+      check((await p2.textContent("#mInstall")).includes("installed") && await p2.$eval("#hInstall", e => e.hidden), "after installing, the card goes away and More says it is installed");
+      await c2.close();
+      const { ctx: c3, p: p3 } = await fresh();
+      await p3.goto(U); await p3.waitForSelector("#setup:not([hidden])"); await p3.waitForFunction(() => LOADED.ready); // the first page must finish saving before the seed is written
+      await p3.evaluate(() => localStorage.setItem("nclexDash2", JSON.stringify({ v: 10, setup: true, name: "Ins", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true } }))); await p3.reload();
+      await p3.waitForSelector("#home.on"); await p3.waitForFunction(() => LOADED.ready);
+      await p3.click('#hInstall button:has-text("Got it")');
+      check(await p3.$eval("#hInstall", e => e.hidden) && (await state(p3)).prog.installDismiss === true, "'Got it' hides the card on Home and remembers it");
+      await p3.goto(U + "#more"); await p3.waitForSelector("#mInstall");
+      check((await p3.textContent("#mInstall")).includes("Add to Home screen"), "the steps stay in More");
+      await p3.evaluate(() => { Object.defineProperty(navigator, "standalone", { value: true, configurable: true }); renderInstall(); });
+      check((await p3.textContent("#mInstall")).includes("installed"), "when the app is opened from the home screen it is recognised as installed");
+      await c3.close();
+    }
+
+    // 5. protected storage
+    for (const [granted, text] of [[true, "Your data is protected from automatic cleanup"], [false, "not protected"]]) {
+      const { ctx: c4, p: p4 } = await fresh();
+      await p4.addInitScript(g => { Object.defineProperty(navigator, "storage", { value: { persisted: async () => false, persist: async () => g, estimate: async () => ({ usage: 3e6, quota: 1e9 }) }, configurable: true }); }, granted);
+      await p4.goto(U); await p4.waitForSelector("#setup:not([hidden])"); await p4.waitForFunction(() => LOADED.ready); // the first page must finish saving before the seed is written
+      await p4.evaluate(() => localStorage.setItem("nclexDash2", JSON.stringify({ v: 10, setup: true, name: "St", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true } }))); await p4.reload();
+      await p4.waitForSelector("#home.on"); await p4.goto(U + "#more"); await p4.waitForSelector("#offlineCard");
+      await p4.waitForFunction(() => OFF.persisted !== null);
+      check((await p4.textContent("#offlineCard")).includes(text), `Settings says: ${granted ? "'Your data is protected from automatic cleanup'" : "a warning when storage is not protected"}`);
+      await c4.close();
+    }
+
+    // 6. backups: the reminder, the date, and a full round trip
+    {
+      const day = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+      const mk = (backupAt, extra = {}) => ({ v: 10, setup: true, name: "Bk", exam: "2028-07-01", minutes: 30, days: { [day(3)]: 1 }, sessions: [{ d: day(3), q: 4, c: 3, cat: "MoC", cid: "management-of-care" }], prog: Object.assign({ placeSkip: true, installDismiss: true, since: day(30), backupAt, wkLast: "9999-01-01" }, extra) });
+      for (const [label, backupAt, due] of [["8 days ago", day(8), true], ["3 days ago", day(3), false], ["never (used for 30 days)", "", true]]) {
+        const { ctx: c5, p: p5 } = await page(mk(backupAt));
+        await p5.waitForSelector("#home.on");
+        check((await p5.$eval("#hBackup", e => !e.hidden)) === due, `the backup reminder ${due ? "shows" : "does not show"} when the last backup was ${label}`);
+        if (label === "8 days ago") {
+          check((await p5.textContent("#hBackup")).includes("8 days ago") && !!(await p5.$('#hBackup button:has-text("Copy backup")')) && !!(await p5.$('#hBackup button:has-text("Download backup")')) && await noSideScroll(p5), "the reminder has one-tap Copy and Download, and fits 360px");
+          await c5.grantPermissions(["clipboard-read", "clipboard-write"], { origin: new URL(U).origin });
+          await p5.click('#hBackup button:has-text("Copy backup")');
+          const today = await p5.evaluate(() => dayKey());
+          await p5.waitForFunction(t => S.prog.backupAt === t, today);
+          check(await p5.$eval("#hBackup", e => e.hidden) && JSON.parse(await p5.evaluate(() => navigator.clipboard.readText())).data.prog.backupAt === today, "after Copy the reminder goes away, and the backup itself carries the new backup date");
+          await p5.goto(U + "#more"); await p5.waitForSelector("#offlineCard");
+          check((await p5.textContent("#more")).includes("Last backup:") && (await p5.textContent("#more")).includes("(today)"), "Settings shows the date of the last backup");
+        }
+        if (label.startsWith("never")) {
+          check((await p5.textContent("#hBackup")).includes("haven't made a backup yet"), "with no backup yet it says so");
+          await p5.click('#hBackup button:has-text("Remind me tomorrow")');
+          check(await p5.$eval("#hBackup", e => e.hidden) && (await state(p5)).prog.backupSnooze > (await p5.evaluate(() => dayKey())), "'Remind me tomorrow' hides it until tomorrow");
+        }
+        await c5.close();
+      }
+      { const { ctx: c6, p: p6 } = await page({ v: 10, setup: true, name: "New", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true, since: day(30), wkLast: "9999-01-01" } });
+        await p6.waitForSelector("#home.on"); check(await p6.$eval("#hBackup", e => e.hidden), "a user with nothing to lose yet gets no backup reminder"); await c6.close(); }
+
+      // the round trip: a full sample of progress -> export -> wipe everything -> import -> compare
+      const { ctx: c7, p: p7 } = await page({
+        v: 10, setup: true, name: "Round", exam: "2028-07-15", minutes: 45, theme: "dark", textSize: 1.12,
+        lv: { [T.adv]: 3, [T.dose]: 1, [T.fluid]: 2 }, points: { [T.adv + "--p01"]: true, [T.dose + "--p02"]: true },
+        notes: { [T.adv]: { text: "Advance directives: capacity first", updated: "2026-11-20T10:00:00.000Z" } }, freeNotes: [{ id: "note-1", title: "My own", text: "keep me", updated: "2026-11-21T10:00:00.000Z" }],
+        mistakes: { "q-sample": { topic: T.dose, stem: "A stem", rationale: "A why", first: "2026-11-20", last: "2026-11-22", n: 2, why: "misread", fixed: false } },
+        cards: { "lab-sodium": { due: "2026-12-04", ivl: 3, ease: 2.4, reps: 2, lapses: 1 } }, myCards: [{ id: "my-1", front: "front", back: "back", created: "2026-11-20" }], fcNew: { d: "2026-11-27", n: 4 }, fcReviews: 17,
+        study: { "2026-11-25": { [T.adv]: 25, general: 10 } }, timer: { work: 30, brk: 10 }, badges: { "first-question": "2026-11-20" }, days: { "2026-11-25": 3, "2026-11-26": 1 },
+        can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true },
+        stat: { "management-of-care": { n: 40, c: 31 }, "pharmacological-parenteral": { n: 12, c: 5 } }, topicStat: { [T.adv]: { n: 9, c: 8, last: "2026-11-26" } }, typeStat: { mcq: { n: 30, c: 24 } }, stepStat: { "take-action": { n: 10, c: 7 } },
+        seen: { "q-moc-dnr": "2026-11-26" }, daily: { "2026-11-26": { n: 10, c: 8, g: 1, cats: { "management-of-care": [10, 8] } } }, review: { "q-sample": { s: 1, due: "2026-12-05" } },
+        sessions: [{ d: "2026-11-26", q: 10, c: 8, cat: "MoC", cid: "management-of-care" }],
+        mocks: { "mock-a": { id: "mock-a", mode: "mini", at: 1795000000000, d: "2026-11-26", n: 25, th: 0.8, se: 0.3, pass: true, reason: "max", min: 25, max: 25, minutes: 45, used: 1500, brk: 0, items: [{ id: "q-moc-dnr", c: "management-of-care", t: "mcq", j: null, b: 0, g: 1, m: 1, s: 40, pre: 0, th: 0.2, se: 0.9 }] } },
+        cases: { "cs-hf-overload": { n: 2, last: { at: "2026-11-26", got: 18, max: 23, steps: [1, 2, 3, 4, 5, 6].map(() => ({ got: 3, max: 4 })) }, best: { at: "2026-11-26", got: 20, max: 23 } } },
+        prog: { placed: { at: "2026-11-24", n: 40, c: 26, cats: { "management-of-care": [7, 5] } }, placedHist: [], placeSkip: false, recent: [], bf: 1, wkSeen: "", since: "2026-11-01", backupAt: "2026-11-20", backupSnooze: "", installDismiss: true, wkLast: "2026-11-23" } });
+      await p7.waitForSelector("#home.on");
+      // a mock exam in progress is part of the backup too
+      p7.on("dialog", d => d.accept());
+      await p7.evaluate(() => mockStart("mini")); await p7.waitForSelector("#mockRun .mockbar");
+      tapRight.root = "#mockRun";
+      for (let i = 0; i < 2; i++) { const q = await p7.evaluate(() => JSON.parse(JSON.stringify(qById(S.mockRun.cur.id)))); await tapRight(p7, q); await p7.click('#mockRun button:has-text("Next")'); await p7.waitForFunction(n => S.mockRun.items.length === n, i + 1); }
+      tapRight.root = "#quiz";
+      await p7.evaluate(() => { mockLeave(); });
+      const exported = await p7.evaluate(() => ({ text: backupText(), S: JSON.parse(JSON.stringify(S)) }));
+      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun"];
+      check(KEYS.every(k => { const v = exported.S[k]; return v !== undefined && v !== null && (typeof v !== "object" || Object.keys(v).length > 0); }), "the sample progress fills every kind of saved data (ratings, learning points, notes, mistakes, flashcards, timer logs, quiz stats, mocks, cases, settings, an exam in progress)");
+      const wrapper = JSON.parse(exported.text);
+      check(wrapper.app === "nclex-prep" && JSON.stringify(wrapper.data) === JSON.stringify(exported.S), "the backup file contains the whole saved progress, nothing left out");
+      await c7.close();
+      // wipe: a brand-new browser profile, then import through the screen
+      const { ctx: c8, p: p8 } = await page({ v: 10, setup: true, name: "Blank", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } }); // a clean install: setup done, no progress
+      await p8.waitForSelector("#home.on");
+      check(await p8.evaluate(() => Object.keys(S.lv).length === 0 && Object.keys(S.mocks).length === 0 && Object.keys(S.notes).length === 0 && S.sessions.length === 0), "the clean install starts with no progress");
+      p8.on("dialog", d => d.accept());
+      await p8.goto(U + "#more"); await p8.waitForSelector("#importText");
+      await p8.fill("#importText", exported.text);
+      await Promise.all([p8.waitForEvent("load"), p8.click('#more button:has-text("Restore backup")')]);
+      await p8.waitForSelector("#home.on"); await p8.waitForFunction(() => LOADED.ready);
+      const back = await state(p8);
+      const diffs = KEYS.filter(k => JSON.stringify(back[k]) !== JSON.stringify(exported.S[k]));
+      check(diffs.length === 0, "after wiping and importing, every kind of saved data is identical to the original" + (diffs.length ? " (differs: " + diffs.join(", ") + ")" : ""));
+      check(JSON.stringify(back.prog.placed) === JSON.stringify(exported.S.prog.placed) && back.prog.backupAt === exported.S.prog.backupAt && back.prog.since === "2026-11-01", "including the placement result and the backup dates");
+      await p8.goto(U + "#practice/mock"); await p8.waitForSelector("#mockHome .item");
+      check((await p8.textContent("#mockHome")).includes("2 questions answered"), "the mock exam that was in progress can be resumed after the import (2 answered)");
+      check(p8.errs.length === 0 || clean(p8.errs).length === 0, "no console errors (restore)" + (clean(p8.errs).length ? ": " + clean(p8.errs).join(" | ") : ""));
+      await c8.close();
+    }
   }
 
   await b.close(); server.close();

@@ -375,12 +375,55 @@ bankFiles.forEach(f => {
   if (ngn / file.questions.length < 0.4) errors.push(`${f}: only ${ngn} of ${file.questions.length} questions are Next Gen types, needs at least 40%`);
   // the file must be loaded by the app and cached by the service worker
   if (!fs.readFileSync(path.join(root, "js/app.js"), "utf8").includes(`"questions/${file.categoryId}"`)) errors.push(`js/app.js QUESTION_FILES does not list questions/${file.categoryId}`);
-  if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes(`"data/questions/${f}"`)) errors.push(`sw.js FILES does not list data/questions/${f}`);
+  if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes(`"data/questions/${f}"`)) errors.push(`sw.js DATA does not list data/questions/${f}`);
 });
 
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
-const files = JSON.parse(sw.match(/const FILES = (\[[\s\S]*?\]);/)[1].replace(/,\s*\]/, "]"));
+const swList = name => JSON.parse(sw.match(new RegExp("const " + name + " = (\\[[\\s\\S]*?\\]);"))[1].replace(/,\s*\]/, "]"));
+const SW_SHELL = swList("SHELL"), SW_DATA = swList("DATA"), files = SW_SHELL.concat(SW_DATA);
 files.filter(f => f !== "./").forEach(f => { if (!fs.existsSync(path.join(root, f))) errors.push(`sw.js caches missing file ${f}`); });
+// ---- the installable, offline-first app: sw.js, manifest.json, icons
+{
+  const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  // every script and stylesheet in index.html, the manifest and the icons are in the app shell; every data file is in DATA
+  [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]).concat([...html.matchAll(/<link rel="stylesheet" href="(css\/[^"]+)"/g)].map(m => m[1]), ["index.html", "manifest.json"]).forEach(f => { if (!SW_SHELL.includes(f)) errors.push(`sw.js SHELL does not list ${f}`); });
+  SW_SHELL.filter(f => /^js\//.test(f)).forEach(f => { if (!html.includes(`src="${f}"`)) errors.push(`sw.js SHELL lists ${f}, but index.html does not load it`); });
+  fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".json") && f !== "legacy-topic-map.json").forEach(f => { if (!SW_DATA.includes("data/" + f)) errors.push(`sw.js DATA does not list data/${f}`); });
+  fs.readdirSync(path.join(root, "data/questions")).forEach(f => { if (!SW_DATA.includes("data/questions/" + f)) errors.push(`sw.js DATA does not list data/questions/${f}`); });
+  const app = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
+  const appFiles = [...app.match(/const DATA_CRIT = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json").concat([...app.match(/const QUESTION_FILES = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json"), ["data/casestudies.json"]);
+  if (appFiles.slice().sort().join() !== SW_DATA.slice().sort().join()) errors.push("the data files loaded by js/app.js (DATA_CRIT, QUESTION_FILES, casestudies) are not the same list as DATA in sw.js");
+  if (SW_SHELL.some(f => f.startsWith("/") || /^https?:/.test(f)) || SW_DATA.some(f => f.startsWith("/") || /^https?:/.test(f))) errors.push("sw.js paths must be relative");
+  if (/register\('\/|register\("\/|href="\/|src="\/|fetch\("\/|fetch\('\//.test(html + app + fs.readFileSync(path.join(root, "js/offline.js"), "utf8"))) errors.push("root-absolute URL found: the site lives under /nclex-prep/, use relative paths");
+  if (!/serviceWorker\.register\("\.\/sw\.js", \{ scope: "\.\/" \}\)/.test(fs.readFileSync(path.join(root, "js/offline.js"), "utf8"))) errors.push('js/offline.js must register "./sw.js" with scope "./"');
+  // every script must at least parse (a syntax error in sw.js silently turns the offline support off)
+  ["sw.js", ...fs.readdirSync(path.join(root, "js")).map(f => "js/" + f)].forEach(f => { try { new (require("vm").Script)(fs.readFileSync(path.join(root, f), "utf8"), { filename: f }); } catch (e) { errors.push(`${f} has a syntax error: ${e.message}`); } });
+  // the hashes: a changed app or data file needs a new version (run node tests/stamp-sw.js)
+  const stamp = require("./stamp-sw.js").current(), shellHash = (sw.match(/const SHELL_HASH = "([^"]*)"/) || [])[1], dataHash = (sw.match(/const DATA_HASH = "([^"]*)"/) || [])[1];
+  if (shellHash !== stamp.shell) errors.push("an app file changed since sw.js VERSION was last bumped: run node tests/stamp-sw.js (phones keep the old copy otherwise)");
+  if (dataHash !== stamp.data) errors.push("a data file changed since sw.js DATA_VERSION was last bumped: run node tests/stamp-sw.js");
+  if (!/const VERSION = "v\d+"/.test(sw) || !/const DATA_VERSION = "d\d+"/.test(sw)) errors.push("sw.js needs VERSION = \"vN\" and DATA_VERSION = \"dN\"");
+  const installBlock = (sw.match(/addEventListener\("install"[\s\S]*?\n\}\);/) || [""])[0];
+  if (!/cache: "no-cache"/.test(sw) || /skipWaiting\(/.test(installBlock) || !/type === "skip"/.test(sw)) errors.push("sw.js must revalidate data files and may only skip waiting when the page asks (an update must never take over a quiz)");
+  // manifest
+  const mf = JSON.parse(fs.readFileSync(path.join(root, "manifest.json"), "utf8"));
+  if (!/<link rel="manifest" href="manifest\.json">/.test(html)) errors.push('index.html must link <link rel="manifest" href="manifest.json">');
+  if (mf.name !== "NCLEX Journey" || mf.short_name !== "NCLEX") errors.push('manifest name must be "NCLEX Journey" and short_name "NCLEX"');
+  if (mf.start_url !== "./" || mf.scope !== "./" || mf.display !== "standalone") errors.push('manifest start_url and scope must be "./" and display "standalone"');
+  if (!/^#0f766e$/i.test(mf.theme_color) || !/^#[0-9a-f]{6}$/i.test(mf.background_color) || !html.includes(`<meta name="theme-color" content="${mf.theme_color}">`)) errors.push("manifest theme_color must be the teal #0f766e (as in index.html) and background_color a colour");
+  const css = fs.readFileSync(path.join(root, "css/style.css"), "utf8"); if (!css.includes("--bg:" + mf.background_color.toLowerCase())) errors.push("manifest background_color must match --bg in css/style.css");
+  const pngSize = f => { const b = fs.readFileSync(path.join(root, f)); return b.slice(1, 4).toString() === "PNG" ? [b.readUInt32BE(16), b.readUInt32BE(20)] : null; };
+  const want = [["192x192", "any"], ["512x512", "any"], ["512x512", "maskable"]];
+  want.forEach(([sz, purpose]) => {
+    const ic = (mf.icons || []).find(i => i.sizes === sz && i.purpose === purpose);
+    if (!ic) return errors.push(`manifest needs a ${sz} icon with purpose "${purpose}"`);
+    if (ic.src.startsWith("/") || /^https?:/.test(ic.src)) errors.push(`manifest icon ${ic.src} must be a relative path`);
+    if (!fs.existsSync(path.join(root, ic.src))) return errors.push(`manifest icon ${ic.src} is missing`);
+    const dim = pngSize(ic.src); if (!dim || dim.join("x") !== sz) errors.push(`manifest icon ${ic.src} is ${dim ? dim.join("x") : "not a PNG"}, expected ${sz}`);
+    if (!SW_SHELL.includes(ic.src)) errors.push(`sw.js SHELL does not list ${ic.src}`);
+  });
+  if (!fs.existsSync(path.join(root, "icons/apple-touch-icon.png")) || !html.includes('rel="apple-touch-icon"')) errors.push("index.html needs an apple-touch-icon");
+}
 
 // ---- case studies (data/casestudies.json): unfolding cases with exhibit tabs; 6 questions each, one per clinical judgment step, in order
 const SCORING_TEXT = {
@@ -481,8 +524,8 @@ else {
     if (cs.age < 18) ["hr", "rr"].forEach(nm => { if (!pedsChecks.has(nm)) CE(`a pediatric case needs a peds-vital check for ${nm}`); });
   });
   if ((groupsSeen["Pediatric"] || 0) + (groupsSeen["Maternity"] || 0) + (groupsSeen["Older adult"] || 0) < 2) errors.push("at least 2 case studies must be pediatric, maternity or older adult");
-  if (!fs.readFileSync(path.join(root, "js/app.js"), "utf8").includes('"casestudies"')) errors.push("js/app.js DATA does not list casestudies");
-  if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes('"data/casestudies.json"')) errors.push("sw.js FILES does not list data/casestudies.json");
+  if (!fs.readFileSync(path.join(root, "js/app.js"), "utf8").includes('"casestudies"')) errors.push("js/app.js DATA_LATER does not list casestudies");
+  if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes('"data/casestudies.json"')) errors.push("sw.js DATA does not list data/casestudies.json");
 }
 
 // ---- the review sheet for the clinical reviewer (review/) must match the banks: run "node tests/export-review-sheet.js" after changing any question

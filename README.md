@@ -9,8 +9,8 @@ A mobile-first study app for the NCLEX-RN: the official Client Needs syllabus wi
 - `data/*.json`: syllabus, questions, study plan, Canada roadmap, quick reference, exam guide
 - `data/questions/`: question banks per category (10 question types incl. calculations and ECG strips; a rationale for every option; dosage, ABG, lab and ECG answers re-checked by the tests)
 - `source/nclex-2026-syllabus.json`: the official 2026 NCLEX-RN Test Plan syllabus data (source of truth; `data/syllabus.json` is an exact copy)
-- `sw.js`: offline support (bump its `VERSION` on every change)
-- `tests/`: `node tests/check-data.js` and `node tests/browser-test.js`
+- `sw.js`, `manifest.json`, `icons/`, `js/offline.js`: the installable, offline-first app (run `node tests/stamp-sw.js` after any change to bump its versions)
+- `tests/`: `node tests/check-data.js`, `node tests/browser-test.js`, `node tests/simulate-mock.js`, `node tests/test-adapt.js` (and `node tests/perf-load.js` to measure the first load)
 
 ## Hosting
 Served by GitHub Pages from the `main` branch, root folder. No build step. All paths are relative because the site lives under `/nclex-prep/`.

@@ -19,7 +19,7 @@ function renderCases() {
       <div style="margin-top:4px"><b>${fmt(c.title)}</b></div><div class="note" style="margin:2px 0 8px">${fmt(c.summary)}</div>
       <div class="row" style="margin-top:0;justify-content:space-between"><span class="note">${status}</span>
       <button class="btn small" onclick="startCase('${c.id}')">${running === c.id ? "Continue ▶" : best ? "Try again ▶" : "Start ▶"}</button></div></div>`;
-  }).join("") || `<p class="empty">No case studies yet.</p>`;
+  }).join("") || `<p class="empty">${LOADED.ready ? "No case studies yet." : "The case studies are still downloading. They will appear in a moment."}</p>`;
 }
 
 function startCase(id) {

@@ -42,31 +42,76 @@ function onPop() { if (sheetOpen) return sheetGone(); show(); }
 const sheetHead = title => `<div class="sheet-head"><h3>${title}</h3><button class="btn ghost small" onclick="closeSheet()">Done</button></div>`;
 
 /* ---------- START-UP ---------- */
-const DATA = ["syllabus", "questions", "plan", "canada", "reference", "exam-guide", "casestudies"];
-/* Question banks per category (data/questions/<categoryId>.json). Add new files here AND to FILES in sw.js. */
+/* Two steps, so the first screen appears fast on slow internet:
+   1. the small files she needs at once (syllabus, plan, tables, the 34 older questions) -> start();
+   2. in the background: the 8 question banks and the case studies. The service worker keeps each file for offline use as it arrives
+      (js/offline.js shows "Downloading for offline use: X of Y"). Features that need every question (placement quiz, mock exams) wait for LOADED.ready. */
+const DATA_CRIT = ["syllabus", "plan", "canada", "reference", "exam-guide", "questions"];
+/* Question banks per category (data/questions/<categoryId>.json). Add new files here AND to DATA in sw.js. */
 const QUESTION_FILES = ["questions/management-of-care", "questions/pharmacological-parenteral", "questions/physiological-adaptation", "questions/safety-infection-control", "questions/reduction-risk-potential", "questions/health-promotion", "questions/psychosocial-integrity", "questions/basic-care-comfort"];
+const DATA_LATER = QUESTION_FILES.concat(["casestudies"]);
+const LOADED = { n: 0, total: DATA_CRIT.length + DATA_LATER.length, ready: false };
 const getJson = f => fetch("data/" + f + ".json").then(r => { if (!r.ok) throw new Error(f); return r.json(); });
-Promise.all([Promise.all(DATA.map(getJson)), Promise.all(QUESTION_FILES.map(getJson))])
-  .then(([[syl, qs, plan, can, ref, guide, cs], more]) => {
+// start() needs every script (the study tools after app.js) to have run: wait for the page to be parsed, not for fonts or images
+const parsed = document.readyState !== "loading" ? Promise.resolve() : new Promise(r => document.addEventListener("DOMContentLoaded", r));
+Promise.all(DATA_CRIT.map(getJson).concat([parsed]))
+  .then(([syl, plan, can, ref, guide, qs]) => {
     PHASES = plan.phases; CAN = can; REF = ref; GUIDE = guide;
     indexSyllabus(syl); // js/syllabus.js: CATS, CAT, TOPIC, ...
-    Q = qs.questions.concat(...more.map(f => f.questions)).map(normQ).filter(q => TOPIC[q.topic]); // js/qtypes.js; skip any question whose topic was removed
-    CASES = cs.caseStudies.filter(c => c.questions.every(q => TOPIC[q.topicId]));
-    CASES.forEach(c => { c.qs = c.questions.map((raw, i) => Object.assign(normQ(raw), { case: { id: c.id, n: i + 1 } })); CASEQ.push(...c.qs); });
+    Q = qs.questions.map(normQ).filter(q => TOPIC[q.topic]); // js/qtypes.js; skip any question whose topic was removed
+    LOADED.n = DATA_CRIT.length;
     start();
+    loadLater();
   })
   .catch(() => {
     $("loading").innerHTML = "Couldn't load the study content.<br>Check your internet connection and reload the page.<br><br>Your saved progress is safe.";
   });
 
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {}));
+function addBank(file) { Q.push(...file.questions.map(normQ).filter(q => TOPIC[q.topic])); }
+function addCases(file) {
+  const list = file.caseStudies.filter(c => c.questions.every(q => TOPIC[q.topicId]));
+  list.forEach(c => { c.qs = c.questions.map((raw, i) => Object.assign(normQ(raw), { case: { id: c.id, n: i + 1 } })); CASEQ.push(...c.qs); CASES.push(c); });
+}
+/* loads the banks two at a time; a file that fails (no connection) is tried again later and when the phone is back online */
+let loadLeft = DATA_LATER.slice(), loadFailed = [], loadBusy = 0, retryTimer = null;
+function loadLater() {
+  while (loadBusy < 2 && loadLeft.length) {
+    const f = loadLeft.shift(); loadBusy++;
+    getJson(f).then(j => { if (f === "casestudies") addCases(j); else addBank(j); LOADED.n++; }, () => { loadFailed.push(f); })
+      .then(() => {
+        loadBusy--;
+        if (!loadLeft.length && !loadBusy) {
+          if (LOADED.n === LOADED.total) LOADED.ready = true;
+          else if (loadFailed.length && !retryTimer) retryTimer = setTimeout(retryLoad, 6000);
+        }
+        refreshAfterData();
+        loadLater();
+      });
+  }
+}
+function retryLoad() { retryTimer = null; if (loadBusy || !loadFailed.length) return; loadLeft = loadFailed; loadFailed = []; loadLater(); }
+window.addEventListener("online", () => { if (loadFailed.length && !loadBusy) retryLoad(); });
+/* a feature that needs every question: true when all are loaded, otherwise a friendly message */
+function needAllData() {
+  if (LOADED.ready) return true;
+  toast(`The question banks are still loading (${LOADED.n} of ${LOADED.total} files). Try again in a moment.`);
+  return false;
+}
+/* new questions arrived: redraw what shows counts, without moving the screen or touching a quiz in progress */
+function refreshAfterData() {
+  renderCats(); renderFilter();
+  const [screen, sub] = location.hash.slice(1).split("/");
+  if (!screen || screen === "home") renderHome();
+  if (screen === "progress") renderMyProgress();
+  if (screen === "practice" && sub === "cases") renderCases();
+  if (screen === "practice" && sub === "mock" && MK.view === "home") renderMock();
+  if (LOADED.ready) progBackfill(); // needs every question to look up the saved mocks
+  if (typeof renderOffline === "function") renderOffline();
 }
 
 function start() {
   $("loading").hidden = true;
   renderCats(); renderPlanInfo(); renderFilter(); renderFacts(); drawCat(); renderCJ(); renderPrio(); renderTypes(); renderDay();
-  progBackfill();
   renderQuick(); renderCan(); renderSettings(); renderLook();
   document.querySelectorAll("#tabbar button").forEach(b => b.onclick = () => go(b.dataset.go));
   document.querySelectorAll("#learnTabs button").forEach(b => b.onclick = () => go("learn", b.dataset.sub));
@@ -180,7 +225,7 @@ function renderHome() {
   $("hWeek").innerHTML = week.map(c => `<i class="${c}"></i>`).join("");
   $("hDue").textContent = dueCount();
   $("hMin").textContent = Object.values(S.study[dayKey()] || {}).reduce((a, b) => a + b, 0);
-  renderPlaceCard(); renderWeekly(); renderTask(); renderFocus();
+  renderPlaceCard(); renderWeekly(); renderBackupCard(); renderInstall(); renderOffline(); renderTask(); renderFocus();
   renderStats();
 }
 
@@ -240,7 +285,7 @@ function renderFilter() {
   $("qtopic").innerHTML = `<option value="">All topics (${countOf(q => !qf || catOf(q) === qf)})</option>` +
     cats.map(c => `<optgroup label="${esc(c.name)}">${c.topics.map(opt).join("")}</optgroup>`).join("");
   const n = countOf(q => (!qf || catOf(q) === qf) && (!qt || q.topic === qt));
-  $("bankInfo").textContent = `${n} question${n === 1 ? "" : "s"} match${n === 1 ? "es" : ""} your choice (${Q.length} in the bank).`;
+  $("bankInfo").textContent = `${n} question${n === 1 ? "" : "s"} match${n === 1 ? "es" : ""} your choice (${Q.length} in the bank${LOADED.ready ? "" : "; more are still loading"}).`;
 }
 $("qtopic").onchange = e => { qt = e.target.value; if (qt) qf = TOPIC[qt].cat; renderFilter(); };
 
@@ -406,7 +451,7 @@ function renderQuick() {
 
 /* ---------- MORE: SETTINGS + CANADA ---------- */
 function renderSettings() {
-  $("optName").value = S.name; $("optExam").value = S.exam;
+  $("optName").value = S.name; $("optExam").value = S.exam; renderLastBackup();
   choiceChips("optMinutes", S.minutes, v => { S.minutes = v; save(); });
 }
 $("optName").addEventListener("change", e => { const n = e.target.value.trim(); if (n) { S.name = n; save(); } else e.target.value = S.name; });

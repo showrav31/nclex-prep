@@ -6,7 +6,7 @@
    can be reordered, inserted or removed safely. Never reuse a deleted ID. */
 
 const KEY = "nclexDash2";
-const VERSION = 9;
+const VERSION = 10;
 
 const DEFAULTS = () => ({
   v: VERSION,
@@ -49,7 +49,13 @@ const DEFAULTS = () => ({
   seen: {},           // questionId -> day she last answered it
   daily: {},          // "YYYY-MM-DD" -> {n, c, g, cats: {catId: [n, c]}} (last 120 days)
   review: {},         // spaced review of missed questions: questionId -> {s: step, due: day}; back after 1, 3, 7, 14 days
-  prog: { placed: null, placedHist: [], placeSkip: false, recent: [], bf: 0, wkSeen: "" } // placement quiz result, recent plan topics, backfill done, weekly review seen
+  prog: { placed: null, placedHist: [], placeSkip: false, recent: [], bf: 0, wkSeen: "", // placement quiz result, recent plan topics, backfill done
+    // v10: installable app, backup reminder, weekly review
+    since: "",          // the day she first used the app (the backup reminder counts from here until her first backup)
+    backupAt: "",       // the day of her last backup (download or copy)
+    backupSnooze: "",   // "remind me tomorrow": the day the reminder is hidden until
+    installDismiss: false, // she closed the "Install the app" card on Home
+    wkLast: "" }        // Monday of the last week whose review she has seen
 });
 
 /* FROZEN: the content order used by versions 1–3, which saved progress by
@@ -382,7 +388,13 @@ function migrate(x, raw) {
     x.prog = Object.assign({ placed: null, placedHist: [], placeSkip: false, recent: [], bf: 0, wkSeen: "" }, obj(x.prog));
     x.v = 9;
   }
-  // future: if (x.v < 10) { ...; x.v = 10; }
+  // v9 -> v10: installable app and backups. New fields inside prog start empty; "since" is the earliest day she studied (or today).
+  if (x.v < 10) {
+    x.prog = Object.assign({ placed: null, placedHist: [], placeSkip: false, recent: [], bf: 0, wkSeen: "", since: "", backupAt: "", backupSnooze: "", installDismiss: false, wkLast: "" }, x.prog && typeof x.prog === "object" ? x.prog : {});
+    if (!x.prog.since) { const ds = Object.keys(x.days || {}).concat((x.sessions || []).map(s => s && s.d)).filter(Boolean).sort(); x.prog.since = ds[0] || dayKey(); }
+    x.v = 10;
+  }
+  // future: if (x.v < 11) { ...; x.v = 11; }
   return x;
 }
 
@@ -400,6 +412,7 @@ function loadState() {
   ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "prog"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
   ["sessions", "myCards", "freeNotes"].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
   s.prog = Object.assign(d.prog, s.prog);
+  if (!s.prog.since) s.prog.since = dayKey(); // a brand-new user starts counting today
   if (!Array.isArray(s.prog.recent)) s.prog.recent = [];
   if (!Array.isArray(s.prog.placedHist)) s.prog.placedHist = [];
   return s;
