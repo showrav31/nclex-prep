@@ -72,6 +72,7 @@ function renderMockHome() {
 }
 
 function mockConfirmStart(modeId) {
+  if (!needAllData()) return;
   if (S.mockRun) return toast("Finish or end your exam in progress first.");
   const m = MockEngine.MODES[modeId];
   if (!confirm(`Start the ${m.name.toLowerCase()}?\n\n${m.max === m.min ? m.max + " questions" : m.min + " to " + m.max + " questions"}, ${m.minutes >= 60 ? m.minutes / 60 + " hours" : m.minutes + " minutes"}. You can't go back or skip. Find a quiet place first.`)) return;
@@ -85,7 +86,7 @@ function mockStart(modeId) {
   S.mockRun = st; markActive(); save();
   mockBegin();
 }
-function mockResume() { if (S.mockRun) mockBegin(); }
+function mockResume() { if (S.mockRun && needAllData()) mockBegin(); }
 
 function mockBegin() {
   const st = S.mockRun;

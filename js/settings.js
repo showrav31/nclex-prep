@@ -19,7 +19,30 @@ function renderLook() {
 /* ---------- backup ---------- */
 function backupText() { return JSON.stringify({ app: "nclex-prep", exported: new Date().toISOString(), data: S }); }
 
+/* The day of her last backup is kept in S.prog.backupAt (so it is inside the backup too). A reminder card on Home appears when 7 days have passed
+   (counted from her first day until she makes the first backup), and after a download or copy it goes away. */
+const backupAge = () => Adapt.daysBetween(S.prog.backupAt || S.prog.since || dayKey(), dayKey());
+const hasProgress = () => Object.keys(S.days).length > 0 || S.sessions.length > 0;
+const backupDue = () => hasProgress() && backupAge() >= 7 && !(S.prog.backupSnooze && dayKey() < S.prog.backupSnooze);
+function markBackup() { S.prog.backupAt = dayKey(); S.prog.backupSnooze = ""; save(); renderBackupCard(); renderLastBackup(); }
+function renderBackupCard() {
+  const el = $("hBackup"); if (!el) return;
+  el.hidden = !backupDue();
+  if (el.hidden) { el.innerHTML = ""; return; }
+  const n = backupAge();
+  el.innerHTML = `<h3>💾 Time for a backup</h3><p class="note" style="margin-top:0">${S.prog.backupAt ? `Your last backup was ${n} days ago.` : "You haven't made a backup yet."} Save a copy of your progress so you can't lose it if the phone is lost, reset or cleaned. It takes one tap.</p>
+    <div class="row"><button class="btn" onclick="exportDownload()">Download backup</button><button class="btn ghost" onclick="exportCopy()">Copy backup</button></div>
+    <button class="btn ghost small" style="margin-top:8px" onclick="backupLater()">Remind me tomorrow</button>`;
+}
+function backupLater() { S.prog.backupSnooze = Adapt.addDays(dayKey(), 1); save(); renderBackupCard(); }
+function renderLastBackup() {
+  const a = S.prog.backupAt;
+  const html = a ? `Last backup: <b>${new Date(a + "T12:00:00").toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</b>${a === dayKey() ? " (today)" : ` (${backupAge()} days ago)`}` : "You haven't made a backup yet.";
+  document.querySelectorAll(".lastbk").forEach(el => { el.innerHTML = html; });
+}
+
 function exportDownload() {
+  markBackup();
   try {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([backupText()], { type: "application/json" }));
@@ -31,6 +54,7 @@ function exportDownload() {
 }
 
 async function exportCopy() {
+  markBackup();
   const t = backupText();
   try {
     await navigator.clipboard.writeText(t);

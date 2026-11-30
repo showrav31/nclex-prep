@@ -141,6 +141,7 @@ function renderPlaceCard() { // Home (first use) and More
 }
 function skipPlacement() { S.prog.placeSkip = true; save(); renderPlaceCard(); }
 function startPlacement() {
+  if (!needAllData()) return;
   const qs = Q.map(q => ({ id: q.id, cat: catOf(q), topic: q.topic, d: q.difficulty })), cats = CATS.map(c => ({ id: c.id, weight: c.weightMid }));
   const ids = Adapt.placement(cats, qs, 40, ((Math.random() * 4294967296) ^ Date.now()) >>> 0);
   runQuiz(ids.map(qById), { mode: "place", place: [] });
@@ -159,25 +160,29 @@ function finishPlacement() {
   QZ = null; $("quiz").scrollIntoView({ block: "start" });
 }
 
-/* ---------- weekly review (Sunday) ---------- */
+/* ---------- weekly review: on the first visit of each new week (weeks run Monday to Sunday) ---------- */
 function minutesByDay() { const m = {}; Object.keys(S.study).forEach(d => { m[d] = Object.values(S.study[d]).reduce((a, b) => a + b, 0); }); return m; }
+let wkTimer = null;
 function renderWeekly() {
   const el = $("hWeekly"); if (!el) return;
-  const d = dayKey();
-  if (Adapt.weekday(d) !== 0 || S.prog.wkSeen === d) { el.hidden = true; el.innerHTML = ""; return; }
-  const w = Adapt.weekly(S.daily, d, minutesByDay()), N = w.now, P = w.prev;
-  const line = r => `${esc(CAT[r.cat].short)}: ${r.prev}% → ${r.now}%`;
+  const d = dayKey(), ws = Adapt.weekStart(d), end = Adapt.lastWeekEnd(d);
+  if ((S.prog.wkLast || "") >= ws) { el.hidden = true; el.innerHTML = ""; return; } // she has seen this week's review
+  const w = Adapt.weekly(S.daily, end, minutesByDay()), N = w.now, P = w.prev;
+  if (!N.n && !P.n) { el.hidden = true; el.innerHTML = ""; return; } // nothing to look back on (a new user, or a long break)
+  const line = r => `${esc(CAT[r.cat].short)}: ${r.prev}% → ${r.now}%`, dm = x => new Date(x + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" });
   const top3 = rankNow().slice(0, 3).map(r => `<li><b>${esc(TOPIC[r.topic].name)}</b> <span class="note">${esc(CAT[r.cat].short)}</span></li>`).join("");
   el.hidden = false;
-  el.innerHTML = `<h3>📅 Your week</h3>
+  el.innerHTML = `<h3>📅 Your week <span class="note">${dm(Adapt.addDays(end, -6))} – ${dm(end)}</span></h3>
     ${N.n ? `<p style="margin:0 0 6px"><b>${N.n}</b> questions on <b>${N.days}</b> day${N.days === 1 ? "" : "s"} · <b>${pctOfN(N.c, N.n)}%</b> right${P.n ? ` (the week before: ${pctOfN(P.c, P.n)}%)` : ""} · ${Math.round(N.min / 60 * 10) / 10} h of study timer${N.g ? ` · ${N.g} missed question${N.g === 1 ? "" : "s"} finished their reviews 🎉` : ""}.</p>`
-      : `<p style="margin:0 0 6px">You didn't answer any questions this week. That's OK: a fresh start tomorrow. Today's plan is already sized for one day.</p>`}
+      : `<p style="margin:0 0 6px">You didn't answer any questions last week. That's OK: a fresh start today. Today's plan is already sized for one day.</p>`}
     ${w.improved.length ? `<p style="margin:0 0 4px">📈 <b>Improved:</b> ${w.improved.map(line).join("; ")}</p>` : ""}
     ${w.slipped.length ? `<p style="margin:0 0 4px">📉 <b>Needs attention:</b> ${w.slipped.map(line).join("; ")}</p>` : ""}
     ${!w.improved.length && !w.slipped.length && N.n ? `<p class="note" style="margin:0 0 4px">Not enough questions in each category in both weeks to compare them yet.</p>` : ""}
-    <p style="margin:8px 0 2px"><b>Next week's focus</b></p><ol style="margin:0 0 8px;padding-left:20px">${top3}</ol>
-    <button class="btn ghost small" onclick="S.prog.wkSeen=dayKey();save();renderWeekly()">Got it</button>`;
+    <p style="margin:8px 0 2px"><b>This week's focus</b></p><ol style="margin:0 0 8px;padding-left:20px">${top3}</ol>
+    <button class="btn ghost small" onclick="weeklySeen()">Got it</button>`;
+  clearTimeout(wkTimer); wkTimer = setTimeout(() => { if (!el.hidden && document.visibilityState === "visible") { S.prog.wkLast = ws; save(); } }, 4000); // seen: it will not come back this week
 }
+function weeklySeen() { S.prog.wkLast = Adapt.weekStart(dayKey()); save(); renderWeekly(); }
 
 /* ---------- Progress screen ---------- */
 const barRow = (label, p, text, low) => `<div class="catrow"><span>${label}</span><div class="bar" style="margin:0"><i style="width:${p}%;${low ? "background:var(--rose)" : ""}"></i></div><b style="text-align:right">${text}</b></div>`;

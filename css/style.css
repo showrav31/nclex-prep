@@ -337,3 +337,8 @@ tr.cnew td,tr.cnew th{background:var(--asoft)}
 .trend30>div.e{background:transparent}
 .trend30.wk8>div{background:var(--teal2);opacity:.75}.trend30.wk8>div.now{opacity:1;background:var(--teal)}
 .trend30.wk8>div span{position:absolute;top:-16px;left:0;right:0;text-align:center;font-size:.7rem;color:var(--muted)}
+
+/* ---- installable app, offline (js/offline.js) ---- */
+.dlstrip{margin:0 0 10px;padding:7px 12px;border-radius:12px;background:var(--soft);color:var(--ink);font-size:.82rem;display:flex;align-items:center;gap:6px}
+.offpill{position:fixed;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--card);font-size:.8rem;padding:6px 12px;border-radius:999px;pointer-events:none;box-shadow:0 2px 8px var(--shadow);max-width:92vw;text-align:center}
+.updbar{position:fixed;left:12px;right:12px;bottom:calc(var(--nav) + 10px + env(safe-area-inset-bottom));z-index:60;font:inherit;font-size:.9rem;border:0;border-radius:14px;padding:12px 14px;background:var(--teal);color:#fff;box-shadow:0 4px 14px var(--shadow);cursor:pointer;text-align:center}
