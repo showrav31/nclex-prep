@@ -364,3 +364,26 @@ tr.cnew td,tr.cnew th{background:var(--asoft)}
 .worked li{margin:4px 0}
 .worked p{margin:6px 0 0}
 .drnote{border-style:dashed}
+/* quick lessons (js/lessons.js): a card at the top of a topic page; mobile first, only colour tokens */
+.lesson{border:1px solid var(--okline);background:var(--soft);border-radius:12px;margin:12px 0 4px;overflow:hidden}
+.lessonhead{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;font:inherit;background:none;border:0;color:var(--ink);padding:12px 14px;min-height:48px;cursor:pointer;text-align:left}
+.lessonhead .lt{font-weight:600}
+.lessonhead small{font-weight:400;color:var(--muted);font-size:.8rem}
+.lgo{font-size:.85rem;font-weight:600;color:var(--teal);white-space:nowrap}
+.lgo.done{color:var(--teal)}
+.lessonbody{padding:0 14px 12px;border-top:1px solid var(--okline);background:var(--card)}
+.lessonbody .repbadge,.lessonbody .revok,.lessonbody .qnote,.lessonbody .qreview{margin-top:10px}
+.lsum{font-size:1rem;line-height:1.5;margin:12px 0 4px}
+.lh{font-family:Inter,system-ui,sans-serif;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:14px 0 4px;font-weight:600}
+.lkp{margin:4px 0 8px;padding-left:20px}
+.lkp li{margin:6px 0;line-height:1.45}
+.lprio{background:var(--asoft);border:1px solid var(--tipline);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.92rem}
+.lmn{background:var(--subtle);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.92rem}
+.ldet{margin:8px 0}
+.ldet summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
+.ltabwrap{overflow-x:auto;margin-top:6px}
+.ltab th,.ltab td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left;font-size:.86rem}
+.ltab th{background:var(--subtle)}
+.lcan{background:var(--tipbg);border:1px solid var(--tipline);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.9rem}
+.lcount{margin:0 0 8px}
+.lessonbtn{margin:8px 0 0}

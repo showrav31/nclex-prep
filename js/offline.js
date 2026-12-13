@@ -6,8 +6,8 @@
    Updates: a new worker waits; a bar says "Update available, tap to refresh" and only shows when no quiz or mock exam is in progress.
    Nothing here ever blocks the app: if anything fails, the app simply works online. */
 
-const OFF = { reg: null, dl: { done: 0, total: DATA_CRIT.length + DATA_LATER.length, state: "idle" }, prompt: null, updateReady: false, updating: false, persisted: null, quota: null, ver: "", lastCheck: 0 };
-const DATA_PATHS = () => DATA_CRIT.concat(DATA_LATER).map(f => "data/" + f + ".json");
+const OFF = { reg: null, dl: { done: 0, total: DATA_CRIT.length + DATA_LATER.length + Object.keys(LESSON_FILES).length, state: "idle" }, prompt: null, updateReady: false, updating: false, persisted: null, quota: null, ver: "", lastCheck: 0 };
+const DATA_PATHS = () => DATA_CRIT.concat(DATA_LATER, Object.values(LESSON_FILES)).map(f => "data/" + f + ".json");
 const isStandalone = () => (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
 
 /* ---------- talking to the service worker ---------- */

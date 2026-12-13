@@ -6,7 +6,7 @@ const { parseCsv } = require("./csv.js");
 const realRoot = path.join(__dirname, "..");
 let failed = 0;
 const check = (ok, msg) => { console.log((ok ? "✔ " : "✘ ") + msg); if (!ok) failed++; };
-const hashDir = () => { const h = crypto.createHash("sha1"); ["data/questions.json", "data/casestudies.json", "data/syllabus.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f)].forEach(f => h.update(fs.readFileSync(path.join(realRoot, f)))); return h.digest("hex"); };
+const hashDir = () => { const h = crypto.createHash("sha1"); ["data/questions.json", "data/casestudies.json", "data/syllabus.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f), ...fs.readdirSync(path.join(realRoot, "data/lessons")).map(f => "data/lessons/" + f)].forEach(f => h.update(fs.readFileSync(path.join(realRoot, f)))); return h.digest("hex"); };
 const realBefore = hashDir();
 
 // ---- the CSV reader
@@ -19,8 +19,8 @@ const realBefore = hashDir();
 
 // ---- a throwaway copy of the data
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "nclex-ir-"));
-fs.mkdirSync(path.join(tmp, "data/questions"), { recursive: true });
-["data/questions.json", "data/casestudies.json", "data/syllabus.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f)].forEach(f => fs.copyFileSync(path.join(realRoot, f), path.join(tmp, f)));
+fs.mkdirSync(path.join(tmp, "data/questions"), { recursive: true }); fs.mkdirSync(path.join(tmp, "data/lessons"), { recursive: true });
+["data/questions.json", "data/casestudies.json", "data/syllabus.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f), ...fs.readdirSync(path.join(realRoot, "data/lessons")).map(f => "data/lessons/" + f)].forEach(f => fs.copyFileSync(path.join(realRoot, f), path.join(tmp, f)));
 const read = f => JSON.parse(fs.readFileSync(path.join(tmp, f), "utf8"));
 const moc = read("data/questions/management-of-care.json"), pharm = read("data/questions/pharmacological-parenteral.json"), legacy = read("data/questions.json"), cases = read("data/casestudies.json");
 const ID = { ok1: moc.questions[0].id, ok2: pharm.questions[3].id, okLegacy: legacy.questions[2].id, okCase: cases.caseStudies[2].questions[4].id, fix: moc.questions[5].id, remove: pharm.questions[6].id, blank: moc.questions[8].id, maybe: moc.questions[9].id,
@@ -81,6 +81,27 @@ const out = run([csvFile, "--root", tmp, "--date", "2026-12-15", "--dry-run"]);
 check(out.status === 0 && out.stdout.includes("dry run") && out.stdout.includes("FIX (2)"), "command line: --dry-run prints the report and exits 0");
 check(run([]).status === 2 && run([path.join(tmp, "nope.csv")]).status === 2 && run([csvFile, "--date", "tomorrow"]).status === 2, "command line: a missing file name, an unreadable file and a bad date exit with 2");
 fs.writeFileSync(csvFile, '"id","x"\n"a","b"\n'); check(run([csvFile, "--root", tmp]).status === 1, "command line: a sheet without the verdict column exits with 1");
+
+// ---- quick lessons: the same columns, read by lesson id; only `reviewed` is written
+{
+  const lf = "data/lessons/management-of-care.json", lessons = read(lf).lessons, L = { a: lessons[0].id, b: lessons[3].id, c: lessons[5].id, d: lessons[7].id };
+  const lessonSnap = () => JSON.stringify(read(lf).lessons.map(l => { const c = Object.assign({}, l); delete c.reviewed; return c; }));
+  const lessonRev = id => read(lf).lessons.find(l => l.id === id).reviewed;
+  const lb = lessonSnap(), lineBefore = fs.readFileSync(path.join(tmp, lf), "utf8");
+  const LHEAD = '"id","category","topic","summary","key points","what comes first","traps","mnemonic","compare table","canada note","needs review","reason","reviewed","reviewer verdict","comments"';
+  const lrow = (id, v, c) => [q(id), q("Cat"), q("Topic"), q("Summary, text"), q("1. a"), q(""), q("1. t"), q(""), q(""), q(""), q("Clinical check"), q("why"), q(""), q(v), q(c)].join(",");
+  const LCSV = "﻿" + [LHEAD, lrow(L.a, "OK", ""), lrow(L.b, "FIX", "Please change the second point"), lrow(L.c, "remove", "Not needed"), lrow(L.d, "", ""), lrow("les-does-not-exist", "OK", "")].join("\r\n") + "\r\n";
+  const r = importReview({ csv: LCSV, root: tmp, date: "2026-12-13" });
+  check(!r.fatal && r.ok.length === 1 && r.fix.length === 1 && r.remove.length === 1 && r.blank === 1 && r.unknown.length === 1, "a lesson review sheet is read: OK, FIX, REMOVE, blank and unknown ids are handled like questions");
+  check(JSON.stringify(lessonRev(L.a)) === JSON.stringify({ verdict: "OK", date: "2026-12-13" }) && lessonRev(L.b) === undefined && lessonRev(L.c) === undefined && lessonRev(L.d) === undefined, "only the OK lesson gets reviewed: {verdict: OK, date}");
+  check(lessonSnap() === lb && r.written.join() === lf, "no lesson id, text, key point or other field changed, and only the lesson file was written");
+  check(report(r).includes(L.b) && report(r).includes("Please change the second point") && report(r).includes("Management of Care"), "the report lists the FIX lesson with its comment and where it is");
+  check(importReview({ csv: LCSV, root: tmp, date: "2026-12-13" }).written.length === 0 && importReview({ csv: LCSV, root: tmp, date: "2026-12-13" }).ok.length === 0, "importing the same lesson sheet again changes nothing");
+  const strip2 = t => { const o = JSON.parse(t); o.lessons.forEach(l => delete l.reviewed); return JSON.stringify(o, null, 1) + "\n"; };
+  check(strip2(fs.readFileSync(path.join(tmp, lf), "utf8")) === strip2(lineBefore), "the lesson file is otherwise identical (same layout)");
+  const lc = importReview({ csv: "﻿" + [LHEAD, lrow(L.a, "FIX", "now wrong")].join("\r\n") + "\r\n", root: tmp, date: "2026-12-14" });
+  check(lessonRev(L.a) === undefined && lc.cleared.length === 1, "a lesson that was reviewed OK and now comes back FIX loses its label");
+}
 
 check(hashDir() === realBefore, "the real question data was never touched by these tests");
 fs.rmSync(tmp, { recursive: true, force: true });

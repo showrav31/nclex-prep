@@ -6,7 +6,7 @@
    can be reordered, inserted or removed safely. Never reuse a deleted ID. */
 
 const KEY = "nclexDash2";
-const VERSION = 12;
+const VERSION = 13;
 
 const DEFAULTS = () => ({
   v: VERSION,
@@ -59,7 +59,9 @@ const DEFAULTS = () => ({
   // v11: problem reports (js/reports.js)
   reports: {},        // questionId or cardId -> {kind, items: [{reason, note, at, d, cat, topic, stem}]}: what she reported as a problem
   // v12: practice drills (js/drills.js). Generated questions are never stored; only these small numbers.
-  drills: { units: "si", stats: {}, kinds: {}, keep: {} } // units: lab units (si = Canadian, us = conventional); stats[group] = {n, c, streak, best, last}; kinds[kind] = {n, c}; keep[questionId] = the generated numbers of a question she missed or reported
+  drills: { units: "si", stats: {}, kinds: {}, keep: {} }, // units: lab units (si = Canadian, us = conventional); stats[group] = {n, c, streak, best, last}; kinds[kind] = {n, c}; keep[questionId] = the generated numbers of a question she missed or reported
+  // v13: quick lessons (js/lessons.js)
+  lessons: { read: {} } // read[topicId] = the day she first opened that topic's lesson
 });
 
 /* FROZEN: the content order used by versions 1–3, which saved progress by
@@ -402,7 +404,9 @@ function migrate(x, raw) {
   if (x.v < 11) { if (!x.reports || typeof x.reports !== "object" || Array.isArray(x.reports)) x.reports = {}; x.v = 11; }
   // v11 -> v12: practice drills. Nothing to convert: x.drills starts empty.
   if (x.v < 12) { if (!x.drills || typeof x.drills !== "object" || Array.isArray(x.drills)) x.drills = { units: "si", stats: {}, kinds: {}, keep: {} }; x.v = 12; }
-  // future: if (x.v < 13) { ...; x.v = 13; }
+  // v12 -> v13: quick lessons. Nothing to convert: x.lessons starts empty.
+  if (x.v < 13) { if (!x.lessons || typeof x.lessons !== "object" || Array.isArray(x.lessons)) x.lessons = { read: {} }; x.v = 13; }
+  // future: if (x.v < 14) { ...; x.v = 14; }
   return x;
 }
 
@@ -417,11 +421,13 @@ function loadState() {
   }
   const s = Object.assign(DEFAULTS(), x && typeof x === "object" ? migrate(x, raw) : {});
   const d = DEFAULTS();
-  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "prog", "reports", "drills"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
+  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "prog", "reports", "drills", "lessons"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
   ["sessions", "myCards", "freeNotes"].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
   s.drills = Object.assign(d.drills, s.drills);
   ["stats", "kinds", "keep"].forEach(k => { if (!s.drills[k] || typeof s.drills[k] !== "object" || Array.isArray(s.drills[k])) s.drills[k] = {}; });
   if (s.drills.units !== "us") s.drills.units = "si";
+  s.lessons = Object.assign(d.lessons, s.lessons);
+  if (!s.lessons.read || typeof s.lessons.read !== "object" || Array.isArray(s.lessons.read)) s.lessons.read = {};
   s.prog = Object.assign(d.prog, s.prog);
   if (!s.prog.since) s.prog.since = dayKey(); // a brand-new user starts counting today
   if (!Array.isArray(s.prog.recent)) s.prog.recent = [];

@@ -34,7 +34,7 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 12;
+const LATEST = 13;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
@@ -273,7 +273,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 12, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(([t, v]) => S.lv[t] === 3 && S.v === v, [T.adv, LATEST]), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -931,7 +931,7 @@ const V5 = {
     const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
     const { ctx, p } = await page({ v: 10, setup: true, name: "Rep", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } });
     await p.waitForSelector("#home.on");
-    check(await p.evaluate(() => S.v === 12 && JSON.stringify(S.reports) === "{}") && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v10"))), "v10 progress moves up to the latest version with an empty list of reports, and a raw copy of the v10 data is kept");
+    check(await p.evaluate(v => S.v === v && JSON.stringify(S.reports) === "{}", LATEST) && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v10"))), "v10 progress moves up to the latest version with an empty list of reports, and a raw copy of the v10 data is kept");
     await ctx.grantPermissions(["clipboard-read", "clipboard-write"], { origin: new URL(U).origin });
     const sheetFits = async () => p.evaluate(() => { const b = document.querySelector("#sheetBody"); return document.documentElement.scrollWidth <= 360 && b.scrollWidth <= b.clientWidth + 1; });
     tapRight.root = "#quiz";
@@ -1460,6 +1460,7 @@ const V5 = {
         mocks: { "mock-a": { id: "mock-a", mode: "mini", at: 1795000000000, d: "2026-11-26", n: 25, th: 0.8, se: 0.3, pass: true, reason: "max", min: 25, max: 25, minutes: 45, used: 1500, brk: 0, items: [{ id: "q-moc-dnr", c: "management-of-care", t: "mcq", j: null, b: 0, g: 1, m: 1, s: 40, pre: 0, th: 0.2, se: 0.9 }] } },
         cases: { "cs-hf-overload": { n: 2, last: { at: "2026-11-26", got: 18, max: 23, steps: [1, 2, 3, 4, 5, 6].map(() => ({ got: 3, max: 4 })) }, best: { at: "2026-11-26", got: 20, max: 23 } } },
         reports: { "q-moc-dnr": { kind: "question", items: [{ reason: "typo", note: "A typo, in option B", at: "2026-11-26T09:00:00.000Z", d: "2026-11-26", cat: "Management of Care", topic: "Advocacy", stem: "A stem" }] } },
+        lessons: { read: { [T.adv]: "2026-11-26", [T.advocacy]: "2026-11-27" } },
         drills: { units: "us", stats: { dosage: { n: 12, c: 9, streak: 2, best: 5, last: "2026-11-26" } }, kinds: { "dose-flow": { n: 6, c: 4 } }, keep: { "drill-dose-flow-1": { vol: 500, h: 8, m: 0, dec: 0 } } },
         prog: { placed: { at: "2026-11-24", n: 40, c: 26, cats: { "management-of-care": [7, 5] } }, placedHist: [], placeSkip: false, recent: [], bf: 1, wkSeen: "", since: "2026-11-01", backupAt: "2026-11-20", backupSnooze: "", installDismiss: true, wkLast: "2026-11-23" } });
       await p7.waitForSelector("#home.on");
@@ -1471,7 +1472,7 @@ const V5 = {
       tapRight.root = "#quiz";
       await p7.evaluate(() => { mockLeave(); });
       const exported = await p7.evaluate(() => ({ text: backupText(), S: JSON.parse(JSON.stringify(S)) }));
-      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun", "reports", "drills"];
+      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun", "reports", "drills", "lessons"];
       check(KEYS.every(k => { const v = exported.S[k]; return v !== undefined && v !== null && (typeof v !== "object" || Object.keys(v).length > 0); }), "the sample progress fills every kind of saved data (ratings, learning points, notes, mistakes, flashcards, timer logs, quiz stats, mocks, cases, settings, an exam in progress)");
       const wrapper = JSON.parse(exported.text);
       check(wrapper.app === "nclex-prep" && JSON.stringify(wrapper.data) === JSON.stringify(exported.S), "the backup file contains the whole saved progress, nothing left out");
@@ -1503,7 +1504,7 @@ const V5 = {
     const { ctx, p } = await page(seed);
     await p.waitForSelector("#home.on");
     const dr = await p.evaluate(() => JSON.parse(JSON.stringify(S.drills)));
-    check(await p.evaluate(() => S.v === 12) && dr.units === "si" && JSON.stringify(dr.stats) === "{}" && JSON.stringify(dr.keep) === "{}" && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v11"))) && await p.evaluate(() => !!S.mistakes["q-keep-me"]), "v11 progress moves to v12 with an empty drills record, nothing else is changed, and a raw copy of the v11 data is kept");
+    check(await p.evaluate(() => S.v === 13) && dr.units === "si" && JSON.stringify(dr.stats) === "{}" && JSON.stringify(dr.keep) === "{}" && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v11"))) && await p.evaluate(() => !!S.mistakes["q-keep-me"]), "v11 progress moves to v12 with an empty drills record, nothing else is changed, and a raw copy of the v11 data is kept");
     const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
     const live = () => p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[QZ.i])));
     const answerRight = async q => { await tapRight(p, q); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); };
@@ -1644,6 +1645,122 @@ const V5 = {
     check(ok === 4 && (await p.evaluate(() => S.drills.stats.dosage.n)) === 4 && (await p.evaluate(() => S.drills.stats.dosage.streak)) === 4, "offline: typing the numbers in 4 drip-rate questions works, each is marked right, and score and streak are saved");
     await p.evaluate(() => startDrill("labs")); await p.waitForSelector("#quiz .opt");
     check(clean(p.errs).length === 0, "no console errors (drills offline)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+    await ctx.setOffline(false); await ctx.close();
+  }
+
+  // S. Quick lessons (pilot: management-of-care)
+  {
+    const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+    const LES_FILE = JSON.parse(fs.readFileSync(path.join(root, "data/lessons/management-of-care.json"), "utf8")).lessons;
+    const lesOf = tid => LES_FILE.find(l => l.topicId === tid);
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    const seed = { v: 12, setup: true, name: "Les", exam: "2028-07-01", minutes: 30, reports: {}, drills: { units: "si", stats: {}, kinds: {}, keep: {} }, mistakes: { "q-keep-me": { topic: T.adv, stem: "kept", rationale: "kept", first: "2026-11-20", last: "2026-11-20", n: 1, why: "", fixed: false } }, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } };
+    const { ctx, p } = await page(seed);
+    await p.waitForSelector("#home.on");
+    const s0 = await state(p);
+    check(s0.v === LATEST && JSON.stringify(s0.lessons) === '{"read":{}}' && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v12"))) && !!s0.mistakes["q-keep-me"], "v12 progress moves to v13 with an empty lessons record, nothing else is changed, and a raw copy of the v12 data is kept");
+    check(await p.evaluate(() => typeof LES !== "undefined" && Object.keys(LES).length === 0), "the lesson file is not loaded at start-up (it loads when a lesson is opened)");
+
+    // the lists
+    await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#cats .card");
+    await p.evaluate(() => document.getElementById("c-management-of-care").classList.add("open"));
+    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 0 of 16") && !(await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read"), "the Management of Care card says 'Lessons read: 0 of 16'; categories without lessons say nothing");
+    check((await p.textContent("#p-management-of-care")).includes("lessons 0/16") && (await p.textContent("#synTop")).includes("Lessons read: 0 of 16"), "the progress map and the syllabus summary show the lessons count");
+    check((await p.textContent("#c-management-of-care .topic")).includes("lesson") && await noSideScroll(p), "each topic row says it has a lesson, and nothing scrolls sideways");
+
+    // a topic page: the card at the top
+    await p.evaluate(t => openTopic(t), T.advocacy); await p.waitForSelector("#tpLesson");
+    const order = await p.evaluate(() => { const b = document.getElementById("sheetBody"), l = document.getElementById("tpLesson"), pts = document.getElementById("tpPoints"); return !!(l.compareDocumentPosition(pts) & Node.DOCUMENT_POSITION_FOLLOWING); });
+    check(order && await p.$eval("#lessonBody", e => e.hidden) && (await p.textContent("#lessonHead")).includes("Quick lesson") && (await p.textContent("#lessonHead")).includes("min") && await noSideScroll(p), "the topic page shows a 'Quick lesson' card above the learning points, closed, with the reading time");
+    check((await p.evaluate(() => (S.lessons.read[sheetTopic] || "") === "")) , "opening the topic page does not mark the lesson as read");
+    await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+    const adv = lesOf(T.advocacy);
+    const body = await p.textContent("#lessonBody");
+    check(body.includes(adv.summary.slice(0, 40)) && (await p.$$("#lessonBody .lkp >> nth=0 >> li")).length === adv.keyPoints.length && body.includes(adv.priorityRule.slice(0, 30)), "opening the card shows the summary, every key point and the priority rule");
+    const s1 = await state(p);
+    check(s1.lessons.read[T.advocacy] === day() && (await p.textContent("#lessonGo")).includes("Hide"), "opening the lesson marks it Read (today's date) and saves it");
+    check(await p.$eval("#lessonBody details", d => !d.open) && (await p.textContent("#lessonBody")).includes("Common traps") && await noSideScroll(p), "the traps are in a closed, expandable section");
+    await p.click("#lessonBody details summary"); check(await p.$eval("#lessonBody details", d => d.open) && await noSideScroll(p), "the traps open when tapped");
+    check((await p.textContent("#sheetBody")).includes("Waiting for a clinical check") || (await p.textContent("#sheetBody")).includes("provincial rules may differ"), "a lesson that is not yet reviewed shows its review note (clinical or regional)");
+    await p.click("#lessonHead"); check(await p.$eval("#lessonBody", e => e.hidden) && (await p.textContent("#lessonGo")).includes("Read ✓"), "tapping the card again hides it, and it keeps its 'Read ✓' mark");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 1 of 16") && (await p.textContent("#p-management-of-care")).includes("lessons 1/16") && (await p.textContent("#synTop")).includes("Lessons read: 1 of 16"), "after reading one lesson every list says 'Lessons read: 1 of 16'");
+
+    // a table: delegation
+    await p.evaluate(t => openTopic(t), T.delegation); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+    const dets = await p.$$("#lessonBody details");
+    check(dets.length === 2 && await p.$eval("#lessonBody .ltab", t => !t.closest("details").open), "the compare table sits in its own closed section");
+    await p.click("#lessonBody details:nth-of-type(2) summary");
+    check(await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.$$("#lessonBody .ltab tr")).length === lesOf(T.delegation).compareTable.rows.length + 1, "the table fits a 360px phone");
+    check((await p.textContent("#lessonBody")).includes("regional") && (await p.textContent("#lessonBody")).includes("Canada note"), "a Canada note is marked 'regional'");
+
+    // report a problem on a lesson
+    await p.click('#lessonBody .repbar button'); await p.waitForSelector("#repReasons .chip");
+    check((await p.textContent("#sheetBody")).includes("Management of Care") && (await p.textContent("#sheetBody")).includes("Assignment, Delegation"), "Report a problem on a lesson opens the same report sheet, with the category and topic");
+    await p.click('#repReasons .chip[data-r="unclear"]'); await p.fill("#repNote", "The table is hard to read"); await p.click('#sheetBody button:has-text("Save my report")');
+    await p.waitForSelector("#sheet", { state: "hidden" });
+    const rid = "les-" + T.delegation, s2 = await state(p), rp = s2.reports[rid];
+    check(!!rp && rp.kind === "lesson" && rp.items.length === 1 && rp.items[0].reason === "unclear" && rp.items[0].topic.startsWith("Assignment") && rp.items[0].stem.length > 20, "the report is saved under the lesson id with its category, topic and text");
+    await p.evaluate(t => openTopic(t, false, true), T.delegation); await p.waitForSelector("#lessonBody .repbadge");
+    check((await p.textContent("#lessonBody")).includes("Reported by you") && (await p.textContent("#lessonBody")).includes("Report another problem"), "a reported lesson shows 'Reported by you'");
+    const csv = await p.evaluate(() => reportsCsv()), txt = await p.evaluate(() => reportsText());
+    check(csv.includes(rid) && csv.includes('"lesson"') && txt.includes(rid + " (lesson)"), "My reports lists the lesson in the text and CSV exports");
+
+    // the Reviewed label: the same logic as questions
+    const lab = await p.evaluate(() => {
+      const L = LES["management-of-care"].byTopic;
+      const out = {};
+      const html = l => lessonTop(l) + lessonEnd(l);
+      const clinical = Object.values(L).find(l => l.reviewKind === "clinical"), regional = Object.values(L).find(l => l.reviewKind === "regional");
+      out.clinical = html(clinical); out.regional = html(regional);
+      out.clinicalOk = html(Object.assign({}, clinical, { reviewed: { verdict: "OK", date: "2026-12-13" } })); out.regionalOk = html(Object.assign({}, regional, { reviewed: { verdict: "OK", date: "2026-12-13" } }));
+      return out;
+    });
+    check(lab.clinical.includes("Waiting for a clinical check") && lab.regional.includes("provincial rules may differ") && !lab.regional.includes("Reviewed"), "an unreviewed lesson shows 'Waiting for a clinical check' (clinical) or the regional note");
+    check(lab.clinicalOk.includes("Reviewed ✓") && !lab.clinicalOk.includes("Waiting for a clinical check") && lab.regionalOk.includes("Reviewed ✓") && lab.regionalOk.includes("provincial rules may differ"), "a lesson reviewed OK shows 'Reviewed ✓', loses the clinical warning and keeps the regional note");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+
+    // "Read the lesson" after a wrong answer
+    tapRight.root = "#quiz";
+    const mq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); runQuiz([q], { cat: "management-of-care", topic: t }); return JSON.parse(JSON.stringify(q)); }, T.advocacy);
+    await p.waitForSelector("#quiz .opt");
+    await p.click(`#quiz .opt >> nth=${mq.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    check(await p.$("#quiz .lessonbtn") !== null && (await p.textContent("#quiz .lessonbtn")).includes("Read the lesson"), "after a wrong answer there is a 'Read the lesson' button");
+    await p.click("#quiz .lessonbtn"); await p.waitForSelector("#lessonBody .lsum");
+    check((await p.textContent("#sheetBody")).includes("Advocacy") && await p.$eval("#lessonBody", e => !e.hidden) && await noSideScroll(p), "the button opens that topic's lesson, already showing");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    check(await p.evaluate(() => QZ && QZ.sub === true || !!document.querySelector("#quiz .rat")), "closing the lesson returns to the answered question");
+    const mq2 = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); runQuiz([q], { cat: "management-of-care", topic: t }); return JSON.parse(JSON.stringify(q)); }, T.advocacy);
+    await p.waitForSelector("#quiz .opt"); await tapRight(p, mq2); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    check(!(await p.$("#quiz .lessonbtn")), "a right answer has no 'Read the lesson' button");
+    const dq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); if (!q) return null; runQuiz([q], { topic: t }); return JSON.parse(JSON.stringify(q)); }, T.asepsis);
+    if (dq) { await p.waitForSelector("#quiz .opt"); await p.click(`#quiz .opt >> nth=${dq.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); check(!(await p.$("#quiz .lessonbtn")), "a topic in a category without lessons has no 'Read the lesson' button"); }
+
+    // a topic without a lesson, and the Progress screen
+    await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), T.dose); await p.waitForSelector("#tpPoints");
+    check(!(await p.$("#tpLesson")), "a topic in a category without lessons has no lesson card");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    await p.goto(U + "#progress"); await p.waitForSelector("#pLessons:not([hidden])");
+    check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("2/16") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (2 of 16 read)");
+    check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // T. Lessons offline
+  {
+    const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage();
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    p.errs = []; p.on("pageerror", e => p.errs.push(e.message)); p.on("console", m => m.type() === "error" && p.errs.push(m.text()));
+    await ctx.addInitScript(() => { if (!localStorage.getItem("nclexDash2")) localStorage.setItem("nclexDash2", JSON.stringify({ v: 12, setup: true, name: "Off", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } })); });
+    await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#cats .card"); await p.waitForFunction(() => LOADED.ready);
+    await p.waitForFunction(() => OFF.dl.state === "ready", null, { timeout: 40000 });
+    check(await p.evaluate(async () => !!(await (await caches.keys().then(ks => caches.open(ks.find(k => k.startsWith("nclex-data-"))))).match("data/lessons/management-of-care.json"))), "the lesson file is saved for offline use with the other data files (the lesson itself was never opened online)");
+    await ctx.setOffline(true);
+    await p.reload(); await p.waitForSelector("#cats .card", { timeout: 15000 }); await p.waitForFunction(() => LOADED.ready, null, { timeout: 15000 });
+    await p.evaluate(t => openTopic(t), T.delegation); await p.waitForSelector("#tpLesson");
+    await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum", { timeout: 10000 });
+    check((await p.textContent("#lessonBody")).includes("Delegation") && await p.evaluate(() => S.lessons.read[sheetTopic] === dayKey()), "offline: a lesson opens, reads from the saved copy and is marked as read");
+    check(await p.$eval("#offlinePill", e => !e.hidden) && await noSideScroll(p) && clean(p.errs).length === 0, "offline: the 'You're offline' pill shows, nothing scrolls sideways and there are no console errors" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.setOffline(false); await ctx.close();
   }
 

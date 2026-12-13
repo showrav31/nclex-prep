@@ -45,13 +45,14 @@ function renderCats() {
   let h = "", lastArea = "";
   CATS.forEach(c => {
     if (c.areaId !== lastArea) { h += `<div class="group">${esc(AREA[c.areaId].name)}</div>`; lastArea = c.areaId; }
-    const nq = Q.filter(q => catOf(q) === c.id).length;
+    const nq = Q.filter(q => catOf(q) === c.id).length, lc = lessonCount(c.id);
     h += `<div class="card" id="c-${c.id}"><div class="head" onclick="this.parentNode.classList.toggle('open')"><h3>${esc(c.name)}</h3><span class="pill">${esc(c.weightRange)} of exam</span></div><div class="bar"><i id="b-${c.id}"></i></div><div class="note" id="p-${c.id}" style="margin-top:6px"></div><div class="body">
     <p class="note" style="margin-top:0">${esc(c.description)}</p>
+    ${lc ? `<p class="note lcount">📖 Lessons read: <b>${lc.read} of ${lc.n}</b></p>` : ""}
     <button class="btn ghost" style="margin-bottom:8px" onclick="startQuiz('${c.id}')" ${nq ? "" : "disabled"}>${nq ? `Practise ${nq} question${nq === 1 ? "" : "s"} on this ▶` : "No practice questions yet"}</button>`;
     c.topics.forEach(t => {
       const v = S.lv[t.id] || 0, n = t.learningPoints.length, d = pointsDone(t), hasNote = S.notes[t.id] && S.notes[t.id].text;
-      h += `<div class="topic"><button class="tname" onclick="openTopic('${t.id}')"><span>${esc(t.name)}</span><small>${d}/${n} points${hasNote ? " · 📝 note" : ""}</small></button><div class="lvl">${["Weak", "OK", "Confident"].map((l, i) => `<button class="s${i + 1} ${v == i + 1 ? "on" : ""}" onclick="setLv('${t.id}',${i + 1})">${l}</button>`).join("")}</div></div>`;
+      h += `<div class="topic"><button class="tname" onclick="openTopic('${t.id}')"><span>${esc(t.name)}</span><small>${d}/${n} points${hasNote ? " · 📝 note" : ""}${hasLesson(t.id) ? lessonRead(t.id) ? " · 📖 read" : " · 📖 lesson" : ""}</small></button><div class="lvl">${["Weak", "OK", "Confident"].map((l, i) => `<button class="s${i + 1} ${v == i + 1 ? "on" : ""}" onclick="setLv('${t.id}',${i + 1})">${l}</button>`).join("")}</div></div>`;
     });
     h += `</div></div>`;
   });
@@ -62,10 +63,10 @@ function renderCats() {
 }
 
 function renderSynTop() {
-  const p = syllabusProgress(), pct = Math.round(p.weighted * 100);
+  const p = syllabusProgress(), pct = Math.round(p.weighted * 100), lt = lessonTotals();
   $("synTop").innerHTML = `<div class="card"><div class="head" style="cursor:default"><h3>Syllabus progress</h3><b style="font-size:1.4rem;color:var(--teal2)">${pct}%</b></div>
     <div class="bar"><i style="width:${pct}%"></i></div>
-    <p class="note" style="margin:8px 0 0">${p.conf} of ${p.total} topics Confident · ${p.pts} of ${p.ptsTotal} learning points ticked.<br>Each category counts by its share of the exam.</p></div>
+    <p class="note" style="margin:8px 0 0">${p.conf} of ${p.total} topics Confident · ${p.pts} of ${p.ptsTotal} learning points ticked.${lt.n ? `<br>📖 Lessons read: ${lt.read} of ${lt.n}.` : ""}<br>Each category counts by its share of the exam.</p></div>
     <div class="card tip">✅ The <b>official NCSBN 2026 NCLEX-RN Test Plan</b>: ${SYL.categories.length} categories, ${p.total} topics. Tap a category, rate each topic <b>Weak → OK → Confident</b>, and tap a <b>topic name</b> to open its learning points, test-plan activities and your notes.</div>`;
 }
 
@@ -82,7 +83,8 @@ function catBars() {
     c.topics.forEach(t => { const v = S.lv[t.id]; if (v == 3) conf++; if (v == 1) weak++; ptsTotal += t.learningPoints.length; pts += pointsDone(t); });
     $("b-" + c.id).style.width = (conf / c.topics.length * 100) + "%";
     const st = S.stat[c.id];
-    $("p-" + c.id).textContent = `${conf}/${c.topics.length} confident${weak ? ` · ${weak} weak` : ""} · ${pts}/${ptsTotal} points${st ? ` · quiz ${Math.round(st.c / st.n * 100)}%` : ""} · tap to open`;
+    const lc = lessonCount(c.id);
+    $("p-" + c.id).textContent = `${conf}/${c.topics.length} confident${weak ? ` · ${weak} weak` : ""} · ${pts}/${ptsTotal} points${st ? ` · quiz ${Math.round(st.c / st.n * 100)}%` : ""}${lc ? ` · lessons ${lc.read}/${lc.n}` : ""} · tap to open`;
   });
 }
 
@@ -95,7 +97,7 @@ function openCat(cid) {
 /* ---------- topic page (bottom sheet) ---------- */
 let sheetTopic = null;
 
-function openTopic(tid, focusNote) {
+function openTopic(tid, focusNote, openLesson) {
   const t = TOPIC[tid];
   if (!t) return;
   const c = CAT[t.cat], acts = ACTS[tid] || [], nq = Q.filter(q => q.topic === tid).length, catQ = Q.filter(q => catOf(q) === c.id).length;
@@ -104,6 +106,7 @@ function openTopic(tid, focusNote) {
   openSheet(sheetHead(esc(t.name)) +
     `<p class="note" style="margin-top:0">${esc(c.name)} · ${esc(c.weightRange)} of the exam</p>
      <div class="lvl" id="tpLvl"></div>
+     ${lessonCard(tid)}
      <h4 class="sub-h">Learning points <span class="note" id="tpCount"></span></h4>
      <div id="tpPoints">${t.learningPoints.map(p => `<label class="check ${S.points[p.id] ? "done" : ""}"><input type="checkbox" ${S.points[p.id] ? "checked" : ""} onchange="togglePoint('${p.id}',this)"><span><b style="font-weight:500">${esc(p.text)}</b>${p.isActivityStatement ? `<small>★ Test plan activity</small>` : ""}</span></label>`).join("")}</div>
      ${acts.length ? `<h4 class="sub-h">Test plan activity statements for this topic</h4><ul class="acts">${acts.map(a => `<li>${esc(a.text)}</li>`).join("")}</ul>` : ""}
@@ -115,6 +118,7 @@ function openTopic(tid, focusNote) {
     () => { clearTimeout(noteTimer); const ta = $("noteText"); if (ta) saveTopicNote(tid, ta.value); sheetTopic = null; renderCats(); refreshNotesViews(); });
   paintSheetRating(tid);
   paintSheetCount();
+  lessonOnOpen(tid, openLesson); // js/lessons.js
   $("noteText").oninput = e => later(() => saveTopicNote(tid, e.target.value));
   if (focusNote) { const ta = $("noteText"); ta.scrollIntoView({ block: "center" }); ta.focus(); }
 }

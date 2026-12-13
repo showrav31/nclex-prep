@@ -238,4 +238,4 @@ function renderExplain() {
   $("pExplain").innerHTML = `<details><summary>How the weakness score works</summary><p class="note">For each topic: <b>(1 − smoothed accuracy) × category weight × uncertainty</b>.</p>
     <p class="note">Smoothed accuracy starts from your category accuracy, nudged by your Weak / OK / Confident rating (±15 points) and by missed questions you haven't fixed (−3 points each), and then your real answers take over as you practise. Uncertainty is 2× with no answers and shrinks as you answer more, so topics you haven't tested rank high. The category weight makes topics in bigger parts of the exam count more.</p></details>`;
 }
-function renderMyProgress() { renderExplain(); renderReadiness(); renderAccuracy(); renderTrend(); renderCoverage(); renderHist2(); renderTime(); }
+function renderMyProgress() { renderExplain(); renderReadiness(); renderAccuracy(); renderTrend(); renderCoverage(); renderLessonsCard(); renderHist2(); renderTime(); }
