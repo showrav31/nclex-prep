@@ -1,0 +1,546 @@
+{
+ "meta": {
+  "title": "Canada RN roadmap for an internationally educated nurse from Bangladesh (Alberta first)",
+  "lastVerified": "2026-12-13",
+  "destination": "Alberta (CRNA)",
+  "disclaimer": "Requirements change. Confirm every step, fee and date on the official CRNA, NNAS and NCSBN/Pearson VUE sites, or with a CRNA registrant navigator, before acting. This is not legal or immigration advice.",
+  "confidenceKey": {
+   "official": "read on an official site",
+   "secondary": "reported by a non-official site, verify",
+   "mixed": "official plus secondary",
+   "partial": "only part was readable",
+   "unverified": "not researched"
+  }
+ },
+ "phases": [
+  {
+   "id": "before-graduation",
+   "name": "Before graduation"
+  },
+  {
+   "id": "after-graduation",
+   "name": "After graduation"
+  },
+  {
+   "id": "before-application",
+   "name": "Before you apply"
+  },
+  {
+   "id": "before-exam",
+   "name": "Before the exam"
+  },
+  {
+   "id": "exam",
+   "name": "Exam"
+  },
+  {
+   "id": "after-exam",
+   "name": "After the exam"
+  },
+  {
+   "id": "parallel",
+   "name": "In parallel"
+  }
+ ],
+ "steps": [
+  {
+   "id": "pathway-check",
+   "phase": "before-graduation",
+   "title": "Check your Alberta pathway with CRNA",
+   "summary": "Use the CRNA 'Pathways to a Permit' tool before creating an account. Book a free consultation with a registrant navigator if unsure.",
+   "details": [
+    "Applies if you have never been registered with the CRNA, did not graduate from an Alberta-approved program and are not registered in an equivalent jurisdiction.",
+    "Download the 'substantial equivalence' worksheet from the CRNA site; it lists the evidence accepted for each requirement."
+   ],
+   "timing": "Any time; best done 12+ months before you plan to apply",
+   "costs": [],
+   "links": [
+    "crna-intl"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-intl"
+   ]
+  },
+  {
+   "id": "documents",
+   "phase": "before-graduation",
+   "title": "Prepare your documents and keep your name consistent",
+   "summary": "Collect proof of program completion, official transcripts and identity documents. Your name must match exactly across your passport, degree papers, applications and NCLEX registration.",
+   "details": [
+    "CRNA evidence for the education requirement includes proof of program completion (confirmation from your school), transcripts and ID verification.",
+    "At an international NCLEX test centre the only accepted ID is a passport, and the name must match your NCLEX registration exactly. Check your passport spelling and validity now."
+   ],
+   "timing": "Start in 4th year; universities can be slow",
+   "costs": [],
+   "links": [
+    "crna-intl",
+    "nclex-bulletin"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-intl",
+    "nclex-bulletin"
+   ],
+   "askRegulator": [
+    "Which Bangladesh documents does CRNA accept as proof of program completion, and does it need BNMC registration or verification?"
+   ]
+  },
+  {
+   "id": "education-assessment",
+   "phase": "after-graduation",
+   "title": "Education credential assessment (NNAS or an approved agency)",
+   "summary": "For Alberta, NNAS is not required. CRNA accepts an NNAS advisory report OR a credential assessment from an approved agency (WES Canada, CES, ICAS, ICES). NNAS is still the usual first step for most other provinces.",
+   "details": [
+    "NNAS Expedited Service: CAD 750 for one RN+LPN application; the advisory report is issued within 5 business days once NNAS has all documents and needs no clarification.",
+    "NNAS Expedited Service requires a course-by-course credential assessment (for example WES ICAP course-by-course, or CES).",
+    "NNAS Regular Service: slower (about 12 weeks after documents are received); fee reported as USD 650 or about CAD 845 depending on source, so confirm on nnas.ca.",
+    "Reported by a secondary source only: an NNAS application expires if documents are not all received within 12 months of purchase. Confirm before paying."
+   ],
+   "timing": "Start after graduation or as soon as your university releases final transcripts",
+   "costs": [
+    {
+     "item": "NNAS Expedited Service",
+     "amount": 750,
+     "currency": "CAD",
+     "note": "official NNAS FAQ"
+    },
+    {
+     "item": "Course-by-course credential assessment (WES or CES), translation, courier",
+     "amount": null,
+     "currency": "CAD",
+     "note": "check the agency's fee page"
+    }
+   ],
+   "links": [
+    "crna-2023",
+    "nnas-home",
+    "nnas-faq",
+    "wes-nnas",
+    "ces-uoft"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-2023",
+    "nnas-home",
+    "nnas-faq",
+    "nnas-handbook",
+    "wes-nnas",
+    "ces-uoft",
+    "sec-nnas-fees"
+   ],
+   "askRegulator": [
+    "For my Bangladesh BSc Nursing, which is quicker and cheaper for CRNA: NNAS advisory report or a WES/CES assessment?"
+   ],
+   "warnings": [
+    "Alberta does not require NNAS, but Ontario, Manitoba, Saskatchewan and most other provinces do. If she might move province, NNAS keeps options open."
+   ]
+  },
+  {
+   "id": "english-test",
+   "phase": "before-application",
+   "title": "Prove English language proficiency",
+   "summary": "CRNA accepts IELTS Academic or CELBAN taken within the last 2 years, or an English-taught nursing program, or recent English-language practice.",
+   "details": [
+    "IELTS Academic minimum: Listening 7.0, Reading 6.5, Writing 6.5, Speaking 7.0, Overall 7.0.",
+    "CELBAN minimum: Listening 9, Reading 8, Writing 7, Speaking 8.",
+    "Both test results expire 2 years from the test date, so do not take the test too early.",
+    "Other ways: within the last 5 years, a nursing program of at least 2 years full-time outside Canada with theory and clinical taught in English, or at least 250 hours of nursing practice in a jurisdiction where care is delivered in English.",
+    "No other language tests are accepted, and the NCLEX does not count. You attest to this in the CRNA portal."
+   ],
+   "timing": "Take the test about 3 to 6 months before applying; results are valid 2 years",
+   "costs": [
+    {
+     "item": "IELTS Academic or CELBAN",
+     "amount": null,
+     "currency": "BDT/CAD",
+     "note": "check the test provider's fee in Dhaka"
+    }
+   ],
+   "links": [
+    "crna-elp"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-elp"
+   ],
+   "askRegulator": [
+    "Does my Bangladesh BSc Nursing count as taught in English for the 5-year education route? What proof does CRNA want from the university?"
+   ],
+   "warnings": [
+    "Practise English early, but book the actual test so the 2-year validity still covers your application date."
+   ]
+  },
+  {
+   "id": "crna-account",
+   "phase": "after-graduation",
+   "title": "Create your CRNA College Connect account",
+   "summary": "Validate your identity, build your profile and pay the account creation fee.",
+   "details": [
+    "You can check your application status in College Connect at any time."
+   ],
+   "timing": "After your education assessment is in hand",
+   "costs": [
+    {
+     "item": "CRNA account creation fee",
+     "amount": null,
+     "currency": "CAD",
+     "note": "see the CRNA fees page"
+    }
+   ],
+   "links": [
+    "crna-five"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-five"
+   ]
+  },
+  {
+   "id": "confirm-competency",
+   "phase": "after-graduation",
+   "title": "Confirm competency (choose your pathway)",
+   "summary": "All pathways require the NCLEX-RN. One option is to pass the NCLEX-RN and combine it with an NNAS advisory report or an approved education credential assessment.",
+   "details": [
+    "Other pathways exist; CRNA lists them in 'Options for Confirming Competency'.",
+    "Applicants who do not meet currency of practice may be offered the Touchstone OSCE-style assessment (RNCCAP/ARNAP) or a bridging program."
+   ],
+   "timing": "Chosen inside College Connect",
+   "costs": [],
+   "links": [
+    "crna-options",
+    "crna-rnccap"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-options",
+    "crna-rnccap"
+   ],
+   "askRegulator": [
+    "As a new graduate with no work history, how do I meet currency of practice after the October 2024 criteria change?"
+   ]
+  },
+  {
+   "id": "eligibility",
+   "phase": "after-graduation",
+   "title": "Meet the CRNA eligibility requirements",
+   "summary": "Education, English proficiency, currency of practice, a criminal record check, and good character and fitness to practise.",
+   "details": [
+    "Complete the online criminal record check and answer the character and fitness questions; you attest to the truth of your information."
+   ],
+   "timing": "Inside College Connect",
+   "costs": [],
+   "links": [
+    "crna-five",
+    "crna-reqs"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "crna-five",
+    "crna-reqs"
+   ]
+  },
+  {
+   "id": "nclex-register",
+   "phase": "before-exam",
+   "title": "Register for the NCLEX-RN with Pearson VUE",
+   "summary": "Apply to the regulator first, then register and pay Pearson VUE when the regulator says so. Registration stays open 365 days while the regulator confirms your eligibility.",
+   "details": [
+    "Registration fee for Canadian candidates: CAD 360.",
+    "Choosing an international test centre adds a non-refundable CAD 150 scheduling fee.",
+    "Changing regulator after registering costs CAD 50. Fees are non-refundable.",
+    "Some regulators ask you not to create a Pearson VUE profile until they instruct you. Follow the CRNA's instruction on timing."
+   ],
+   "timing": "When CRNA tells you to; about 3 to 6 months before the exam you want",
+   "costs": [
+    {
+     "item": "NCLEX-RN registration (Canada)",
+     "amount": 360,
+     "currency": "CAD",
+     "note": "official"
+    },
+    {
+     "item": "International test centre scheduling fee",
+     "amount": 150,
+     "currency": "CAD",
+     "note": "official; applies if you test outside Canada and the mainland US"
+    }
+   ],
+   "links": [
+    "ncsbn-register",
+    "ncsbn-fees",
+    "nclex-bulletin"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "ncsbn-register",
+    "ncsbn-fees",
+    "nclex-bulletin",
+    "nanb-register"
+   ]
+  },
+  {
+   "id": "att",
+   "phase": "before-exam",
+   "title": "Get your Authorization to Test (ATT)",
+   "summary": "You receive the ATT by email after the regulator makes you eligible and Pearson VUE has your registration. The ATT dates cannot be extended.",
+   "details": [
+    "ATT validity is set by your regulator; the average is about 90 days.",
+    "If you are not made eligible within 365 days of registration, you forfeit the registration and fee."
+   ],
+   "timing": "Plan your travel and visa BEFORE the ATT arrives",
+   "costs": [],
+   "links": [
+    "nclex-bulletin"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "nclex-bulletin"
+   ],
+   "warnings": [
+    "The ATT window is short (about 90 days). Line up passport, visa and travel plans while the regulator is processing your file."
+   ]
+  },
+  {
+   "id": "test-centre",
+   "phase": "before-exam",
+   "title": "Choose an NCLEX test centre and book your appointment",
+   "summary": "No NCLEX test centre in Bangladesh was confirmed. Pearson VUE opened a centre in Lahore, Pakistan in 2025 that administers the NCLEX-RN, and secondary sources list centres in major Indian cities. Confirm on the Pearson VUE locator once you hold an ATT.",
+   "details": [
+    "International appointments can be changed only by phone with Pearson VUE Candidate Services.",
+    "Rescheduling or cancelling inside the allowed window forfeits the registration fee, so book carefully.",
+    "Bring a valid passport (name matching your registration exactly)."
+   ],
+   "timing": "Right after the ATT arrives",
+   "costs": [
+    {
+     "item": "Travel, accommodation and visa for the test city",
+     "amount": null,
+     "currency": "BDT/CAD",
+     "note": "research early"
+    }
+   ],
+   "links": [
+    "nclex-locations",
+    "pearson-lahore"
+   ],
+   "confidence": "mixed",
+   "sourceIds": [
+    "nclex-locations",
+    "pearson-lahore",
+    "nclex-bulletin",
+    "sec-india"
+   ],
+   "warnings": [
+    "The international centre list changes without notice, and I could not confirm whether any centre exists in Bangladesh. Check Pearson VUE directly."
+   ]
+  },
+  {
+   "id": "write-nclex",
+   "phase": "exam",
+   "title": "Take the NCLEX-RN",
+   "summary": "Retakes: NCSBN policy allows up to 8 attempts per year with at least 45 test-free days between attempts, but your regulator may allow fewer.",
+   "details": [
+    "Rules for the 85 to 150 question adaptive exam are in the app's exam section."
+   ],
+   "timing": "Within your ATT dates",
+   "costs": [
+    {
+     "item": "Retake: registration again",
+     "amount": 360,
+     "currency": "CAD",
+     "note": "plus the CAD 150 international fee if testing abroad; confirm on the NCSBN fees page"
+    }
+   ],
+   "links": [
+    "nclex-bulletin"
+   ],
+   "confidence": "official",
+   "sourceIds": [
+    "nclex-bulletin"
+   ],
+   "askRegulator": [
+    "How many NCLEX attempts does CRNA allow per year?"
+   ]
+  },
+  {
+   "id": "permit",
+   "phase": "after-exam",
+   "title": "Finish CRNA steps and receive your practice permit",
+   "summary": "Complete any remaining CRNA requirements. Check the CRNA 'Five Steps to a Permit' page for the final steps, which were not fully readable when this file was prepared.",
+   "details": [],
+   "timing": "After passing",
+   "costs": [
+    {
+     "item": "CRNA permit fees",
+     "amount": null,
+     "currency": "CAD",
+     "note": "see the CRNA fees page"
+    }
+   ],
+   "links": [
+    "crna-five"
+   ],
+   "confidence": "partial",
+   "sourceIds": [
+    "crna-five"
+   ]
+  },
+  {
+   "id": "immigration",
+   "phase": "parallel",
+   "title": "Plan immigration separately from licensing",
+   "summary": "A nursing registration does not give permission to live or work in Canada. Research your immigration route on the official IRCC website.",
+   "details": [
+    "Not researched for this file."
+   ],
+   "timing": "Start early; runs in parallel",
+   "costs": [],
+   "links": [],
+   "confidence": "unverified",
+   "sourceIds": [],
+   "warnings": [
+    "Use only official IRCC information and be careful with paid agents and unofficial 'guarantees'."
+   ]
+  }
+ ],
+ "corrections": [
+  "Alberta does not require NNAS. CRNA accepts an NNAS advisory report or an approved credential assessment (WES Canada, CES, ICAS, ICES).",
+  "English test results (IELTS Academic or CELBAN) expire after 2 years, so the actual test should not be taken years in advance. Study early, test close to applying.",
+  "No NCLEX test centre in Bangladesh was confirmed. Plan travel (and a visa) to a centre in another country, and have it ready before the ATT arrives.",
+  "The ATT is valid for a short, non-extendable window (about 90 days on average, set by the regulator)."
+ ],
+ "otherProvinces": {
+  "note": "NNAS is the usual first step in most other provinces (it is reported that Quebec and the Yukon use their own processes). If she may settle outside Alberta, check that province's regulator, and consider the NNAS Expedited Service to keep options open.",
+  "confidence": "secondary"
+ },
+ "questionsForRegulator": [
+  "As a new graduate with no work history, how do I meet currency of practice after the October 2024 criteria change?",
+  "Does my Bangladesh BSc Nursing count as taught in English for the 5-year education route? What proof does CRNA want from the university?",
+  "For my Bangladesh BSc Nursing, which is quicker and cheaper for CRNA: NNAS advisory report or a WES/CES assessment?",
+  "How many NCLEX attempts does CRNA allow per year?",
+  "Which Bangladesh documents does CRNA accept as proof of program completion, and does it need BNMC registration or verification?"
+ ],
+ "sources": [
+  {
+   "id": "crna-intl",
+   "title": "CRNA – International Applicants",
+   "url": "https://nurses.ab.ca/nursing-in-alberta/international-applicants/",
+   "type": "official"
+  },
+  {
+   "id": "crna-five",
+   "title": "CRNA – Five Steps to a Permit",
+   "url": "https://www.nurses.ab.ca/nursing-in-alberta/international-applicants/five-steps-to-a-permit/",
+   "type": "official"
+  },
+  {
+   "id": "crna-options",
+   "title": "CRNA – Options for Confirming Competency",
+   "url": "https://www.nurses.ab.ca/nursing-in-alberta/international-applicants/options-for-confirming-competency/",
+   "type": "official"
+  },
+  {
+   "id": "crna-elp",
+   "title": "CRNA – English language proficiency",
+   "url": "https://nurses.ab.ca/nursing-in-alberta/registration-requirements/english-language-proficiency",
+   "type": "official"
+  },
+  {
+   "id": "crna-2023",
+   "title": "CRNA – 2023 changes for internationally educated nurses (NNAS no longer required)",
+   "url": "https://nurses.ab.ca/strengthening-the-system/coming-in-2023-new-registration-process-will-remove-delays-and-improve-pathways-for-internationally-educated-nurses",
+   "type": "official"
+  },
+  {
+   "id": "crna-reqs",
+   "title": "CRNA – Registration requirements",
+   "url": "https://www.nurses.ab.ca/nursing-in-alberta/registration-requirements/",
+   "type": "official"
+  },
+  {
+   "id": "crna-rnccap",
+   "title": "CRNA – RN Canadian Competence Assessment Program (Touchstone)",
+   "url": "https://www.nurses.ab.ca/nursing-in-alberta/registration-requirements/registered-nurses-canadian-competence-assessment-program/",
+   "type": "official"
+  },
+  {
+   "id": "nnas-home",
+   "title": "NNAS – home page",
+   "url": "https://www.nnas.ca/",
+   "type": "official"
+  },
+  {
+   "id": "nnas-faq",
+   "title": "NNAS – FAQs (Expedited Service fee and timing)",
+   "url": "https://www.nnas.ca/faqs/",
+   "type": "official"
+  },
+  {
+   "id": "nnas-handbook",
+   "title": "NNAS – Expedited Service Applicant Handbook",
+   "url": "https://www.nnas.ca/wp-content/uploads/2025/12/NNAS-ApplicantHandbook-ENG-ExpeditedVersion-20240620-1.pdf",
+   "type": "official"
+  },
+  {
+   "id": "wes-nnas",
+   "title": "WES – credential evaluation requirements for NNAS",
+   "url": "https://www.wes.org/evaluations-and-fees/education/national-nursing-assessment-service/",
+   "type": "official"
+  },
+  {
+   "id": "ces-uoft",
+   "title": "University of Toronto CES – nursing assessment for NNAS Expedited Service",
+   "url": "https://learn.utoronto.ca/comparative-education-service/assessment-nursing-licensing-purposes",
+   "type": "official"
+  },
+  {
+   "id": "ncsbn-fees",
+   "title": "NCSBN – NCLEX fees and payment",
+   "url": "https://ncsbn.org/1208.htm",
+   "type": "official"
+  },
+  {
+   "id": "nclex-bulletin",
+   "title": "NCLEX Candidate Bulletin, April 2026",
+   "url": "https://www.nclex.com/files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf",
+   "type": "official"
+  },
+  {
+   "id": "ncsbn-register",
+   "title": "NCSBN – NCLEX application and registration",
+   "url": "https://www.ncsbn.org/nclex-application-and-registration.htm",
+   "type": "official"
+  },
+  {
+   "id": "nclex-locations",
+   "title": "NCLEX – testing locations",
+   "url": "https://nclex.com/testing-locations",
+   "type": "official"
+  },
+  {
+   "id": "pearson-lahore",
+   "title": "Pearson VUE – new centre in Lahore, Pakistan (administers NCLEX-RN), Feb 2025",
+   "url": "https://www.pearsonvue.com/us/en/about/news/2025/pearson-professional-center-opens-in-lahore-pakistan.html",
+   "type": "official"
+  },
+  {
+   "id": "nanb-register",
+   "title": "NANB – new graduates (example: do not create a Pearson VUE profile until instructed)",
+   "url": "https://nanb.nb.ca/new-graduates",
+   "type": "official"
+  },
+  {
+   "id": "sec-nnas-fees",
+   "title": "Secondary: NNAS 2026 fee and timeline summaries (Regular Service about 12 weeks; 12-month document deadline)",
+   "url": "https://cpnrepracticetest.ca/blog/internationally-educated-nurse-alberta-lpn",
+   "type": "secondary"
+  },
+  {
+   "id": "sec-india",
+   "title": "Secondary: NCLEX test centres in India",
+   "url": "https://ncaacademy.com/nclex-test-centres-india/",
+   "type": "secondary"
+  }
+ ]
+}
