@@ -21,7 +21,7 @@ function progRecord(q, pts, d = dayKey()) {
   const ts = S.topicStat[q.topic] || (S.topicStat[q.topic] = { n: 0, c: 0 }); ts.n++; if (ok) ts.c++; ts.last = d;
   const tp = S.typeStat[q.type] || (S.typeStat[q.type] = { n: 0, c: 0 }); tp.n++; if (ok) tp.c++;
   if (q.cjStep) { const sp = S.stepStat[q.cjStep] || (S.stepStat[q.cjStep] = { n: 0, c: 0 }); sp.n++; if (ok) sp.c++; }
-  S.seen[q.id] = d;
+  if (!q.drill) S.seen[q.id] = d; // generated drill questions are new every time: nothing to remember about "seen"
   let day = S.daily[d];
   if (!day) { day = S.daily[d] = { n: 0, c: 0, g: 0, cats: {} }; const old = Adapt.addDays(d, -120); Object.keys(S.daily).forEach(k => { if (k < old) delete S.daily[k]; }); }
   day.n++; if (ok) day.c++;
@@ -84,7 +84,7 @@ function todayTask() {
   return S.task;
 }
 
-const allPlanQs = () => Q.map(q => ({ id: q.id, topic: q.topic })).concat(CASEQ.map(q => ({ id: q.id, topic: null })));
+const allPlanQs = () => Q.map(q => ({ id: q.id, topic: q.topic })).concat(CASEQ.map(q => ({ id: q.id, topic: null })), Object.keys(S.drills.keep).filter(id => Drills.isDrillId(id)).map(id => ({ id, topic: null }))); // drill questions she missed can be due for review; they come from their saved numbers
 /* the questions still to do today, from her latest numbers */
 function planList() {
   const t = todayTask(), d = dayKey(), done = new Set(Object.keys(t.ans || {}));

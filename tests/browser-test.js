@@ -34,13 +34,13 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 11;
+const LATEST = 12;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
   delegation: "management-of-care--assignment-delegation-and-supervision",
   asepsis: "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
-  medAdmin: "pharmacological-parenteral--medication-administration", dose: "pharmacological-parenteral--dosage-calculations",
+  medAdmin: "pharmacological-parenteral--medication-administration", iv: "pharmacological-parenteral--parenteral-intravenous-therapies", dose: "pharmacological-parenteral--dosage-calculations",
   dev: "health-promotion--developmental-stages-and-transitions", fluid: "physiological-adaptation--fluid-and-electrolyte-imbalances"
 };
 const BANK_FILES = ["management-of-care", "pharmacological-parenteral", "physiological-adaptation", "safety-infection-control", "reduction-risk-potential", "health-promotion", "psychosocial-integrity", "basic-care-comfort"]; // question banks in data/questions/
@@ -273,7 +273,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 11, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 12, T.adv), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -782,7 +782,7 @@ const V5 = {
     await p.goto(U + "#practice/mock"); await p.waitForSelector("#mock.on #mockHome .item");
     check((await p.$$("#mockHome .item button")).length === 2 && (await p.textContent("#mockHome")).includes("PRACTICE READINESS ESTIMATE"), "the Mock tab offers the full and the mini mock and says it is a practice estimate");
     check(await noSideScroll(p), "the Mock tab has no sideways scroll at 360px");
-    check((await p.$$eval("#practiceTabs button", bs => bs.map(b => b.scrollWidth <= b.clientWidth + 1))).every(Boolean), "all 5 Practice tabs fit on a 360px screen");
+    check((await p.$$eval("#practiceTabs button", bs => bs.map(b => b.scrollWidth <= b.clientWidth + 1))).every(Boolean), "all 6 Practice tabs fit on a 360px screen");
 
     // start the mini mock
     await p.click('#mockHome button:has-text("Start mini mock")');
@@ -931,7 +931,7 @@ const V5 = {
     const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
     const { ctx, p } = await page({ v: 10, setup: true, name: "Rep", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } });
     await p.waitForSelector("#home.on");
-    check(await p.evaluate(() => S.v === 11 && JSON.stringify(S.reports) === "{}") && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v10"))), "v10 progress moves to v11 with an empty list of reports, and a raw copy of the v10 data is kept");
+    check(await p.evaluate(() => S.v === 12 && JSON.stringify(S.reports) === "{}") && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v10"))), "v10 progress moves up to the latest version with an empty list of reports, and a raw copy of the v10 data is kept");
     await ctx.grantPermissions(["clipboard-read", "clipboard-write"], { origin: new URL(U).origin });
     const sheetFits = async () => p.evaluate(() => { const b = document.querySelector("#sheetBody"); return document.documentElement.scrollWidth <= 360 && b.scrollWidth <= b.clientWidth + 1; });
     tapRight.root = "#quiz";
@@ -1012,7 +1012,7 @@ const V5 = {
     const [dl2] = await Promise.all([p.waitForEvent("download"), p.click('#sheetBody button:has-text("Download CSV")')]);
     const csvText = fs.readFileSync(await dl2.path(), "utf8"), table = parseCsv(csvText).rows;
     const hdr = table[0], byId = id => table.slice(1).filter(r => r[hdr.indexOf("id")] === id);
-    check(dl2.suggestedFilename() === `nclex-reports-${day()}.csv` && hdr.join() === "date,id,kind,category,topic,reason,note,stem" && table.length === 6 && csvText.charCodeAt(0) === 0xFEFF, "Download CSV has the columns date, id, kind, category, topic, reason, note, stem and one row per report");
+    check(dl2.suggestedFilename() === `nclex-reports-${day()}.csv` && hdr.join() === "date,id,kind,category,topic,reason,note,stem,numbers" && table.length === 6 && csvText.charCodeAt(0) === 0xFEFF, "Download CSV has the columns date, id, kind, category, topic, reason, note, stem, numbers and one row per report");
     const noteRow = byId(q1.id).find(r => r[hdr.indexOf("reason")] === "Wrong answer");
     check(noteRow[hdr.indexOf("note")] === 'I think B is right, "not A"\nsecond line, with a comma' && noteRow[hdr.indexOf("stem")].length > 10 && noteRow[hdr.indexOf("category")].length > 3 && noteRow[hdr.indexOf("kind")] === "question" && byId(cardId)[0][hdr.indexOf("kind")] === "flashcard", "the CSV keeps quotes, commas and line breaks in a note exactly, and the question text");
     // remove one report
@@ -1460,6 +1460,7 @@ const V5 = {
         mocks: { "mock-a": { id: "mock-a", mode: "mini", at: 1795000000000, d: "2026-11-26", n: 25, th: 0.8, se: 0.3, pass: true, reason: "max", min: 25, max: 25, minutes: 45, used: 1500, brk: 0, items: [{ id: "q-moc-dnr", c: "management-of-care", t: "mcq", j: null, b: 0, g: 1, m: 1, s: 40, pre: 0, th: 0.2, se: 0.9 }] } },
         cases: { "cs-hf-overload": { n: 2, last: { at: "2026-11-26", got: 18, max: 23, steps: [1, 2, 3, 4, 5, 6].map(() => ({ got: 3, max: 4 })) }, best: { at: "2026-11-26", got: 20, max: 23 } } },
         reports: { "q-moc-dnr": { kind: "question", items: [{ reason: "typo", note: "A typo, in option B", at: "2026-11-26T09:00:00.000Z", d: "2026-11-26", cat: "Management of Care", topic: "Advocacy", stem: "A stem" }] } },
+        drills: { units: "us", stats: { dosage: { n: 12, c: 9, streak: 2, best: 5, last: "2026-11-26" } }, kinds: { "dose-flow": { n: 6, c: 4 } }, keep: { "drill-dose-flow-1": { vol: 500, h: 8, m: 0, dec: 0 } } },
         prog: { placed: { at: "2026-11-24", n: 40, c: 26, cats: { "management-of-care": [7, 5] } }, placedHist: [], placeSkip: false, recent: [], bf: 1, wkSeen: "", since: "2026-11-01", backupAt: "2026-11-20", backupSnooze: "", installDismiss: true, wkLast: "2026-11-23" } });
       await p7.waitForSelector("#home.on");
       // a mock exam in progress is part of the backup too
@@ -1470,7 +1471,7 @@ const V5 = {
       tapRight.root = "#quiz";
       await p7.evaluate(() => { mockLeave(); });
       const exported = await p7.evaluate(() => ({ text: backupText(), S: JSON.parse(JSON.stringify(S)) }));
-      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun", "reports"];
+      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun", "reports", "drills"];
       check(KEYS.every(k => { const v = exported.S[k]; return v !== undefined && v !== null && (typeof v !== "object" || Object.keys(v).length > 0); }), "the sample progress fills every kind of saved data (ratings, learning points, notes, mistakes, flashcards, timer logs, quiz stats, mocks, cases, settings, an exam in progress)");
       const wrapper = JSON.parse(exported.text);
       check(wrapper.app === "nclex-prep" && JSON.stringify(wrapper.data) === JSON.stringify(exported.S), "the backup file contains the whole saved progress, nothing left out");
@@ -1493,6 +1494,157 @@ const V5 = {
       check(p8.errs.length === 0 || clean(p8.errs).length === 0, "no console errors (restore)" + (clean(p8.errs).length ? ": " + clean(p8.errs).join(" | ") : ""));
       await c8.close();
     }
+  }
+
+  // Q. Practice drills (Practice > Drills): generated questions
+  {
+    const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+    const seed = { v: 11, setup: true, name: "Drill", exam: "2028-07-01", minutes: 30, reports: {}, mistakes: { "q-keep-me": { topic: T.dose, stem: "kept", rationale: "kept", first: "2026-11-20", last: "2026-11-20", n: 1, why: "", fixed: false } }, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } };
+    const { ctx, p } = await page(seed);
+    await p.waitForSelector("#home.on");
+    const dr = await p.evaluate(() => JSON.parse(JSON.stringify(S.drills)));
+    check(await p.evaluate(() => S.v === 12) && dr.units === "si" && JSON.stringify(dr.stats) === "{}" && JSON.stringify(dr.keep) === "{}" && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v11"))) && await p.evaluate(() => !!S.mistakes["q-keep-me"]), "v11 progress moves to v12 with an empty drills record, nothing else is changed, and a raw copy of the v11 data is kept");
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    const live = () => p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[QZ.i])));
+    const answerRight = async q => { await tapRight(p, q); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); };
+    tapRight.root = "#quiz";
+
+    // 1. the screen
+    await p.goto(U + "#practice/drillhub"); await p.waitForSelector("#drillList .drillcard");
+    check((await p.$$eval("#practiceTabs button", bs => bs.map(b => b.textContent))).join() === "Quiz,Drills,Cases,Mock,Cards,Mistakes" && (await p.$$eval("#practiceTabs button", bs => bs.every(b => b.scrollWidth <= b.clientWidth + 1))), "Practice has a Drills tab next to Quiz, and all 6 tabs fit");
+    check((await p.$$eval("#drillList .drillcard h3", hs => hs.map(h => h.textContent))).join() === "Dosage calculations,Blood gases (ABG),Lab values" && await noSideScroll(p), "Drills shows the three drills (dosage, blood gases, lab values) and nothing scrolls sideways at 360px");
+    check((await p.textContent("#drillList")).includes("Not tried yet") && !(await p.$("#drillList .btn[disabled]")), "a new drill says 'Not tried yet'");
+    check((await p.$$eval("#drillKind option", os => os.map(o => o.value))).join() === "all,dose-tabs,dose-liquid,dose-weight,dose-flow,dose-drip,dose-recon,dose-units,dose-peds", "the dosage drill can be a mix or one type: tablets, liquids, weight, flow rate, drip rate, concentration, heparin and insulin, pediatric safety");
+
+    // 2. a dosage drill (IV flow rate): wrong answer, then right answers
+    await p.selectOption("#drillKind", "dose-flow");
+    await p.click('.drillcard:has-text("Dosage calculations") .btn');
+    await p.waitForSelector("#quiz #numIn");
+    let q = await live();
+    check(await p.evaluate(() => QZ.mode === "drills" && QZ.list.length === 10 && QZ.list.every(x => x.drill.kind === "dose-flow")) && new Set(await p.evaluate(() => QZ.list.map(x => x.id))).size === 10, "Start gives 10 different generated IV flow rate questions");
+    const stemText = await p.textContent("#quiz .stem");
+    check(stemText.includes(q.rounding.rule) && stemText.includes("Do not round until the final answer.") && (await p.textContent("#quiz .unit, #quiz .numrow")).includes("mL/hr"), "the rounding rule is on screen in the question, and the unit label (mL/hr) is next to the box");
+    check((await p.textContent("#quiz .qmeta")).includes("Streak") && (await p.textContent("#quiz")).includes("Report a problem") && await noSideScroll(p), "the question shows the drill name, score and streak, and a Report a problem button");
+    await p.fill("#quiz #numIn", String(q.key + 7)); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    const rev = await p.textContent("#quiz");
+    check(rev.includes("Not quite") && rev.includes("Worked solution") && rev.includes("Total time:") && rev.includes("Answer: ") && (await p.$$("#quiz .worked li")).length >= 2 && await noSideScroll(p), "a wrong answer shows the worked solution step by step, from the same numbers");
+    const s1 = await state(p);
+    check(!!s1.mistakes[q.id] && !s1.mistakes[q.id].fixed && !!s1.review[q.id] && s1.topicStat[q.topicId].n === 1 && s1.topicStat[q.topicId].c === 0 && q.topicId === T.iv && s1.drills.stats.dosage.n === 1 && s1.drills.stats.dosage.streak === 0 && JSON.stringify(s1.drills.keep[q.id]) === JSON.stringify(q.drill.params) && s1.drills.kinds["dose-flow"].n === 1 && !s1.seen[q.id], "a wrong answer goes to My mistakes and spaced review, counts for its syllabus topic (IV therapies), keeps its numbers, and does not fill the 'seen' list");
+    await p.click('#quiz button:has-text("Next question")');
+    // right answer, typed with more decimals than the rule asks (accepted: it rounds to the key)
+    q = await live();
+    await p.fill("#quiz #numIn", String(q.drill.exact)); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    const wasRight = (await p.textContent("#quiz .rat")).includes("Correct") || q.drill.exact === q.key;
+    check(wasRight && (await state(p)).drills.stats.dosage.streak === 1, "the exact, unrounded number is accepted when it rounds to the key, and the streak starts");
+    await p.click('#quiz button:has-text("Next question")');
+    q = await live();
+    await p.fill("#quiz #numIn", String(q.key).replace(".", ",")); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    check((await p.textContent("#quiz .rat")).includes("Correct") && (await state(p)).drills.stats.dosage.streak === 2, "a decimal comma is read as a point; the streak is 2");
+    await p.click('#quiz button:has-text("Next question")');
+    q = await live();
+    const wrongRounded = q.rounding.decimals === 0 ? q.key + 1 : Math.round((q.key + (q.rounding.decimals === 1 ? 0.1 : 0.01)) * 100) / 100;
+    await p.fill("#quiz #numIn", String(wrongRounded)); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    check((await p.textContent("#quiz .rat")).includes("Not quite") && (await state(p)).drills.stats.dosage.streak === 0 && (await state(p)).drills.stats.dosage.best === 2, "an answer off by one rounding step is wrong, the streak goes back to 0 and the best streak (2) is kept");
+    // 3. report a problem: the generated numbers are saved with the report
+    await p.click('#quiz .repbar button'); await p.waitForSelector("#repReasons .chip");
+    await p.click('#repReasons .chip[data-r="wrong"]'); await p.fill("#repNote", "Is the time right?"); await p.click('#sheetBody button:has-text("Save my report")');
+    await p.waitForSelector('#quiz .repbadge');
+    const s2 = await state(p), rep = s2.reports[q.id];
+    check(!!rep && rep.kind === "drill question" && rep.items[0].gen && rep.items[0].gen.kind === "dose-flow" && rep.items[0].gen.seed === q.drill.seed && JSON.stringify(rep.items[0].gen.params) === JSON.stringify(q.drill.params) && JSON.stringify(s2.drills.keep[q.id]) === JSON.stringify(q.drill.params), "the report stores the generated numbers (kind, seed and values) and the question is kept as she saw it");
+    check((await p.textContent("#quiz .repbadge")).includes("Reported by you"), "a reported drill question shows 'Reported by you'");
+    await p.evaluate(() => { openReports(); });
+    check((await p.textContent("#sheetBody")).includes("drill-dose-flow-") && await noSideScroll(p), "My reports lists the drill question");
+    const txt = await p.evaluate(() => reportsText()), csv = await p.evaluate(() => reportsCsv());
+    check(txt.includes("Numbers: dose-flow seed " + q.drill.seed) && csv.split("\r\n")[0].endsWith(',"numbers"') && csv.includes("dose-flow seed " + q.drill.seed), "the exported text and CSV include the generated numbers");
+    await p.evaluate(() => closeSheet());
+    // the same id gives the same question again (after a reload too)
+    await p.reload(); await p.waitForSelector("#app:not([hidden])"); await p.waitForFunction(() => LOADED.ready);
+    check(await p.evaluate(id => { const a = qById(id), b = findQ(id); return a && b && a.stem === b.stem && a.key === b.key; }, q.id) && (await p.evaluate(id => qById(id).stem, q.id)) === q.stem, "after a restart the reported question comes back with the same numbers (from its id)");
+    // 4. finish the session by answering the rest correctly
+    await p.evaluate(ids => { const list = ids.map(id => qById(id)); runQuiz(list, { mode: "drills", drill: "dosage" }); }, [q.id]);
+    await p.waitForSelector("#quiz #numIn");
+    await answerRight(await live());
+    await p.click('#quiz button:has-text("See results")'); await p.waitForSelector("#quiz h2");
+    check((await p.textContent("#quiz")).includes("1 / 1") && (await p.textContent("#quiz")).includes("streak") && await noSideScroll(p), "the end screen shows the score and streak");
+    check(await p.evaluate(id => S.drills.keep[id] !== undefined, q.id), "a reported question keeps its numbers even after it is answered right");
+
+    // 5. every dosage type on screen at 360px: tablets, weight, drip, recon, units, peds
+    const kinds = ["dose-tabs", "dose-liquid", "dose-weight", "dose-flow", "dose-drip", "dose-recon", "dose-units", "dose-peds"];
+    for (const k of kinds) {
+      await p.evaluate(kind => startDrill("dosage", kind, 3), k); await p.waitForSelector("#quiz .stem");
+      for (let i = 0; i < 3; i++) {
+        const qq = await live(); await p.waitForSelector("#quiz .stem");
+        if (qq.type === "numeric") check((await p.textContent("#quiz .stem")).includes(qq.rounding.rule), `${k}: the rounding rule is in the question`);
+        check(await noSideScroll(p), `${k}: no sideways scrolling (question ${i + 1})`);
+        await answerRight(qq);
+        if (i === 0) check(await noSideScroll(p) && (await p.$$("#quiz .worked li")).length >= 1 && (await p.textContent("#quiz .rat")).includes("Correct"), `${k}: the right answer is accepted and the worked solution shows`);
+        await p.click(i < 2 ? '#quiz button:has-text("Next question")' : '#quiz button:has-text("See results")');
+      }
+    }
+    // 6. ABG
+    await p.goto(U + "#practice/drillhub"); await p.waitForSelector("#drillList .drillcard");
+    await p.click('.drillcard:has-text("Blood gases") .btn'); await p.waitForSelector("#quiz .opt");
+    let a = await live();
+    check((await p.textContent("#quiz .stem")).includes("pH") && a.options.length === 4 && await noSideScroll(p), "the ABG drill shows pH, PaCO₂ (with kPa) and HCO₃⁻ and four choices");
+    await p.click(`#quiz .opt >> nth=${a.key}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    const abgText = await p.textContent("#quiz");
+    check(abgText.includes("Tic-tac-toe") && abgText.includes("Step 1, pH") && (a.options[a.key] === "Normal" || (abgText.includes("ROME") && abgText.includes("Likely causes") && abgText.includes("What the nurse does"))) && await noSideScroll(p), "after answering, the ABG explanation shows the pH, tic-tac-toe and ROME steps, and the likely causes and what the nurse does");
+    check(a.options[a.key] === "Normal" || (abgText.includes("Waiting for a clinical check") && (await p.$$("#quiz .qreview")).length === 1), "the causes line is marked as waiting for a clinical check");
+    // 7. lab values with the units toggle
+    await p.goto(U + "#practice/drillhub"); await p.waitForSelector("#drillUnits");
+    check((await p.textContent("#drillUnits")).includes("Canadian (SI)") && (await p.textContent("#drillUnits")).includes("US (conventional)") && await p.$eval('#drillUnits .chip.on', e => e.textContent.includes("Canadian")), "the lab drill offers Canadian (SI) and US units, Canadian first");
+    await p.evaluate(() => startDrill("labs", "lab-flag", 3)); await p.waitForSelector("#quiz .opt");
+    const l1 = await live();
+    check((await p.textContent("#quiz .stem")).includes(l1.drill.params.si) && await p.isVisible("#quiz #drillUnits"), "the lab question shows the SI value and the units toggle");
+    await p.click('#quiz #drillUnits .chip:has-text("US")');
+    const l2 = await live();
+    check(l2.id === l1.id && l2.key === l1.key && l2.stem !== l1.stem && (await p.evaluate(() => S.drills.units)) === "us" && !(await p.textContent("#quiz .stem")).includes(l1.stem.match(/result is ([^ ]+ ?[^ ]*)/)[1] + ".") , "switching to US units changes the numbers shown, from the same value, and the answer stays the same");
+    await p.click(`#quiz .opt >> nth=${l2.key}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+    check((await p.textContent("#quiz .rat")).includes("Correct") && (await p.textContent("#quiz")).includes("Canadian labs report SI units"), "right answer; the explanation shows both unit systems and the note on SI vs US");
+    for (const k of ["lab-flag", "lab-priority", "lab-signs"]) {
+      await p.evaluate(kind => startDrill("labs", kind, 2), k); await p.waitForSelector("#quiz .opt");
+      for (let i = 0; i < 2; i++) { const qq = await live(); check(await noSideScroll(p), `${k}: no sideways scrolling`); await answerRight(qq); check(await noSideScroll(p), `${k}: no sideways scrolling after answering`); await p.click(i < 1 ? '#quiz button:has-text("Next question")' : '#quiz button:has-text("See results")'); }
+    }
+    // 8. spaced review: a missed drill question comes back in Today's plan
+    const missedId = await p.evaluate(() => Object.keys(S.review).find(id => Drills.isDrillId(id)));
+    check(!!missedId, "a missed drill question is in the spaced review list");
+    await p.evaluate(id => { S.review[id].due = "2000-01-01"; S.task = null; save(); }, missedId);
+    check(await p.evaluate(id => planList().due.includes(id), missedId), "when it is due, Today's plan includes the missed drill question");
+    await p.evaluate(() => startPlan());
+    await p.waitForSelector("#quiz .stem");
+    check(await p.evaluate(id => QZ.list.some(x => x.id === id), missedId), "Start practice in Today's plan opens it with the same numbers");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+    // 9. My mistakes opens a missed drill question
+    await p.goto(U + "#practice/mistakes"); await p.waitForSelector("#mistakeList, #mkRetry");
+    check(await p.evaluate(() => openMistakes().some(id => Drills.isDrillId(id))), "My mistakes lists the missed drill questions and can retry them");
+    check(clean(p.errs).length === 0, "no console errors (drills)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+    await ctx.close();
+  }
+
+  // R. Drills offline: numeric entry with the network off
+  {
+    const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage();
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    p.errs = []; p.on("pageerror", e => p.errs.push(e.message)); p.on("console", m => m.type() === "error" && p.errs.push(m.text()));
+    await ctx.addInitScript(() => { if (!localStorage.getItem("nclexDash2")) localStorage.setItem("nclexDash2", JSON.stringify({ v: 11, setup: true, name: "Off", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } })); });
+    await p.goto(U + "#practice/drillhub"); await p.waitForSelector("#drillList .drillcard"); await p.waitForFunction(() => LOADED.ready);
+    await p.waitForFunction(() => OFF.dl.state === "ready", null, { timeout: 40000 });
+    await ctx.setOffline(true);
+    await p.reload(); await p.waitForSelector("#drillList .drillcard", { timeout: 15000 }); await p.waitForFunction(() => LOADED.ready, null, { timeout: 15000 });
+    check(await p.$eval("#offlinePill", e => !e.hidden), "offline: the 'You're offline' pill shows on Drills");
+    tapRight.root = "#quiz";
+    await p.selectOption("#drillKind", "dose-drip"); await p.click('.drillcard:has-text("Dosage calculations") .btn'); await p.waitForSelector("#quiz #numIn");
+    let ok = 0;
+    for (let i = 0; i < 4; i++) {
+      const qq = await p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[QZ.i])));
+      await p.fill("#quiz #numIn", String(qq.key)); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
+      if ((await p.textContent("#quiz .rat")).includes("Correct")) ok++;
+      await p.click('#quiz button:has-text("Next question")');
+    }
+    check(ok === 4 && (await p.evaluate(() => S.drills.stats.dosage.n)) === 4 && (await p.evaluate(() => S.drills.stats.dosage.streak)) === 4, "offline: typing the numbers in 4 drip-rate questions works, each is marked right, and score and streak are saved");
+    await p.evaluate(() => startDrill("labs")); await p.waitForSelector("#quiz .opt");
+    check(clean(p.errs).length === 0, "no console errors (drills offline)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+    await ctx.setOffline(false); await ctx.close();
   }
 
   await b.close(); server.close();

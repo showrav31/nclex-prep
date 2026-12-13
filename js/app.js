@@ -128,7 +128,7 @@ function openApp() {
 
 /* ---------- NAVIGATION (hash-based, so Android's Back button works) ---------- */
 const SCREENS = ["home", "learn", "practice", "progress", "more"];
-const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "cases", "mock", "cards", "mistakes"] };
+const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "drillhub", "cases", "mock", "cards", "mistakes"] };
 const curSub = { learn: "syllabus", practice: "drill" };
 let pendingScroll = null;
 
@@ -151,6 +151,7 @@ function show() {
     if (cur === "notes") renderNotes();
     if (cur === "cards") renderCards();
     if (cur === "cases") renderCases();
+    if (cur === "drillhub") renderDrills();
     if (cur === "mock") renderMock();
     if (cur === "mistakes") renderMistakes();
   }
@@ -314,6 +315,7 @@ $("qstart").onclick = () => startQuiz();
 function finishQuiz() {
   if (QZ.mode === "case") return finishCase(); // js/cases.js
   if (QZ.mode === "place") return finishPlacement(); // js/progress.js
+  if (QZ.mode === "drills") return finishDrill(); // js/drills.js
   const z = QZ, p = Math.round(z.score / z.list.length * 100);
   S.sessions.push({ d: dayKey(), q: z.list.length, c: z.score, cat: z.mode === "retry" ? "Mistakes" : z.cat ? CAT[z.cat].short : "All", cid: z.mode === "retry" ? "mistakes" : z.cat || "all" });
   let taskMsg = "";
