@@ -14,7 +14,7 @@ const mockLeft = st => st.cfg.minutes * 60000 - mockElapsed();
 const pad2 = n => String(n).padStart(2, "0");
 const clockText = ms => { const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600); return `${h}:${pad2(Math.floor(s % 3600 / 60))}:${pad2(s % 60)}`; };
 const minText = secs => secs >= 3600 ? `${Math.floor(secs / 3600)} h ${Math.round(secs % 3600 / 60)} min` : `${Math.round(secs / 60)} min`;
-const qById = id => Q.find(q => q.id === id) || CASEQ.find(q => q.id === id);
+const qById = id => Q.find(q => q.id === id) || CASEQ.find(q => q.id === id) || drillQ(id); // drillQ: a generated drill question (js/drills.js)
 
 /* The pool the engine picks from: every stand-alone question, and the case studies. */
 function mockPool() {

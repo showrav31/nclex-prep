@@ -19,7 +19,7 @@ const reportCount = () => Object.values(S.reports).reduce((n, r) => n + r.items.
 function reportTarget(kind, id) {
   if (kind === "q") {
     const q = qById(id); if (!q) return null;
-    return { kind: q.case ? "case question" : "question", cat: CAT[catOf(q)].name, topic: TOPIC[q.topic].name, stem: plainText(q.stem) };
+    return { kind: q.case ? "case question" : q.drill ? "drill question" : "question", cat: CAT[catOf(q)].name, topic: TOPIC[q.topic].name, stem: plainText(q.stem), gen: q.drill ? { kind: q.drill.kind, seed: q.drill.seed, params: q.drill.params } : null };
   }
   for (const d of allDecks()) { const c = d.cards.find(x => x.id === id); if (c) return { kind: "flashcard", cat: d.name, topic: "", stem: plainText(c.front) + " → " + plainText(c.back) }; }
   return null;
@@ -54,7 +54,9 @@ function saveReport() {
   const t = reportTarget(REP.kind, REP.id), note = ($("repNote").value || "").trim().slice(0, 500);
   if (!t) return;
   const rec = S.reports[REP.id] || (S.reports[REP.id] = { kind: t.kind, items: [] });
-  rec.items.push({ reason: REP.reason, note, at: new Date().toISOString(), d: dayKey(), cat: t.cat, topic: t.topic, stem: t.stem.slice(0, 400) });
+  const item = { reason: REP.reason, note, at: new Date().toISOString(), d: dayKey(), cat: t.cat, topic: t.topic, stem: t.stem.slice(0, 400) };
+  if (t.gen) { item.gen = t.gen; S.drills.keep[REP.id] = t.gen.params; } // a generated question: keep the numbers with the report, and keep the question itself as she saw it
+  rec.items.push(item);
   if (rec.items.length > 20) rec.items.shift();
   save(); REP = null;
   closeSheet(refreshReportUI);
@@ -78,7 +80,7 @@ function renderReportsCard() {
 /* a flat list of every report, newest first */
 function reportRows() {
   const out = [];
-  Object.entries(S.reports).forEach(([id, r]) => r.items.forEach((it, i) => out.push({ id, i, kind: r.kind, cat: it.cat || "", topic: it.topic || "", stem: it.stem || "", reason: it.reason, label: REPORT_LABEL[it.reason] || it.reason, note: it.note || "", at: it.at || "", d: it.d || "" })));
+  Object.entries(S.reports).forEach(([id, r]) => r.items.forEach((it, i) => out.push({ id, i, kind: r.kind, cat: it.cat || "", topic: it.topic || "", stem: it.stem || "", numbers: it.gen ? genText(it.gen) : "", reason: it.reason, label: REPORT_LABEL[it.reason] || it.reason, note: it.note || "", at: it.at || "", d: it.d || "" })));
   return out.sort((a, b) => (b.at > a.at ? 1 : b.at < a.at ? -1 : a.id < b.id ? -1 : 1));
 }
 function openReports() {
@@ -96,15 +98,18 @@ function removeReport(id, i) {
   save(); renderReportsCard(); refreshReportUI(); if (reportCount()) openReports(); else closeSheet();
 }
 
+/* the generated numbers of a drill question: "dose-flow seed 123456: {...}" (the id plus these numbers rebuild the question exactly) */
+const genText = g => `${g.kind} seed ${g.seed}: ${JSON.stringify(g.params)}`;
+
 /* ---------- export: text and CSV (the same fields: date, question id, kind, category, topic, stem, reason, note) ---------- */
 function reportsText() {
   const rows = reportRows();
-  return `NCLEX Journey: problem reports (${rows.length})\nExported ${dayKey()}\n\n` + rows.map((r, n) => `${n + 1}. ${r.id} (${r.kind})\n   Date: ${r.d}\n   Category: ${r.cat}${r.topic ? "\n   Topic: " + r.topic : ""}\n   Problem: ${r.label}\n   Text: ${r.stem}${r.note ? "\n   Note: " + r.note : ""}`).join("\n\n") + "\n";
+  return `NCLEX Journey: problem reports (${rows.length})\nExported ${dayKey()}\n\n` + rows.map((r, n) => `${n + 1}. ${r.id} (${r.kind})\n   Date: ${r.d}\n   Category: ${r.cat}${r.topic ? "\n   Topic: " + r.topic : ""}\n   Problem: ${r.label}\n   Text: ${r.stem}${r.numbers ? "\n   Numbers: " + r.numbers : ""}${r.note ? "\n   Note: " + r.note : ""}`).join("\n\n") + "\n";
 }
 function reportsCsv() {
   const cell = s => '"' + String(s == null ? "" : s).replace(/"/g, '""') + '"';
-  const head = ["date", "id", "kind", "category", "topic", "reason", "note", "stem"];
-  return "﻿" + [head.map(cell).join(",")].concat(reportRows().map(r => [r.d, r.id, r.kind, r.cat, r.topic, r.label, r.note, r.stem].map(cell).join(","))).join("\r\n") + "\r\n";
+  const head = ["date", "id", "kind", "category", "topic", "reason", "note", "stem", "numbers"];
+  return "﻿" + [head.map(cell).join(",")].concat(reportRows().map(r => [r.d, r.id, r.kind, r.cat, r.topic, r.label, r.note, r.stem, r.numbers].map(cell).join(","))).join("\r\n") + "\r\n";
 }
 async function copyText(text, okMsg) {
   try { await navigator.clipboard.writeText(text); toast(okMsg, 4000); }

@@ -61,6 +61,7 @@ select{padding:6px 10px}
 .screen,.sub{display:none}.screen.on,.sub.on{display:block}
 .seg{display:flex;background:var(--seg);border-radius:12px;padding:4px;margin-bottom:14px;gap:4px}
 .seg button{flex:1;font:inherit;font-size:.9rem;border:0;background:none;border-radius:9px;padding:9px 4px;cursor:pointer;color:var(--muted);font-weight:500}
+#practiceTabs{display:grid;grid-template-columns:repeat(3,1fr)}
 .seg button.on{background:var(--card);color:var(--teal);font-weight:700;box-shadow:0 1px 3px var(--shadow)}
 
 /* home */
@@ -353,3 +354,13 @@ tr.cnew td,tr.cnew th{background:var(--asoft)}
 .repstem{font-size:.9rem;color:var(--ink);background:var(--subtle);border-radius:10px;padding:8px 10px}
 .reprow .meta{color:var(--muted);font-size:.8rem}
 #repNote{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);color:var(--ink)}
+
+/* Practice drills (js/drills.js) */
+.drillcard h3{font-size:1.05rem}
+.drillstat{margin:6px 0 10px;font-size:.88rem;color:var(--muted)}
+.drillstat b{color:var(--ink)}
+.worked{margin-top:10px;border-radius:12px;padding:10px 14px;font-size:.92rem;background:var(--card);border:1px solid var(--line)}
+.worked ol{margin:6px 0 0;padding-left:20px}
+.worked li{margin:4px 0}
+.worked p{margin:6px 0 0}
+.drnote{border-style:dashed}

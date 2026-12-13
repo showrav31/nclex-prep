@@ -208,8 +208,9 @@ const reviewEnd = q => !reviewedOk(q) && q.needsReview && q.reviewKind !== "regi
 function reviewHtml(q, z) {
   const banner = z.last ? "✔ Correct" : `✘ Not quite${z.pts.got > 0 && z.pts.max > 1 ? ` · partial credit ${z.pts.got}/${z.pts.max}` : ""}`;
   const items = whyItems(q), isNum = q.type === "numeric", slip = isNum && !z.last ? commonSlip(q, z.sel[0]) : null;
-  return `<div class="rat"><b class="${z.last ? "ok" : "no"}">${banner}</b>${isNum ? `<br>Answer: <b>${fmtVal(q.key, q)} ${esc(q.unit)}</b>${slip ? `<br><i>Your answer is what you get if ${fmt(slip.why)}</i>` : ""}` : ""}<br>${fmt(q.rationale)}</div>` +
-    (q.scoring ? `<p class="note">Points: ${z.pts.got} of ${z.pts.max}. Scoring: ${esc(q.scoring)}</p>` : "") + (items.length ? `<details class="whyall" ${z.last && !isNum ? "" : "open"}><summary>${isNum ? "Working and common slips" : "Why each choice is right or wrong"}</summary>${items.join("")}</details>` : "") +
+  return `<div class="rat"><b class="${z.last ? "ok" : "no"}">${banner}</b>${isNum ? `<br>Answer: <b>${fmtVal(q.key, q)} ${esc(q.unit)}</b>${slip ? `<br><i>Your answer is what you get if ${fmt(slip.why)}</i>` : ""}` : ""}${q.worked ? "" : `<br>${fmt(q.rationale)}`}</div>` +
+    (q.worked ? workedHtml(q) : "") + // js/drills.js: generated questions show the worked solution step by step
+    (q.scoring ? `<p class="note">Points: ${z.pts.got} of ${z.pts.max}. Scoring: ${esc(q.scoring)}</p>` : "") + (items.length ? `<details class="whyall" ${(z.last && !isNum) || q.worked ? "" : "open"}><summary>${isNum ? "Working and common slips" : "Why each choice is right or wrong"}</summary>${items.join("")}</details>` : "") +
     reviewEnd(q);
 }
 
@@ -220,7 +221,7 @@ function drawQ() {
   const q = z.list[z.i], k = kindOf(q);
   if (z.selFor !== z.i) { z.sel = initSel(q); z.selFor = z.i; }
   let h = z.mode === "place" ? `<div class="note" style="margin:0 0 6px"><b>Placement quiz</b> · a starting point, not a score · no time limit</div>` : "";
-  h += z.mode === "case" ? caseMetaHtml(q, z) : `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
+  h += z.mode === "case" ? caseMetaHtml(q, z) : z.mode === "drills" ? drillMetaHtml(q, z) : `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
   h += reviewTop(q) + reportBadge(q.id);
   h += `<div class="bar" style="margin:0 0 12px"><i style="width:${z.i / z.list.length * 100}%"></i></div><div class="stem">${fmt(q.stem)}</div>`;
   if (q.case) h += `<div id="caseWrap">${caseTabsHtml(q, z)}</div>`; // js/cases.js
@@ -269,6 +270,7 @@ function submitQ() {
   if (!ok) { const k = q.topic; if (!S.lv[k] || S.lv[k] == 2) S.lv[k] = 1; }
   recordAnswer(q, ok);
   progRecord(q, pts); // js/progress.js: per-topic numbers, spaced review
+  if (q.drill) drillRecord(q, ok); // js/drills.js: score and streak
   if (z.mode === "place") z.place.push({ cat: cid, topic: q.topic, ok });
   if (z.mode === "plan" && S.task && S.task.d === dayKey()) S.task.ans[q.id] = 1;
   markActive(); save(); drawQ();

@@ -27,7 +27,7 @@ function setWhy(qid, k) {
   document.querySelectorAll(`[data-why="${qid}"]`).forEach(el => el.outerHTML = whyChips(qid));
 }
 
-const findQ = id => Q.find(q => q.id === id) || CASEQ.find(q => q.id === id); // case questions are retried one at a time, with their exhibit tabs
+const findQ = id => Q.find(q => q.id === id) || CASEQ.find(q => q.id === id) || drillQ(id); // case questions are retried one at a time, with their exhibit tabs
 function openMistakes() { return Object.keys(S.mistakes).filter(id => !S.mistakes[id].fixed && findQ(id)); }
 
 function retryMistakes() {
