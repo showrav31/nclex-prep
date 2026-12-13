@@ -34,7 +34,7 @@ const V2 = { exam: "2028-06-15", lv: { "0-0": 3, "5-3": 1, "9-9": 2 }, can: { "0
 const V3 = { ...V2, v: 3, name: "Test", minutes: 30, setup: true, days: { "2026-11-20": 1 }, task: { d: "2000-01-01", c: 5, tp: 3, why: "weak", done: false } };
 // Progress as saved by v4 (fixed IDs, before the study tools).
 const V4 = { v: 4, exam: "2028-07-01", name: "Four", minutes: 30, setup: true, lv: { "moc-advance-directives": 3, "pharm-dosage-calculation": 1 }, can: { "can-bnmc": true }, plan: { "plan-get-test-plan": true }, stat: { moc: { n: 4, c: 3 } }, sessions: [{ d: "2026-11-20", q: 4, c: 3, cat: "MoC", cid: "moc" }], days: { "2026-11-20": 1 }, task: null };
-const LATEST = 10;
+const LATEST = 11;
 // Official syllabus ids used by the tests.
 const T = {
   adv: "management-of-care--advance-directives-self-determination-life-planning", advocacy: "management-of-care--advocacy",
@@ -53,19 +53,8 @@ const emptyReal = SYLL_ALL.categories.find(c => c.topics.some(t => !HAS_Q.has(t.
 const emptyCat = emptyReal || SYLL_ALL.categories[0], emptyTopic = emptyCat.topics.find(t => !HAS_Q.has(t.id)) || emptyCat.topics[0];
 const dropTopic = p => SIMULATE_EMPTY ? p.evaluate(id => { window.__dropped = []; for (let i = Q.length - 1; i >= 0; i--) if (Q[i].topic === id) window.__dropped.push(Q.splice(i, 1)[0]); }, emptyTopic.id) : null;
 const restoreTopic = p => SIMULATE_EMPTY ? p.evaluate(() => { (window.__dropped || []).forEach(q => Q.push(q)); window.__dropped = []; }) : null;
-// Answers one bank question correctly by tapping the screen (works for every question type).
-async function tapRight(p, q) {
-  if (q.type === "mcq") await p.click(`${tapRight.root} .opt >> nth=${q.key}`);
-  else if (q.type === "sata") for (const k of q.key) await p.click(`${tapRight.root} .opt >> nth=${k}`);
-  else if (q.type === "matrix" || q.type === "trend" || (q.type === "dragdrop" && q.mode === "sort")) { const rows = q.rows || q.items; for (let ri = 0; ri < rows.length; ri++) await p.click(`${tapRight.root} input[name=m${ri}] >> nth=${rows[ri].key}`); }
-  else if (q.type === "dropdown") for (let bi = 0; bi < q.blanks.length; bi++) await p.click(`${tapRight.root} .bowpart >> nth=${bi} >> .opt >> nth=${q.blanks[bi].key}`);
-  else if (q.type === "highlight") { const idx = q.segments.map((s, i) => s.key !== undefined ? i : -1).filter(i => i >= 0); for (const i of q.segments.map((s, i) => s.key === true ? i : -1).filter(i => i >= 0)) await p.click(`${tapRight.root} .hlw >> nth=${idx.indexOf(i)}`); }
-  else if (q.type === "numeric") await p.fill("#numIn", String(q.key));
-  else if (q.type === "dragdrop") for (const ii of q.key) await p.getByText(q.items[ii].text, { exact: true }).click();
-  else if (q.type === "bowtie") { for (const k of q.actions.keys) await p.click(`${tapRight.root} .bowpart >> nth=0 >> .opt >> nth=${k}`); await p.click(`${tapRight.root} .bowpart >> nth=1 >> .opt >> nth=${q.condition.key}`); for (const k of q.parameters.keys) await p.click(`${tapRight.root} .bowpart >> nth=2 >> .opt >> nth=${k}`); }
-}
-
-tapRight.root = "#quiz"; // the element that holds the question on screen (the mock exam uses #mockRun)
+const { tapRight } = require("./tap-right.js"); // answers a question correctly by tapping the screen
+const { parseCsv } = require("./csv.js");
 const ACTS_FOR = (cat, id) => cat.activityStatements.filter(a => a.topicIds.includes(id)).length;
 // Progress as saved by v5 (study tools, but still the OLD topic ids). Rich on purpose: merged and unmatched topics.
 const V5 = {
@@ -284,7 +273,7 @@ const V5 = {
     await p.fill("#importText", JSON.stringify(V2));
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Restore backup")')]);
     await p.waitForSelector("#setup:not([hidden]), #app:not([hidden])");
-    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 10, T.adv), "restoring an old-version backup migrates it");
+    check(await p.evaluate(t => S.lv[t] === 3 && S.v === 11, T.adv), "restoring an old-version backup migrates it");
     await p.evaluate(() => { S.setup = true; persist(); });
     await p.goto(U + "#more"); await p.reload(); await p.waitForSelector("#more.on");
     await Promise.all([p.waitForEvent("load"), p.click('button:has-text("Reset all progress")')]);
@@ -905,6 +894,171 @@ const V5 = {
     await ctx.close();
   }
 
+  // M2. An old question left in the hidden practice area must not steal the mock exam's buttons (the cause of a once-in-a-while failure of the offline mini-mock test:
+  //     a numeric mock question could not be answered after a case study had been opened, because both screens use the ids qSubmit, numIn and caseWrap)
+  {
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Stale", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } });
+    p.on("dialog", d => d.accept());
+    await p.waitForSelector("#home.on");
+    await p.goto(U + "#practice/cases"); await p.waitForSelector("#caseList .item");
+    await p.click("#caseList .item:nth-child(1) button"); await p.waitForSelector("#quiz #qSubmit");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });             // the case study is left open, as a phone user would
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mockHome .item");
+    await p.click('#mockHome button:has-text("Start mini mock")'); await p.waitForSelector("#mockRun .mockbar");
+    check(await p.evaluate(() => document.querySelectorAll("#qSubmit").length === 1), "starting a mock clears the old question, so each id is used once");
+    // put the old question back (the worst case) and show a numeric question in the exam
+    await p.evaluate(() => { $("quiz").innerHTML = '<div id="caseWrap">old</div><button id="qSubmit" disabled>Submit</button><input id="numIn">'; const q = Q.find(x => x.type === "numeric"); S.mockRun.cur.id = q.id; mockShow(); });
+    const nq = await p.evaluate(() => ({ key: S.mockRun.cur && qById(S.mockRun.cur.id).key }));
+    tapRight.root = "#mockRun";
+    await p.fill("#mockRun #numIn", String(nq.key));
+    check(await p.evaluate(() => !document.querySelector("#mockRun #qSubmit").disabled && document.querySelector("#quiz #qSubmit").disabled), "typing the number switches on the exam's Next button, not the old Submit button in the hidden quiz");
+    // a case-study question in the exam: its tabs work although an old #caseWrap exists in the hidden quiz
+    await p.evaluate(() => { const q = CASEQ.find(x => x.case.n === 3); S.mockRun.cur.id = q.id; S.mockRun.cur.caseId = q.case.id; S.mockRun.cur.n = 3; mockShow(); });
+    await p.click('#mockRun .ctab:has-text("Lab results")');
+    check(await p.evaluate(() => document.querySelector("#mockRun .ctab.on").textContent.includes("Lab results") && document.querySelector("#quiz #caseWrap").textContent === "old"), "the exam's exhibit tabs switch inside the exam, and the hidden old tab strip is not touched");
+    // and the other way round: a practice quiz started after an exam that was left open
+    await p.evaluate(() => { runQuiz(Q.filter(q => q.type === "numeric").slice(0, 1), {}); });
+    await p.waitForSelector("#quiz #numIn");
+    await p.fill("#quiz #numIn", "5");
+    check(await p.evaluate(() => !document.querySelector("#quiz #qSubmit").disabled), "in the practice quiz, typing a number switches on its own Submit button although an exam question is still on the page");
+    check(p.errs.length === 0, "no console errors (stale question)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    tapRight.root = "#quiz";
+    await ctx.close();
+  }
+
+  // P. Problem reports and the "Reviewed ✓" label
+  {
+    const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+    const { ctx, p } = await page({ v: 10, setup: true, name: "Rep", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } });
+    await p.waitForSelector("#home.on");
+    check(await p.evaluate(() => S.v === 11 && JSON.stringify(S.reports) === "{}") && !!(await p.evaluate(() => localStorage.getItem("nclexDash2_backup_v10"))), "v10 progress moves to v11 with an empty list of reports, and a raw copy of the v10 data is kept");
+    await ctx.grantPermissions(["clipboard-read", "clipboard-write"], { origin: new URL(U).origin });
+    const sheetFits = async () => p.evaluate(() => { const b = document.querySelector("#sheetBody"); return document.documentElement.scrollWidth <= 360 && b.scrollWidth <= b.clientWidth + 1; });
+    tapRight.root = "#quiz";
+
+    // 1. a practice question
+    await p.evaluate(() => { runQuiz(Q.filter(q => q.type === "mcq").slice(0, 3), {}); });
+    await p.waitForSelector("#quiz .stem");
+    const q1 = await p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[0])));
+    check(await p.isVisible('#quiz .repbar button:has-text("Report a problem")') && !(await p.$("#quiz .repbadge")), "every practice question has a 'Report a problem' button, and no badge until it is reported");
+    await p.click(`#quiz .opt >> nth=${q1.key === 0 ? 1 : 0}`);
+    await p.click('#quiz .repbar button');
+    await p.waitForSelector("#sheet:not([hidden]) #repReasons");
+    const labels = await p.$$eval("#repReasons .chip", bs => bs.map(b => b.textContent));
+    check(labels.join("|") === "Wrong answer|Unclear wording|Typo|Out of date|Other" && !!(await p.$("#repNote")) && await sheetFits(), "the report sheet offers the 5 reasons (wrong answer, unclear wording, typo, out of date, other) and an optional note, and fits 360px");
+    await p.click('#sheetBody button:has-text("Save my report")');
+    check((await p.textContent("#toast")).includes("Choose what the problem is first") && await p.isVisible("#repReasons"), "saving without a reason asks for one and keeps the sheet open");
+    await p.click('#repReasons .chip:has-text("Wrong answer")');
+    check(await p.$eval('#repReasons .chip[data-r="wrong"]', e => e.classList.contains("on")), "the chosen reason is highlighted");
+    await p.fill("#repNote", 'I think B is right, "not A"\nsecond line, with a comma');
+    await Promise.all([p.waitForSelector("#sheet", { state: "hidden" }), p.click('#sheetBody button:has-text("Save my report")')]);
+    const st1 = await state(p), rep1 = st1.reports[q1.id];
+    check(rep1 && rep1.kind === "question" && rep1.items.length === 1 && rep1.items[0].reason === "wrong" && rep1.items[0].note.includes("second line, with a comma") && rep1.items[0].d === day() && rep1.items[0].cat.length > 3 && rep1.items[0].topic.length > 3 && rep1.items[0].stem.length > 10 && /^\d{4}-\d\d-\d\dT/.test(rep1.items[0].at), "the report is saved by question id with the reason, note, date, category, topic and stem");
+    check((await p.textContent("#quiz .repbadge")).includes("Reported") && (await p.textContent("#quiz .repbar")).includes("Report another problem"), "the question now shows a small 'Reported' badge");
+    check(await p.$eval("#quiz .opt.sel", e => true).catch(() => false), "the answer she had chosen is still selected after reporting");
+    // her note is kept in the bundle: another report on the same question is added, not replaced
+    await p.click('#quiz .repbar button'); await p.waitForSelector("#repReasons");
+    check((await p.textContent("#sheetBody")).includes("reported this once already"), "reporting the same question again says so");
+    await p.click('#repReasons .chip:has-text("Typo")'); await Promise.all([p.waitForSelector("#sheet", { state: "hidden" }), p.click('#sheetBody button:has-text("Save my report")')]);
+    check((await state(p)).reports[q1.id].items.length === 2, "a second report on the same question is added to the list");
+
+    // 2. a case-study question
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+    await p.goto(U + "#practice/cases"); await p.waitForSelector("#caseList .item");
+    await p.click("#caseList .item:nth-child(1) button"); await p.waitForSelector("#drill.on #quiz #caseWrap");
+    const cq = await p.evaluate(() => QZ.list[0].id);
+    await p.click('#quiz .repbar button'); await p.waitForSelector("#repReasons");
+    await p.click('#repReasons .chip:has-text("Unclear wording")'); await p.fill("#repNote", "The exhibit is hard to read"); await Promise.all([p.waitForSelector("#sheet", { state: "hidden" }), p.click('#sheetBody button:has-text("Save my report")')]);
+    check((await state(p)).reports[cq] && (await state(p)).reports[cq].kind === "case question" && (await p.isVisible("#quiz .repbadge")) && (await p.$$("#caseWrap .ctab")).length === 5, "case-study questions can be reported too (the exhibit tabs are still there)");
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
+
+    // 3. a flashcard
+    await p.goto(U + "#practice/cards"); await p.waitForSelector("#cards.on #fcStudy");
+    await p.click('#fcStudy button:has-text("Study all due")'); await p.waitForSelector("#fcStudy .fcard");
+    const cardId = await p.evaluate(() => FC.queue[FC.i].id);
+    check(await p.isVisible('#fcStudy .repbar button:has-text("Report a problem")'), "every flashcard has a 'Report a problem' button");
+    await p.click('#fcStudy .repbar button'); await p.waitForSelector("#repReasons");
+    await p.click('#repReasons .chip:has-text("Out of date")'); await Promise.all([p.waitForSelector("#sheet", { state: "hidden" }), p.click('#sheetBody button:has-text("Save my report")')]);
+    const rc = (await state(p)).reports[cardId];
+    check(rc && rc.kind === "flashcard" && rc.items[0].reason === "outdated" && rc.items[0].stem.includes("→") && (await p.isVisible("#fcStudy .repbadge")), "a flashcard report is saved by card id with the card's text, and the card shows the badge");
+
+    // 4. a mock exam question: reporting does not disturb the exam
+    p.on("dialog", d => d.accept());
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mockHome .item");
+    await p.click('#mockHome button:has-text("Start mini mock")'); await p.waitForSelector("#mockRun .mockbar");
+    const mq = await p.evaluate(() => S.mockRun.cur.id);
+    await p.click('#mockRun .repbar button'); await p.waitForSelector("#repReasons");
+    await p.click('#repReasons .chip:has-text("Other")'); await Promise.all([p.waitForSelector("#sheet", { state: "hidden" }), p.click('#sheetBody button:has-text("Save my report")')]);
+    check((await state(p)).reports[mq] && await p.evaluate(id => S.mockRun.cur.id === id && S.mockRun.items.length === 0, mq) && (await p.textContent("#mockRun .mockbar")).includes("Question 1 of 25") && !(await p.$("#mockRun .rat")), "a question can be reported during a mock exam: the exam, its clock and the question stay as they were, with no feedback");
+    await p.evaluate(() => mockQuit());
+
+    // 5. the missed-question list of a mock report has the button too
+    await p.evaluate(() => { const q = Q.find(x => x.type === "mcq"); S.mocks["mock-x"] = { id: "mock-x", mode: "mini", at: Date.now(), d: dayKey(), n: 1, th: 0.1, se: 0.9, pass: true, reason: "max", min: 25, max: 25, minutes: 45, used: 60, brk: 0, items: [{ id: q.id, c: catOf(q), t: q.type, j: q.cjStep || null, b: 0, g: 0, m: 1, s: 30, pre: 0, th: 0.1, se: 0.9 }] }; save(); mockOpenReport("mock-x"); });
+    await p.waitForSelector("#mockRun details.whyall");
+    check(!!(await p.$("#mockRun details.whyall .repbar button")), "the missed questions in a mock exam report have the button too");
+    await p.evaluate(() => mockHome());
+
+    // 6. More > My reports
+    await p.goto(U + "#more"); await p.waitForSelector("#reportsCard");
+    check((await p.textContent("#reportsCard")).includes("My reports") && (await p.textContent("#reportsCard")).includes("(5)"), "More has a 'My reports' card with the number of reports (5)");
+    await p.click('#reportsCard button:has-text("Open my reports")'); await p.waitForSelector("#sheet:not([hidden]) .reprow");
+    const rows = await p.$$eval("#sheetBody .reprow", rs => rs.map(r => r.textContent.replace(/\s+/g, " ")));
+    check(rows.length === 5 && rows.every(r => /20\d\d-\d\d-\d\d/.test(r)) && rows.some(r => r.includes(q1.id) && r.includes("Wrong answer") && r.includes("I think B is right")) && rows.some(r => r.includes(cardId) && r.includes("Out of date") && r.includes("flashcard")) && rows.some(r => r.includes("The exhibit is hard to read")) && await sheetFits(), "the list shows each report: date, reason, id, category and topic, text, and her note, and fits 360px");
+    const copied = await (async () => { await p.click('#sheetBody button:has-text("Copy as text")'); return p.evaluate(() => navigator.clipboard.readText()); })();
+    check(copied.includes(q1.id) && copied.includes("Problem: Wrong answer") && copied.includes("Category:") && copied.includes("Topic:") && copied.includes("Text:") && copied.includes("Note: I think B is right") && copied.includes(cardId) && copied.startsWith("NCLEX Journey: problem reports (5)"), "Copy as text includes the question id, category, topic, text, reason and note");
+    const [dl1] = await Promise.all([p.waitForEvent("download"), p.click('#sheetBody button:has-text("Download text")')]);
+    const txt = fs.readFileSync(await dl1.path(), "utf8");
+    check(dl1.suggestedFilename() === `nclex-reports-${day()}.txt` && txt === copied, "Download text saves the same text as nclex-reports-<date>.txt");
+    const [dl2] = await Promise.all([p.waitForEvent("download"), p.click('#sheetBody button:has-text("Download CSV")')]);
+    const csvText = fs.readFileSync(await dl2.path(), "utf8"), table = parseCsv(csvText).rows;
+    const hdr = table[0], byId = id => table.slice(1).filter(r => r[hdr.indexOf("id")] === id);
+    check(dl2.suggestedFilename() === `nclex-reports-${day()}.csv` && hdr.join() === "date,id,kind,category,topic,reason,note,stem" && table.length === 6 && csvText.charCodeAt(0) === 0xFEFF, "Download CSV has the columns date, id, kind, category, topic, reason, note, stem and one row per report");
+    const noteRow = byId(q1.id).find(r => r[hdr.indexOf("reason")] === "Wrong answer");
+    check(noteRow[hdr.indexOf("note")] === 'I think B is right, "not A"\nsecond line, with a comma' && noteRow[hdr.indexOf("stem")].length > 10 && noteRow[hdr.indexOf("category")].length > 3 && noteRow[hdr.indexOf("kind")] === "question" && byId(cardId)[0][hdr.indexOf("kind")] === "flashcard", "the CSV keeps quotes, commas and line breaks in a note exactly, and the question text");
+    // remove one report
+    await p.click('#sheetBody .reprow:has-text("The exhibit is hard to read") button:has-text("Remove")');
+    await p.waitForFunction(() => document.querySelectorAll("#sheetBody .reprow").length === 4);
+    check(!(await state(p)).reports[cq] && (await p.textContent("#sheetBody")).includes("My reports (4)"), "a report can be removed from the list");
+    await Promise.all([p.waitForSelector("#sheet", { state: "hidden" }), p.click('#sheetBody button:has-text("Done")')]);
+    check((await p.textContent("#reportsCard")).includes("(4)"), "the count on the More card follows");
+    check(await noSideScroll(p) && p.errs.length === 0, "no sideways scroll and no console errors (reports)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
+  {
+    // the "Reviewed ✓" label
+    const { ctx, p } = await page({ v: LATEST, setup: true, name: "Lab", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true, wkLast: "9999-01-01" } });
+    await p.waitForSelector("#home.on");
+    check(await p.evaluate(() => Q.every(q => !q.reviewed) && CASEQ.every(q => !q.reviewed)), "no question in the data is marked reviewed yet");
+    const show = async (props) => { await p.evaluate(pr => { const q = JSON.parse(JSON.stringify(Q.find(x => x.type === "mcq"))); Object.assign(q, pr); QZ = null; runQuiz([q], {}); }, props); await p.waitForSelector("#quiz .stem"); };
+    const has = sel => p.$(`#quiz ${sel}`).then(e => !!e);
+    await show({});
+    check(!(await has(".revok")) && !(await has(".qreview")) && !(await has(".qnote")), "an ordinary question has no review label");
+    await show({ needsReview: true, reviewKind: "clinical", reviewNote: "x" });
+    check((await p.textContent("#quiz .qreview")).includes("Waiting for a clinical check") && !(await has(".revok")), "a question marked for a clinical check keeps 'Waiting for a clinical check'");
+    await show({ needsReview: true, reviewKind: "regional", reviewNote: "x" });
+    check((await p.textContent("#quiz .qnote")).includes("provincial rules may differ") && !(await has(".revok")), "a regional question keeps its 'provincial rules may differ' note");
+    await show({ reviewed: { verdict: "OK", date: "2026-12-10" } });
+    check((await p.textContent("#quiz .revok")) === "Reviewed ✓" && (await p.getAttribute("#quiz .revok", "title")).includes("2026-12-10") && !(await has(".qreview")), "a question reviewed OK shows a small 'Reviewed ✓' label");
+    await show({ needsReview: true, reviewKind: "clinical", reviewNote: "x", reviewed: { verdict: "OK", date: "2026-12-10" } });
+    check((await p.textContent("#quiz .revok")) === "Reviewed ✓" && !(await has(".qreview")), "reviewed OK settles a clinical doubt: the warning goes, the label shows");
+    const q = await p.evaluate(() => JSON.parse(JSON.stringify(QZ.list[0])));
+    await p.click(`#quiz .opt >> nth=${q.key}`); await p.click('#quiz button:has-text("Submit")');
+    check(!(await p.textContent("#quiz")).includes("waiting for a clinical check") && (await p.textContent("#quiz .revok")) === "Reviewed ✓", "and after answering, the 'waiting for a clinical check' line is gone too");
+    await show({ needsReview: true, reviewKind: "regional", reviewNote: "x", reviewed: { verdict: "OK", date: "2026-12-10" } });
+    check((await p.textContent("#quiz .revok")) === "Reviewed ✓" && (await p.textContent("#quiz .qnote")).includes("provincial rules may differ"), "a regional question reviewed OK shows both: Reviewed ✓ and the regional note (a fact about provinces, not a doubt)");
+    await show({ needsReview: true, reviewKind: "clinical", reviewNote: "x", reviewed: { verdict: "FIX", date: "2026-12-10" } });
+    check(!(await has(".revok")) && (await p.textContent("#quiz .qreview")).includes("Waiting for a clinical check"), "anything other than OK does not show the label and keeps the doubt");
+    check(await noSideScroll(p), "the label fits 360px");
+    // in the mock exam there are no labels
+    p.on("dialog", d => d.accept());
+    await p.evaluate(() => { QZ = null; $("quiz").hidden = true; Q.forEach(q => { q.reviewed = { verdict: "OK", date: "2026-12-10" }; }); mockStart("mini"); });
+    await p.waitForSelector("#mockRun .mockbar");
+    check(!(await p.$("#mockRun .revok")) && !(await p.$("#mockRun .qreview")) && !(await p.$("#mockRun .qnote")), "the mock exam screen shows no review labels (nothing that could give a hint)");
+    check(p.errs.length === 0, "no console errors (reviewed label)" + (p.errs.length ? ": " + p.errs.join(" | ") : ""));
+    await ctx.close();
+  }
+
   // N. My progress and the adaptive plan: placement quiz, Focus next, Today's plan, spaced review, skipped days, weekly review
   {
     const { ctx, p } = await page({ v: LATEST, setup: true, name: "Plan", exam: "2028-07-01", minutes: 30 });
@@ -1305,6 +1459,7 @@ const V5 = {
         sessions: [{ d: "2026-11-26", q: 10, c: 8, cat: "MoC", cid: "management-of-care" }],
         mocks: { "mock-a": { id: "mock-a", mode: "mini", at: 1795000000000, d: "2026-11-26", n: 25, th: 0.8, se: 0.3, pass: true, reason: "max", min: 25, max: 25, minutes: 45, used: 1500, brk: 0, items: [{ id: "q-moc-dnr", c: "management-of-care", t: "mcq", j: null, b: 0, g: 1, m: 1, s: 40, pre: 0, th: 0.2, se: 0.9 }] } },
         cases: { "cs-hf-overload": { n: 2, last: { at: "2026-11-26", got: 18, max: 23, steps: [1, 2, 3, 4, 5, 6].map(() => ({ got: 3, max: 4 })) }, best: { at: "2026-11-26", got: 20, max: 23 } } },
+        reports: { "q-moc-dnr": { kind: "question", items: [{ reason: "typo", note: "A typo, in option B", at: "2026-11-26T09:00:00.000Z", d: "2026-11-26", cat: "Management of Care", topic: "Advocacy", stem: "A stem" }] } },
         prog: { placed: { at: "2026-11-24", n: 40, c: 26, cats: { "management-of-care": [7, 5] } }, placedHist: [], placeSkip: false, recent: [], bf: 1, wkSeen: "", since: "2026-11-01", backupAt: "2026-11-20", backupSnooze: "", installDismiss: true, wkLast: "2026-11-23" } });
       await p7.waitForSelector("#home.on");
       // a mock exam in progress is part of the backup too
@@ -1315,7 +1470,7 @@ const V5 = {
       tapRight.root = "#quiz";
       await p7.evaluate(() => { mockLeave(); });
       const exported = await p7.evaluate(() => ({ text: backupText(), S: JSON.parse(JSON.stringify(S)) }));
-      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun"];
+      const KEYS = ["name", "exam", "minutes", "theme", "textSize", "setup", "lv", "points", "notes", "freeNotes", "mistakes", "cards", "myCards", "fcNew", "fcReviews", "study", "timer", "badges", "days", "can", "plan", "stat", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "sessions", "mocks", "cases", "mockRun", "reports"];
       check(KEYS.every(k => { const v = exported.S[k]; return v !== undefined && v !== null && (typeof v !== "object" || Object.keys(v).length > 0); }), "the sample progress fills every kind of saved data (ratings, learning points, notes, mistakes, flashcards, timer logs, quiz stats, mocks, cases, settings, an exam in progress)");
       const wrapper = JSON.parse(exported.text);
       check(wrapper.app === "nclex-prep" && JSON.stringify(wrapper.data) === JSON.stringify(exported.S), "the backup file contains the whole saved progress, nothing left out");

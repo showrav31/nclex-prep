@@ -29,9 +29,10 @@ if (require.main === module) {
   [["SHELL_HASH", shell, "VERSION", "v"], ["DATA_HASH", data, "DATA_VERSION", "d"]].forEach(([hn, h, vn, p]) => {
     const old = get(hn);
     if (old === h) return console.log(`${vn} ${get(vn)}: unchanged`);
-    if (old !== "pending") set(vn, bump(get(vn), p));
+    const before = get(vn);
+    if (old !== "pending") set(vn, bump(before, p));
     set(hn, h);
-    console.log(`${vn} is now ${old === "pending" ? get(vn) : bump(get(vn), p) && ""}`.trim());
+    console.log(`${vn}: ${before} -> ${old === "pending" ? before : bump(before, p)}`);
   });
   fs.writeFileSync(swPath, sw);
   const s2 = fs.readFileSync(swPath, "utf8");

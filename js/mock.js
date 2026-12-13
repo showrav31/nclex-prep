@@ -92,7 +92,7 @@ function mockBegin() {
   const st = S.mockRun;
   MK.pool = mockPool(); MK.seen = mockSeen(); MK.base = st.elapsed || 0; MK.t0 = Date.now(); MK.view = "exam"; MK.saveAt = Date.now();
   if (!MK.timer) MK.timer = setInterval(mockTick, 1000);
-  $("quiz").hidden = true;
+  $("quiz").hidden = true; $("quiz").innerHTML = ""; // an old question left in #quiz must not share its ids with the exam
   go("practice", "mock"); renderMock();
 }
 
@@ -119,7 +119,7 @@ function mockDraw(z) {
   if (q.exhibit) h += exhibitHtml(q.exhibit);
   h += `<p class="qhint">${TYPE_HINT[k]}</p>${BODY[k](q, z)}`;
   h += `<div class="row"><button class="btn" id="qSubmit" ${isReady(q, z.sel) ? "" : "disabled"} onclick="mockNext()">Next →</button></div>
-    <p class="note">You can't go back or skip a question. After <b>Next</b> the answer is final.</p>`;
+    <p class="note">You can't go back or skip a question. After <b>Next</b> the answer is final.</p>${reportBar("q", q.id)}`;
   $("mockRun").innerHTML = h;
 }
 
@@ -272,7 +272,7 @@ function mockReportHtml(rec) {
     const items = whyItems(q), c = q.case ? caseOf(q.case.id) : null;
     return `<details class="whyall"><summary>Question ${i + 1} · ${esc(CAT[catOf(q)].short)} · ${x.g}/${x.m} points</summary>
       ${c ? `<p class="note" style="margin:6px 0 0">Case study: ${fmt(c.title)}, question ${q.case.n} of 6</p>` : ""}
-      <div class="stem" style="font-size:.95rem;margin:8px 0">${fmt(q.stem)}</div><div class="rat">${fmt(q.rationale)}</div>${items.join("")}${reviewEnd(q)}</details>`;
+      <div class="stem" style="font-size:.95rem;margin:8px 0">${fmt(q.stem)}</div><div class="rat">${fmt(q.rationale)}</div>${items.join("")}${reviewEnd(q)}${reportBadge(q.id)}${reportBar("q", q.id)}</details>`;
   }).join("");
   h += `<div class="row"><button class="btn" onclick="mockHome()">Back to the mock list</button>${missed.length ? `<button class="btn ghost" onclick="go('practice','mistakes')">Open My mistakes</button>` : ""}</div>`;
   return h;

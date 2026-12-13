@@ -41,7 +41,7 @@ function caseContext(cs, q) {
 }
 function describe(q, legacy, cs) {
   const key = legacy ? (q.type === "mcq" ? q.answer[0] : q.answer) : q.key;
-  const f = { stem: plain(legacy ? q.stem : q.stem), options: "", key: "", why: "", rationale: plain(q.rationale), review: "", reason: "" };
+  const f = { stem: plain(legacy ? q.stem : q.stem), options: "", key: "", why: "", rationale: plain(q.rationale), review: "", reason: "", reviewed: "" };
   if (q.exhibit) {
     const e = q.exhibit, bits = [];
     if (e.title) bits.push(plain(e.title));
@@ -93,6 +93,7 @@ function describe(q, legacy, cs) {
     f.why = "Working: " + q.calc.steps.map(s => `${plain(s.label)}: ${s.show}`).join("; ");
   }
   if (cs) { f.stem = caseContext(cs, q) + "\n[Question] " + f.stem; f.key += "\nScoring: " + plain(q.scoring); }
+  if (q.reviewed) f.reviewed = `${q.reviewed.verdict}${q.reviewed.date ? " on " + q.reviewed.date : ""}`;
   if (q.needsReview) { f.review = q.reviewKind === "clinical" ? "Clinical check (real doubt about the clinical answer)" : "Regional (NCLEX model: provincial rules may differ)"; f.reason = plain(q.reviewNote); }
   return f;
 }
@@ -117,6 +118,7 @@ function build() {
   const block = r => {
     const f = r.f, lines = [`### ${r.id}`, "", `- **Category:** ${r.category}`, `- **Topic:** ${r.topic}`, `- **Type:** ${r.type.trim()}`];
     if (r.needs) lines.push(`- **Needs review:** ${f.review}`, `- **Reason:** ${f.reason}`);
+    if (f.reviewed) lines.push(`- **Reviewed:** ${f.reviewed}`);
     const field = (name, text) => { lines.push("", `**${name}**`, "", ...text.split("\n").map(l => (l ? "> " + l : ">"))); };
     field("Stem", f.stem); field("Options", f.options); field("Key (right answer)", f.key); field("Rationale", f.rationale);
     if (f.why) field("Why each choice", f.why);
@@ -130,8 +132,8 @@ function build() {
 
   // ---- CSV (UTF-8 with a byte order mark so that Excel opens the accents and symbols correctly)
   const cell = s => '"' + String(s).replace(/"/g, '""') + '"';
-  const header = ["id", "category", "topic", "type", "stem", "options", "key", "why each choice", "rationale", "needs review", "reason", "reviewer verdict", "comments"];
-  const csv = [header.map(cell).join(",")].concat(rows.map(r => [r.id, r.category, r.topic, r.type.trim(), r.f.stem, r.f.options, r.f.key, r.f.why, r.f.rationale, r.f.review, r.f.reason, "", ""].map(cell).join(","))).join("\r\n") + "\r\n";
+  const header = ["id", "category", "topic", "type", "stem", "options", "key", "why each choice", "rationale", "needs review", "reason", "reviewed", "reviewer verdict", "comments"];
+  const csv = [header.map(cell).join(",")].concat(rows.map(r => [r.id, r.category, r.topic, r.type.trim(), r.f.stem, r.f.options, r.f.key, r.f.why, r.f.rationale, r.f.review, r.f.reason, r.f.reviewed, "", ""].map(cell).join(","))).join("\r\n") + "\r\n";
   return { md: md.join("\n") + "\n", csv: "﻿" + csv, counts, total, reviewTotal };
 }
 
