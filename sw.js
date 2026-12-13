@@ -8,9 +8,9 @@
                             (tests/check-data.js checks the two hashes below; `node tests/stamp-sw.js` bumps the versions and updates the hashes).
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
-const VERSION = "v16";
+const VERSION = "v17";
 const DATA_VERSION = "d1";
-const SHELL_HASH = "5788f1ca9b7d0432"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
+const SHELL_HASH = "1f212242d4cd12c0"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
 const DATA_HASH = "1cce8b3d1dadc0b8";  // hash of the data files in DATA (the same for DATA_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
@@ -33,6 +33,7 @@ const SHELL = [
   "js/mockengine.js",
   "js/mock.js",
   "js/progress.js",
+  "js/reports.js",
   "js/ecg.js",
   "js/flashcards.js",
   "js/notes.js",

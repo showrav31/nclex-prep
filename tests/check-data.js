@@ -528,6 +528,22 @@ else {
   if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes('"data/casestudies.json"')) errors.push("sw.js DATA does not list data/casestudies.json");
 }
 
+// ---- reviewed questions: only tests/import-review.js writes `reviewed`, and only as {verdict: "OK", date}
+{
+  const all = [];
+  fs.readdirSync(path.join(root, "data/questions")).forEach(f => read("data/questions/" + f).questions.forEach(q => all.push(q)));
+  read("data/questions.json").questions.forEach(q => all.push(q));
+  read("data/casestudies.json").caseStudies.forEach(c => c.questions.forEach(q => all.push(q)));
+  let nReviewed = 0;
+  all.filter(q => q.reviewed !== undefined).forEach(q => {
+    nReviewed++;
+    const r = q.reviewed, okShape = r && typeof r === "object" && Object.keys(r).sort().join() === "date,verdict" && r.verdict === "OK" && /^\d{4}-\d{2}-\d{2}$/.test(r.date) && !Number.isNaN(Date.parse(r.date));
+    if (!okShape) errors.push(`question ${q.id}: reviewed must be {verdict: "OK", date: "YYYY-MM-DD"} (only tests/import-review.js writes it)`);
+  });
+  if (!fs.existsSync(path.join(root, "tests/import-review.js"))) errors.push("tests/import-review.js is missing");
+  var reviewedCount = nReviewed;
+}
+
 // ---- the review sheet for the clinical reviewer (review/) must match the banks: run "node tests/export-review-sheet.js" after changing any question
 {
   const sheet = require("./export-review-sheet").build();

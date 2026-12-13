@@ -196,10 +196,14 @@ const fmtVal = (v, q) => String(roundTo(v, q.rounding.decimals));
 
 /* Notes for questions flagged needsReview. "regional": the NCLEX model may differ from provincial/Canadian practice
    (the detail is in the rationale). Anything else (reviewKind "clinical"): real doubt about the clinical answer. */
-const reviewTop = q => !q.needsReview ? "" : q.reviewKind === "regional"
-  ? `<div class="qnote">ℹ️ NCLEX model: provincial rules may differ. The detail is in the rationale.</div>`
+/* A question a reviewer marked OK (reviewed: {verdict: "OK", date}, written by tests/import-review.js) shows "Reviewed ✓". That settles a clinical doubt,
+   so the "waiting for a clinical check" warning goes away; the regional note stays (it is a fact about provinces, not a doubt). Unreviewed questions keep their labels. */
+const reviewedOk = q => !!(q.reviewed && q.reviewed.verdict === "OK");
+const regionalNote = `<div class="qnote">ℹ️ NCLEX model: provincial rules may differ. The detail is in the rationale.</div>`;
+const reviewTop = q => reviewedOk(q) ? `<div class="revok" title="Checked by a reviewer${q.reviewed.date ? " on " + esc(q.reviewed.date) : ""}">Reviewed ✓</div>` + (q.needsReview && q.reviewKind === "regional" ? regionalNote : "")
+  : !q.needsReview ? "" : q.reviewKind === "regional" ? regionalNote
   : `<div class="qreview">⚠️ Waiting for a clinical check. Treat this answer with care.</div>`;
-const reviewEnd = q => q.needsReview && q.reviewKind !== "regional" ? `<p class="note">⚠️ This question is waiting for a clinical check.</p>` : "";
+const reviewEnd = q => !reviewedOk(q) && q.needsReview && q.reviewKind !== "regional" ? `<p class="note">⚠️ This question is waiting for a clinical check.</p>` : "";
 
 function reviewHtml(q, z) {
   const banner = z.last ? "✔ Correct" : `✘ Not quite${z.pts.got > 0 && z.pts.max > 1 ? ` · partial credit ${z.pts.got}/${z.pts.max}` : ""}`;
@@ -217,13 +221,14 @@ function drawQ() {
   if (z.selFor !== z.i) { z.sel = initSel(q); z.selFor = z.i; }
   let h = z.mode === "place" ? `<div class="note" style="margin:0 0 6px"><b>Placement quiz</b> · a starting point, not a score · no time limit</div>` : "";
   h += z.mode === "case" ? caseMetaHtml(q, z) : `<div class="qmeta"><span>Question ${z.i + 1} of ${z.list.length} · Score ${z.score}</span><span><span class="qtype">${typeName(q)}</span> · ${esc(CAT[catOf(q)].short)} · ${esc(TOPIC[q.topic].name)}</span></div>`;
-  h += reviewTop(q);
+  h += reviewTop(q) + reportBadge(q.id);
   h += `<div class="bar" style="margin:0 0 12px"><i style="width:${z.i / z.list.length * 100}%"></i></div><div class="stem">${fmt(q.stem)}</div>`;
   if (q.case) h += `<div id="caseWrap">${caseTabsHtml(q, z)}</div>`; // js/cases.js
   if (q.exhibit) h += exhibitHtml(q.exhibit);
   h += `<p class="qhint">${TYPE_HINT[k]}</p>${BODY[k](q, z)}`;
   if (z.sub) h += reviewHtml(q, z) + `<div class="row"><button class="btn" onclick="nextQ()">${z.i + 1 < z.list.length ? "Next question →" : "See results"}</button></div>`;
   else h += `<div class="row"><button class="btn" id="qSubmit" ${isReady(q, z.sel) ? "" : "disabled"} onclick="submitQ()">Submit</button></div>`;
+  h += reportBar("q", q.id); // js/reports.js
   $("quiz").innerHTML = h;
 }
 
@@ -237,7 +242,10 @@ function qOrd(ii) { const z = live(); if (!z || z.sel.includes(ii)) return; z.se
 function qOrdRemove(pos) { const z = live(); if (!z) return; z.sel = z.sel.filter((_, p) => p !== pos); drawQ(); }
 function qOrdReset() { const z = live(); if (!z) return; z.sel = []; drawQ(); }
 /* Typing a number: keep the input as it is (no redraw, so the keyboard stays open) and just switch Submit on or off. */
-function qNum(v) { const z = live(); if (!z) return; z.sel = [v]; const b = $("qSubmit"); if (b) b.disabled = !isReady(z.list[z.i], z.sel); }
+/* The question is drawn in #quiz (practice, cases) or #mockRun (mock exam). Both can hold an old question (hidden, with the same ids), so a button or
+   tab strip is always looked up inside the one that is in use. */
+const qRoot = z => $(z && z.mode === "mock" ? "mockRun" : "quiz");
+function qNum(v) { const z = live(); if (!z) return; z.sel = [v]; const b = qRoot(z).querySelector("#qSubmit"); if (b) b.disabled = !isReady(z.list[z.i], z.sel); }
 function qBow(part, oi) {
   const z = live(); if (!z) return;
   const q = z.list[z.i], max = part === "c" ? 1 : (part === "a" ? q.actions.keys.length : q.parameters.keys.length), cur = z.sel[part];

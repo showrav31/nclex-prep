@@ -67,7 +67,7 @@ function caseTab(id) {
   const z = QZ; if (!z) return;
   const q = z.list[z.i]; if (!q || !q.case) return;
   z.tab = id;
-  const w = $("caseWrap"); if (w) w.innerHTML = caseTabsHtml(q, z);
+  const w = qRoot(z).querySelector("#caseWrap"); if (w) w.innerHTML = caseTabsHtml(q, z);
 }
 
 function caseMetaHtml(q, z) {

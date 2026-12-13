@@ -6,7 +6,7 @@
    can be reordered, inserted or removed safely. Never reuse a deleted ID. */
 
 const KEY = "nclexDash2";
-const VERSION = 10;
+const VERSION = 11;
 
 const DEFAULTS = () => ({
   v: VERSION,
@@ -55,7 +55,9 @@ const DEFAULTS = () => ({
     backupAt: "",       // the day of her last backup (download or copy)
     backupSnooze: "",   // "remind me tomorrow": the day the reminder is hidden until
     installDismiss: false, // she closed the "Install the app" card on Home
-    wkLast: "" }        // Monday of the last week whose review she has seen
+    wkLast: "" },       // Monday of the last week whose review she has seen
+  // v11: problem reports (js/reports.js)
+  reports: {}         // questionId or cardId -> {kind, items: [{reason, note, at, d, cat, topic, stem}]}: what she reported as a problem
 });
 
 /* FROZEN: the content order used by versions 1–3, which saved progress by
@@ -394,7 +396,9 @@ function migrate(x, raw) {
     if (!x.prog.since) { const ds = Object.keys(x.days || {}).concat((x.sessions || []).map(s => s && s.d)).filter(Boolean).sort(); x.prog.since = ds[0] || dayKey(); }
     x.v = 10;
   }
-  // future: if (x.v < 11) { ...; x.v = 11; }
+  // v10 -> v11: problem reports. Nothing to convert: x.reports starts empty.
+  if (x.v < 11) { if (!x.reports || typeof x.reports !== "object" || Array.isArray(x.reports)) x.reports = {}; x.v = 11; }
+  // future: if (x.v < 12) { ...; x.v = 12; }
   return x;
 }
 
@@ -409,7 +413,7 @@ function loadState() {
   }
   const s = Object.assign(DEFAULTS(), x && typeof x === "object" ? migrate(x, raw) : {});
   const d = DEFAULTS();
-  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "prog"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
+  ["lv", "can", "plan", "stat", "days", "cards", "notes", "mistakes", "study", "badges", "timer", "fcNew", "points", "cases", "mocks", "topicStat", "typeStat", "stepStat", "seen", "daily", "review", "prog", "reports"].forEach(k => { if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = d[k]; });
   ["sessions", "myCards", "freeNotes"].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
   s.prog = Object.assign(d.prog, s.prog);
   if (!s.prog.since) s.prog.since = dayKey(); // a brand-new user starts counting today

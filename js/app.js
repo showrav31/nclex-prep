@@ -156,7 +156,7 @@ function show() {
   }
   if (screen === "home") renderHome();
   if (screen === "progress") { renderMyProgress(); renderLog(); renderCJAcc(); renderPhases(); renderWeek(); renderBadges(); }
-  if (screen === "more") renderPlaceCard();
+  if (screen === "more") { renderPlaceCard(); renderReportsCard(); }
   if (pendingScroll) { const el = pendingScroll; pendingScroll = null; el.scrollIntoView({ block: "start" }); }
   else window.scrollTo(0, 0);
 }

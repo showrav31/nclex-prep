@@ -342,3 +342,14 @@ tr.cnew td,tr.cnew th{background:var(--asoft)}
 .dlstrip{margin:0 0 10px;padding:7px 12px;border-radius:12px;background:var(--soft);color:var(--ink);font-size:.82rem;display:flex;align-items:center;gap:6px}
 .offpill{position:fixed;top:max(8px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--card);font-size:.8rem;padding:6px 12px;border-radius:999px;pointer-events:none;box-shadow:0 2px 8px var(--shadow);max-width:92vw;text-align:center}
 .updbar{position:fixed;left:12px;right:12px;bottom:calc(var(--nav) + 10px + env(safe-area-inset-bottom));z-index:60;font:inherit;font-size:.9rem;border:0;border-radius:14px;padding:12px 14px;background:var(--teal);color:#fff;box-shadow:0 4px 14px var(--shadow);cursor:pointer;text-align:center}
+
+/* ---- problem reports and reviewed label (js/reports.js) ---- */
+.repbar{margin:12px 0 0;text-align:right}
+.linkbtn{font:inherit;font-size:.82rem;background:none;border:0;color:var(--muted);text-decoration:underline;padding:8px 4px;min-height:36px;cursor:pointer}
+.repbadge{display:inline-block;font-size:.76rem;font-weight:600;color:var(--amber);background:var(--asoft);border:1px solid var(--tipline);border-radius:999px;padding:3px 10px;margin:0 0 10px}
+.revok{display:inline-block;font-size:.76rem;font-weight:600;color:var(--teal);background:var(--soft);border:1px solid var(--okline);border-radius:999px;padding:3px 10px;margin:0 8px 10px 0}
+.repreasons{display:flex;flex-wrap:wrap;gap:8px}
+.repreasons .chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.repstem{font-size:.9rem;color:var(--ink);background:var(--subtle);border-radius:10px;padding:8px 10px}
+.reprow .meta{color:var(--muted);font-size:.8rem}
+#repNote{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);color:var(--ink)}

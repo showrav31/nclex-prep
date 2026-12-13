@@ -74,6 +74,7 @@ function drawCard() {
     <div class="fcard"><div class="front">${c.front}</div>${FC.shown ? `<div class="back">${c.back}</div>` : ""}</div>`;
   if (!FC.shown) h += `<button class="btn block" onclick="FC.shown=true;drawCard()">Show answer</button>`;
   else h += `<div class="grades">${[["Again", 1], ["Hard", 2], ["Good", 3], ["Easy", 4]].map(([l, g]) => `<button class="g${g}" onclick="gradeCard(${g})">${l}<small>${ivlLabel(schedule(st, g).ivl)}</small></button>`).join("")}</div>`;
+  h += reportBadge(c.id) + reportBar("c", c.id); // js/reports.js
   box.innerHTML = h;
 }
 
