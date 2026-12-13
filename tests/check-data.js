@@ -391,7 +391,13 @@ files.filter(f => f !== "./").forEach(f => { if (!fs.existsSync(path.join(root, 
   fs.readdirSync(path.join(root, "data")).filter(f => f.endsWith(".json") && f !== "legacy-topic-map.json").forEach(f => { if (!SW_DATA.includes("data/" + f)) errors.push(`sw.js DATA does not list data/${f}`); });
   fs.readdirSync(path.join(root, "data/questions")).forEach(f => { if (!SW_DATA.includes("data/questions/" + f)) errors.push(`sw.js DATA does not list data/questions/${f}`); });
   const app = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
-  const appFiles = [...app.match(/const DATA_CRIT = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json").concat([...app.match(/const QUESTION_FILES = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json"), ["data/casestudies.json"]);
+  fs.readdirSync(path.join(root, "data/lessons")).forEach(f => { if (!SW_DATA.includes("data/lessons/" + f)) errors.push(`sw.js DATA does not list data/lessons/${f}`); });
+  const lessonJs = fs.readFileSync(path.join(root, "js/lessons.js"), "utf8"), lessonMap = lessonJs.match(/const LESSON_FILES = (\{[^}]*\})/);
+  const lessonFiles = lessonMap ? [...lessonMap[1].matchAll(/"([^"]+)"\s*:\s*"([^"]+)"/g)] : [];
+  if (!lessonFiles.length) errors.push("js/lessons.js must define LESSON_FILES = {categoryId: \"lessons/<categoryId>\"}");
+  lessonFiles.forEach(m => { if (m[2] !== "lessons/" + m[1]) errors.push(`LESSON_FILES: ${m[1]} must map to lessons/${m[1]}`); if (!fs.existsSync(path.join(root, "data", m[2] + ".json"))) errors.push(`LESSON_FILES lists a missing file data/${m[2]}.json`); });
+  fs.readdirSync(path.join(root, "data/lessons")).forEach(f => { if (!lessonFiles.some(m => m[2] === "lessons/" + f.replace(/\.json$/, ""))) errors.push(`data/lessons/${f} is not listed in LESSON_FILES (js/lessons.js)`); });
+  const appFiles = [...app.match(/const DATA_CRIT = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json").concat([...app.match(/const QUESTION_FILES = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json"), ["data/casestudies.json"], lessonFiles.map(m => "data/" + m[2] + ".json"));
   if (appFiles.slice().sort().join() !== SW_DATA.slice().sort().join()) errors.push("the data files loaded by js/app.js (DATA_CRIT, QUESTION_FILES, casestudies) are not the same list as DATA in sw.js");
   if (SW_SHELL.some(f => f.startsWith("/") || /^https?:/.test(f)) || SW_DATA.some(f => f.startsWith("/") || /^https?:/.test(f))) errors.push("sw.js paths must be relative");
   if (/register\('\/|register\("\/|href="\/|src="\/|fetch\("\/|fetch\('\//.test(html + app + fs.readFileSync(path.join(root, "js/offline.js"), "utf8"))) errors.push("root-absolute URL found: the site lives under /nclex-prep/, use relative paths");
@@ -544,10 +550,20 @@ else {
   var reviewedCount = nReviewed;
 }
 
+// ---- quick lessons (data/lessons/*.json): content rules are in tests/check-lessons.js
+{
+  const r = require("./check-lessons").checkLessons(root);
+  r.errors.forEach(e => errors.push("lessons: " + e));
+  r.uncovered.forEach(u => errors.push("lessons: learning point not covered by any key point: " + (u.point || u)));
+  console.log(`lessons: ${r.stats.lessons} lessons, ${r.stats.bullets} key points, longest ${r.stats.maxWords} words (${r.stats.maxMinutes.toFixed(1)} min)`);
+}
+
 // ---- the review sheet for the clinical reviewer (review/) must match the banks: run "node tests/export-review-sheet.js" after changing any question
 {
   const sheet = require("./export-review-sheet").build();
   const same = (f, text) => { const p = path.join(root, "review", f); return fs.existsSync(p) && fs.readFileSync(p, "utf8") === text; };
+  const les = require("./export-review-sheet").buildLessons();
+  if (!same("lesson-review.md", les.md) || !same("lesson-review.csv", les.csv)) errors.push("review/lesson-review.md and review/lesson-review.csv are missing or out of date: run node tests/export-review-sheet.js");
   if (!same("question-review.md", sheet.md) || !same("question-review.csv", sheet.csv)) errors.push("review/question-review.md and review/question-review.csv are missing or out of date: run node tests/export-review-sheet.js");
   const olderCount = JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")).questions.length;
   if (sheet.total !== bankTotal + olderCount) errors.push(`the review sheet lists ${sheet.total} questions, but the banks have ${bankTotal + olderCount}`);

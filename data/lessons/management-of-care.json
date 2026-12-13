@@ -1,0 +1,1001 @@
+{
+ "categoryId": "management-of-care",
+ "lessons": [
+  {
+   "id": "les-management-of-care--advance-directives-self-determination-life-planning",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advance-directives-self-determination-life-planning",
+   "summary": "An advance directive is a client's written wishes about future care. It is used when the client cannot speak for themselves. A living will lists the treatments the client does or does not want. A health care agent (proxy) is a person the client chose to decide for them. The nurse asks about these papers and follows them.",
+   "keyPoints": [
+    {
+     "text": "On admission, ask each client about an advance directive, a living will or a health care agent. Find out what staff know too.",
+     "points": [
+      "management-of-care--advance-directives-self-determination-life-planning--p01"
+     ]
+    },
+    {
+     "text": "Know the common documents: a living will states wishes about treatment, and a power of attorney for health care names a decision-maker.",
+     "points": [
+      "management-of-care--advance-directives-self-determination-life-planning--p01"
+     ]
+    },
+    {
+     "text": "Put a copy in the chart and use it in the plan of care. Tell the team where it is, so everyone follows it.",
+     "points": [
+      "management-of-care--advance-directives-self-determination-life-planning--p02"
+     ]
+    },
+    {
+     "text": "If family members disagree with the directive, the client's written wishes still guide care. Tell the provider and ask for the ethics team.",
+     "points": [
+      "management-of-care--advance-directives-self-determination-life-planning--p02"
+     ]
+    },
+    {
+     "text": "Self-determination means the client makes their own choices. Give simple information about directives and life planning, and do not push for one answer.",
+     "points": [
+      "management-of-care--advance-directives-self-determination-life-planning--p03"
+     ]
+    },
+    {
+     "text": "A client with capacity can change or cancel a directive at any time. Help them update it and tell the team.",
+     "points": [
+      "management-of-care--advance-directives-self-determination-life-planning--p03"
+     ]
+    }
+   ],
+   "priorityRule": "The client's own wishes come first. Find out what the client wants, or what the directive says, before you act.",
+   "traps": [
+    "Following the family's wishes when they go against the client's written directive.",
+    "Treating a living will as a do-not-resuscitate (DNR) order. Code status needs a health care provider's order in the chart.",
+    "Waiting for a crisis to ask. Ask at admission, while the client can still answer."
+   ],
+   "compareTable": {
+    "title": "Two common documents",
+    "columns": [
+     "",
+     "Living will",
+     "Health care agent (proxy)"
+    ],
+    "rows": [
+     [
+      "What it is",
+      "Written wishes about treatment",
+      "A person chosen to decide for the client"
+     ],
+     [
+      "Who speaks",
+      "The paper speaks for the client",
+      "The agent speaks for the client"
+     ],
+     [
+      "Used when",
+      "The client cannot say what they want",
+      "The client cannot make decisions"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "In Canada, the laws, forms and names differ by province and territory (for example personal directive, representative or substitute decision-maker). Check your province's rules and your facility's policy.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Names, forms and law for directives differ across Canadian provinces and territories. Please check the Canadian note and wording."
+  },
+  {
+   "id": "les-management-of-care--advocacy",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advocacy",
+   "summary": "An advocate protects a client's rights and speaks up for their needs. The client makes the decision. The nurse gives clear facts and respects the choice. If care is unsafe or unfair, the nurse speaks up and gets the right help.",
+   "keyPoints": [
+    {
+     "text": "Explain the treatment options in plain words. Then respect what the client decides, even if you would choose differently.",
+     "points": [
+      "management-of-care--advocacy--p01"
+     ]
+    },
+    {
+     "text": "Make sure the client has full information before they decide. Do not pressure them to choose what you prefer.",
+     "points": [
+      "management-of-care--advocacy--p01"
+     ]
+    },
+    {
+     "text": "Act as the client's advocate. Speak up when care is unsafe, an order is unclear, or the client's wishes are not heard.",
+     "points": [
+      "management-of-care--advocacy--p03"
+     ]
+    },
+    {
+     "text": "Teach other staff what advocacy means, and show it in your own practice.",
+     "points": [
+      "management-of-care--advocacy--p02"
+     ]
+    },
+    {
+     "text": "Use the right help: a social worker, a trained interpreter, the chain of command, or the ethics team.",
+     "points": [
+      "management-of-care--advocacy--p04"
+     ]
+    },
+    {
+     "text": "Give the same good care to every client, whatever their culture, ethnicity, sexual orientation, gender identity or gender expression. Bias must not change care.",
+     "points": [
+      "management-of-care--advocacy--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Use the chain of command. Start with the person closest to the problem and move up if it is not solved. If the client is in danger, act at once.",
+   "traps": [
+    "Choosing for the client because you think you know best.",
+    "Using a family member as the interpreter when a trained interpreter is available.",
+    "Staying silent about a safety concern because the other person is senior."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--assignment-delegation-and-supervision",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "summary": "Delegation means giving a task to another person while you stay responsible for the care. The nurse decides which tasks can be given away, and to whom. Think about the client's needs and the worker's skills. Then give clear directions and check the work.",
+   "keyPoints": [
+    {
+     "text": "Choose tasks to delegate by the client's needs. Routine, safe tasks for a stable client are the best choice.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p01"
+     ]
+    },
+    {
+     "text": "Match the task to the person. Check their training, allowed duties, skill and judgment. Scope of practice and facility policy set the limits.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p02",
+      "management-of-care--assignment-delegation-and-supervision--p08"
+     ]
+    },
+    {
+     "text": "Use the five rights of delegation: right task, right circumstances, right person, right direction and communication, and right supervision and evaluation.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p06"
+     ]
+    },
+    {
+     "text": "Give clear directions: what to do, when to do it, and what to report. Ask the worker to report any concern at once.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p04"
+     ]
+    },
+    {
+     "text": "Supervise and check. Ask for the result, look at the client, and make sure the task was done correctly. The nurse stays accountable.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p03",
+      "management-of-care--assignment-delegation-and-supervision--p07"
+     ]
+    },
+    {
+     "text": "Plan your workload: do urgent tasks first and group tasks. Notice when staff fall behind and help them set priorities.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p05",
+      "management-of-care--assignment-delegation-and-supervision--p09"
+     ]
+    }
+   ],
+   "priorityRule": "Assessment, teaching, care planning and evaluation stay with the RN. Delegate only routine tasks for stable clients.",
+   "traps": [
+    "Delegating assessment, teaching, or the care of an unstable client.",
+    "Handing off the task but not the responsibility. The RN must still check the result.",
+    "Giving the task to the most experienced person without checking that it is in their scope."
+   ],
+   "compareTable": {
+    "title": "Who can do what",
+    "columns": [
+     "Often can be delegated to trained assistive staff",
+     "Stays with the RN"
+    ],
+    "rows": [
+     [
+      "Vital signs for a stable client",
+      "First assessment of a client"
+     ],
+     [
+      "Bathing, mouth care and positioning",
+      "Client teaching"
+     ],
+     [
+      "Helping a client walk",
+      "Making and updating the care plan"
+     ],
+     [
+      "Recording intake and output",
+      "Care of an unstable client"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "In Canada, who may do what differs by province and territory (RN, LPN or RPN, and unregulated care providers). Check the rules of your regulatory college and your facility.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Scope of practice for LPN/RPN and care aides differs by Canadian province. Please check the table and the Canadian note."
+  },
+  {
+   "id": "les-management-of-care--case-management",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--case-management",
+   "summary": "Case management plans care so the client gets what they need at a fair cost. It follows the client from admission to home or community. The nurse finds resources and equipment, plans care for each person, and teaches about going home.",
+   "keyPoints": [
+    {
+     "text": "Look for resources that help the client stay independent, such as home care, community programs, a social worker and money help.",
+     "points": [
+      "management-of-care--case-management--p01"
+     ]
+    },
+    {
+     "text": "Check what equipment and supplies the client will need, such as oxygen, suction or wound supplies. Arrange them before discharge.",
+     "points": [
+      "management-of-care--case-management--p02"
+     ]
+    },
+    {
+     "text": "Support care that is safe and good quality, and that avoids waste. Avoid repeated tests and delays.",
+     "points": [
+      "management-of-care--case-management--p03"
+     ]
+    },
+    {
+     "text": "Plan care for the person. Use their diagnosis, how well they care for themselves, and their ordered treatments.",
+     "points": [
+      "management-of-care--case-management--p04"
+     ]
+    },
+    {
+     "text": "Teach the client and family about going home: medicines, follow-up visits, warning signs and who to call.",
+     "points": [
+      "management-of-care--case-management--p05"
+     ]
+    },
+    {
+     "text": "Start the plan early, check if it works, and update it when the client's needs change.",
+     "points": [
+      "management-of-care--case-management--p06"
+     ]
+    }
+   ],
+   "priorityRule": "Start discharge planning at admission, not on the last day.",
+   "traps": [
+    "Planning only when discharge day arrives.",
+    "Making one plan for every client with the same diagnosis.",
+    "Choosing the cheapest option without asking what the client needs."
+   ],
+   "canadaNote": {
+    "text": "In Canada, home care and community services are organized by each province or territory, and what is covered differs. Learn how your province's system works.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Funding and services for home and community care differ across Canadian provinces. Please check the Canadian note."
+  },
+  {
+   "id": "les-management-of-care--client-rights",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--client-rights",
+   "summary": "Clients have rights. They can say yes or no to care. They can ask questions and get honest answers. They have a right to privacy and respect. The nurse teaches these rights and protects them.",
+   "keyPoints": [
+    {
+     "text": "A competent adult can refuse any treatment or test. Find out why, give clear information, and respect the choice.",
+     "points": [
+      "management-of-care--client-rights--p01"
+     ]
+    },
+    {
+     "text": "When a client refuses, document it and tell the provider. Keep giving other care that the client agrees to.",
+     "points": [
+      "management-of-care--client-rights--p01"
+     ]
+    },
+    {
+     "text": "Talk about the options with the client in words they understand, before a decision is made.",
+     "points": [
+      "management-of-care--client-rights--p02"
+     ]
+    },
+    {
+     "text": "Teach clients and staff about client rights, such as to know, to refuse, to privacy and to respectful care, and about client responsibilities.",
+     "points": [
+      "management-of-care--client-rights--p03"
+     ]
+    },
+    {
+     "text": "Check understanding. Ask the client and staff to say it back in their own words.",
+     "points": [
+      "management-of-care--client-rights--p04"
+     ]
+    },
+    {
+     "text": "Speak up when a right is not respected. Report it through the chain of command.",
+     "points": [
+      "management-of-care--client-rights--p05"
+     ]
+    }
+   ],
+   "priorityRule": "The client's right to decide comes before the family's wishes and the team's routine.",
+   "traps": [
+    "Making the client feel guilty, or threatening to stop care, when they refuse.",
+    "Thinking that refusing one treatment means the client loses all care.",
+    "Asking a family member to decide for a client who can decide."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--collaboration-with-multidisciplinary-team",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--collaboration-with-multidisciplinary-team",
+   "summary": "Good care needs many professionals working together. Each one brings different skills. The nurse shares key facts. The nurse checks that everyone follows the same plan and asks the right person for help.",
+   "keyPoints": [
+    {
+     "text": "Ask for a care conference when the client's problems are complex, the plan is not working, or going home is hard.",
+     "points": [
+      "management-of-care--collaboration-with-multidisciplinary-team--p01"
+     ]
+    },
+    {
+     "text": "Report key facts to the right person. A change in condition goes to the provider. A medicine question goes to the pharmacist.",
+     "points": [
+      "management-of-care--collaboration-with-multidisciplinary-team--p02"
+     ]
+    },
+    {
+     "text": "Read the plan of care so every discipline works toward the same goals and no task is repeated or missed.",
+     "points": [
+      "management-of-care--collaboration-with-multidisciplinary-team--p03"
+     ]
+    },
+    {
+     "text": "Bring in the right team member: a physical therapist for moving, a dietitian for food, a social worker for support at home.",
+     "points": [
+      "management-of-care--collaboration-with-multidisciplinary-team--p04"
+     ]
+    },
+    {
+     "text": "Share what you know with newer staff. Be a resource, and ask for help when you need it.",
+     "points": [
+      "management-of-care--collaboration-with-multidisciplinary-team--p05"
+     ]
+    }
+   ],
+   "traps": [
+    "Talking only to other nurses and not to the discipline that can help.",
+    "Making a plan alone and not telling the team.",
+    "Calling the provider without your facts ready: vital signs, what you found and what you want."
+   ],
+   "mnemonic": {
+    "name": "SBAR",
+    "text": "Situation, Background, Assessment, Recommendation. A clear order for a call to the provider."
+   },
+   "compareTable": {
+    "title": "Who can help?",
+    "columns": [
+     "Need",
+     "Team member"
+    ],
+    "rows": [
+     [
+      "Change in the client's condition or an order is needed",
+      "Health care provider"
+     ],
+     [
+      "Question about a medicine",
+      "Pharmacist"
+     ],
+     [
+      "Problems with money, housing or support at home",
+      "Social worker"
+     ],
+     [
+      "Walking, balance and exercise",
+      "Physical therapist"
+     ],
+     [
+      "Diet and food problems",
+      "Dietitian (nutritionist)"
+     ],
+     [
+      "Breathing treatments and oxygen",
+      "Respiratory therapist"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--concepts-of-management",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--concepts-of-management",
+   "summary": "Managers and nurse leaders organize care and people. Each team member has a role. The nurse plans how to solve client problems and links the client with others. The nurse deals with conflict early and calmly.",
+   "keyPoints": [
+    {
+     "text": "Know who does what: the RN, the LPN or RPN, assistive staff, the provider and other team members. Scope of practice sets each role.",
+     "points": [
+      "management-of-care--concepts-of-management--p01"
+     ]
+    },
+    {
+     "text": "Plan the big picture. Set goals, choose actions and check the results.",
+     "points": [
+      "management-of-care--concepts-of-management--p02"
+     ]
+    },
+    {
+     "text": "Be the link between the client and others. Coordinate services and explain the client's needs.",
+     "points": [
+      "management-of-care--concepts-of-management--p03"
+     ]
+    },
+    {
+     "text": "Manage conflict early. Listen to each person, stay calm and respectful, and focus on the problem and on client safety.",
+     "points": [
+      "management-of-care--concepts-of-management--p04"
+     ]
+    },
+    {
+     "text": "Check the outcomes of your actions. Did care improve? Were goals met? Change the plan if they were not.",
+     "points": [
+      "management-of-care--concepts-of-management--p05"
+     ]
+    }
+   ],
+   "priorityRule": "For a conflict, speak to the person involved first, in private. Go to the manager if it is not solved or if client safety is at risk.",
+   "traps": [
+    "Complaining to other staff instead of speaking to the person.",
+    "Taking sides before hearing everyone.",
+    "Waiting until the conflict harms client care."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--confidentiality-information-security",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--confidentiality-information-security",
+   "summary": "A client's health information is private. Only people who need it for care may see it. This covers talk, paper, computer, phone and social media. The nurse protects privacy and speaks up when someone breaks the rules.",
+   "keyPoints": [
+    {
+     "text": "Ask clients and staff what they know about privacy rules. Teach the basics when you see a gap.",
+     "points": [
+      "management-of-care--confidentiality-information-security--p01"
+     ]
+    },
+    {
+     "text": "Share information only with people who need it for the client's care, and follow the rules about the client's permission.",
+     "points": [
+      "management-of-care--confidentiality-information-security--p02"
+     ]
+    },
+    {
+     "text": "Do not talk about clients in public places such as elevators, hallways and cafeterias.",
+     "points": [
+      "management-of-care--confidentiality-information-security--p02"
+     ]
+    },
+    {
+     "text": "Never post about clients on social media, even without a name. Small details can identify a person. No client photos on a personal phone.",
+     "points": [
+      "management-of-care--confidentiality-information-security--p02"
+     ]
+    },
+    {
+     "text": "Log off the computer, never share your password, and open only the records of clients you care for.",
+     "points": [
+      "management-of-care--confidentiality-information-security--p02"
+     ]
+    },
+    {
+     "text": "If a coworker breaks privacy rules, tell them the rule and report it to the manager or privacy officer, as policy says.",
+     "points": [
+      "management-of-care--confidentiality-information-security--p03"
+     ]
+    }
+   ],
+   "traps": [
+    "Giving information by phone to someone who says they are family, without checking policy and the client's permission.",
+    "Opening a record out of curiosity, even for a friend or a famous person.",
+    "Thinking it is safe to share when no name is used."
+   ],
+   "canadaNote": {
+    "text": "In Canada, health information privacy is covered by provincial and territorial laws, and by federal law in some settings. HIPAA is a US law. The idea is the same: share only what is needed.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Privacy law differs between the US (HIPAA) and Canadian provinces. Please check the Canadian note."
+  },
+  {
+   "id": "les-management-of-care--continuity-of-care",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--continuity-of-care",
+   "summary": "Continuity of care means care stays safe and steady when staff, units or places change. Good handoff, clear records and follow-up are the tools. The nurse gives and receives report and keeps notes clear and correct.",
+   "keyPoints": [
+    {
+     "text": "Give handoff report in a clear order, in a quiet place. Include the client's condition, recent changes, waiting tests and next steps.",
+     "points": [
+      "management-of-care--continuity-of-care--p01"
+     ]
+    },
+    {
+     "text": "When you receive report, ask questions and repeat back what is unclear. See your clients early in the shift.",
+     "points": [
+      "management-of-care--continuity-of-care--p01"
+     ]
+    },
+    {
+     "text": "Use the right documents: the medical record, and referral or transfer forms. Include medicines, allergies and who to call.",
+     "points": [
+      "management-of-care--continuity-of-care--p02"
+     ]
+    },
+    {
+     "text": "Use only approved terms and abbreviations. Avoid any abbreviation on your facility's do-not-use list.",
+     "points": [
+      "management-of-care--continuity-of-care--p03"
+     ]
+    },
+    {
+     "text": "To admit, transfer or discharge a client safely, check the orders, confirm identity, update the record, send the papers and tell the receiving team.",
+     "points": [
+      "management-of-care--continuity-of-care--p04"
+     ]
+    },
+    {
+     "text": "Follow up on open issues, such as a lab result not yet back or a client request. Tell the next nurse what is open.",
+     "points": [
+      "management-of-care--continuity-of-care--p05"
+     ]
+    }
+   ],
+   "traps": [
+    "Handing over only the task list and not the client's condition.",
+    "Leaving a waiting result for the next nurse without telling them.",
+    "Using shortcuts or abbreviations that are not approved."
+   ],
+   "mnemonic": {
+    "name": "SBAR",
+    "text": "Situation, Background, Assessment, Recommendation. A clear order for giving report."
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--establishing-priorities",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "summary": "When you care for several clients, decide who needs you first. The most unstable client comes first. Use the airway, breathing, circulation (ABC) order. Check your plan again when a client's condition changes.",
+   "keyPoints": [
+    {
+     "text": "Think about the body. Which problem could get worse fast? Low oxygen, bleeding and shock are more urgent than comfort needs.",
+     "points": [
+      "management-of-care--establishing-priorities--p01"
+     ]
+    },
+    {
+     "text": "Rank clients by how sick they are now (acuity). Unstable or changing clients come before stable ones.",
+     "points": [
+      "management-of-care--establishing-priorities--p02"
+     ]
+    },
+    {
+     "text": "Use ABC: airway first, then breathing, then circulation.",
+     "points": [
+      "management-of-care--establishing-priorities--p02"
+     ]
+    },
+    {
+     "text": "A new problem, or a sudden change in a known problem, usually has a higher priority than a stable, expected problem.",
+     "points": [
+      "management-of-care--establishing-priorities--p01",
+      "management-of-care--establishing-priorities--p02"
+     ]
+    },
+    {
+     "text": "Use Maslow's needs when two problems seem equal: physical needs such as oxygen and safety come before feelings and learning needs.",
+     "points": [
+      "management-of-care--establishing-priorities--p02"
+     ]
+    },
+    {
+     "text": "Review your plan for all clients during the shift. Change the order when a client changes.",
+     "points": [
+      "management-of-care--establishing-priorities--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Airway, breathing, circulation. Unstable before stable. Actual problems before risks.",
+   "traps": [
+    "Choosing the client who is loudest or who asks most often.",
+    "Choosing the task you can finish fastest.",
+    "Treating the number on the monitor and not looking at the client."
+   ],
+   "mnemonic": {
+    "name": "ABC",
+    "text": "Airway, Breathing, Circulation."
+   },
+   "compareTable": {
+    "title": "Who needs you first?",
+    "columns": [
+     "Higher priority",
+     "Lower priority"
+    ],
+    "rows": [
+     [
+      "Trouble breathing, heavy bleeding, new confusion",
+      "Routine teaching or a comfort wish"
+     ],
+     [
+      "Unstable or getting worse",
+      "Stable"
+     ],
+     [
+      "A sudden change",
+      "An expected, long-term problem"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--ethical-practice",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--ethical-practice",
+   "summary": "Ethics is about what is right when values clash. An ethical dilemma has no easy answer. The nurse follows the code of ethics. The nurse speaks up when something seems wrong and uses the ethics team.",
+   "keyPoints": [
+    {
+     "text": "Spot an ethical dilemma: a hard choice where values conflict, such as the client's wish against the family's wish.",
+     "points": [
+      "management-of-care--ethical-practice--p01"
+     ]
+    },
+    {
+     "text": "Report the dilemma to your manager or the ethics committee. Do not try to solve it alone.",
+     "points": [
+      "management-of-care--ethical-practice--p01"
+     ]
+    },
+    {
+     "text": "Tell clients and staff about the ethical issue in plain words so that they can take part in the decision.",
+     "points": [
+      "management-of-care--ethical-practice--p02"
+     ]
+    },
+    {
+     "text": "Follow the nurses' code of ethics. Know four main ideas: autonomy (client's choice), beneficence (do good), nonmaleficence (do no harm) and justice (be fair).",
+     "points": [
+      "management-of-care--ethical-practice--p03"
+     ]
+    },
+    {
+     "text": "After you act, check the result. Was the client's wish respected? Was anyone harmed? What can you learn?",
+     "points": [
+      "management-of-care--ethical-practice--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Start with the client's wishes and safety. Then use policy and the code of ethics. Ask the ethics committee when the answer is still unclear.",
+   "traps": [
+    "Putting your own beliefs before the client's choices.",
+    "Ignoring a dilemma because it feels uncomfortable.",
+    "Solving it alone and quietly."
+   ],
+   "canadaNote": {
+    "text": "In Canada, the Canadian Nurses Association Code of Ethics for Registered Nurses is the main guide. Your provincial or territorial regulatory college also sets standards.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Please check the name of the Canadian code and the college standards."
+  },
+  {
+   "id": "les-management-of-care--informed-consent",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--informed-consent",
+   "summary": "Informed consent means the client agrees to care after they understand it. The provider explains the treatment, the risks, the benefits and the other choices. The nurse checks that the client understands and that the form is signed first.",
+   "keyPoints": [
+    {
+     "text": "An adult who can understand signs for themselves. If the client cannot, the person allowed by law decides. Check your facility's policy.",
+     "points": [
+      "management-of-care--informed-consent--p01"
+     ]
+    },
+    {
+     "text": "Give forms and teaching in the client's own language, when possible. Use a qualified interpreter.",
+     "points": [
+      "management-of-care--informed-consent--p02"
+     ]
+    },
+    {
+     "text": "Know the parts of consent: the client can decide, is told the facts (purpose, risks, benefits, other choices), understands, and agrees freely.",
+     "points": [
+      "management-of-care--informed-consent--p03"
+     ]
+    },
+    {
+     "text": "The provider gives the information. The nurse may witness the signature and makes sure the client had the chance to ask questions.",
+     "points": [
+      "management-of-care--informed-consent--p04"
+     ]
+    },
+    {
+     "text": "Before the procedure, check that the form is signed, the client understood, and nothing has changed. If the client has doubts, call the provider.",
+     "points": [
+      "management-of-care--informed-consent--p05"
+     ]
+    },
+    {
+     "text": "A client can take back consent at any time before the procedure.",
+     "points": [
+      "management-of-care--informed-consent--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Get consent before the procedure, and before sedating or pain medicine that could cloud thinking.",
+   "traps": [
+    "Asking a sedated, confused or pressured client to sign.",
+    "The nurse explaining the risks of the procedure instead of the provider.",
+    "Using a family member who is not the legal decision-maker."
+   ],
+   "compareTable": {
+    "title": "Who does what?",
+    "columns": [
+     "Provider",
+     "Nurse"
+    ],
+    "rows": [
+     [
+      "Explains the procedure, risks, benefits and other choices",
+      "Checks that the client understood"
+     ],
+     [
+      "Answers medical questions",
+      "Tells the provider if the client has questions or doubts"
+     ],
+     [
+      "Gets the consent",
+      "Witnesses the signature if policy says, and checks the form is signed"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "In Canada, who can act as the substitute decision-maker, and the age when a young person can consent, differ by province and territory. Follow your facility's policy.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Substitute decision-makers and the age of consent differ across Canadian provinces. Please check the Canadian note."
+  },
+  {
+   "id": "les-management-of-care--information-technology",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--information-technology",
+   "summary": "Computers help keep care safe when they are used well. The nurse reads and checks orders. Records must be exact and on time. The nurse opens only the records of clients in their care. The nurse also uses trusted sources.",
+   "keyPoints": [
+    {
+     "text": "Receive an order, read all of it, and check that it is complete and safe. Ask if anything is unclear before you act.",
+     "points": [
+      "management-of-care--information-technology--p01"
+     ]
+    },
+    {
+     "text": "For a verbal or phone order, write it down, read it back, and get confirmation.",
+     "points": [
+      "management-of-care--information-technology--p01"
+     ]
+    },
+    {
+     "text": "Follow facility rules for records: open only clients you care for, use your own password, and log off.",
+     "points": [
+      "management-of-care--information-technology--p02"
+     ]
+    },
+    {
+     "text": "Look up information in trusted online databases and journals.",
+     "points": [
+      "management-of-care--information-technology--p03"
+     ]
+    },
+    {
+     "text": "Document accurately, completely and on time. Chart what you did and saw, not opinions. Never chart ahead.",
+     "points": [
+      "management-of-care--information-technology--p04"
+     ]
+    },
+    {
+     "text": "Use policies, research and tools such as alerts and barcode scanning to give safe, good care.",
+     "points": [
+      "management-of-care--information-technology--p05"
+     ]
+    }
+   ],
+   "traps": [
+    "Charting before you have done the care.",
+    "Sharing your password so a coworker can chart quickly.",
+    "Guessing what an unclear order means."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--legal-rights-and-responsibilities",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--legal-rights-and-responsibilities",
+   "summary": "Nurses work under laws and rules. The scope of practice tells you what a nurse may do. The nurse reports what the law requires and protects client belongings. The nurse gets help for tasks outside their skill.",
+   "keyPoints": [
+    {
+     "text": "Know legal issues that affect clients, such as refusing treatment, consent and capacity. Ask your manager if unsure.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p01"
+     ]
+    },
+    {
+     "text": "Valuables: list them, store them as facility policy says, and have a witness sign.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p02"
+     ]
+    },
+    {
+     "text": "Know your limits and the limits of others. Ask for help or training before you do a task you are not trained for.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p03"
+     ]
+    },
+    {
+     "text": "Use an interpreter service as facility policy says. A qualified interpreter is better than a family member.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p04"
+     ]
+    },
+    {
+     "text": "Teach clients and staff about legal issues, such as client rights and what the facility requires.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p05"
+     ]
+    },
+    {
+     "text": "Report what the law requires, such as suspected abuse or neglect and some communicable diseases, to the right authority.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p06"
+     ]
+    },
+    {
+     "text": "Stay inside your scope of practice: nursing law, your regulatory body and facility policy.",
+     "points": [
+      "management-of-care--legal-rights-and-responsibilities--p07"
+     ]
+    }
+   ],
+   "priorityRule": "Reporting that the law requires does not need the client's permission.",
+   "traps": [
+    "Not reporting suspected abuse because you are not sure, or because the client asks you not to.",
+    "Doing a task because someone ordered it, when it is outside your scope.",
+    "Leaving a client's valuables in the room."
+   ],
+   "canadaNote": {
+    "text": "In Canada, the scope of nursing practice and what must be reported (for example child protection and some infectious diseases) are set by each province or territory. Check your regulatory college and local laws.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Scope and mandatory reporting rules differ across Canadian provinces. Please check the Canadian note."
+  },
+  {
+   "id": "les-management-of-care--performance-improvement-quality-improvement",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--performance-improvement-quality-improvement",
+   "summary": "Quality improvement (QI) looks for ways to make care safer and better. It uses facts and numbers, not blame. Nurses join projects, report problems, and check if changes really help clients.",
+   "keyPoints": [
+    {
+     "text": "Know the terms. Quality assurance checks that care meets a standard. Performance improvement looks for ways to do better.",
+     "points": [
+      "management-of-care--performance-improvement-quality-improvement--p01"
+     ]
+    },
+    {
+     "text": "Take part in QI work: join a team, collect data, or try a small change.",
+     "points": [
+      "management-of-care--performance-improvement-quality-improvement--p02"
+     ]
+    },
+    {
+     "text": "Report care problems to the right person, such as the manager or quality team. This includes falls, errors and near misses.",
+     "points": [
+      "management-of-care--performance-improvement-quality-improvement--p03"
+     ]
+    },
+    {
+     "text": "Use research and trusted references to choose changes (evidence-based practice).",
+     "points": [
+      "management-of-care--performance-improvement-quality-improvement--p04"
+     ]
+    },
+    {
+     "text": "Check the results. Did the change improve care? What did it cost in time and supplies?",
+     "points": [
+      "management-of-care--performance-improvement-quality-improvement--p05"
+     ]
+    }
+   ],
+   "traps": [
+    "Blaming one person instead of looking at the system.",
+    "Not reporting a near miss because no one was hurt.",
+    "Writing in the client's chart that an incident report was filed."
+   ],
+   "mnemonic": {
+    "name": "PDSA",
+    "text": "Plan, Do, Study, Act. A cycle for testing a change."
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-management-of-care--referrals",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--referrals",
+   "summary": "A referral connects a client to another service. The nurse notices when a client needs help beyond the nurse's own care. Some referrals need an order from the provider. The nurse also knows which papers to send.",
+   "keyPoints": [
+    {
+     "text": "Look for needs. A client who has trouble walking, swallowing, speaking, coping or managing at home may need another service.",
+     "points": [
+      "management-of-care--referrals--p01"
+     ]
+    },
+    {
+     "text": "Check if the referral needs an order. If it does, ask the provider and get the order before the referral is sent.",
+     "points": [
+      "management-of-care--referrals--p02"
+     ]
+    },
+    {
+     "text": "Know community resources, such as respite care, social services, shelters, support groups and home care.",
+     "points": [
+      "management-of-care--referrals--p03"
+     ]
+    },
+    {
+     "text": "Send the right papers: the referral form, the needed parts of the record and the medicine list. Follow the rules on permission to share.",
+     "points": [
+      "management-of-care--referrals--p04"
+     ]
+    },
+    {
+     "text": "Tell the client why they are referred and what to expect.",
+     "points": [
+      "management-of-care--referrals--p01",
+      "management-of-care--referrals--p02"
+     ]
+    }
+   ],
+   "traps": [
+    "Waiting until discharge day to think about referrals.",
+    "Sending a referral that needs an order without asking the provider.",
+    "Sending papers without checking what the other service needs."
+   ],
+   "canadaNote": {
+    "text": "In Canada, which services are publicly funded and which need a referral differ by province and territory. Check the local rules.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Funding and referral rules differ across Canadian provinces. Please check the Canadian note."
+  }
+ ]
+}

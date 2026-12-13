@@ -1,0 +1,124 @@
+/* Quick lessons: a short, plain-English lesson for each topic (data/lessons/<categoryId>.json, one lesson per topic).
+   Pilot: management-of-care only. A category is listed in LESSON_FILES once its lesson file exists (a test checks that every topic of such a
+   category has a lesson). The file is loaded when she opens a lesson (not at start-up), and the service worker keeps it for offline use.
+
+   Her saved data (S.lessons, schema v13): read[topicId] = the day she first opened that topic's lesson.
+   Reports on lessons use the same system as questions (reportTarget kind "l", id "les-<topicId>", js/reports.js).
+   A lesson starts with needsReview: true; only tests/import-review.js adds reviewed: {verdict: "OK", date}. */
+
+const LESSON_FILES = { "management-of-care": "lessons/management-of-care" };
+const LES = {};  // categoryId -> {state: "loading" | "ready" | "error", byTopic: {topicId: lesson}, byId: {lessonId: lesson}}
+
+const lessonCatOf = tid => TOPIC[tid] && LESSON_FILES[TOPIC[tid].cat] ? TOPIC[tid].cat : "";
+const hasLesson = tid => !!lessonCatOf(tid);
+const lessonRead = tid => !!(S.lessons && S.lessons.read[tid]);
+/* "Lessons read: x of N" for one category (N = its topics, because every topic of a category with a lesson file has a lesson) */
+const lessonCount = cid => { const c = CAT[cid]; return c && LESSON_FILES[cid] ? { n: c.topics.length, read: c.topics.filter(t => lessonRead(t.id)).length } : null; };
+const lessonTotals = () => Object.keys(LESSON_FILES).reduce((a, cid) => { const k = lessonCount(cid); if (k) { a.n += k.n; a.read += k.read; } return a; }, { n: 0, read: 0 });
+
+/* fetch the lesson file of a category once; cb runs when it is ready (or has failed: check LES[cid].state) */
+function loadLessons(cid, cb) {
+  const e = LES[cid] || (LES[cid] = { state: "loading", byTopic: {}, byId: {}, waiting: [] });
+  if (e.state === "ready") return cb && cb();
+  if (cb) e.waiting.push(cb);
+  if (e.fetching) return;
+  e.state = "loading"; e.fetching = true;
+  getJson(LESSON_FILES[cid]).then(j => {
+    (j.lessons || []).forEach(l => { e.byTopic[l.topicId] = l; e.byId[l.id] = l; });
+    e.state = "ready";
+  }, () => { e.state = "error"; }).then(() => {
+    e.fetching = false;
+    const w = e.waiting; e.waiting = []; w.forEach(f => f());
+  });
+}
+const lessonOf = tid => { const cid = lessonCatOf(tid); return cid && LES[cid] && LES[cid].byTopic[tid] || null; };
+const lessonById = id => { for (const cid in LES) if (LES[cid].byId[id]) return LES[cid].byId[id]; return null; };
+
+const lessonWords = l => [l.summary].concat(l.keyPoints.map(k => k.text), l.priorityRule || "", l.traps, l.mnemonic ? [l.mnemonic.name, l.mnemonic.text] : [], l.canadaNote ? [l.canadaNote.text] : []).join(" ").split(/\s+/).filter(Boolean).length;
+const lessonMinutes = l => Math.max(1, Math.round(lessonWords(l) / 180));
+
+/* Reviewed label and notes: the same logic as questions (see reviewTop in js/qtypes.js), with wording for lessons */
+const lessonRegional = `<div class="qnote">ℹ️ NCLEX model: provincial rules may differ. See the Canada note.</div>`;
+const lessonTop = l => reviewedOk(l) ? `<div class="revok" title="Checked by a reviewer${l.reviewed.date ? " on " + esc(l.reviewed.date) : ""}">Reviewed ✓</div>` + (l.needsReview && l.reviewKind === "regional" ? lessonRegional : "")
+  : !l.needsReview ? "" : l.reviewKind === "regional" ? lessonRegional
+  : `<div class="qreview">⚠️ Waiting for a clinical check. Treat this lesson with care.</div>`;
+const lessonEnd = l => !reviewedOk(l) && l.needsReview && l.reviewKind !== "regional" ? `<p class="note">⚠️ This lesson is waiting for a clinical check.</p>` : "";
+
+function lessonHtml(l) {
+  const tab = l.compareTable;
+  return `${lessonTop(l)}${reportBadge(l.id)}
+    <p class="lsum">${fmt(l.summary)}</p>
+    <h5 class="lh">Key points</h5>
+    <ul class="lkp">${l.keyPoints.map(k => `<li>${fmt(k.text)}</li>`).join("")}</ul>
+    ${l.priorityRule ? `<div class="lprio"><b>What comes first?</b> ${fmt(l.priorityRule)}</div>` : ""}
+    ${l.mnemonic ? `<div class="lmn"><b>${esc(l.mnemonic.name)}</b> ${fmt(l.mnemonic.text)}</div>` : ""}
+    ${l.traps.length ? `<details class="item ldet"><summary><b>Common traps (${l.traps.length})</b></summary><ul class="lkp">${l.traps.map(t => `<li>${fmt(t)}</li>`).join("")}</ul></details>` : ""}
+    ${tab ? `<details class="item ldet"><summary><b>${esc(tab.title)}</b></summary><div class="ltabwrap"><table class="ltab"><thead><tr>${tab.columns.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${tab.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>` : ""}
+    ${l.canadaNote ? `<div class="lcan"><span class="pill">regional</span> <b>Canada note.</b> ${fmt(l.canadaNote.text)}</div>` : ""}
+    ${lessonEnd(l)}
+    <div class="repbar"><button type="button" class="linkbtn" onclick="reportLesson('${esc(l.id)}')">⚑ ${isReported(l.id) ? "Report another problem" : "Report a problem with this lesson"}</button></div>`;
+}
+
+/* the report sheet replaces the topic sheet, so close the topic page first (it saves her note) */
+const reportLesson = id => closeSheet(() => openReport("l", id));
+
+/* ---------- the card at the top of a topic page ---------- */
+let lessonOpenFor = null;
+function lessonCard(tid) {
+  if (!hasLesson(tid)) return "";
+  return `<div class="lesson" id="tpLesson"><button type="button" class="lessonhead" id="lessonHead" aria-expanded="false" onclick="toggleLesson('${tid}')"><span class="lt">📖 Quick lesson<small id="lessonMeta"></small></span><span class="lgo" id="lessonGo"></span></button><div class="lessonbody" id="lessonBody" hidden></div></div>`;
+}
+function paintLessonHead(tid, open) {
+  const head = $("lessonHead"); if (!head || sheetTopic !== tid) return;
+  const l = lessonOf(tid), done = lessonRead(tid);
+  $("lessonMeta").textContent = l ? ` · about ${lessonMinutes(l)} min` : "";
+  $("lessonGo").textContent = open ? "Hide ▴" : done ? "Read ✓" : "Read ▾";
+  $("lessonGo").className = "lgo" + (done ? " done" : "");
+  head.setAttribute("aria-expanded", open ? "true" : "false");
+}
+function toggleLesson(tid, forceOpen) {
+  const body = $("lessonBody"); if (!body || sheetTopic !== tid) return;
+  if (!body.hidden && !forceOpen) { body.hidden = true; return paintLessonHead(tid, false); }
+  body.hidden = false;
+  const cid = lessonCatOf(tid), l = lessonOf(tid);
+  if (l) return showLesson(tid, l);
+  body.innerHTML = `<p class="note">Loading the lesson…</p>`;
+  paintLessonHead(tid, true);
+  loadLessons(cid, () => {
+    if (sheetTopic !== tid || !$("lessonBody") || $("lessonBody").hidden) return;
+    const ll = lessonOf(tid);
+    if (ll) showLesson(tid, ll);
+    else $("lessonBody").innerHTML = `<p class="note">Couldn't load this lesson. Check your internet connection, then tap “Hide” and “Read” to try again.</p>`;
+  });
+}
+function showLesson(tid, l) {
+  $("lessonBody").innerHTML = lessonHtml(l);
+  if (!lessonRead(tid)) { S.lessons.read[tid] = dayKey(); markActive(); save(); }
+  paintLessonHead(tid, true);
+}
+/* open the topic page with its lesson already showing ("Read the lesson" after a wrong answer, and from lists) */
+function readLesson(tid) {
+  if (!hasLesson(tid)) return;
+  openTopic(tid, false, true);
+}
+/* called by openTopic: preload the file in the background so the lesson opens at once, and open the card if asked */
+function lessonOnOpen(tid, autoOpen) {
+  if (!hasLesson(tid)) return;
+  paintLessonHead(tid, false);
+  const cid = lessonCatOf(tid);
+  if (autoOpen) toggleLesson(tid, true); else loadLessons(cid, () => paintLessonHead(tid, !$("lessonBody") || !$("lessonBody").hidden));
+}
+
+/* the button under a wrong answer */
+const lessonButton = q => q && q.topic && hasLesson(q.topic) ? `<button type="button" class="btn ghost small lessonbtn" onclick="readLesson('${q.topic}')">📖 Read the lesson${lessonRead(q.topic) ? " again" : ""}</button>` : "";
+
+/* ---------- Progress screen ---------- */
+function renderLessonsCard() {
+  const el = $("pLessons"); if (!el) return;
+  const t = lessonTotals();
+  if (!t.n) { el.innerHTML = ""; el.hidden = true; return; }
+  el.hidden = false;
+  el.innerHTML = `<h3>📖 Quick lessons</h3>` + barRow("Lessons read", pctOfN(t.read, t.n), `${t.read}/${t.n}`) +
+    Object.keys(LESSON_FILES).map(cid => { const k = lessonCount(cid); return k ? `<div class="note" style="display:flex;justify-content:space-between;margin:2px 0"><span>${esc(CAT[cid].short)}</span><span>${k.read} of ${k.n} lessons</span></div>` : ""; }).join("") +
+    `<p class="note" style="margin:6px 0 0">Open a topic in <a href="#learn/syllabus">Learn</a> to read its lesson. More categories are coming.</p>`;
+}

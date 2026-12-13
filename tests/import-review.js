@@ -1,13 +1,13 @@
 // Developer script (not part of the app): read an instructor's filled-in review sheet and record the result.
-//   node tests/import-review.js <filled-in question-review.csv> [--date YYYY-MM-DD] [--root <folder>] [--dry-run]
+//   node tests/import-review.js <filled-in question-review.csv or lesson-review.csv> [--date YYYY-MM-DD] [--root <folder>] [--dry-run]
 //
-// The CSV is review/question-review.csv with the "reviewer verdict" column filled in (OK, FIX or REMOVE) and, if wanted, the "comments" column.
+// The CSV is review/question-review.csv (or review/lesson-review.csv: the quick lessons in data/lessons/ work exactly the same way, by lesson id) with the "reviewer verdict" column filled in (OK, FIX or REMOVE) and, if wanted, the "comments" column.
 //   OK      -> the question gets  reviewed: {verdict: "OK", date}  (the app then shows "Reviewed ✓")
 //   FIX     -> nothing is changed in the question; it is listed in the report with the comment, so that you can act on it
 //   REMOVE  -> the same
 //   blank   -> not reviewed yet, nothing happens
 // A question that already had reviewed OK and now comes back FIX or REMOVE loses its reviewed label (it is no longer "OK"); the report says so.
-// This script NEVER changes a question's id, stem, options, key or any other field: it only adds or removes `reviewed`, and it checks that
+// This script NEVER changes a question's (or lesson's) id, stem, options, key or any other field: it only adds or removes `reviewed`, and it checks that
 // before it writes anything. Rows it cannot use (no id, unknown id, unknown verdict, broken row, conflicting duplicates) are listed, not guessed.
 // After an import: node tests/export-review-sheet.js (the sheet shows each question's reviewed state), node tests/stamp-sw.js (data changed), then test and commit.
 const fs = require("fs"), path = require("path");
@@ -22,6 +22,9 @@ function loadQuestions(root) {
   fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).sort().forEach(f => { const rel = "data/questions/" + f, raw = JSON.parse(fs.readFileSync(path.join(root, rel), "utf8")); files.push({ rel, raw }); add(rel, raw.questions); });
   const legacy = JSON.parse(fs.readFileSync(path.join(root, "data/questions.json"), "utf8")); files.push({ rel: "data/questions.json", raw: legacy }); add("data/questions.json", legacy.questions);
   const cs = JSON.parse(fs.readFileSync(path.join(root, "data/casestudies.json"), "utf8")); files.push({ rel: "data/casestudies.json", raw: cs }); add("data/casestudies.json", cs.caseStudies.flatMap(c => c.questions));
+  // the quick lessons (data/lessons/<category>.json): same verdict columns, ids start with "les-" and never clash with a question id
+  const ld = path.join(root, "data/lessons");
+  if (fs.existsSync(ld)) fs.readdirSync(ld).filter(f => f.endsWith(".json")).sort().forEach(f => { const rel = "data/lessons/" + f, raw = JSON.parse(fs.readFileSync(path.join(root, rel), "utf8")); files.push({ rel, raw }); add(rel, raw.lessons); });
   return { files, map };
 }
 function names(root) {
