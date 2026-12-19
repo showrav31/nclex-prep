@@ -8,10 +8,10 @@
                             (tests/check-data.js checks the two hashes below; `node tests/stamp-sw.js` bumps the versions and updates the hashes).
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
-const VERSION = "v19";
-const DATA_VERSION = "d2";
-const SHELL_HASH = "d5b602df5cdc2c2f"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
-const DATA_HASH = "67e6ae6d4eada8be";  // hash of the data files in DATA (the same for DATA_VERSION)
+const VERSION = "v20";
+const DATA_VERSION = "d3";
+const SHELL_HASH = "8c44c922e5d09589"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
+const DATA_HASH = "36a5a203b2a1613d";  // hash of the data files in DATA (the same for DATA_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
 const SHELL = [
@@ -61,7 +61,8 @@ const DATA = [
   "data/questions/psychosocial-integrity.json",
   "data/questions/basic-care-comfort.json",
   "data/casestudies.json",
-  "data/lessons/management-of-care.json"
+  "data/lessons/management-of-care.json",
+  "data/lessons/pharmacological-parenteral.json"
 ];
 const BASE = new URL("./", self.location).pathname; // e.g. /nclex-prep/
 const rel = url => url.pathname.startsWith(BASE) ? url.pathname.slice(BASE.length) : null;

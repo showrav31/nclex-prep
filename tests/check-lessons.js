@@ -4,6 +4,9 @@
    - every learning point of the topic is covered by at least one key point (uncovered ones are reported by name)
    - length limits (summary under 60 words, 3 to 5 sentences of at most 16 words; 4 to 7 key points of under 25 words; 1 to 3 traps) and a reading time under 2 minutes
    - no copied text: no 12-word run of a lesson also appears in the questions or case studies, and no 9-word run of a key point is a learning point's own text
+   - no number of any kind that is not read from data/reference.json (no typed doses, lab values or vital signs), no spelled-out dose such as "five milligrams"
+   - every antidote named (protamine, naloxone, ...) sits in the same sentence or table row as the drug it belongs to (the pairs agree with data/reference.json highAlert)
+   - parts marked regional: true (a key point or the compare table) need a regional lesson with a Canada note
    - needsReview on every lesson that has not been reviewed (reviewed: {verdict: "OK", date} is written only by tests/import-review.js); regional lessons have a regional canadaNote */
 const fs = require("fs"), path = require("path");
 
@@ -11,6 +14,27 @@ const words = s => String(s || "").trim().split(/\s+/).filter(Boolean);
 const norm = s => String(s || "").toLowerCase().replace(/<[^>]+>/g, " ").replace(/\*\*/g, "").replace(/[^a-z0-9À-ɏ]+/g, " ").trim().split(" ").filter(Boolean);
 const sentences = s => String(s).split(/(?<=[.!?])\s+/).filter(Boolean);
 const READ_WPM = 180; // a slow, careful reader (second language)
+
+/* every number (as written) that data/reference.json contains: the only numbers a lesson may use, because they are read from there */
+function referenceNumbers(root) {
+  const set = new Set(), walk = v => { if (typeof v === "string") (v.replace(/<[^>]+>/g, " ").match(/\d+(?:[.,]\d+)?/g) || []).forEach(n => set.add(n)); else if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === "object") Object.values(v).forEach(walk); };
+  walk(JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")));
+  return set;
+}
+const NUMBER_WORDS = /\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|hundred|thousand|half)\s+(milligrams?|micrograms?|grams?|kilograms?|millilit(?:er|re)s?|litres?|liters?|units?|millimoles?|milliequivalents?|mmol|meq|mg|mcg|ml|mmhg|beats|breaths|degrees|percent|per cent)\b/i;
+/* antidote -> the drug it belongs to (the same pairs as highAlert in data/reference.json). The antidote may only be named together with its drug. */
+const ANTIDOTES = [
+  [/protamine/i, /heparin/i], [/vitamin k/i, /warfarin|anticoagulant/i], [/naloxone/i, /opioid|morphine|narcotic|fentanyl|hydromorphone/i],
+  [/flumazenil/i, /benzodiazepine|lorazepam|diazepam/i], [/acetylcysteine/i, /acetaminophen|paracetamol/i], [/digoxin immune fab/i, /digoxin/i],
+  [/calcium gluconate/i, /magnesium|hyperkalemia|high potassium/i], [/glucagon/i, /insulin|hypoglyc|low blood (glucose|sugar)/i]
+];
+/* the units in which an antidote and its drug must appear together: each sentence, and each table row */
+function textUnits(l) {
+  const sents = t => String(t || "").split(/(?<=[.!?])\s+/).filter(Boolean);
+  const u = [].concat(sents(l.summary), ...(l.keyPoints || []).map(k => sents(k.text)), sents(l.priorityRule), ...(l.traps || []).map(sents), l.mnemonic ? sents(l.mnemonic.text) : [], l.canadaNote ? sents(l.canadaNote.text) : []);
+  if (l.compareTable) { u.push(l.compareTable.title + " " + l.compareTable.columns.join(" ")); l.compareTable.rows.forEach(r => u.push(r.join(" | "))); }
+  return u;
+}
 
 /* every piece of text of a lesson, for the copy and length checks */
 function lessonText(l) {
@@ -52,7 +76,9 @@ function checkLessons(root) {
   const qgrams = grams(questionTexts(root), 12), lpGrams = grams(Object.values(points).map(p => p.text).concat((syl.activityStatements || []).map(a => a.text)), 9);
   const qIds = new Set();
   fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).forEach(f => JSON.parse(fs.readFileSync(path.join(root, "data/questions", f), "utf8")).questions.forEach(q => qIds.add(q.id)));
-  const seenIds = new Set(), seenTopics = new Set();
+  const seenIds = new Set(), seenTopics = new Set(), refNums = referenceNumbers(root);
+  const high = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")).highAlert;
+  ANTIDOTES.forEach(([a, d]) => { if (!high.some(h => a.test(h.antidote) && d.test(h.drug))) errors.push(`the antidote list in tests/check-lessons.js (${a}) does not match highAlert in data/reference.json`); });
   files.forEach(({ file, raw }) => {
     const catId = file.replace(/\.json$/, "");
     if (raw.categoryId !== catId) errors.push(`lessons/${file}: categoryId must be "${catId}"`);
@@ -80,6 +106,7 @@ function checkLessons(root) {
         if (words(k.text).length >= 25) errors.push(`${tag}: key point ${i + 1} has ${words(k.text).length} words (needs fewer than 25)`);
         if (!Array.isArray(k.points) || !k.points.length) errors.push(`${tag}: key point ${i + 1} names no learning point`);
         (k.points || []).forEach(p => { if (!points[p]) errors.push(`${tag}: key point ${i + 1} names ${p}, which is not in the syllabus`); else if (points[p].topic !== l.topicId) errors.push(`${tag}: key point ${i + 1} names ${p}, which belongs to another topic`); else covered.add(p); });
+        if (k.regional !== undefined && k.regional !== true) errors.push(`${tag}: key point ${i + 1}: regional can only be true`);
         const lp = firstShared(k.text, lpGrams, 9); if (lp) errors.push(`${tag}: key point ${i + 1} repeats the syllabus wording ("${lp}…")`);
       });
       topics[l.topicId].lps.forEach(p => { if (!covered.has(p.id)) uncovered.push({ lesson: l.id, point: p.id, text: p.text }); });
@@ -96,6 +123,8 @@ function checkLessons(root) {
         if (!t.title || !Array.isArray(t.columns) || t.columns.length < 2 || t.columns.length > 3 || !Array.isArray(t.rows) || t.rows.length < 2 || t.rows.length > 6 || t.rows.some(r => !Array.isArray(r) || r.length !== t.columns.length)) errors.push(`${tag}: compareTable needs a title, 2 or 3 columns and 2 to 6 rows that fit the columns`);
         else if ([...t.columns, ...t.rows.flat()].some(c => words(c).length > 14)) errors.push(`${tag}: a table cell is too long (14 words at most, so it fits a phone)`);
       }
+      if (l.compareTable && l.compareTable.regional !== undefined && l.compareTable.regional !== true) errors.push(`${tag}: compareTable.regional can only be true`);
+      if (((l.keyPoints || []).some(k => k.regional) || (l.compareTable && l.compareTable.regional)) && (l.reviewKind !== "regional" || !l.canadaNote)) errors.push(`${tag}: a part marked regional needs reviewKind "regional" and a canadaNote that says what differs`);
       if (l.canadaNote !== undefined && (!l.canadaNote.text || l.canadaNote.regional !== true || words(l.canadaNote.text).length > 45)) errors.push(`${tag}: canadaNote needs text (45 words at most) and regional: true`);
       // review state
       if (l.reviewed !== undefined) { if (!l.reviewed || l.reviewed.verdict !== "OK" || !/^\d{4}-\d{2}-\d{2}$/.test(l.reviewed.date || "") || Object.keys(l.reviewed).length !== 2) errors.push(`${tag}: reviewed must be {verdict: "OK", date: "YYYY-MM-DD"}`); }
@@ -109,15 +138,20 @@ function checkLessons(root) {
       if (min > 2) errors.push(`${tag}: reading time ${min.toFixed(1)} minutes (${wc} words; the limit is 2 minutes)`);
       // copied text
       all.forEach(t => { const g = firstShared(t, qgrams, 12); if (g) errors.push(`${tag}: copies a question's wording ("${g}…")`); });
-      // no typed numbers that look like doses or lab ranges
-      if (/\b\d+(\.\d+)?\s?(mg|mcg|g|mL|units?|mmol|mEq|mmHg|bpm|°C|%)\b/i.test(all.join(" "))) errors.push(`${tag}: contains a dose, lab value or vital sign number: read such numbers from the reference data instead`);
+      // no typed numbers: doses, lab values and vital signs are read from data/reference.json, never typed in a lesson
+      const joined = all.join(" ");
+      if (/\b\d+(\.\d+)?\s?(mg|mcg|g|mL|units?|mmol|mEq|mmHg|bpm|°C|%)\b/i.test(joined)) errors.push(`${tag}: contains a dose, lab value or vital sign number: read such numbers from the reference data instead`);
+      (joined.match(/\d+(?:[.,]\d+)?/g) || []).forEach(n => { if (!refNums.has(n)) errors.push(`${tag}: the number ${n} is not in data/reference.json (no typed doses, lab values or vital signs; leave it out)`); });
+      const nw = joined.match(NUMBER_WORDS); if (nw) errors.push(`${tag}: a spelled-out number with a unit ("${nw[0]}"): no typed doses, lab values or vital signs`);
+      // antidotes only with their own drug
+      textUnits(l).forEach(u => ANTIDOTES.forEach(([a, d]) => { if (a.test(u) && !d.test(u)) errors.push(`${tag}: names ${u.match(a)[0]} without its drug in the same sentence or row ("${u.slice(0, 70)}…")`); }));
     });
     cat.topics.forEach(t => { if (!got.has(t.id)) errors.push(`lessons/${file}: no lesson for topic ${t.id}`); });
   });
   return { errors, uncovered, stats };
 }
 
-module.exports = { checkLessons, loadLessons, lessonText, readingMinutes, words, norm };
+module.exports = { checkLessons, referenceNumbers, ANTIDOTES, textUnits, loadLessons, lessonText, readingMinutes, words, norm };
 
 if (require.main === module) {
   const r = checkLessons(path.join(__dirname, ".."));

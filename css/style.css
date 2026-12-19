@@ -386,4 +386,5 @@ tr.cnew td,tr.cnew th{background:var(--asoft)}
 .ltab th{background:var(--subtle)}
 .lcan{background:var(--tipbg);border:1px solid var(--tipline);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.9rem}
 .lcount{margin:0 0 8px}
+.pill.reg{background:var(--asoft);color:var(--amber);border:1px solid var(--tipline);font-size:.7rem;padding:1px 8px;vertical-align:middle}
 .lessonbtn{margin:8px 0 0}
