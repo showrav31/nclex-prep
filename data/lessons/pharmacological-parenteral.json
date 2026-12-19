@@ -1,0 +1,746 @@
+{
+ "categoryId": "pharmacological-parenteral",
+ "lessons": [
+  {
+   "id": "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "summary": "Every medicine can help and can harm. Before you give a drug, check for allergies, contraindications and interactions. After you give it, watch for side effects and allergic signs. If you see a problem, hold the drug and tell the provider.",
+   "keyPoints": [
+    {
+     "text": "Check for a contraindication before giving: a reason not to use the drug, such as an allergy, pregnancy or liver disease.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p01"
+     ]
+    },
+    {
+     "text": "Ask about all products the client uses: prescribed drugs, over-the-counter drugs, herbal products and long-term illnesses.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p04"
+     ]
+    },
+    {
+     "text": "Look for interactions between drugs and fluids. Check compatibility before mixing in one IV line. Ask the pharmacist if you are unsure.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p02",
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p08"
+     ]
+    },
+    {
+     "text": "Know allergy signs: hives, itching, swelling of lips or tongue, wheeze and trouble breathing. Stop the drug and call for help.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p03"
+     ]
+    },
+    {
+     "text": "A side effect is an extra effect of the drug, often mild. An adverse effect is harmful and may need action. Assess for both.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p04"
+     ]
+    },
+    {
+     "text": "Teach the client the common side effects and which ones need a call to the provider. Include interactions with alcohol and herbal products.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p05"
+     ]
+    },
+    {
+     "text": "Report a serious side effect, adverse effect or contraindication to the provider. Document what you saw, what you did and who you told.",
+     "points": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p06",
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p07",
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p09"
+     ]
+    }
+   ],
+   "priorityRule": "Allergic reaction first: stop the drug, check airway and breathing, call for help. Then notify the provider and document.",
+   "traps": [
+    "Finishing the dose when the client has hives or trouble breathing.",
+    "Asking only about prescribed drugs. Over-the-counter and herbal products can cause interactions too.",
+    "Phoning the provider before you check the client's airway and breathing in a severe reaction."
+   ],
+   "compareTable": {
+    "title": "Side effect or allergic reaction?",
+    "columns": [
+     "Side effect",
+     "Allergic reaction"
+    ],
+    "rows": [
+     [
+      "Often mild and expected, such as an upset stomach or sleepiness",
+      "Hives, swelling, wheeze or trouble breathing"
+     ],
+     [
+      "Tell the provider; the drug may be changed or continued",
+      "Stop the drug and call for help at once"
+     ],
+     [
+      "Teach the client what to expect",
+      "Keep the airway open and follow the emergency plan"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-pharmacological-parenteral--blood-and-blood-products",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--blood-and-blood-products",
+   "summary": "A blood transfusion needs very careful checks. A wrong match can cause a deadly reaction. Follow your facility's rules for who checks the blood. Stay with the client at the start and watch closely.",
+   "keyPoints": [
+    {
+     "text": "Check the order, consent, blood type and crossmatch. Collect the blood only when the client and the line are ready.",
+     "points": [
+      "pharmacological-parenteral--blood-and-blood-products--p01"
+     ]
+    },
+    {
+     "text": "At the bedside, two staff check the client's name and ID band against the bag label, blood group and unit number.",
+     "points": [
+      "pharmacological-parenteral--blood-and-blood-products--p01"
+     ]
+    },
+    {
+     "text": "Check the IV is working, the right size for blood, and the site is not swollen or sore. Use only normal saline with blood.",
+     "points": [
+      "pharmacological-parenteral--blood-and-blood-products--p02"
+     ]
+    },
+    {
+     "text": "Take baseline vital signs. Start slowly and stay with the client at first. Watch for fever, chills, back pain, rash or trouble breathing.",
+     "points": [
+      "pharmacological-parenteral--blood-and-blood-products--p04"
+     ]
+    },
+    {
+     "text": "Suspect a reaction? Stop the blood, change to new tubing with normal saline, check the client, and call the provider.",
+     "points": [
+      "pharmacological-parenteral--blood-and-blood-products--p04"
+     ]
+    },
+    {
+     "text": "Document the unit number, start and end times, vital signs, the two people who checked, and how the client tolerated it.",
+     "points": [
+      "pharmacological-parenteral--blood-and-blood-products--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Identify the client and the blood first. If a reaction is suspected, stop the blood first, then assess and call for help.",
+   "traps": [
+    "Starting the blood alone. The check must be done at the bedside by two staff, not at the desk.",
+    "Running the blood with a drug or a fluid other than normal saline.",
+    "Slowing the blood and watching, when signs of a reaction appear, instead of stopping it."
+   ],
+   "canadaNote": {
+    "text": "In Canada, the exact steps (who checks the blood, which forms, how long blood may wait) come from your hospital's transfusion policy and provincial guidance. Follow them.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts. Transfusion steps also depend on the facility and province."
+  },
+  {
+   "id": "les-pharmacological-parenteral--central-venous-access-devices",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--central-venous-access-devices",
+   "summary": "A central line is a long IV tube. Its tip ends in a large vein near the heart. It is used for drugs, fluids, blood tests and long treatments. The main risks are infection, clots and air.",
+   "keyPoints": [
+    {
+     "text": "Explain why the line is needed and what to expect. Teach the client to keep the dressing clean and dry.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p01"
+     ]
+    },
+    {
+     "text": "Teach the client to report fever, chills, pain, redness, swelling or a wet or loose dressing at once.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p01"
+     ]
+    },
+    {
+     "text": "Use aseptic technique to access the line: clean your hands, scrub the needleless connector, and use new sterile supplies.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p02"
+     ]
+    },
+    {
+     "text": "Flush as ordered to keep the line open. If it will not flush, never force it. Tell the provider.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p02"
+     ]
+    },
+    {
+     "text": "A new line is used only after the tip position is confirmed, usually by chest x-ray.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p02"
+     ]
+    },
+    {
+     "text": "Change the dressing on schedule, and at once if it is wet, loose or dirty. Check the site for redness, swelling or leaking.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p03"
+     ]
+    },
+    {
+     "text": "If air in the line is possible, clamp it, turn the client on the left side with the head down, and call for help.",
+     "points": [
+      "pharmacological-parenteral--central-venous-access-devices--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Infection prevention and line safety come first. New fever or breathing trouble with a central line is an emergency to report at once.",
+   "traps": [
+    "Using a new line before the tip position is confirmed.",
+    "Skipping the scrub of the connector because you are in a hurry.",
+    "Pushing hard on a syringe to clear a blocked line."
+   ],
+   "compareTable": {
+    "title": "Common central lines",
+    "columns": [
+     "Type",
+     "What to know"
+    ],
+    "rows": [
+     [
+      "PICC",
+      "Placed in an arm vein; the tip ends near the heart"
+     ],
+     [
+      "Tunneled line",
+      "Passes under the skin and exits on the chest wall"
+     ],
+     [
+      "Implanted port",
+      "Sits under the skin; reached with a special needle"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-pharmacological-parenteral--dosage-calculations",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--dosage-calculations",
+   "summary": "Dose math must be exact. A small mistake can harm the client. Write the numbers with their units and work step by step. Ask if the answer makes sense.",
+   "keyPoints": [
+    {
+     "text": "Write the order and the amount on hand with their units. Convert so both use the same unit before you calculate.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p01"
+     ]
+    },
+    {
+     "text": "Use one method every time, show each step, and check that the units cancel to the unit you want.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p01"
+     ]
+    },
+    {
+     "text": "For weight-based doses, use the client's current weight in kilograms. For infusions, work out the rate in mL per hour or drops per minute.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p01"
+     ]
+    },
+    {
+     "text": "Round only at the end, and follow the rounding rule given. Always write the unit with the answer.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p01"
+     ]
+    },
+    {
+     "text": "Ask: does this answer make sense? Many tablets, or a very large volume, is a warning sign to stop and check.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p02"
+     ]
+    },
+    {
+     "text": "Compare the dose with the usual safe range for the client's age and weight. If it looks unsafe, do not give it.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p02"
+     ]
+    },
+    {
+     "text": "Recheck your math and ask another nurse or the pharmacist to check, especially for insulin, heparin, children and IV drugs.",
+     "points": [
+      "pharmacological-parenteral--dosage-calculations--p02"
+     ]
+    }
+   ],
+   "priorityRule": "If the answer looks wrong, stop. Recheck the math, then the order, before you give anything.",
+   "traps": [
+    "Rounding in the middle of the calculation. Round only the final answer.",
+    "Using pounds as if they were kilograms, or mixing milligrams and micrograms.",
+    "Giving a dose that looks odd because the calculator said so."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-pharmacological-parenteral--expected-actions-outcomes",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--expected-actions-outcomes",
+   "summary": "Every medicine has an expected action and an expected result. Know why the client takes each one. Check that the result happens, and look for effects nobody expected.",
+   "keyPoints": [
+    {
+     "text": "Look up each new medicine: why it is given, how it works, usual side effects and key checks.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p01"
+     ]
+    },
+    {
+     "text": "Ask the pharmacist or check the formulary when you are unsure.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p01"
+     ]
+    },
+    {
+     "text": "Know the expected effect and when it should start. Then check at the right time, such as pain after a pain drug.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p02"
+     ]
+    },
+    {
+     "text": "Do the key check first, such as pulse, blood pressure or glucose. If it is outside the ordered limits, hold the drug and call.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p02"
+     ]
+    },
+    {
+     "text": "Review the client's drug use over time: prescribed, over-the-counter and home remedies. Ask what the client really takes, and how often.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p03"
+     ]
+    },
+    {
+     "text": "Look for missed doses, stopping early or sharing drugs. Ask why, without blame.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p03"
+     ]
+    },
+    {
+     "text": "Evaluate the response: did the symptom or the lab result improve? If not, or if something new appears, tell the provider.",
+     "points": [
+      "pharmacological-parenteral--expected-actions-outcomes--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Assess before you act: do the key check before giving the drug, then check the response at the expected time.",
+   "traps": [
+    "Giving a drug without knowing why the client takes it.",
+    "Looking only for the expected effect and missing a side effect.",
+    "Assuming the client takes the drug as ordered because it is on the list."
+   ],
+   "compareTable": {
+    "title": "Common drugs: check before, watch after",
+    "columns": [
+     "Drug",
+     "Check before",
+     "Watch after"
+    ],
+    "rows": [
+     [
+      "Opioid pain drug",
+      "Breathing rate and alertness",
+      "Slow breathing, sleepiness"
+     ],
+     [
+      "Insulin",
+      "Blood glucose and meal plan",
+      "Signs of low blood glucose"
+     ],
+     [
+      "Heparin or warfarin",
+      "Clotting test and bleeding signs",
+      "Bleeding, bruising"
+     ],
+     [
+      "Digoxin",
+      "Pulse for a full minute",
+      "Nausea, vision changes, slow pulse"
+     ],
+     [
+      "Loop diuretic",
+      "Blood pressure and potassium",
+      "Dizziness, weight, low potassium"
+     ],
+     [
+      "Blood pressure drug",
+      "Blood pressure and pulse",
+      "Dizziness when standing"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-pharmacological-parenteral--medication-administration",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "summary": "Safe medication giving follows the same steps every time. Check the rights, the order and the client's data. Give by the correct route and keep drugs secure. Take extra care with high-risk drugs.",
+   "keyPoints": [
+    {
+     "text": "Check the rights: right client, drug, dose, route, time and documentation. Check the label each time you pick up, prepare and give the drug.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p03"
+     ]
+    },
+    {
+     "text": "Review allergies, labs, vital signs and interactions first. Check the order is complete and right for this client; if not, ask the provider.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p04",
+      "pharmacological-parenteral--medication-administration--p12"
+     ]
+    },
+    {
+     "text": "Give drugs by the ordered route and document right after giving, never before. Use aseptic technique for injections and IV drugs.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p06",
+      "pharmacological-parenteral--medication-administration--p07"
+     ]
+    },
+    {
+     "text": "To mix two drugs from two vials, check they are compatible first. When mixing two insulins, draw the clear one before the cloudy one.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p05"
+     ]
+    },
+    {
+     "text": "Teach the name, purpose, how and when to take the drug, and side effects. Watch the client practice self-administration and check understanding.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p01",
+      "pharmacological-parenteral--medication-administration--p02"
+     ]
+    },
+    {
+     "text": "Reconcile the drug list at admission, transfer and discharge. Store drugs locked, count controlled drugs, and dispose of waste as policy says.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p08",
+      "pharmacological-parenteral--medication-administration--p10",
+      "pharmacological-parenteral--medication-administration--p11"
+     ]
+    },
+    {
+     "text": "Titrate only by the order's limits, after checking the client. For high-risk drugs, such as insulin, heparin and opioids, use an independent double-check.",
+     "points": [
+      "pharmacological-parenteral--medication-administration--p09",
+      "pharmacological-parenteral--medication-administration--p13"
+     ]
+    }
+   ],
+   "priorityRule": "Right client first. Then check allergies and the order. If anything is unclear or unsafe, stop and ask before you give the drug.",
+   "traps": [
+    "Giving a drug without checking the label against the order, or from memory.",
+    "Documenting before giving, or leaving a drug at the bedside.",
+    "Crushing a drug without checking it is allowed. Extended-release and enteric-coated drugs must not be crushed."
+   ],
+   "compareTable": {
+    "title": "High-risk drugs",
+    "columns": [
+     "Drug",
+     "Check and watch",
+     "Antidote or key rule"
+    ],
+    "rows": [
+     [
+      "Heparin",
+      "Clotting test; bleeding",
+      "Protamine sulfate"
+     ],
+     [
+      "Warfarin",
+      "INR; steady vitamin K foods",
+      "Vitamin K"
+     ],
+     [
+      "Opioids",
+      "Breathing rate and alertness",
+      "Naloxone"
+     ],
+     [
+      "Insulin",
+      "Blood glucose; low-glucose signs",
+      "Fast sugar if awake; glucagon or IV dextrose if not"
+     ],
+     [
+      "Digoxin",
+      "Pulse; potassium level",
+      "Digoxin immune fab"
+     ],
+     [
+      "IV potassium",
+      "Dilute; use a pump",
+      "Never IV push; no antidote"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "Rules for controlled drugs, who may give which drugs, and the wording of the rights differ by province, territory and country. Follow your college and facility.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts, the table and the wording. The Canada note is about rules that differ."
+  },
+  {
+   "id": "les-pharmacological-parenteral--parenteral-intravenous-therapies",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--parenteral-intravenous-therapies",
+   "summary": "IV therapy puts fluids and drugs straight into the blood. Choose a healthy vein and keep the site clean. Check the line and the pump often. Watch for leaking, vein irritation and infection.",
+   "keyPoints": [
+    {
+     "text": "Choose a healthy vein, starting low on the arm. Avoid joints and bruised, sore or hard areas.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p01"
+     ]
+    },
+    {
+     "text": "Avoid the arm with a dialysis fistula, or on the side of breast or lymph node surgery. Use the other arm.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p01"
+     ]
+    },
+    {
+     "text": "Explain why the IV is needed and what will happen. Ask about latex and skin-cleaner allergy.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p02",
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p04"
+     ]
+    },
+    {
+     "text": "Use clean technique for starting the IV, tubing changes and site care. Label tubing and bags with date and time, and change on schedule.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p03"
+     ]
+    },
+    {
+     "text": "At each check, compare the pump with the order: fluid, rate and volume left. Only the client presses a patient-controlled analgesia button.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p05"
+     ]
+    },
+    {
+     "text": "Check the site often for swelling, redness, pain, coolness or leaking. Compare with the other arm. Check that the line flushes easily.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p06"
+     ]
+    },
+    {
+     "text": "Evaluate the response: is the fluid helping? Check intake and output, weight, vital signs and signs of fluid overload, such as swelling.",
+     "points": [
+      "pharmacological-parenteral--parenteral-intravenous-therapies--p07"
+     ]
+    }
+   ],
+   "priorityRule": "If the site is red, swollen, painful or leaking, stop the infusion first. Then assess and act.",
+   "traps": [
+    "Continuing to infuse into a swollen, painful site because the pump is not alarming.",
+    "Choosing the arm with a dialysis fistula or the side of breast surgery.",
+    "Raising the rate to catch up when an infusion is behind."
+   ],
+   "compareTable": {
+    "title": "Infiltration or phlebitis?",
+    "columns": [
+     "Infiltration",
+     "Phlebitis"
+    ],
+    "rows": [
+     [
+      "Fluid leaks into the tissue",
+      "The vein is irritated and inflamed"
+     ],
+     [
+      "Site cool, pale, swollen or tight",
+      "Red, warm and tender along the vein"
+     ],
+     [
+      "Stop the infusion, remove the IV, tell the provider",
+      "Stop the infusion, remove the IV, tell the provider"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-pharmacological-parenteral--pharmacological-pain-management",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+   "summary": "Pain is what the client says it is. Assess before and after you give any pain drug. Choose the safest drug that works, in a dose that suits the client's age and condition. Opioids and other controlled drugs need extra care.",
+   "keyPoints": [
+    {
+     "text": "Before a PRN pain drug, ask where the pain is, how bad it is and what it feels like. Use the client's own rating.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p01"
+     ]
+    },
+    {
+     "text": "Check when the last dose was given, and the safe time between doses, before you give another.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p01"
+     ]
+    },
+    {
+     "text": "Check the drug and dose suit the client's age and weight. Take extra care in older adults, children and pregnancy.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p02"
+     ]
+    },
+    {
+     "text": "Before an opioid, check breathing rate and alertness. If the client is very sleepy or breathing slowly, hold the drug and call.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p03"
+     ]
+    },
+    {
+     "text": "Opioids cause constipation and sleepiness. Plan bowel care and fall precautions, and teach the client not to mix them with alcohol.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p03"
+     ]
+    },
+    {
+     "text": "Controlled drugs are locked up and counted with another nurse. Any waste is witnessed and written down.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p04"
+     ]
+    },
+    {
+     "text": "Reassess pain at the expected time. Document the score, the response and any side effects. Tell the provider if the drug is not helping.",
+     "points": [
+      "pharmacological-parenteral--pharmacological-pain-management--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Assess pain and breathing before an opioid. If breathing is slow or the client is hard to wake, hold the drug and act first.",
+   "traps": [
+    "Giving an opioid without checking breathing rate and alertness first.",
+    "Doubting the pain because the client looks calm. Use the client's report.",
+    "Giving the drug and not going back to check if it worked."
+   ],
+   "compareTable": {
+    "title": "Pain drugs: key points",
+    "columns": [
+     "Drug",
+     "Check before",
+     "Watch after"
+    ],
+    "rows": [
+     [
+      "Opioid",
+      "Breathing rate and alertness",
+      "Slow breathing; naloxone reverses an opioid"
+     ],
+     [
+      "NSAID",
+      "Stomach, kidney or bleeding problems",
+      "Stomach pain, black stools"
+     ],
+     [
+      "Acetaminophen",
+      "Liver problems; total from all products",
+      "Liver harm; acetylcysteine for overdose"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "Rules for controlled drugs (who may order, count and waste them) differ by country, province and facility. Follow your college and facility policy.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts, the table and the wording. The Canada note is about rules that differ."
+  },
+  {
+   "id": "les-pharmacological-parenteral--total-parenteral-nutrition",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--total-parenteral-nutrition",
+   "summary": "TPN is a rich liquid food given into a large vein. It is used when the gut cannot be used. It needs a central line and strict clean technique. Watch the blood glucose, fluids and signs of infection.",
+   "keyPoints": [
+    {
+     "text": "Explain why TPN is needed and what to expect. Teach the client to report fever, chills, a red site or shortness of breath.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p02"
+     ]
+    },
+    {
+     "text": "TPN is given through a central line. Use strict aseptic technique. Do not give drugs or draw blood through its line unless policy says.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p03"
+     ]
+    },
+    {
+     "text": "Use an infusion pump at the ordered rate. Never speed up a late bag to catch up. Change the bag and tubing on schedule.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p03",
+      "pharmacological-parenteral--total-parenteral-nutrition--p05"
+     ]
+    },
+    {
+     "text": "Check the bag against the order before hanging it, and look for cloudiness or leaks. Work out the mL per hour from the order.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p04",
+      "pharmacological-parenteral--total-parenteral-nutrition--p05"
+     ]
+    },
+    {
+     "text": "Watch for high blood glucose, especially in the first days: thirst, passing a lot of urine, confusion. Check glucose as ordered.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p01"
+     ]
+    },
+    {
+     "text": "Do not stop TPN suddenly. This can cause low blood glucose. Ask the provider what to hang if the bag runs out.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p01",
+      "pharmacological-parenteral--total-parenteral-nutrition--p05"
+     ]
+    },
+    {
+     "text": "Also watch for fluid overload, electrolyte changes and line infection. Clients with diabetes, or heart, kidney or liver disease, need closer checks.",
+     "points": [
+      "pharmacological-parenteral--total-parenteral-nutrition--p01",
+      "pharmacological-parenteral--total-parenteral-nutrition--p04",
+      "pharmacological-parenteral--total-parenteral-nutrition--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Check the bag against the order and the glucose before hanging TPN. New fever or chills means possible line infection: call the provider.",
+   "traps": [
+    "Speeding up a late TPN bag to catch up.",
+    "Stopping TPN suddenly without a plan.",
+    "Using the TPN line to give other drugs or take blood samples."
+   ],
+   "compareTable": {
+    "title": "Main TPN problems",
+    "columns": [
+     "Problem",
+     "Signs"
+    ],
+    "rows": [
+     [
+      "High blood glucose",
+      "Thirst, passing a lot of urine, confusion"
+     ],
+     [
+      "Too much fluid",
+      "Swelling, shortness of breath, fast weight gain"
+     ],
+     [
+      "Infection",
+      "Fever, chills, red or sore line site"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New pharmacology lesson: please check the facts and the wording."
+  }
+ ]
+}

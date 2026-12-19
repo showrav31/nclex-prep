@@ -1653,6 +1653,8 @@ const V5 = {
     const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
     const LES_FILE = JSON.parse(fs.readFileSync(path.join(root, "data/lessons/management-of-care.json"), "utf8")).lessons;
     const lesOf = tid => LES_FILE.find(l => l.topicId === tid);
+    const LES_ALL = fs.readdirSync(path.join(root, "data/lessons")).filter(f => f.endsWith(".json")).flatMap(f => JSON.parse(fs.readFileSync(path.join(root, "data/lessons", f), "utf8")).lessons), TOT = LES_ALL.length; // every lesson file: the totals count all categories
+    const PHARM = LES_ALL.filter(l => l.categoryId === "pharmacological-parenteral");
     const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
     const seed = { v: 12, setup: true, name: "Les", exam: "2028-07-01", minutes: 30, reports: {}, drills: { units: "si", stats: {}, kinds: {}, keep: {} }, mistakes: { "q-keep-me": { topic: T.adv, stem: "kept", rationale: "kept", first: "2026-11-20", last: "2026-11-20", n: 1, why: "", fixed: false } }, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } };
     const { ctx, p } = await page(seed);
@@ -1664,8 +1666,8 @@ const V5 = {
     // the lists
     await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#cats .card");
     await p.evaluate(() => document.getElementById("c-management-of-care").classList.add("open"));
-    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 0 of 16") && !(await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read"), "the Management of Care card says 'Lessons read: 0 of 16'; categories without lessons say nothing");
-    check((await p.textContent("#p-management-of-care")).includes("lessons 0/16") && (await p.textContent("#synTop")).includes("Lessons read: 0 of 16"), "the progress map and the syllabus summary show the lessons count");
+    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 0 of 16") && !(await p.textContent("#c-health-promotion")).includes("Lessons read") && (await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read: 0 of " + PHARM.length), "each category with lessons says 'Lessons read: 0 of N' (Management of Care 16); categories without lessons say nothing");
+    check((await p.textContent("#p-management-of-care")).includes("lessons 0/16") && (await p.textContent("#synTop")).includes("Lessons read: 0 of " + TOT), "the progress map and the syllabus summary show the lessons count");
     check((await p.textContent("#c-management-of-care .topic")).includes("lesson") && await noSideScroll(p), "each topic row says it has a lesson, and nothing scrolls sideways");
 
     // a topic page: the card at the top
@@ -1684,7 +1686,7 @@ const V5 = {
     check((await p.textContent("#sheetBody")).includes("Waiting for a clinical check") || (await p.textContent("#sheetBody")).includes("provincial rules may differ"), "a lesson that is not yet reviewed shows its review note (clinical or regional)");
     await p.click("#lessonHead"); check(await p.$eval("#lessonBody", e => e.hidden) && (await p.textContent("#lessonGo")).includes("Read ✓"), "tapping the card again hides it, and it keeps its 'Read ✓' mark");
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
-    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 1 of 16") && (await p.textContent("#p-management-of-care")).includes("lessons 1/16") && (await p.textContent("#synTop")).includes("Lessons read: 1 of 16"), "after reading one lesson every list says 'Lessons read: 1 of 16'");
+    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 1 of 16") && (await p.textContent("#p-management-of-care")).includes("lessons 1/16") && (await p.textContent("#synTop")).includes("Lessons read: 1 of " + TOT), "after reading one lesson every list says 'Lessons read: 1 of 16' (the syllabus summary counts every category)");
 
     // a table: delegation
     await p.evaluate(t => openTopic(t), T.delegation); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
@@ -1736,12 +1738,22 @@ const V5 = {
     const dq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); if (!q) return null; runQuiz([q], { topic: t }); return JSON.parse(JSON.stringify(q)); }, T.asepsis);
     if (dq) { await p.waitForSelector("#quiz .opt"); await p.click(`#quiz .opt >> nth=${dq.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); check(!(await p.$("#quiz .lessonbtn")), "a topic in a category without lessons has no 'Read the lesson' button"); }
 
+    // a pharmacology lesson: its 3-column table of high-risk drugs fits a 360px phone
+    await p.evaluate(t => openTopic(t), T.medAdmin); await p.waitForSelector("#tpLesson");
+    await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+    const ma = PHARM.find(l => l.topicId === T.medAdmin);
+    check((await p.textContent("#lessonBody")).includes(ma.summary.slice(0, 40)) && (await p.$$("#lessonBody .lkp >> nth=0 >> li")).length === ma.keyPoints.length && (await p.textContent("#sheetBody")).includes("Waiting for a clinical check"), "a pharmacology lesson opens, and it shows 'Waiting for a clinical check'");
+    await p.click("#lessonBody details:nth-of-type(2) summary");
+    check((await p.$$("#lessonBody .ltab th")).length === 3 && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.textContent("#lessonBody .ltab")).includes("Protamine sulfate"), "the 3-column table of high-risk drugs fits a 360px phone");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    check((await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read: 1 of " + PHARM.length), "reading it counts in the Pharmacological and Parenteral card");
+
     // a topic without a lesson, and the Progress screen
-    await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), T.dose); await p.waitForSelector("#tpPoints");
+    await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), T.dev); await p.waitForSelector("#tpPoints");
     check(!(await p.$("#tpLesson")), "a topic in a category without lessons has no lesson card");
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     await p.goto(U + "#progress"); await p.waitForSelector("#pLessons:not([hidden])");
-    check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("2/16") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (2 of 16 read)");
+    check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("3/" + TOT) && (await p.textContent("#pLessons")).includes("of " + PHARM.length + " lessons") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (3 read, one line per category)");
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.close();
   }

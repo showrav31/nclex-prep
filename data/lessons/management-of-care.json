@@ -180,46 +180,59 @@
       "management-of-care--assignment-delegation-and-supervision--p05",
       "management-of-care--assignment-delegation-and-supervision--p09"
      ]
+    },
+    {
+     "text": "A practical nurse (LPN or RPN) may reinforce teaching the RN gave, within college rules and facility policy. The RN keeps the plan.",
+     "points": [
+      "management-of-care--assignment-delegation-and-supervision--p02"
+     ],
+     "regional": true
     }
    ],
-   "priorityRule": "Assessment, teaching, care planning and evaluation stay with the RN. Delegate only routine tasks for stable clients.",
+   "priorityRule": "The RN does the first assessment, the first teaching, the care plan and the evaluation. Delegate only routine tasks for stable clients.",
    "traps": [
-    "Delegating assessment, teaching, or the care of an unstable client.",
+    "Delegating assessment, first teaching, or the care of an unstable client.",
     "Handing off the task but not the responsibility. The RN must still check the result.",
-    "Giving the task to the most experienced person without checking that it is in their scope."
+    "Choosing the most experienced person without checking their scope."
    ],
    "compareTable": {
     "title": "Who can do what",
+    "regional": true,
     "columns": [
-     "Often can be delegated to trained assistive staff",
+     "Often a trained care aide",
+     "Often a practical nurse (LPN/RPN), stable clients",
      "Stays with the RN"
     ],
     "rows": [
      [
       "Vital signs for a stable client",
+      "Focused checks",
       "First assessment of a client"
      ],
      [
-      "Bathing, mouth care and positioning",
-      "Client teaching"
+      "Bathing, mouth care, positioning",
+      "Routine care and medicines, per scope",
+      "First teaching and checking what the client learned"
      ],
      [
       "Helping a client walk",
+      "Reinforcing teaching already given",
       "Making and updating the care plan"
      ],
      [
       "Recording intake and output",
+      "Reporting changes to the RN",
       "Care of an unstable client"
      ]
     ]
    },
    "canadaNote": {
-    "text": "In Canada, who may do what differs by province and territory (RN, LPN or RPN, and unregulated care providers). Check the rules of your regulatory college and your facility.",
+    "text": "Scope of practice differs by province, territory and country. Check your regulatory college's rules and your facility's policy.",
     "regional": true
    },
    "needsReview": true,
    "reviewKind": "regional",
-   "reviewNote": "Scope of practice for LPN/RPN and care aides differs by Canadian province. Please check the table and the Canadian note."
+   "reviewNote": "Scope of practice for practical nurses and care aides differs by province, territory and country. Please check the table, the practical nurse key point and the Canadian note."
   },
   {
    "id": "les-management-of-care--case-management",
@@ -545,7 +558,8 @@
      "text": "Use only approved terms and abbreviations. Avoid any abbreviation on your facility's do-not-use list.",
      "points": [
       "management-of-care--continuity-of-care--p03"
-     ]
+     ],
+     "regional": true
     },
     {
      "text": "To admit, transfer or discharge a client safely, check the orders, confirm identity, update the record, send the papers and tell the receiving team.",
@@ -570,8 +584,12 @@
     "text": "Situation, Background, Assessment, Recommendation. A clear order for giving report."
    },
    "needsReview": true,
-   "reviewKind": "clinical",
-   "reviewNote": "New lesson: please check the facts and the wording."
+   "reviewKind": "regional",
+   "reviewNote": "The do-not-use abbreviation list differs between US and Canadian sources and facilities. Please check the abbreviation key point and the Canadian note.",
+   "canadaNote": {
+    "text": "Do-not-use abbreviation lists differ by country and by facility. US lists are not the same as Canadian lists. Follow your own facility's list.",
+    "regional": true
+   }
   },
   {
    "id": "les-management-of-care--establishing-priorities",
@@ -740,10 +758,17 @@
      ]
     },
     {
-     "text": "A client can take back consent at any time before the procedure.",
+     "text": "A client can withdraw consent at any time, even after signing or during care. Respect it, keep the client safe, and tell the provider.",
      "points": [
       "management-of-care--informed-consent--p03"
      ]
+    },
+    {
+     "text": "In a life-threatening emergency, if the client cannot consent and no decision-maker is available, care to save life can go ahead.",
+     "points": [
+      "management-of-care--informed-consent--p01"
+     ],
+     "regional": true
     }
    ],
    "priorityRule": "Get consent before the procedure, and before sedating or pain medicine that could cloud thinking.",
@@ -774,12 +799,12 @@
     ]
    },
    "canadaNote": {
-    "text": "In Canada, who can act as the substitute decision-maker, and the age when a young person can consent, differ by province and territory. Follow your facility's policy.",
+    "text": "In Canada, who can act as the substitute decision-maker, the age when a young person can consent, and the rules for emergency care differ by province and territory. Follow your facility's policy.",
     "regional": true
    },
    "needsReview": true,
    "reviewKind": "regional",
-   "reviewNote": "Substitute decision-makers and the age of consent differ across Canadian provinces. Please check the Canadian note."
+   "reviewNote": "Substitute decision-makers, the age of consent and the emergency exception differ across provinces, territories and countries. Please check the Canadian note and the emergency key point."
   },
   {
    "id": "les-management-of-care--information-technology",

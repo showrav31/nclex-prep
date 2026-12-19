@@ -6,7 +6,7 @@
    Reports on lessons use the same system as questions (reportTarget kind "l", id "les-<topicId>", js/reports.js).
    A lesson starts with needsReview: true; only tests/import-review.js adds reviewed: {verdict: "OK", date}. */
 
-const LESSON_FILES = { "management-of-care": "lessons/management-of-care" };
+const LESSON_FILES = { "management-of-care": "lessons/management-of-care", "pharmacological-parenteral": "lessons/pharmacological-parenteral" };
 const LES = {};  // categoryId -> {state: "loading" | "ready" | "error", byTopic: {topicId: lesson}, byId: {lessonId: lesson}}
 
 const lessonCatOf = tid => TOPIC[tid] && LESSON_FILES[TOPIC[tid].cat] ? TOPIC[tid].cat : "";
@@ -44,16 +44,18 @@ const lessonTop = l => reviewedOk(l) ? `<div class="revok" title="Checked by a r
   : `<div class="qreview">⚠️ Waiting for a clinical check. Treat this lesson with care.</div>`;
 const lessonEnd = l => !reviewedOk(l) && l.needsReview && l.reviewKind !== "regional" ? `<p class="note">⚠️ This lesson is waiting for a clinical check.</p>` : "";
 
+/* a part of a lesson that differs by province, territory or country (keyPoints[].regional, compareTable.regional) */
+const regionalPill = ` <span class="pill reg" title="This part differs by province, territory or country">regional</span>`;
 function lessonHtml(l) {
   const tab = l.compareTable;
   return `${lessonTop(l)}${reportBadge(l.id)}
     <p class="lsum">${fmt(l.summary)}</p>
     <h5 class="lh">Key points</h5>
-    <ul class="lkp">${l.keyPoints.map(k => `<li>${fmt(k.text)}</li>`).join("")}</ul>
+    <ul class="lkp">${l.keyPoints.map(k => `<li>${fmt(k.text)}${k.regional ? regionalPill : ""}</li>`).join("")}</ul>
     ${l.priorityRule ? `<div class="lprio"><b>What comes first?</b> ${fmt(l.priorityRule)}</div>` : ""}
     ${l.mnemonic ? `<div class="lmn"><b>${esc(l.mnemonic.name)}</b> ${fmt(l.mnemonic.text)}</div>` : ""}
     ${l.traps.length ? `<details class="item ldet"><summary><b>Common traps (${l.traps.length})</b></summary><ul class="lkp">${l.traps.map(t => `<li>${fmt(t)}</li>`).join("")}</ul></details>` : ""}
-    ${tab ? `<details class="item ldet"><summary><b>${esc(tab.title)}</b></summary><div class="ltabwrap"><table class="ltab"><thead><tr>${tab.columns.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${tab.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>` : ""}
+    ${tab ? `<details class="item ldet"><summary><b>${esc(tab.title)}</b>${tab.regional ? regionalPill : ""}</summary><div class="ltabwrap"><table class="ltab"><thead><tr>${tab.columns.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${tab.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>` : ""}
     ${l.canadaNote ? `<div class="lcan"><span class="pill">regional</span> <b>Canada note.</b> ${fmt(l.canadaNote.text)}</div>` : ""}
     ${lessonEnd(l)}
     <div class="repbar"><button type="button" class="linkbtn" onclick="reportLesson('${esc(l.id)}')">⚑ ${isReported(l.id) ? "Report another problem" : "Report a problem with this lesson"}</button></div>`;
