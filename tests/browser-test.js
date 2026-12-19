@@ -1748,12 +1748,23 @@ const V5 = {
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     check((await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read: 1 of " + PHARM.length), "reading it counts in the Pharmacological and Parenteral card");
 
+    // a physiological adaptation lesson: the 6-row fluid table and the rhythm table fit the phone
+    const PHYS = LES_ALL.filter(l => l.categoryId === "physiological-adaptation");
+    check((await p.textContent("#c-physiological-adaptation")).includes("Lessons read: 0 of " + PHYS.length), "the Physiological Adaptation card says 'Lessons read: 0 of " + PHYS.length + "'");
+    for (const tid of [T.fluid, "physiological-adaptation--hemodynamics"]) {
+      await p.evaluate(t => openTopic(t), tid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      const pl = PHYS.find(l => l.topicId === tid);
+      await p.click("#lessonBody details:last-of-type summary");
+      check((await p.$$("#lessonBody .lkp >> nth=0 >> li")).length === pl.keyPoints.length && (await p.$$("#lessonBody .ltab tr")).length === pl.compareTable.rows.length + 1 && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "a physiological adaptation lesson opens and its table fits 360px (" + tid.split("--")[1] + ")");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    }
+
     // a topic without a lesson, and the Progress screen
     await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), T.dev); await p.waitForSelector("#tpPoints");
     check(!(await p.$("#tpLesson")), "a topic in a category without lessons has no lesson card");
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     await p.goto(U + "#progress"); await p.waitForSelector("#pLessons:not([hidden])");
-    check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("3/" + TOT) && (await p.textContent("#pLessons")).includes("of " + PHARM.length + " lessons") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (3 read, one line per category)");
+    check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("5/" + TOT) && (await p.textContent("#pLessons")).includes("of " + PHARM.length + " lessons") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (5 read, one line per category)");
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.close();
   }

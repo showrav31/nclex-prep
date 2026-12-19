@@ -1,0 +1,600 @@
+{
+ "categoryId": "physiological-adaptation",
+ "lessons": [
+  {
+   "id": "les-physiological-adaptation--alterations-in-body-systems",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--alterations-in-body-systems",
+   "summary": "When a body system is ill, the whole client adapts. Check the client's coping and recovery. Care often includes tubes, drains, airway care and wounds. Set goals, teach, and check the results.",
+   "keyPoints": [
+    {
+     "text": "Assess how the client is coping and recovering. Set goals together, teach how to manage long-term illness, and check if goals are met.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p01",
+      "physiological-adaptation--alterations-in-body-systems--p06",
+      "physiological-adaptation--alterations-in-body-systems--p07",
+      "physiological-adaptation--alterations-in-body-systems--p19",
+      "physiological-adaptation--alterations-in-body-systems--p29"
+     ]
+    },
+    {
+     "text": "Know infection signs, incubation period and the right isolation. Check wounds for redness, warmth, swelling and pus. Judge response to treatment.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p05",
+      "physiological-adaptation--alterations-in-body-systems--p13",
+      "physiological-adaptation--alterations-in-body-systems--p22",
+      "physiological-adaptation--alterations-in-body-systems--p30"
+     ]
+    },
+    {
+     "text": "Check drains and tubes for amount, color and flow. Keep systems closed. Care for dialysis, ostomy and pressure monitors cleanly. Help with procedures.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p02",
+      "physiological-adaptation--alterations-in-body-systems--p08",
+      "physiological-adaptation--alterations-in-body-systems--p14",
+      "physiological-adaptation--alterations-in-body-systems--p15",
+      "physiological-adaptation--alterations-in-body-systems--p16",
+      "physiological-adaptation--alterations-in-body-systems--p20"
+     ]
+    },
+    {
+     "text": "Ventilator care: check settings, alarms, secretions and mouth care. Suction only when needed, with clean technique. Help with deep breathing, spirometry and chest physiotherapy.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p12",
+      "physiological-adaptation--alterations-in-body-systems--p17",
+      "physiological-adaptation--alterations-in-body-systems--p23"
+     ]
+    },
+    {
+     "text": "After surgery, check airway, breathing, pain, vital signs, wound and drains. Change dressings with clean technique. Staples or stitches come out only on order.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p18",
+      "physiological-adaptation--alterations-in-body-systems--p26",
+      "physiological-adaptation--alterations-in-body-systems--p27",
+      "physiological-adaptation--alterations-in-body-systems--p28"
+     ]
+    },
+    {
+     "text": "Seizure: protect the head, time it, nothing in the mouth. Raised brain pressure: headache, vomiting, less alertness. In pregnancy, report bleeding or severe headache.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p21",
+      "physiological-adaptation--alterations-in-body-systems--p25",
+      "physiological-adaptation--alterations-in-body-systems--p04",
+      "physiological-adaptation--alterations-in-body-systems--p24"
+     ]
+    },
+    {
+     "text": "Radiation: protect the skin, avoid sun, plan small meals, watch burns and response. Phototherapy: shield the baby's eyes. Keep body temperature in range.",
+     "points": [
+      "physiological-adaptation--alterations-in-body-systems--p03",
+      "physiological-adaptation--alterations-in-body-systems--p09",
+      "physiological-adaptation--alterations-in-body-systems--p10",
+      "physiological-adaptation--alterations-in-body-systems--p11",
+      "physiological-adaptation--alterations-in-body-systems--p31"
+     ]
+    }
+   ],
+   "priorityRule": "Airway, breathing and circulation first, then brain changes, then comfort and routine care. A sudden change comes before a stable, known problem.",
+   "traps": [
+    "Putting something in a seizing client's mouth, or holding the client down.",
+    "Missing a change in alertness. It is the earliest sign of rising pressure in the brain.",
+    "Removing staples or stitches without an order and without the right policy."
+   ],
+   "compareTable": {
+    "title": "Tubes and drains: key checks",
+    "columns": [
+     "Tube",
+     "Check each shift"
+    ],
+    "rows": [
+     [
+      "Chest tube",
+      "Drainage amount and color, air bubbles, system upright and below the chest"
+     ],
+     [
+      "Surgical wound drain",
+      "Amount, color and smell of drainage; bulb compressed; tube secure"
+     ],
+     [
+      "Urinary catheter",
+      "Urine amount and color; bag below the bladder; tubing not kinked"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "Which infectious diseases must be reported, and who may remove sutures or staples, differ by province and territory. Follow public health rules and your facility's policy.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording. This is a broad topic; the lesson is an overview."
+  },
+  {
+   "id": "les-physiological-adaptation--fluid-and-electrolyte-imbalances",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--fluid-and-electrolyte-imbalances",
+   "summary": "Fluid and electrolyte problems change how the body works. Learn the signs of too little and too much fluid. Know which electrolytes affect the heart, muscles and brain. Treat the cause and check the response.",
+   "keyPoints": [
+    {
+     "text": "Too little fluid: thirst, dry mouth, fast weak pulse, low blood pressure, and dark urine in a small amount.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p01"
+     ]
+    },
+    {
+     "text": "Too much fluid: swelling, fast weight gain, crackles in the lungs, shortness of breath and a bounding pulse.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p01"
+     ]
+    },
+    {
+     "text": "Water follows sodium. Low or high sodium changes the brain first, with confusion, headache or seizure.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p02"
+     ]
+    },
+    {
+     "text": "Potassium and calcium affect the heart and muscles. Too low or too high can cause weakness and dangerous rhythms.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p02"
+     ]
+    },
+    {
+     "text": "Manage care: weigh daily, record intake and output, check vital signs and labs, and give fluids or electrolytes only as ordered.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p03"
+     ]
+    },
+    {
+     "text": "IV potassium must be diluted and given by pump, never by push. Check urine output before giving potassium.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p03"
+     ]
+    },
+    {
+     "text": "Evaluate: are the signs better? Look at weight, urine output, vital signs, mental status and repeat labs.",
+     "points": [
+      "physiological-adaptation--fluid-and-electrolyte-imbalances--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Treat the client, not only the lab value. Dangerous rhythms, seizures and breathing trouble come first.",
+   "traps": [
+    "Giving IV potassium fast or undiluted.",
+    "Treating the lab number and not the client's rhythm, breathing and mental status.",
+    "Giving a large amount of fluid quickly to a client with heart or kidney disease."
+   ],
+   "compareTable": {
+    "title": "Too little or too much fluid?",
+    "columns": [
+     "Too little",
+     "Too much"
+    ],
+    "rows": [
+     [
+      "Dry mouth and skin",
+      "Swelling"
+     ],
+     [
+      "Weak, fast pulse",
+      "Bounding pulse"
+     ],
+     [
+      "Low blood pressure",
+      "High blood pressure"
+     ],
+     [
+      "Clear lungs",
+      "Crackles in the lungs"
+     ],
+     [
+      "Weight falls",
+      "Weight rises"
+     ],
+     [
+      "Dark urine, small amount",
+      "Shortness of breath"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "Canadian labs report most results in SI units (such as mmol/L). US sources often use mg/dL or mEq/L. Check the unit before you compare a value.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+  },
+  {
+   "id": "les-physiological-adaptation--hemodynamics",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--hemodynamics",
+   "summary": "Hemodynamics is how well blood moves through the body. The heart must pump enough blood to feed the organs. Watch pulses, blood pressure, skin color, urine output and alertness. Act fast on a dangerous rhythm or low output.",
+   "keyPoints": [
+    {
+     "text": "Low cardiac output: weak pulses, low blood pressure, cool pale or blue skin, slow capillary refill, little urine and confusion.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p01"
+     ]
+    },
+    {
+     "text": "Teach rest and pacing. Watch perfusion, bleeding and clotting: pulses, skin color, bruising, and a swollen painful limb.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p04",
+      "physiological-adaptation--hemodynamics--p10"
+     ]
+    },
+    {
+     "text": "Read the strip: rate, regular or not, and beat shape. Ventricular tachycardia and ventricular fibrillation are life-threatening.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p02"
+     ]
+    },
+    {
+     "text": "On telemetry, check the client before the monitor. For a dangerous rhythm, follow the protocol and call for help.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p05",
+      "physiological-adaptation--hemodynamics--p08"
+     ]
+    },
+    {
+     "text": "Pressure monitors (central venous, pulmonary artery) show fluid status. With an arterial line, never give drugs through it; check limb color, warmth and pulse.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p03",
+      "physiological-adaptation--hemodynamics--p06"
+     ]
+    },
+    {
+     "text": "Pacemaker: check pulse and paced beats. Teach the client to carry a device card and report dizziness, fainting or a slow pulse.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p07"
+     ]
+    },
+    {
+     "text": "Dialysis: check the access site, weigh before and after, and watch blood pressure. Never use a fistula arm for blood pressure or needles.",
+     "points": [
+      "physiological-adaptation--hemodynamics--p09"
+     ]
+    }
+   ],
+   "priorityRule": "Airway, breathing, circulation. A new dangerous rhythm, or a drop in blood pressure with a change in alertness, is treated first.",
+   "traps": [
+    "Treating the monitor and not the client. Look at the client before you silence an alarm.",
+    "Using the arm with a dialysis fistula for blood pressure or blood tests.",
+    "Giving drugs through an arterial line."
+   ],
+   "mnemonic": {
+    "name": "ABC",
+    "text": "Airway, Breathing, Circulation."
+   },
+   "compareTable": {
+    "title": "Rhythms to know",
+    "columns": [
+     "Rhythm",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "Ventricular tachycardia",
+      "Check for a pulse. No pulse: start CPR and defibrillate"
+     ],
+     [
+      "Ventricular fibrillation",
+      "No pulse: start CPR and defibrillate at once"
+     ],
+     [
+      "Atrial fibrillation",
+      "Irregular and often fast; raises the risk of clots and stroke"
+     ],
+     [
+      "Sinus bradycardia",
+      "Slow rhythm; act if the client has dizziness or weakness"
+     ],
+     [
+      "Premature ventricular contractions",
+      "Early extra beats; report if frequent or the client has symptoms"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+  },
+  {
+   "id": "les-physiological-adaptation--illness-management",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--illness-management",
+   "summary": "Illness management helps a client get better or live well with a long-term illness. Find problems early and report urgent changes. Teach clearly, and check if the plan works. Breathing problems come first.",
+   "keyPoints": [
+    {
+     "text": "Report at once: trouble breathing, chest pain, a sudden change in alertness, low blood pressure, bleeding, or a fast change in any vital sign.",
+     "points": [
+      "physiological-adaptation--illness-management--p01"
+     ]
+    },
+    {
+     "text": "Use what you know about the disease to predict problems. Plan care to prevent them, and support recovery with rest, nutrition, mobility and comfort.",
+     "points": [
+      "physiological-adaptation--illness-management--p02",
+      "physiological-adaptation--illness-management--p05"
+     ]
+    },
+    {
+     "text": "For breathing trouble, sit the client up, check oxygen level, rate and effort, and give oxygen as ordered. Call if it worsens.",
+     "points": [
+      "physiological-adaptation--illness-management--p08"
+     ]
+    },
+    {
+     "text": "Teach in plain words and use teach-back. Cover the disease, the medicines, warning signs, diet and activity, and when to call.",
+     "points": [
+      "physiological-adaptation--illness-management--p03",
+      "physiological-adaptation--illness-management--p04"
+     ]
+    },
+    {
+     "text": "Plan for home: arrange follow-up, equipment and community help. Check if the plan works by looking at symptoms, tests and the client's goals.",
+     "points": [
+      "physiological-adaptation--illness-management--p07",
+      "physiological-adaptation--illness-management--p09"
+     ]
+    },
+    {
+     "text": "Gastric lavage is done only on an order. Protect the airway, place the client on the left side, and confirm tube placement first.",
+     "points": [
+      "physiological-adaptation--illness-management--p06"
+     ]
+    }
+   ],
+   "priorityRule": "Airway, breathing and circulation first. Then report urgent changes. Teaching comes after the client is stable.",
+   "traps": [
+    "Starting a long teaching session with a client who is short of breath or in pain.",
+    "Waiting until the end of the shift to report a new change.",
+    "Teaching in medical words the client does not understand. Check understanding with teach-back."
+   ],
+   "compareTable": {
+    "title": "Report now, or later?",
+    "columns": [
+     "Report now",
+     "Can wait for the routine report"
+    ],
+    "rows": [
+     [
+      "Sudden breathlessness or chest pain",
+      "Mild, expected pain that eases with the usual drug"
+     ],
+     [
+      "New confusion or hard to wake",
+      "A stable problem the team already knows"
+     ],
+     [
+      "Bleeding that does not stop",
+      "A routine question about diet or visiting"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+  },
+  {
+   "id": "les-physiological-adaptation--medical-emergencies",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--medical-emergencies",
+   "summary": "In an emergency, act in order and act fast. Check airway, breathing and circulation first. Call for help early. Explain what you are doing, then document the response.",
+   "keyPoints": [
+    {
+     "text": "Start with ABC: open the airway, check breathing, check pulse and bleeding. Start CPR or other emergency care as your protocol says.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p02",
+      "physiological-adaptation--medical-emergencies--p05"
+     ]
+    },
+    {
+     "text": "Call for help early: the rapid response team or code team. Then tell the provider what you see and what you did, using SBAR.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p04"
+     ]
+    },
+    {
+     "text": "Speak calmly and explain each step in simple words, even if the client seems unaware. Keep the family informed if the client agrees.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p03"
+     ]
+    },
+    {
+     "text": "If a wound opens, cover it with sterile saline-soaked gauze, keep the client in bed with knees bent, and call the provider at once.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p06"
+     ]
+    },
+    {
+     "text": "Think about why it is happening. In shock, blood flow to the organs is low: fast pulse, low blood pressure, pale cool skin, confusion.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p01"
+     ]
+    },
+    {
+     "text": "Check the response: is breathing back, is there a pulse, is bleeding controlled? Record what you did, the times and the response.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p07"
+     ]
+    }
+   ],
+   "priorityRule": "Airway, breathing, circulation. Call for help early. Treat what kills fastest first.",
+   "traps": [
+    "Pushing exposed organs back into a wound. Cover them with moist sterile gauze.",
+    "Calling for help only after you have tried everything yourself.",
+    "Giving food or drink to a client with signs of a stroke."
+   ],
+   "mnemonic": {
+    "name": "ABC",
+    "text": "Airway, Breathing, Circulation."
+   },
+   "compareTable": {
+    "title": "First actions in common emergencies",
+    "columns": [
+     "Emergency",
+     "First action"
+    ],
+    "rows": [
+     [
+      "Choking, cannot speak or breathe",
+      "Abdominal thrusts (back blows and chest thrusts for an infant)"
+     ],
+     [
+      "Severe bleeding",
+      "Direct pressure on the wound; call for help"
+     ],
+     [
+      "Severe allergic reaction",
+      "Epinephrine as ordered or by protocol; airway; call for help"
+     ],
+     [
+      "Cardiac arrest",
+      "Call for help, start CPR, attach the defibrillator and follow its advice"
+     ],
+     [
+      "Stroke: FAST (Face, Arms, Speech, Time)",
+      "Note the time last seen well; call for help; nothing by mouth"
+     ],
+     [
+      "Seizure",
+      "Protect the head, time it, nothing in the mouth"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+  },
+  {
+   "id": "les-physiological-adaptation--pathophysiology",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--pathophysiology",
+   "summary": "Pathophysiology explains what goes wrong in the body when a client is ill. When you know why signs appear, you can predict what comes next. Use this to choose the right action.",
+   "keyPoints": [
+    {
+     "text": "Injury and repair: the body responds to damage with inflammation (redness, heat, swelling, pain), then heals. Too much or long-lasting inflammation harms tissue.",
+     "points": [
+      "physiological-adaptation--pathophysiology--p02"
+     ]
+    },
+    {
+     "text": "Immunity: white blood cells and antibodies defend the body. An overactive response can cause allergy. A weak one lets infection spread.",
+     "points": [
+      "physiological-adaptation--pathophysiology--p02"
+     ]
+    },
+    {
+     "text": "Cells need oxygen and blood flow. When blood flow falls, cells weaken and die. Learn which organs are hurt first.",
+     "points": [
+      "physiological-adaptation--pathophysiology--p02"
+     ]
+    },
+    {
+     "text": "Link each disease to its main change. In heart failure, the heart pumps poorly, so fluid backs up into the lungs and body.",
+     "points": [
+      "physiological-adaptation--pathophysiology--p01"
+     ]
+    },
+    {
+     "text": "Acute problems start fast and need quick action. Chronic problems last long and need steady self-care and teaching.",
+     "points": [
+      "physiological-adaptation--pathophysiology--p01"
+     ]
+    },
+    {
+     "text": "Use the pattern: cause, change in the body, what you see, what you do. Choose actions that reverse or protect against the change.",
+     "points": [
+      "physiological-adaptation--pathophysiology--p01",
+      "physiological-adaptation--pathophysiology--p02"
+     ]
+    }
+   ],
+   "traps": [
+    "Memorizing signs without knowing why they happen. An unusual picture will then confuse you.",
+    "Treating a sign, such as fever, and forgetting its cause.",
+    "Thinking mild swelling after surgery is always an infection. Some swelling is part of healing."
+   ],
+   "compareTable": {
+    "title": "Acute or chronic?",
+    "columns": [
+     "Acute",
+     "Chronic"
+    ],
+    "rows": [
+     [
+      "Starts suddenly",
+      "Starts slowly and lasts a long time"
+     ],
+     [
+      "Needs quick action",
+      "Needs steady self-care"
+     ],
+     [
+      "Teach once the client is stable",
+      "Teach in small steps over time"
+     ]
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+  },
+  {
+   "id": "les-physiological-adaptation--unexpected-response-to-therapies",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--unexpected-response-to-therapies",
+   "summary": "A treatment can cause a problem that nobody planned. Watch closely after any new drug, procedure or device. Know the early signs of bleeding, raised brain pressure, infection and allergic reaction. Act fast and tell the provider.",
+   "keyPoints": [
+    {
+     "text": "After a therapy, look for early change: new pain, bleeding, confusion, fever, rash, trouble breathing or a fall in blood pressure.",
+     "points": [
+      "physiological-adaptation--unexpected-response-to-therapies--p01"
+     ]
+    },
+    {
+     "text": "Raised pressure in the brain: headache, vomiting, less alertness and unequal pupils. A slow pulse with high blood pressure is a late sign.",
+     "points": [
+      "physiological-adaptation--unexpected-response-to-therapies--p01"
+     ]
+    },
+    {
+     "text": "Bleeding: fast pulse, falling blood pressure, pale cool skin, restlessness, or growing bleeding or swelling at a site. Press on the site and call.",
+     "points": [
+      "physiological-adaptation--unexpected-response-to-therapies--p01",
+      "physiological-adaptation--unexpected-response-to-therapies--p02"
+     ]
+    },
+    {
+     "text": "Hold the treatment if it may be causing harm. Stay with the client, check airway, breathing and circulation, and tell the provider at once.",
+     "points": [
+      "physiological-adaptation--unexpected-response-to-therapies--p02"
+     ]
+    },
+    {
+     "text": "Report with SBAR: what changed, when, the vital signs and what you did. Follow orders and do not wait to see if it settles.",
+     "points": [
+      "physiological-adaptation--unexpected-response-to-therapies--p02"
+     ]
+    },
+    {
+     "text": "Avoidable problems exist too. A urinary catheter can cause infection, so ask each day if it is still needed and give good hygiene.",
+     "points": [
+      "physiological-adaptation--unexpected-response-to-therapies--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Stop the cause, protect airway and breathing, then call for help. A change after a new therapy is possible harm until proven otherwise.",
+   "traps": [
+    "Waiting to see if a new sign goes away instead of reporting it.",
+    "Assuming a change comes from the illness, not the treatment.",
+    "Restarting the drug or infusion after a reaction without a new order."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+  }
+ ]
+}
