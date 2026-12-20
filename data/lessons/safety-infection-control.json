@@ -5,64 +5,181 @@
    "id": "les-safety-infection-control--accident-error-injury-prevention",
    "categoryId": "safety-infection-control",
    "topicId": "safety-infection-control--accident-error-injury-prevention",
-   "summary": "Most harm to clients can be prevented. Know who is at risk, check the room, and use safe habits every time. Always confirm the right client and the right order first.",
-   "keyPoints": [
+   "summary": "Most harm to clients can be prevented. This lesson has five short sections. Confirm the right client and order first. Then make the room and the people safe.",
+   "sections": [
     {
-     "text": "Use two client identifiers, such as name and date of birth, never the room number. Check allergies and verify every order before you act.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p14",
-      "safety-infection-control--accident-error-injury-prevention--p01",
-      "safety-infection-control--accident-error-injury-prevention--p15",
-      "safety-infection-control--accident-error-injury-prevention--p06"
-     ]
+     "id": "sec-identify",
+     "title": "Right client, right order, allergies",
+     "summary": "Many errors start with the wrong client or an unclear order. Stop and check first.",
+     "keyPoints": [
+      {
+       "text": "Identify the client with two identifiers, such as name and date of birth, before every treatment. Never use the room number.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p14"
+       ]
+      },
+      {
+       "text": "Check that each treatment order is complete, correct and right for this client. If anything is unclear or unsafe, ask the provider first.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p15"
+       ]
+      },
+      {
+       "text": "Take extra care with orders that can cause injury, such as bed rest, a restraint, heat, cold or a diet. Check the client.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p06"
+       ]
+      },
+      {
+       "text": "Ask about allergies at every contact and check the allergy band. If a reaction starts, stop the cause and call for help.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p01"
+       ]
+      }
+     ],
+     "priorityRule": "Right client and right order first. Stop and ask if anything is unclear.",
+     "trap": "Naming the client by the room number or the bed."
     },
     {
-     "text": "Prevent falls: lower and lock the bed, dry the floor, clear the path, and keep the call light in reach. Check the room often.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p02",
-      "safety-infection-control--accident-error-injury-prevention--p09",
-      "safety-infection-control--accident-error-injury-prevention--p10"
-     ]
+     "id": "sec-risk",
+     "title": "Who is at risk",
+     "summary": "Risk is different for each client. Look for reasons a client may fall or be hurt.",
+     "keyPoints": [
+      {
+       "text": "Age and development matter. Toddlers explore and grab, older adults may be unsteady, and confused clients may not see danger.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p04"
+       ]
+      },
+      {
+       "text": "Lifestyle and mental state add risk: alcohol, sedating drugs, poor sleep, confusion and depression.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p04"
+       ]
+      },
+      {
+       "text": "Check the senses: poor sight, poor hearing, numb feet or an unsteady walk. Use glasses and hearing aids, and give clear directions.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p05"
+       ]
+      },
+      {
+       "text": "Place a confused client in a room near the nurses' station. Keep the room simple, calm and well lit.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p13"
+       ]
+      },
+      {
+       "text": "Seizure precautions: keep the bed low, pad rails as policy says, and keep suction and oxygen ready. Show the client how to call.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p12"
+       ]
+      }
+     ],
+     "priorityRule": "Look first at the clients most likely to be hurt: confused, sedated, unsteady, or at risk of seizure.",
+     "trap": "Assuming a quiet, sleepy or sedated client is safe. These clients fall and choke too."
     },
     {
-     "text": "Seizure precautions: keep the bed low, pad rails as policy says, and keep suction and oxygen ready. Show how to call.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p12"
-     ]
+     "id": "sec-room",
+     "title": "A safe room and a way to call",
+     "summary": "Most falls can be prevented. Keep the room safe and give a way to get help.",
+     "keyPoints": [
+      {
+       "text": "Check the care area on each visit: clear floor, no wet spots, working lights, brakes on, and equipment out of the way.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p02"
+       ]
+      },
+      {
+       "text": "Keep the bed low and locked, with side rails as policy says. Use non-slip footwear, and a bed or chair alarm if ordered.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p10"
+       ]
+      },
+      {
+       "text": "Give a way to call: a call light in reach, or a bell or touch pad if needed. Show how it works.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p09"
+       ]
+      },
+      {
+       "text": "Answer calls quickly and round often. Offer toileting, a drink and comfort before the client must get up alone.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p10"
+       ]
+      }
+     ],
+     "priorityRule": "Make the room safe and put the call light in reach before you leave.",
+     "trap": "Leaving the call light out of reach, or raising all the bed rails and calling it safe."
     },
     {
-     "text": "For a confused client, use a room near the nurses' station. Keep it simple, calm and well lit.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p13"
-     ]
+     "id": "sec-staff",
+     "title": "Staff and workplace safety",
+     "summary": "Safe care also needs safe staff. Protect your own body and speak up about hazards.",
+     "keyPoints": [
+      {
+       "text": "Find out what staff know about safety steps, such as fire plans, lifting and sharps. Teach, re-check and fix gaps.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p03"
+       ]
+      },
+      {
+       "text": "Use lifting aids, slide sheets and extra staff for heavy moves. Report and fix hazards such as wet floors and broken equipment.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p08"
+       ]
+      },
+      {
+       "text": "Protect your muscles: change position, stretch the shoulders, neck, arms and hands, and take short breaks. Do not hold one position long.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p11"
+       ]
+      },
+      {
+       "text": "Keep sharps in the box. Report tired or short-staffed shifts and unsafe behavior, and ask for help with a violent client.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Fix or report a danger at once, then tell others. Do not leave a hazard for the next shift.",
+     "trap": "Lifting a client alone when a lift or helper is needed."
     },
     {
-     "text": "Risk rises with age, development, lifestyle, confusion, poor sight, poor hearing and numb feet. Adjust care for each client.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p04",
-      "safety-infection-control--accident-error-injury-prevention--p05"
-     ]
-    },
-    {
-     "text": "Teach clients and staff the safety steps and check they understand. Protect your own back: change position, stretch, and use lifting aids.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p03",
-      "safety-infection-control--accident-error-injury-prevention--p08",
-      "safety-infection-control--accident-error-injury-prevention--p11"
-     ]
-    },
-    {
-     "text": "Use a car seat that fits the child's size and age. Install and use it as its maker and your local law say.",
-     "points": [
-      "safety-infection-control--accident-error-injury-prevention--p07"
-     ]
+     "id": "sec-children",
+     "title": "Children, car seats and teaching",
+     "summary": "Families need clear teaching. The child car seat is one of the most useful safety topics.",
+     "keyPoints": [
+      {
+       "text": "A car seat must suit the child's age and size. Younger children ride rear-facing for as long as the seat allows.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p07",
+        "safety-infection-control--accident-error-injury-prevention--p04"
+       ]
+      },
+      {
+       "text": "Install the seat in the back, tight, as its maker and your local law say. The harness must be snug on the child.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p07"
+       ]
+      },
+      {
+       "text": "Never use a seat that has been in a crash, is too old or has missing parts. Never hold a child on your lap.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p07"
+       ]
+      },
+      {
+       "text": "Show the family how, and ask them to do it themselves. Check the fit at each visit.",
+       "points": [
+        "safety-infection-control--accident-error-injury-prevention--p03",
+        "safety-infection-control--accident-error-injury-prevention--p07"
+       ]
+      }
+     ],
+     "priorityRule": "Teach the biggest danger first: a correct car seat for the very first ride home.",
+     "trap": "Telling parents what to do without letting them show you."
     }
-   ],
-   "priorityRule": "Right client and right order first. Then remove the biggest danger, such as a fall risk or a seizure risk.",
-   "traps": [
-    "Naming the client by the room number or the bed. Always use two identifiers.",
-    "Assuming a quiet, sleepy or sedated client is safe. These clients fall and choke too.",
-    "Leaving the call light out of reach, or raising all the bed rails and calling it safe."
    ],
    "canadaNote": {
     "text": "Car seat laws differ by province and territory. Follow your province's law and the seat maker's instructions.",
@@ -70,7 +187,7 @@
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New safety lesson: please check the facts and the wording."
+   "reviewNote": "New sectioned lesson (5 short sections): please check the facts and the wording, especially fall prevention and car seat advice."
   },
   {
    "id": "les-safety-infection-control--emergency-response-plan",
@@ -94,7 +211,15 @@
      "regional": true
     },
     {
-     "text": "In a disaster, decide who can safely go home: clients who are stable and need the least care. Keep the sickest in hospital.",
+     "text": "In a disaster, free beds by sending home clients who are stable, have low needs, and have a safe place and helpers at home.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p01",
+      "safety-infection-control--emergency-response-plan--p03"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Do not send home an unstable client, one needing close watching, or one with no safe place to go. Check helpers, drugs and transport.",
      "points": [
       "safety-infection-control--emergency-response-plan--p01",
       "safety-infection-control--emergency-response-plan--p03"
@@ -123,11 +248,11 @@
      ]
     }
    ],
-   "priorityRule": "Rescue clients in immediate danger and raise the alarm before you try to put out a fire.",
+   "priorityRule": "Rescue clients in immediate danger and raise the alarm before you try to put out a fire. In a disaster, the sickest clients stay under care.",
    "traps": [
     "Fighting the fire first and calling for help later.",
     "Using an elevator in a fire.",
-    "Acting alone without telling the person in charge."
+    "Sending home a client who is unstable or has no safe place to go, just to free a bed."
    ],
    "mnemonic": {
     "name": "RACE",
@@ -457,10 +582,11 @@
      ]
     },
     {
-     "text": "Newborn security: check ID bands at every hand-off and check visitor badges. Move a baby in a bassinet, never carry it in the hallway.",
+     "text": "Newborn security: check ID bands at every hand-off and visitor badges. Move a baby in a bassinet. In an evacuation, follow your hospital's policy.",
      "points": [
       "safety-infection-control--security-plan--p03"
-     ]
+     ],
+     "regional": true
     },
     {
      "text": "Violence: stay calm, keep your distance and an exit behind you, call for help early, and follow the plan. Never handle a weapon.",
@@ -524,7 +650,7 @@
      ]
     },
     {
-     "text": "Add precautions by how the germ spreads: airborne, droplet or contact. Start them when infection is suspected, before the test result.",
+     "text": "Add precautions by how the germ spreads: airborne, droplet or contact. Chickenpox needs airborne and contact. Start them when infection is suspected.",
      "points": [
       "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p02",
       "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
@@ -575,12 +701,17 @@
      [
       "Airborne",
       "N95 respirator; private negative-pressure room, door closed",
-      "TB, measles, chickenpox"
+      "TB, measles"
+     ],
+     [
+      "Airborne and contact",
+      "N95, gown and gloves; negative-pressure room, door closed",
+      "Chickenpox, disseminated shingles"
      ],
      [
       "Droplet",
       "Surgical mask; private room",
-      "Influenza, pertussis, meningitis"
+      "Influenza, pertussis, suspected bacterial meningitis (for example meningococcal)"
      ],
      [
       "Contact",
@@ -591,6 +722,11 @@
       "Contact, enteric",
       "Gown and gloves; wash hands with soap and water",
       "C. difficile"
+     ],
+     [
+      "Standard only",
+      "Hand hygiene; protective equipment if splashes are possible",
+      "Viral meningitis"
      ]
     ]
    },
@@ -600,7 +736,7 @@
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New infection control lesson: please check the facts and the wording, especially the precautions table."
+   "reviewNote": "New infection control lesson: please check the facts and the wording, especially the precautions table (chickenpox, shingles, meningitis rows)."
   },
   {
    "id": "les-safety-infection-control--use-of-restraints-safety-devices",

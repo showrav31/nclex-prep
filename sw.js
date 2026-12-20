@@ -9,9 +9,9 @@
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
 const VERSION = "v24";
-const DATA_VERSION = "d8";
+const DATA_VERSION = "d9";
 const SHELL_HASH = "029168c0e998281a"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
-const DATA_HASH = "db794e69065e6ef5";  // hash of the data files in DATA (the same for DATA_VERSION)
+const DATA_HASH = "3d483030e40fee37";  // hash of the data files in DATA (the same for DATA_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
 const SHELL = [

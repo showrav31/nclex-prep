@@ -1777,6 +1777,7 @@ const V5 = {
       await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
       check((await p.$$("#lessonBody .lsec")).length === alt.sections.length && (await p.$$("#lessonBody .lsec[open]")).length === 0 && (await p.textContent("#lessonBody")).includes(alt.summary.slice(0, 40)) && !(await p.$("#lessonBody > .lkp")), "every section is a closed block, with the lesson summary above them and no key-point list outside the sections");
       check(await noSideScroll(p) && (await p.$$eval("#lessonBody .lsec summary", els => els.every(e => e.getBoundingClientRect().height >= 36 && e.getBoundingClientRect().width <= 360))), "the section headers are easy to tap (36px high) and fit 360px");
+      check(alt.sections.some(x => x.id === "sec-trach") && alt.sections.some(x => x.id === "sec-enteral") && (await p.textContent("#lessonBody")).includes("Tracheostomy care") && (await p.textContent("#lessonBody")).includes("Enteral (feeding) tubes"), "Alterations in Body Systems has Tracheostomy care and Enteral tubes sections");
       const sec = alt.sections[2];
       await p.click("#lessonBody .lsec:nth-of-type(3) > summary");
       const open = await p.$eval("#lessonBody .lsec:nth-of-type(3)", d => ({ o: d.open, li: d.querySelectorAll(".lkp li").length, prio: !!d.querySelector(".lprio"), trap: !!d.querySelector(".ltrap"), t: d.textContent }));
@@ -1804,7 +1805,12 @@ const V5 = {
       await p.evaluate(t => openTopic(t), T.asepsis); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
       await p.click("#lessonBody details:last-of-type summary");
       const tt = await p.textContent("#lessonBody .ltab");
-      check((await p.$$("#lessonBody .ltab th")).length === 3 && (await p.$$("#lessonBody .ltab tr")).length === sp.compareTable.rows.length + 1 && tt.includes("N95") && tt.includes("negative-pressure") && tt.includes("C. difficile") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.textContent("#sheetBody")).includes("Waiting for a clinical check"), "the precautions table (airborne, droplet, contact) fits 360px and the lesson shows 'Waiting for a clinical check'");
+      check((await p.$$("#lessonBody .ltab th")).length === 3 && (await p.$$("#lessonBody .ltab tr")).length === sp.compareTable.rows.length + 1 && tt.includes("N95") && tt.includes("negative-pressure") && tt.includes("C. difficile") && tt.includes("Airborne and contact") && tt.includes("Chickenpox") && tt.includes("Viral meningitis") && tt.includes("suspected bacterial meningitis") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.textContent("#sheetBody")).includes("Waiting for a clinical check"), "the precautions table (airborne, droplet, contact) fits 360px and the lesson shows 'Waiting for a clinical check'");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      const aid = "safety-infection-control--accident-error-injury-prevention", al = SAFE.find(l => l.topicId === aid);
+      await p.evaluate(t => openTopic(t), aid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
+      for (let i = 1; i <= al.sections.length; i++) await p.click(`#lessonBody .lsec:nth-of-type(${i}) > summary`);
+      check(al.sections.length === 5 && (await p.$$("#lessonBody .lsec[open]")).length === 5 && (await p.$$eval("#lessonBody .lsec .lkp li", e => e.length)) === al.sections.reduce((n, x) => n + x.keyPoints.length, 0) && await noSideScroll(p), "Accident/Error/Injury Prevention is a lesson with 5 sections that all open and fit 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       const rid = "safety-infection-control--use-of-restraints-safety-devices", rl = SAFE.find(l => l.topicId === rid);
       await p.evaluate(t => openTopic(t), rid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");

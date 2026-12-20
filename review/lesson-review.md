@@ -655,31 +655,59 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Safety and Infection Prevention and Control
 - **Topic:** Accident/Error/Injury Prevention
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New safety lesson: please check the facts and the wording.
+- **Reason:** New sectioned lesson (5 short sections): please check the facts and the wording, especially fall prevention and car seat advice.
 
 **Summary**
 
-> Most harm to clients can be prevented. Know who is at risk, check the room, and use safe habits every time. Always confirm the right client and the right order first.
+> Most harm to clients can be prevented. This lesson has five short sections. Confirm the right client and order first. Then make the room and the people safe.
 
 **Key points**
 
-> 1. Use two client identifiers, such as name and date of birth, never the room number. Check allergies and verify every order before you act. (covers p14, p01, p15, p06)
-> 2. Prevent falls: lower and lock the bed, dry the floor, clear the path, and keep the call light in reach. Check the room often. (covers p02, p09, p10)
-> 3. Seizure precautions: keep the bed low, pad rails as policy says, and keep suction and oxygen ready. Show how to call. (covers p12)
-> 4. For a confused client, use a room near the nurses' station. Keep it simple, calm and well lit. (covers p13)
-> 5. Risk rises with age, development, lifestyle, confusion, poor sight, poor hearing and numb feet. Adjust care for each client. (covers p04, p05)
-> 6. Teach clients and staff the safety steps and check they understand. Protect your own back: change position, stretch, and use lifting aids. (covers p03, p08, p11)
-> 7. Use a car seat that fits the child's size and age. Install and use it as its maker and your local law say. (covers p07)
-
-**What comes first**
-
-> Right client and right order first. Then remove the biggest danger, such as a fall risk or a seizure risk.
-
-**Traps**
-
-> 1. Naming the client by the room number or the bed. Always use two identifiers.
-> 2. Assuming a quiet, sleepy or sedated client is safe. These clients fall and choke too.
-> 3. Leaving the call light out of reach, or raising all the bed rails and calling it safe.
+> Section 1: Right client, right order, allergies
+> Many errors start with the wrong client or an unclear order. Stop and check first.
+> 1. Identify the client with two identifiers, such as name and date of birth, before every treatment. Never use the room number. (covers p14)
+> 2. Check that each treatment order is complete, correct and right for this client. If anything is unclear or unsafe, ask the provider first. (covers p15)
+> 3. Take extra care with orders that can cause injury, such as bed rest, a restraint, heat, cold or a diet. Check the client. (covers p06)
+> 4. Ask about allergies at every contact and check the allergy band. If a reaction starts, stop the cause and call for help. (covers p01)
+> What comes first: Right client and right order first. Stop and ask if anything is unclear.
+> Trap: Naming the client by the room number or the bed.
+>
+> Section 2: Who is at risk
+> Risk is different for each client. Look for reasons a client may fall or be hurt.
+> 1. Age and development matter. Toddlers explore and grab, older adults may be unsteady, and confused clients may not see danger. (covers p04)
+> 2. Lifestyle and mental state add risk: alcohol, sedating drugs, poor sleep, confusion and depression. (covers p04)
+> 3. Check the senses: poor sight, poor hearing, numb feet or an unsteady walk. Use glasses and hearing aids, and give clear directions. (covers p05)
+> 4. Place a confused client in a room near the nurses' station. Keep the room simple, calm and well lit. (covers p13)
+> 5. Seizure precautions: keep the bed low, pad rails as policy says, and keep suction and oxygen ready. Show the client how to call. (covers p12)
+> What comes first: Look first at the clients most likely to be hurt: confused, sedated, unsteady, or at risk of seizure.
+> Trap: Assuming a quiet, sleepy or sedated client is safe. These clients fall and choke too.
+>
+> Section 3: A safe room and a way to call
+> Most falls can be prevented. Keep the room safe and give a way to get help.
+> 1. Check the care area on each visit: clear floor, no wet spots, working lights, brakes on, and equipment out of the way. (covers p02)
+> 2. Keep the bed low and locked, with side rails as policy says. Use non-slip footwear, and a bed or chair alarm if ordered. (covers p10)
+> 3. Give a way to call: a call light in reach, or a bell or touch pad if needed. Show how it works. (covers p09)
+> 4. Answer calls quickly and round often. Offer toileting, a drink and comfort before the client must get up alone. (covers p10)
+> What comes first: Make the room safe and put the call light in reach before you leave.
+> Trap: Leaving the call light out of reach, or raising all the bed rails and calling it safe.
+>
+> Section 4: Staff and workplace safety
+> Safe care also needs safe staff. Protect your own body and speak up about hazards.
+> 1. Find out what staff know about safety steps, such as fire plans, lifting and sharps. Teach, re-check and fix gaps. (covers p03)
+> 2. Use lifting aids, slide sheets and extra staff for heavy moves. Report and fix hazards such as wet floors and broken equipment. (covers p08)
+> 3. Protect your muscles: change position, stretch the shoulders, neck, arms and hands, and take short breaks. Do not hold one position long. (covers p11)
+> 4. Keep sharps in the box. Report tired or short-staffed shifts and unsafe behavior, and ask for help with a violent client. (covers p08)
+> What comes first: Fix or report a danger at once, then tell others. Do not leave a hazard for the next shift.
+> Trap: Lifting a client alone when a lift or helper is needed.
+>
+> Section 5: Children, car seats and teaching
+> Families need clear teaching. The child car seat is one of the most useful safety topics.
+> 1. A car seat must suit the child's age and size. Younger children ride rear-facing for as long as the seat allows. (covers p07, p04)
+> 2. Install the seat in the back, tight, as its maker and your local law say. The harness must be snug on the child. (covers p07)
+> 3. Never use a seat that has been in a crash, is too old or has missing parts. Never hold a child on your lap. (covers p07)
+> 4. Show the family how, and ask them to do it themselves. Check the fit at each visit. (covers p03, p07)
+> What comes first: Teach the biggest danger first: a correct car seat for the very first ride home.
+> Trap: Telling parents what to do without letting them show you.
 
 **Canada note**
 
@@ -706,20 +734,21 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > 1. Join drills and know the plan: your role, where to go, who is in charge, and how to reach them. (covers p05, p04)
 > 2. Know your nursing role. Care for clients, follow the chain of command in the plan, and do not act alone outside it. [regional] (covers p02, p04)
-> 3. In a disaster, decide who can safely go home: clients who are stable and need the least care. Keep the sickest in hospital. [regional] (covers p01, p03)
-> 4. Fire: use RACE. Rescue clients in danger, sound the Alarm, Contain the fire by closing doors, then Extinguish or Evacuate. [regional] (covers p03, p04)
-> 5. Extinguisher, PASS: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side. Only fight a small fire. [regional] (covers p04)
-> 6. Think clearly under stress. Check the danger, protect life first, use the plan, and ask for help early. (covers p03)
+> 3. In a disaster, free beds by sending home clients who are stable, have low needs, and have a safe place and helpers at home. [regional] (covers p01, p03)
+> 4. Do not send home an unstable client, one needing close watching, or one with no safe place to go. Check helpers, drugs and transport. [regional] (covers p01, p03)
+> 5. Fire: use RACE. Rescue clients in danger, sound the Alarm, Contain the fire by closing doors, then Extinguish or Evacuate. [regional] (covers p03, p04)
+> 6. Extinguisher, PASS: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side. Only fight a small fire. [regional] (covers p04)
+> 7. Think clearly under stress. Check the danger, protect life first, use the plan, and ask for help early. (covers p03)
 
 **What comes first**
 
-> Rescue clients in immediate danger and raise the alarm before you try to put out a fire.
+> Rescue clients in immediate danger and raise the alarm before you try to put out a fire. In a disaster, the sickest clients stay under care.
 
 **Traps**
 
 > 1. Fighting the fire first and calling for help later.
 > 2. Using an elevator in a fire.
-> 3. Acting alone without telling the person in charge.
+> 3. Sending home a client who is unstable or has no safe place to go, just to free a bed.
 
 **Mnemonic**
 
@@ -953,7 +982,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 **Key points**
 
 > 1. Follow the security plan: wear your ID, control who enters, and never share badges or access codes. Challenge or report people without ID. (covers p03)
-> 2. Newborn security: check ID bands at every hand-off and check visitor badges. Move a baby in a bassinet, never carry it in the hallway. (covers p03)
+> 2. Newborn security: check ID bands at every hand-off and visitor badges. Move a baby in a bassinet. In an evacuation, follow your hospital's policy. [regional] (covers p03)
 > 3. Violence: stay calm, keep your distance and an exit behind you, call for help early, and follow the plan. Never handle a weapon. [regional] (covers p03)
 > 4. Triage sorts clients by urgency. Those with life threats that can be treated quickly go first. Those with minor injuries wait. [regional] (covers p02)
 > 5. Evacuation: follow the plan, use the marked route, and take records and ID bands with clients. Count every client at the meeting place. [regional] (covers p02)
@@ -984,7 +1013,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Safety and Infection Prevention and Control
 - **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New infection control lesson: please check the facts and the wording, especially the precautions table.
+- **Reason:** New infection control lesson: please check the facts and the wording, especially the precautions table (chickenpox, shingles, meningitis rows).
 
 **Summary**
 
@@ -994,7 +1023,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > 1. Hand hygiene is the best protection: clean hands before and after contact and after gloves. Use soap and water for C. difficile. (covers p03)
 > 2. Standard precautions apply to every client: hand hygiene, gloves, gown, mask or eye protection if splashes are possible, safe sharps and clean equipment. (covers p02, p03)
-> 3. Add precautions by how the germ spreads: airborne, droplet or contact. Start them when infection is suspected, before the test result. (covers p02, p03)
+> 3. Add precautions by how the germ spreads: airborne, droplet or contact. Chickenpox needs airborne and contact. Start them when infection is suspected. (covers p02, p03)
 > 4. For an immunocompromised client, protect the client: strict hand hygiene, no sick visitors, a private room, and no fresh flowers or plants. (covers p06)
 > 5. Sterile field: keep it above waist level and in view, never turn your back, and treat the outer edge as not sterile. (covers p07)
 > 6. Watch for errors: bare hands on sterile items, reaching over the field, or sterile items held low. Stop, speak up, and replace the item. (covers p08, p09)
@@ -1014,10 +1043,12 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > Transmission-based precautions
 > Type | What to wear and where | Examples
-> Airborne | N95 respirator; private negative-pressure room, door closed | TB, measles, chickenpox
-> Droplet | Surgical mask; private room | Influenza, pertussis, meningitis
+> Airborne | N95 respirator; private negative-pressure room, door closed | TB, measles
+> Airborne and contact | N95, gown and gloves; negative-pressure room, door closed | Chickenpox, disseminated shingles
+> Droplet | Surgical mask; private room | Influenza, pertussis, suspected bacterial meningitis (for example meningococcal)
 > Contact | Gown and gloves; own equipment; private room | MRSA, VRE, scabies
 > Contact, enteric | Gown and gloves; wash hands with soap and water | C. difficile
+> Standard only | Hand hygiene; protective equipment if splashes are possible | Viral meningitis
 
 **Canada note**
 
@@ -1851,7 +1882,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Physiological Adaptation
 - **Topic:** Alterations in Body Systems
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New sectioned lesson (9 short sections): please check the facts and the wording, especially bronchoscopy, stoma color, newborn and birth care.
+- **Reason:** New sectioned lesson (11 short sections): please check the facts and the wording, especially bronchoscopy, stoma color, tracheostomy and feeding tube care, newborn and birth care.
 
 **Summary**
 
@@ -1872,7 +1903,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Section 2: Breathing and the chest (respiratory)
 > Some clients need help to breathe or to clear the lungs. Check the airway and breathing first.
 > 1. Ventilator: check settings, alarms and tube position. Keep the head of the bed raised and give mouth care as ordered. (covers p12)
-> 2. Suction a tracheostomy or tube only when needed, briefly, with clean technique. Check breath sounds and oxygen level before and after. (covers p17, p20)
+> 2. Suction only when needed, briefly, with clean technique. Check breath sounds and oxygen level before and after. (covers p17)
 > 3. Deep breathing, coughing and incentive spirometry clear the lungs. Teach the client to breathe in slowly and deeply, then hold. (covers p23)
 > 4. Chest physiotherapy loosens mucus. Give it as ordered, and watch breathing and comfort during it. (covers p23)
 > 5. After a bronchoscopy or thoracentesis, watch breathing, oxygen level and chest pain. After bronchoscopy, nothing by mouth until the gag reflex returns. (covers p08)
@@ -1890,7 +1921,27 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Trap: Clamping a chest tube, or lifting its drainage unit above the chest, without an order.
 > Tubes and drains: key checks: Chest tube | Drainage amount and color, air bubbles, system upright and below the chest / Surgical wound drain | Amount, color and smell of drainage; bulb compressed; tube secure / Urinary catheter | Urine amount and color; bag below the bladder; tubing not kinked
 >
-> Section 4: Brain and nerves (neurological)
+> Section 4: Tracheostomy care
+> A tracheostomy is an airway tube in the neck. A blocked or loose tube is an emergency.
+> 1. Suction a tracheostomy only when secretions need it, briefly, with the clean or sterile technique your policy says. (covers p17, p20)
+> 2. Clean or change the inner cannula as policy says, and keep the skin around the stoma clean and dry. (covers p20)
+> 3. Give humidified air or oxygen as ordered, so secretions stay thin and do not block the tube. (covers p20)
+> 4. Keep a spare tube, a smaller spare, the obturator, suction and oxygen at the bedside. (covers p20)
+> 5. If the tube comes out or the airway is blocked, stay with the client, call for help at once, and follow the emergency plan. (covers p20)
+> What comes first: Airway first. A blocked or loose tube is an emergency: call for help before anything else.
+> Trap: Leaving a client with a new tracheostomy without suction and a spare tube at the bedside.
+>
+> Section 5: Enteral (feeding) tubes
+> A feeding tube carries food and drugs straight into the stomach or gut. The main danger is aspiration into the lungs.
+> 1. Check tube placement as policy says before every feed, flush or drug. If placement is in doubt, do not use it. Call the provider. (covers p20)
+> 2. Keep the head of the bed raised during feeds and for a while after. This lowers the risk of aspiration. (covers p20)
+> 3. Flush the tube as ordered before and after feeds and drugs. Give each drug alone. Never crush a drug that must not be crushed. (covers p20)
+> 4. Watch for aspiration: coughing, fast or noisy breathing, vomiting, fever or a falling oxygen level. Stop the feed and call for help. (covers p20, p02)
+> 5. Care for the tube site skin: keep it clean and dry, and look for redness, leaking or pain. Record drainage amount and color. (covers p02, p20)
+> What comes first: Airway first. A coughing or breathless client during a feed is stopped, sat up and reported at once.
+> Trap: Giving a feed or a drug through a tube whose placement was not checked.
+>
+> Section 6: Brain and nerves (neurological)
 > Seizures and raised pressure inside the head can be dangerous. Protect the airway and the head, and watch for changes in alertness.
 > 1. During a seizure, stay with the client, protect the head, loosen tight clothes and time it. Put nothing in the mouth. (covers p21)
 > 2. After a seizure, turn the client on the side, check breathing and alertness, and let the client rest. Record what you saw. (covers p21)
@@ -1900,7 +1951,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Airway first. Any new drop in alertness is an emergency: call for help.
 > Trap: Holding a seizing client down, or putting something in the mouth.
 >
-> Section 5: Surgery and wounds (skin)
+> Section 7: Surgery and wounds (skin)
 > After surgery the client needs frequent checks. Good wound care prevents infection and helps healing.
 > 1. After surgery, check airway, breathing, circulation, pain and alertness first. Then check the wound, drains and lines. (covers p26)
 > 2. Judge the response to surgery: is the client breathing well, passing urine, moving and eating as expected, with pain controlled? (covers p28)
@@ -1910,7 +1961,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Airway and breathing first, then bleeding and shock, then pain and wound care.
 > Trap: Ignoring a small change. More pain, more drainage or a new fever may be the first sign of infection or bleeding.
 >
-> Section 6: Infection (immune system)
+> Section 8: Infection (immune system)
 > Infection needs a germ, a way in and a person at risk. Know the usual signs, how long before signs appear, and which precautions apply.
 > 1. Know the usual signs of the disease, such as fever, cough, rash or diarrhea. Ask about contact with sick people and recent travel. (covers p05)
 > 2. The incubation period is the time from catching a germ to the first signs. It differs by disease and helps find the exposure. (covers p05)
@@ -1920,7 +1971,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Protect the client and others. Start precautions when infection is suspected, before the test result.
 > Trap: Waiting for the lab result before putting a client with a suspected infection on precautions.
 >
-> Section 7: Radiation treatment (cancer care)
+> Section 9: Radiation treatment (cancer care)
 > Radiation treats cancer but can harm healthy tissue near the treated area. Care protects the skin and the client's energy.
 > 1. Check the skin in the treated area for redness, dryness, blisters or peeling. Report changes. (covers p03)
 > 2. Skin care: keep the area clean and dry, wear soft loose clothes, and avoid sun. Do not wash off treatment marks. (covers p10)
@@ -1929,7 +1980,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Report a severe skin reaction, trouble swallowing or breathing, or bleeding at once.
 > Trap: Rubbing the treated skin, or putting heat or creams on it without approval.
 >
-> Section 8: Pregnancy and birth (maternal)
+> Section 10: Pregnancy and birth (maternal)
 > Some problems in pregnancy or birth need fast action. Know the warning signs and call for help early.
 > 1. Warning signs in pregnancy: vaginal bleeding, severe headache, vision change, sudden swelling, belly pain, leaking fluid, or less baby movement. Report at once. (covers p04)
 > 2. Eclampsia can follow high blood pressure in pregnancy. Protect the client from injury, keep the airway clear, and give seizure-prevention drugs as ordered. (covers p24)
@@ -1939,7 +1990,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Bleeding, seizure or sudden severe headache in pregnancy: call for help first.
 > Trap: Leaving a client with severe headache or high blood pressure in pregnancy alone, or waiting to report it.
 >
-> Section 9: Newborn care and body temperature
+> Section 11: Newborn care and body temperature
 > Newborns lose heat fast and may need light treatment for jaundice. Protect the eyes and keep the temperature steady.
 > 1. Phototherapy: cover the baby's eyes, keep the skin exposed, turn the baby often, and give feeds on time. (covers p09)
 > 2. During phototherapy, check the baby's temperature, skin and hydration. Report poor feeding or a change in alertness. (covers p09)
@@ -2112,7 +2163,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Physiological Adaptation
 - **Topic:** Medical Emergencies
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New lesson on body systems: please check the facts and the wording, especially the cardiac arrest order.
+- **Reason:** New lesson on body systems: please check the facts and the wording, especially the cardiac arrest and drowning/children lines.
 
 **Summary**
 
@@ -2121,7 +2172,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 **Key points**
 
 > 1. For most emergencies, use ABC: open the airway, check breathing, then check pulse and bleeding. Give emergency care as your protocol says. (covers p02, p05)
-> 2. Cardiac arrest: recognize it, call for help, and start chest compressions first. Then give airway and breathing care. Follow your resuscitation protocol. (covers p02, p05)
+> 2. Cardiac arrest: recognize it, call for help, start chest compressions, then airway and breathing. Breathing matters more in children and drowning. (covers p02, p05)
 > 3. Call for help early: the rapid response team or code team. Then tell the provider what you see and what you did, using SBAR. (covers p04)
 > 4. Speak calmly and explain each step in simple words, even if the client seems unaware. Keep the family informed if the client agrees. (covers p03)
 > 5. If a wound opens, cover it with sterile saline-soaked gauze, keep the client in bed with knees bent, and call the provider at once. (covers p06)
@@ -2130,7 +2181,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 **What comes first**
 
-> Cardiac arrest: call for help and start chest compressions first. Other emergencies: airway, breathing, circulation. Call for help early.
+> Cardiac arrest: call for help and start compressions. In children, drowning and other breathing-related arrests, ventilation matters more. Follow the resuscitation protocol.
 
 **Traps**
 
@@ -2149,7 +2200,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Choking, cannot speak or breathe | Abdominal thrusts (back blows and chest thrusts for an infant)
 > Severe bleeding | Direct pressure on the wound; call for help
 > Severe allergic reaction | Epinephrine as ordered or by protocol; airway; call for help
-> Cardiac arrest | Call for help; start compressions first; attach defibrillator; then airway and breathing
+> Cardiac arrest | Call for help; compressions first; defibrillator. Breathing matters more in children
 > Stroke: FAST (Face, Arms, Speech, Time) | Note the time last seen well; call for help; nothing by mouth
 > Seizure | Protect the head, time it, nothing in the mouth
 
