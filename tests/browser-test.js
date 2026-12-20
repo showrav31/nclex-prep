@@ -1848,6 +1848,20 @@ const V5 = {
       check(await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && (await p.textContent("#lessonBody .ltab")).includes("Low glucose") && await noSideScroll(p), "the low or high glucose table fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     }
+    // every lesson with sections (all categories): each section opens, shows its key points, and nothing scrolls sideways at 360px
+    {
+      const SEC = LES_ALL.filter(l => l.sections), bad = [];
+      for (const l of SEC) {
+        await p.evaluate(t => openTopic(t), l.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
+        for (let i = 1; i <= l.sections.length; i++) await p.click(`#lessonBody .lsec:nth-of-type(${i}) > summary`);
+        const n = await p.$$eval("#lessonBody .lsec .lkp li", e => e.length), open = (await p.$$("#lessonBody .lsec[open]")).length;
+        if (n !== l.sections.reduce((a, x) => a + x.keyPoints.length, 0) || open !== l.sections.length || !(await noSideScroll(p)) || !(await p.$$eval("#lessonBody .ltabwrap", w => w.every(x => x.scrollWidth <= x.clientWidth + 1)))) bad.push(l.topicId.split("--")[1]);
+        await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      }
+      check(SEC.length >= 6 && bad.length === 0, "every lesson with sections opens at 360px: all sections, all key points, no sideways scroll (" + SEC.length + " lessons)" + (bad.length ? ": " + bad.join(", ") : ""));
+      const BCC = LES_ALL.filter(l => l.categoryId === "basic-care-comfort");
+      check((await p.textContent("#c-basic-care-comfort")).includes("Lessons read: ") && BCC.length === 7, "the Basic Care and Comfort card shows its lesson count (7 lessons)");
+    }
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.close();
   }
