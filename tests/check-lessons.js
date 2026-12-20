@@ -8,6 +8,7 @@
    - every antidote named (protamine, naloxone, ...) sits in the same sentence or table row as the drug it belongs to (the pairs agree with data/reference.json highAlert)
    - parts marked regional: true (a key point or the compare table) need a regional lesson with a Canada note
    - a lesson may have `sections` instead of `keyPoints` (one short block per body system: title, summary, 3 to 5 key points, priorityRule, trap, optional table). Each section is checked like a small lesson (limits, reading time under 2 minutes, numbers, antidotes), and the learning points are covered by the key points of all its sections together
+   - `refTable: {title, source: "labs" | "vitals", ids?}`: a table that the app reads from data/reference.json when it draws the lesson (so a lab range or a vital sign is never typed in a lesson); the test checks the source and the ids exist
    - needsReview on every lesson that has not been reviewed (reviewed: {verdict: "OK", date} is written only by tests/import-review.js); regional lessons have a regional canadaNote */
 const fs = require("fs"), path = require("path");
 
@@ -84,7 +85,7 @@ function checkLessons(root) {
   const qIds = new Set();
   fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).forEach(f => JSON.parse(fs.readFileSync(path.join(root, "data/questions", f), "utf8")).questions.forEach(q => qIds.add(q.id)));
   const seenIds = new Set(), seenTopics = new Set(), refNums = referenceNumbers(root);
-  const high = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")).highAlert;
+  const refData = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")), high = refData.highAlert;
   ANTIDOTES.forEach(([a, d]) => { if (!high.some(h => a.test(h.antidote) && d.test(h.drug))) errors.push(`the antidote list in tests/check-lessons.js (${a}) does not match highAlert in data/reference.json`); });
   files.forEach(({ file, raw }) => {
     const catId = file.replace(/\.json$/, "");
@@ -152,6 +153,11 @@ function checkLessons(root) {
         if (!l.mnemonic.name || !l.mnemonic.text || !ok.includes(l.mnemonic.name)) errors.push(`${tag}: mnemonic "${l.mnemonic && l.mnemonic.name}" is not on the list of well-known mnemonics in tests/check-lessons.js`);
       }
       if (l.compareTable !== undefined) checkTable(l.compareTable, "");
+      if (l.refTable !== undefined) { // a table read live from data/reference.json: only the source and the ids are stored, never a number
+        const rt = l.refTable, list = rt && refData[rt.source];
+        if (!rt || !rt.title || !Array.isArray(list)) errors.push(`${tag}: refTable needs a title and a source that exists in data/reference.json (labs or vitals)`);
+        else { Object.keys(rt).forEach(k => { if (!["title", "source", "ids"].includes(k)) errors.push(`${tag}: refTable has an unknown field ${k}`); }); (rt.ids || []).forEach(id => { if (!list.some(x => x.id === id)) errors.push(`${tag}: refTable names ${id}, which is not in data/reference.json`); }); if (rt.source === "labs" && (!rt.ids || !rt.ids.length)) errors.push(`${tag}: a labs refTable must list the tests it shows (ids)`); }
+      }
       if (((l.keyPoints || []).some(k => k.regional) || (l.compareTable && l.compareTable.regional) || (l.sections || []).some(x => x.keyPoints.some(k => k.regional) || (x.compareTable && x.compareTable.regional))) && (l.reviewKind !== "regional" || !l.canadaNote)) errors.push(`${tag}: a part marked regional needs reviewKind "regional" and a canadaNote that says what differs`);
       if (l.canadaNote !== undefined && (!l.canadaNote.text || l.canadaNote.regional !== true || words(l.canadaNote.text).length > 45)) errors.push(`${tag}: canadaNote needs text (45 words at most) and regional: true`);
       // review state

@@ -354,6 +354,149 @@ Problem | Signs
 High blood glucose | Thirst, passing a lot of urine, confusion
 Too much fluid | Swelling, shortness of breath, fast weight gain
 Infection | Fever, chills, red or sore line site","","Clinical check (real doubt about the clinical answer)","New pharmacology lesson: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--changes-abnormalities-in-vital-signs","Reduction of Risk Potential","Changes/Abnormalities in Vital Signs","Vital signs show how the body is coping. One number is only a clue. Compare it with the client's usual numbers and the trend. Always look at the client too.","1. Compare each reading with the client's own usual values and the trend. Report a new, fast or large change. (covers p01)
+2. Recheck an odd reading yourself, by hand if needed. Then look at the client: color, breathing and alertness. Treat the client, not the number. (covers p01, p03)
+3. Use the right cuff size on bare skin, with the client rested, arm at heart level. Count an uneven pulse for a minute. (covers p02)
+4. Use the same temperature route each time. For oxygen level, use a warm, clean finger and a still hand. (covers p02)
+5. Fever and pain raise pulse and breathing. Blood loss drops pressure and raises pulse. Some heart drugs slow the pulse. (covers p03)
+6. Report at once: sudden low pressure, a very fast or slow pulse, hard breathing, low oxygen level, or a new change in alertness. (covers p01)","Airway, breathing and circulation changes come first. A worsening trend matters more than one odd number.","1. Treating one odd number without looking at the client.
+2. Using a cuff that is too small or too large.
+3. Taking blood pressure on the arm with a dialysis fistula, or on the side of breast surgery.","","Normal heart rate and breathing rate by age (from the reference data): read from data/reference.json (vitals)","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--diagnostic-tests","Reduction of Risk Potential","Diagnostic Tests","A test is safer when you prepare the client and watch afterward. Check before the test, then watch after it. Compare new results with earlier ones. Report results that are new or dangerous.","1. Before any test, check the order, consent, allergies and what the client has been told. Explain the test and any preparation, such as fasting. (covers p01)
+2. Before contrast dye, check allergies and kidney function, and ask which drugs to hold, as ordered. (covers p01)
+3. Compare new results with the earlier ones and the client's baseline. Report a result that is new, large or dangerous. (covers p02, p05)
+4. ECG: clean skin, correct lead places, a still client, a labeled tracing. Point-of-care tests: right device and strip, then chart the result. (covers p03)
+5. Fetal monitoring: read the baby's heart rate with the contractions. Report a worrying pattern and help the mother turn onto her side. (covers p03, p04)
+6. After amniocentesis or ultrasound, check the mother and baby: pain, bleeding, leaking fluid and baby's movement. (covers p04)
+7. After any test, watch the client for a reaction and the site for bleeding or swelling. Report abnormal results and follow orders. (covers p05, p01)","Check the client's safety before and after the test first. Then compare and report the results.","1. Starting a test before checking consent and allergies.
+2. Reading one result alone, without comparing it with earlier results.
+3. Leaving the client alone after a test with dye or a needle.","","","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--laboratory-values","Reduction of Risk Potential","Laboratory Values","A lab result is a clue, not a diagnosis. Compare it with the normal range, and with the client's own history. Collect specimens carefully, and report dangerous results quickly.","1. Compare each result with the range printed by your lab. Ranges differ by lab, age and unit, so check the unit first. (covers p01)
+2. Think about what the result means for this client. Report a result far from normal or new, with the signs and time. (covers p01, p06)
+3. Tell the client why the test is done, how to prepare, such as fasting, and when results come. Ask for teach-back. (covers p02)
+4. Blood sample: use two identifiers, the right tube and a label made at the bedside. Never draw from an arm with an IV running. (covers p03)
+5. Collect urine, stool, sputum and wound samples with clean or sterile technique, in the right container. Collect cultures before antibiotics when possible. (covers p04)
+6. Follow labs tied to the illness or drug, such as glucose in diabetes, INR with warfarin, and potassium with water pills. (covers p05)
+7. Low platelets raise bleeding risk. A high white cell count may mean infection. Low hemoglobin can cause tiredness and breathlessness. (covers p01, p05)","A dangerous result comes first: report it and check the client. Treat the client, not only the number.","1. Reading a result without checking the unit and the lab's own range.
+2. Labeling a tube away from the bedside, or with the wrong name.
+3. Drawing blood from the arm that has an IV running.","","Normal ranges (from the lab values flashcards): read from data/reference.json (labs: lab-sodium, lab-potassium, lab-calcium, lab-magnesium, lab-glucose-fasting, lab-creatinine, lab-hemoglobin, lab-wbc, lab-platelets, lab-inr)","Canadian labs mostly report in SI units, such as mmol/L. The US often uses mg/dL. Check the unit before you compare. [regional]","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--potential-for-alterations-in-body-systems","Reduction of Risk Potential","Potential for Alterations in Body Systems","Some clients are at risk of problems before any problem shows. Know the risk factors. Prevent harm with simple daily care, and compare each finding with the client's baseline.","1. Aspiration risk: a feeding tube, sedation, weak swallow or low alertness. Sit the client up for meals and feeds, and keep suction ready. (covers p01)
+2. Skin breakdown risk: immobility, poor nutrition and wet skin from incontinence. Reposition often, keep skin clean and dry, and feed well. (covers p02)
+3. Poor blood flow risk: an immobilized limb, recent surgery or diabetes. Check pulses, color, warmth, feeling and swelling, and compare both sides. (covers p03)
+4. Teach prevention: change position, move the joints, and keep good alignment to prevent contractures. With diabetes, teach daily foot checks and good shoes. (covers p04)
+5. Compare today's findings with the client's baseline and with earlier shifts. A small change may be the first sign of illness. (covers p05)
+6. Watch output for change from usual: urine, stool, vomit and tube drainage. Report a sudden drop or increase, or an odd color or smell. (covers p06)","Airway and aspiration first, then circulation, then skin and joints.","1. Feeding a drowsy client who cannot stay awake.
+2. Massaging a reddened, bony area.
+3. Looking only at today's numbers and ignoring the baseline.","","","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures","Reduction of Risk Potential","Potential for Complications of Diagnostic Tests/Treatments/Procedures","Tests, treatments and procedures can cause problems. This lesson has five short sections. Always check the client before, and watch the client after.","Section 1: Before and after any procedure
+Safe care has two halves. Prepare the client before. Watch closely after.
+1. Before: check the order, consent, allergies and what the client was told. Take baseline vital signs, and note fasting or drugs to hold. (covers p11, p02)
+2. Teach the client what to expect and what to report, such as pain, bleeding, breathlessness or numbness. (covers p02, p11)
+3. After: check vital signs, the site, comfort and alertness as ordered. Compare each set with the baseline. (covers p16)
+4. Watch for an abnormal response, such as a new heart rhythm, chest pain or breathlessness after a heart test. Call for help. (covers p01)
+What comes first: Airway, breathing and circulation first. A new rhythm, bleeding or breathing trouble after a procedure is reported at once.
+Trap: Checking vital signs once and then leaving the client alone after a procedure.
+
+Section 2: Bleeding and circulation
+Bleeding and clots are the most serious early problems. Know the signs and the right position.
+1. Check for bleeding: the dressing, the site, the bed under the client, falling blood pressure, fast pulse, and pale cool skin. (covers p03)
+2. Hemorrhage, an embolus or shock is an emergency. Call for help, give oxygen as ordered, and keep checking vital signs. (covers p13)
+3. Position as ordered, for example a leg kept straight after a groin puncture, or the head of the bed raised. Keep the limb still. (covers p04)
+4. Stockings and compression devices help blood leave the legs. Check fit and skin, and report a hot, painful, swollen calf. (covers p10)
+What comes first: Active bleeding or shock first. Call for help and press on the site if it is bleeding.
+Trap: Looking at the dressing only. Blood can pool under the client.
+
+Section 3: Tubes into the stomach and gut
+A tube in the wrong place can cause aspiration. Check before every use, and keep the client upright.
+1. Before inserting a tube, explain the steps, check the order, and get the right tube. Insert, secure and mark it as policy says. (covers p05)
+2. Confirm placement before every feed or drug, by your policy. Never use the tube if placement is in doubt. Keep the head up. (covers p14)
+3. Keep tubes working: flush as ordered, check suction and drainage, and look at amount and color. Keep chest tube systems sealed and upright. (covers p08)
+4. Tube through the skin: clean the site, look for leaking, redness or pain, flush as ordered, and keep the client upright for feeds. (covers p09)
+5. To remove a nasal tube, explain it, and ask the client to hold the breath while you withdraw it smoothly. Then check breathing. (covers p05)
+What comes first: Airway first. A coughing, choking or breathless client with a tube: stop the feed, sit the client up, and call for help.
+Trap: Giving a feed or a drug through a tube whose placement has not been checked.
+
+Section 4: Urinary catheter and IV line
+Both lines are a way in for germs. Use clean technique and look at the site often.
+1. Urinary catheter: use sterile technique. Secure the tube, keep the bag below the bladder, and keep the system closed. (covers p06)
+2. Check urine amount, color and flow. Give catheter care as policy says, and remove the catheter as soon as it is not needed. (covers p06)
+3. IV line: wash hands, choose a good vein away from a joint, clean the skin, and secure it. Avoid a fistula arm. (covers p07)
+4. Check the IV site each shift for pain, redness, swelling, leaking or a cold arm. Stop the flow and report. (covers p07)
+5. To remove an IV, stop the flow, take it out gently, press until bleeding stops, and cover the site. Check it came out whole. (covers p07)
+What comes first: A hot, red, swollen or leaking IV site, or a blocked catheter with pain, is dealt with at once.
+Trap: Letting the urine bag rest on the floor or hang above the bladder.
+
+Section 5: Nerves and the brain
+Pressure, positioning and some treatments can harm nerves. Check feeling and movement, and keep the client safe after electroconvulsive therapy.
+1. Check for pressure on a nerve: numbness, tingling, pain, weakness or foot drop. Compare both sides, and report any change. (covers p15)
+2. To prevent foot drop, support the foot at a right angle, use a footboard or splint as ordered, and change position often. (covers p15)
+3. Before electroconvulsive therapy: check consent, keep the client without food or drink as ordered, and explain what will happen. (covers p12)
+4. After it, watch airway, breathing and alertness. Expect short confusion, headache or muscle aches, and keep the client safe until awake. (covers p12)
+What comes first: Airway and alertness first after electroconvulsive therapy, then comfort.
+Trap: Leaving a drowsy client alone after electroconvulsive therapy.","","","","","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording. This lesson has five sections.","","",""
+"les-reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations","Reduction of Risk Potential","Potential for Complications from Surgical Procedures and Health Alterations","Surgery and illness can cause problems that start quietly. Know what can go wrong and look for early signs. Check that prevention steps are working.","1. Know what could go wrong with the illness or surgery, then look for it every shift. Early signs matter more than late ones. (covers p01)
+2. Low platelets (thrombocytopenia): watch for bruises, tiny red spots, nosebleeds, bleeding gums, and blood in urine or stool. Avoid falls and extra injections. (covers p01)
+3. After surgery, report bleeding, fever, rising pain, a hot swollen calf, sudden breathlessness or chest pain. (covers p01)
+4. Check the prevention steps work: lungs clear after deep breathing, calves soft with stockings or devices, and the client moving as planned. (covers p02)
+5. Prevent aspiration: raise the head, check swallowing before food and drink, and give small bites. Report coughing at meals. (covers p02)
+6. Help the client move early as ordered: turning, leg exercises, sitting and walking. Moving prevents clots, lung problems and weakness. (covers p02)","Sudden breathlessness or chest pain after surgery is an emergency: call for help first.","1. Massaging a swollen, painful calf.
+2. Waiting until the next shift to report slow bleeding.
+3. Skipping deep breathing and walking because the client is sore. Give pain relief first.","","Early signs of common complications
+Problem | Early signs
+Clot in the leg | Hot, swollen, painful calf
+Clot in the lung | Sudden breathlessness, chest pain, fast pulse
+Bleeding | Soaked dressing, fast pulse, falling blood pressure
+Wound infection | Redness, warmth, pus, fever","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--system-specific-assessments","Reduction of Risk Potential","System-Specific Assessments","A focused check looks at one system closely. Compare both sides, and compare with the client's baseline. A trend is more useful than one finding. Act early on a worsening pattern.","1. After a procedure, check pulses, color, warmth, feeling and movement below the site. Compare both sides. Report a weak or lost pulse at once. (covers p01)
+2. Neurologic check: alertness, orientation, speech, pupils, strength on both sides, and movement. Report any new drop in alertness at once. (covers p02)
+3. Check swelling by pressing on the ankles or shins. Note pitting, which side, and weight gain. Raise the legs as ordered. (covers p03)
+4. Low glucose: shaky, sweaty, hungry, confused. High glucose: very thirsty, passing much urine, tired, blurred vision. Check the meter when unsure. (covers p04)
+5. Slow wound healing: poor nutrition, poor blood flow, diabetes, smoking, infection, pressure on the area and some drugs. (covers p05)
+6. Do a focused assessment of the problem area, then compare it with the baseline. Look for trends and act on a worsening pattern. (covers p06, p08)
+7. Risk screen: falls, sensory loss, mobility, skin and nutrition. Use your facility's tool and plan care for each risk found. (covers p07)","Airway, breathing, circulation and brain changes first. A sudden change from baseline comes before a stable problem.","1. Giving insulin without checking glucose when the client may be low.
+2. Checking only one limb. Always compare both sides.
+3. Missing a small drop in alertness.","","Low or high glucose?
+Low glucose | High glucose
+Shaky, sweaty, hungry | Very thirsty, passing much urine
+Fast pulse, confusion | Tired, blurred vision
+Often comes on fast | Often comes on slowly","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording.","","",""
+"les-reduction-risk-potential--therapeutic-procedures","Reduction of Risk Potential","Therapeutic Procedures","Clients need clear teaching and careful watching around surgery and treatments. This lesson has four short sections. Check before, watch during and after, and teach for home.","Section 1: Before surgery or a procedure
+Good preparation prevents most problems. Check safety first, then teach.
+1. Check consent, ID band, allergies, fasting and baseline vital signs. Make sure the client understands and can ask questions. (covers p09, p02)
+2. Prepare the client as policy says: remove jewelry, dentures and nail polish, empty the bladder, and give pre-op drugs only as ordered. (covers p09)
+3. Teach deep breathing, coughing, leg exercises, and how to hold a pillow over the wound when coughing. Practice before surgery. (covers p08)
+4. Explain what happens after: tubes, drains, pain control, and when the client can eat and walk. (covers p08, p03)
+What comes first: Consent and safety first, then teaching. A client who has not consented does not go to surgery.
+Trap: Teaching only when the client is anxious and about to leave for the operating room.
+
+Section 2: Anesthesia and sedation
+Sedating drugs slow breathing. Watch the airway and breathing all the time, until the client is fully awake.
+1. Recovery from anesthesia: check airway, breathing, circulation, alertness, pain, nausea and temperature. Position to protect the airway. (covers p01)
+2. Give oxygen as ordered. Watch for slow breathing, low oxygen level, low blood pressure, and a client who cannot be roused. (covers p01)
+3. Moderate sedation: a trained person watches breathing, oxygen level, heart rhythm and alertness all the time. Keep oxygen and suction ready. (covers p10)
+4. Have reversal drugs ready as ordered: naloxone for opioids and flumazenil for benzodiazepines. (covers p10)
+5. After sedation, keep checking until fully awake. The client needs a responsible adult and should not drive until told it is safe. (covers p11)
+What comes first: Airway and breathing first. A sleepy client with slow breathing is stimulated, supported and reported at once.
+Trap: Leaving a sedated client alone, or giving more sedating drugs before checking breathing and oxygen level.
+
+Section 3: Casts, movement and devices
+Check the limb below a cast. Move clients with care. Keep drains and tubes working.
+1. Cast: raise the limb and check color, warmth, pulse, feeling and movement below it. Report severe pain, numbness, a cold pale limb or smell. (covers p06)
+2. Never put anything inside a cast. Keep a new cast uncovered until it dries, and handle it with the palms, not the fingertips. (covers p06)
+3. Move safely: logroll after spine surgery, and keep an abduction pillow between the legs after hip surgery, as ordered. (covers p05)
+4. Chest tube: keep it sealed, upright and below the chest, and watch bubbling and drainage. For wound drains, watch amount and color. (covers p07)
+5. Continuous bladder irrigation: match fluid in and out, watch for clots and bright red urine, and report pain or blockage. (covers p07)
+What comes first: Severe new pain, numbness or a lost pulse below a cast, or a chest tube that comes apart: call for help first.
+Trap: Giving pain drugs for severe cast pain without checking the limb.
+
+Section 4: Teaching and going home
+Teaching works best in simple words, with practice. Home care needs clear steps and clear warning signs.
+1. Teach in simple words: what the treatment is for, what to expect, and what to report. Ask the client to repeat it back. (covers p03)
+2. Teach home care: wound or cast care, activity limits, drugs, food, and follow-up visits. Give written steps. (covers p04)
+3. Teach warning signs that need a call or a visit: fever, bleeding, spreading redness, severe pain or new breathlessness. (covers p04, p08)
+4. After surgery, teach how to splint the wound, cough, move and use pain relief. Ask the client to show you. (covers p08)
+What comes first: Teach the warning signs that need help first, then the routine care.
+Trap: Giving a long handout and leaving without checking understanding.","","","","","","Clinical check (real doubt about the clinical answer)","New lesson on risk reduction: please check the facts and the wording. This lesson has four sections.","","",""
 "les-physiological-adaptation--alterations-in-body-systems","Physiological Adaptation","Alterations in Body Systems","Many illnesses change how the body works, and the client adapts. This lesson has one short section for each area of care. Open the section you need.","Section 1: Coping and recovery (every system)
 Every illness asks the client to adapt. Notice how the client copes, support recovery, and check progress toward goals.
 1. Ask how the client is coping with the illness. Look at mood, sleep, appetite, energy and support at home. (covers p01)

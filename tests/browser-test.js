@@ -1595,7 +1595,9 @@ const V5 = {
     await p.goto(U + "#practice/drillhub"); await p.waitForSelector("#drillUnits");
     check((await p.textContent("#drillUnits")).includes("Canadian (SI)") && (await p.textContent("#drillUnits")).includes("US (conventional)") && await p.$eval('#drillUnits .chip.on', e => e.textContent.includes("Canadian")), "the lab drill offers Canadian (SI) and US units, Canadian first");
     await p.evaluate(() => startDrill("labs", "lab-flag", 3)); await p.waitForSelector("#quiz .opt");
-    const l1 = await live();
+    let l1 = await live();
+    // INR has the same text in both unit systems, so the toggle cannot change it: draw again until the lab has different SI and US units
+    for (let k = 0; k < 20 && /INR/.test(l1.stem); k++) { await p.evaluate(() => startDrill("labs", "lab-flag", 3)); await p.waitForSelector("#quiz .opt"); l1 = await live(); }
     check((await p.textContent("#quiz .stem")).includes(l1.drill.params.si) && await p.isVisible("#quiz #drillUnits"), "the lab question shows the SI value and the units toggle");
     await p.click('#quiz #drillUnits .chip:has-text("US")');
     const l2 = await live();
@@ -1812,6 +1814,32 @@ const V5 = {
       await p.evaluate(t => openTopic(t), fid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
       await p.click("#lessonBody details:last-of-type summary");
       check((await p.textContent("#lessonBody")).includes("RACE") && (await p.$$("#lessonBody .ltab tr")).length === fl.compareTable.rows.length + 1 && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the fire lesson shows RACE and its table fits 360px");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    }
+    // reduction of risk potential: tables read from the reference data, and the sectioned complications lesson
+    {
+      const RRP = LES_ALL.filter(l => l.categoryId === "reduction-risk-potential"), REFD = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8"));
+      check((await p.textContent("#c-reduction-risk-potential")).includes("Lessons read: 0 of " + RRP.length), "the Reduction of Risk Potential card says 'Lessons read: 0 of " + RRP.length + "'");
+      const lab = RRP.find(l => l.topicId === "reduction-risk-potential--laboratory-values"), lid = lab.topicId;
+      await p.evaluate(t => openTopic(t), lid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      await p.click("#lessonBody details:last-of-type summary");
+      const lt = await p.textContent("#lessonBody .ltab"), want = REFD.labs.filter(x => lab.refTable.ids.includes(x.id));
+      check((await p.$$("#lessonBody .ltab tr")).length === want.length + 1 && want.every(x => lt.includes(x.range)) && (await p.textContent("#lessonBody")).includes("Read from the reference data") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the lab table shows exactly the ranges of data/reference.json (read live, none typed in the lesson) and fits 360px");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      await p.evaluate(t => openTopic(t), "reduction-risk-potential--changes-abnormalities-in-vital-signs"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      await p.click("#lessonBody details:last-of-type summary");
+      check((await p.$$("#lessonBody .ltab tr")).length === REFD.vitals.length + 1 && (await p.textContent("#lessonBody .ltab")).includes(REFD.vitals[0].hr) && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the vital signs table lists every age group of the reference data and fits 360px");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      const cid = "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures", cl = RRP.find(l => l.topicId === cid);
+      await p.evaluate(t => openTopic(t), cid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
+      check((await p.textContent("#lessonHead")).includes(cl.sections.length + " short sections") && (await p.$$("#lessonBody .lsec")).length === cl.sections.length && (await p.$$("#lessonBody .lsec[open]")).length === 0, "the complications lesson has " + cl.sections.length + " closed sections");
+      for (let i = 1; i <= cl.sections.length; i++) await p.click(`#lessonBody .lsec:nth-of-type(${i}) > summary`);
+      check((await p.$$("#lessonBody .lsec[open]")).length === cl.sections.length && await noSideScroll(p) && (await p.$$eval("#lessonBody .lsec .lkp li", els => els.length)) === cl.sections.reduce((n, x) => n + x.keyPoints.length, 0), "every section opens, shows all its key points, and nothing scrolls sideways at 360px");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      const tid2 = "reduction-risk-potential--system-specific-assessments";
+      await p.evaluate(t => openTopic(t), tid2); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      await p.click("#lessonBody details:last-of-type summary");
+      check(await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && (await p.textContent("#lessonBody .ltab")).includes("Low glucose") && await noSideScroll(p), "the low or high glucose table fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     }
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
