@@ -56,3 +56,13 @@ Each entry: lesson id · the number · why it helps. "Regional" means it differs
 - `personal-hygiene` · safe bath water temperature; how long after death postmortem care may begin · Regional.
 - `nonpharmacological-comfort-interventions` · how long heat or cold may stay on the skin; the pain rating scale range (0 to 10, and the scales for children) · commonly tested.
 - `assistive-devices` · none.
+
+## Psychosocial Integrity (`les-psychosocial-integrity--…`)
+- `abuse-or-neglect` · how soon a suspected child abuse report must be made and to whom; the age at which adult-protection laws apply; screening questions for partner violence · differs by province and territory. Regional.
+- `crisis-intervention` · how often to check a client on suicide precautions (observation intervals); time limits and checks for seclusion or restraint; how long a client may be held under mental health law · Regional (law and facility policy).
+- `chemical-and-other-dependencies-substance-use-disorder` · when alcohol withdrawal starts and peaks (hours and days); how to score withdrawal (for example a withdrawal rating scale and its action levels); naloxone dose and repeat times · commonly tested; doses are for the reviewer to verify.
+- `mental-health-concepts` · the safe blood level range for lithium and when to draw it; how long antidepressants take to work; how soon after a fall in mood to ask about safety · lithium range is already in the lab checks.
+- `end-of-life-care` · how long after death before postmortem care or notification; how long signs of approaching death usually last · Regional (facility).
+- `stress-management` · slow breathing counts and relaxation timing (for example breathe in and out counts) · helps teaching.
+- `grief-and-loss` · usual length of grief, and when grief is called prolonged · deliberately not taught as a number, because it differs by culture.
+- `behavioral-interventions`, `coping-mechanisms`, `cultural-awareness-cultural-influences-on-health`, `family-dynamics`, `religious-and-spiritual-influences-on-health`, `sensory-perceptual-alterations`, `support-systems`, `therapeutic-communication`, `therapeutic-environment` · none.

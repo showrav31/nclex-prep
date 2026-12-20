@@ -1861,6 +1861,14 @@ const V5 = {
       check(SEC.length >= 6 && bad.length === 0, "every lesson with sections opens at 360px: all sections, all key points, no sideways scroll (" + SEC.length + " lessons)" + (bad.length ? ": " + bad.join(", ") : ""));
       const BCC = LES_ALL.filter(l => l.categoryId === "basic-care-comfort");
       check((await p.textContent("#c-basic-care-comfort")).includes("Lessons read: ") && BCC.length === 7, "the Basic Care and Comfort card shows its lesson count (7 lessons)");
+      const PSY = LES_ALL.filter(l => l.categoryId === "psychosocial-integrity");
+      check((await p.textContent("#c-psychosocial-integrity")).includes("Lessons read: ") && PSY.length === 16, "the Psychosocial Integrity card shows its lesson count (16 lessons)");
+      for (const tp of ["abuse-or-neglect", "crisis-intervention"]) {
+        await p.evaluate(t => openTopic(t), "psychosocial-integrity--" + tp); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+        const body = await p.textContent("#lessonBody");
+        check(body.includes("Canada note") && (await p.$$("#lessonBody .lkp .pill.reg")).length >= 1 && !/promise (secrecy|to keep)/i.test(body.replace(/never promise|Promising to keep/gi, "")) && await noSideScroll(p), "the " + tp + " lesson shows a regional key point and a Canada note at 360px");
+        await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      }
     }
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.close();
