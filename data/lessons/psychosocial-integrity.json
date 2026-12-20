@@ -1,0 +1,1087 @@
+{
+ "categoryId": "psychosocial-integrity",
+ "lessons": [
+  {
+   "id": "les-psychosocial-integrity--abuse-or-neglect",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "summary": "Abuse and neglect can happen to children, partners and older adults. Look for signs, ask in private, and keep the client safe. Know your duty to report. Never confront the abuser alone.",
+   "keyPoints": [
+    {
+     "text": "Signs: injuries at different healing stages, injuries that do not fit the story, late care, fear, and a partner who answers for the client.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p01"
+     ]
+    },
+    {
+     "text": "Children: fear of a caregiver, poor growth, poor hygiene. Older adults: pressure injuries, dehydration, unmet care needs.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p01",
+      "psychosocial-integrity--abuse-or-neglect--p02"
+     ]
+    },
+    {
+     "text": "Risk factors include stress, money trouble, substance misuse, isolation, a caregiver who is overwhelmed, and a history of violence in the home.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p02"
+     ]
+    },
+    {
+     "text": "Ask in private, with calm direct questions. Believe the client, do not blame, and write facts and the client's own words.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p01",
+      "psychosocial-integrity--abuse-or-neglect--p03"
+     ]
+    },
+    {
+     "text": "Keep the client safe: a safe room, a safety plan, and links to shelters and legal help. Never promise secrecy.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p03",
+      "psychosocial-integrity--abuse-or-neglect--p05"
+     ]
+    },
+    {
+     "text": "Report as the law and policy require. Child abuse reports are required by law. Rules for older adults and partners differ.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p01"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Counsel on coping and rebuilding. Check the client's safety, mood and use of help at each visit, and change the plan if needed.",
+     "points": [
+      "psychosocial-integrity--abuse-or-neglect--p04",
+      "psychosocial-integrity--abuse-or-neglect--p06"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: separate the client from danger, treat injuries, then report and document.",
+   "traps": [
+    "Asking about abuse with the suspected abuser in the room.",
+    "Promising to keep the abuse secret, when the law requires a report.",
+    "Telling the client what to do, such as 'you must leave', instead of giving options and support."
+   ],
+   "canadaNote": {
+    "text": "Who must report abuse, to whom, and the time allowed differ by province and territory. Child protection laws apply in all. Follow your facility's policy and your college's rules.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New mental health lesson: please check the facts, the wording and the Canada note. Reporting and involuntary treatment rules differ by province."
+  },
+  {
+   "id": "les-psychosocial-integrity--behavioral-interventions",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "summary": "Behavior tells you how the client feels and thinks. Notice what is new or unsafe. Use calm, clear and consistent methods. Teach skills to lower worry and gain self-control.",
+   "keyPoints": [
+    {
+     "text": "Look at appearance, mood, speech and movement. Report new or unsafe behavior, such as pacing, withdrawal, or a flat look.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p01"
+     ]
+    },
+    {
+     "text": "Set clear limits in a calm voice. Be consistent, give choices, and praise wanted behavior. Avoid arguing or bargaining.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p02",
+      "psychosocial-integrity--behavioral-interventions--p06"
+     ]
+    },
+    {
+     "text": "Behavior management uses rewards for wanted behavior and the same response from every staff member every time.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p06",
+      "psychosocial-integrity--behavioral-interventions--p02"
+     ]
+    },
+    {
+     "text": "For anxiety, stay calm and near, use short sentences, and teach slow breathing, relaxation and grounding.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p03"
+     ]
+    },
+    {
+     "text": "Reality orientation: say the name, place and day gently. Use clocks, calendars and familiar items. Do not argue with a confused client.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p04"
+     ]
+    },
+    {
+     "text": "Group sessions, such as support groups, build skills and a sense of belonging. Encourage the client to take part and listen.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p05"
+     ]
+    },
+    {
+     "text": "Evaluate: is behavior safer, is worry lower, and is the client using the skills? Change the plan if not.",
+     "points": [
+      "psychosocial-integrity--behavioral-interventions--p07"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first. If a client may harm self or others, protect everyone and call for help.",
+   "traps": [
+    "Arguing with a client about a false belief.",
+    "Giving different responses from different staff, so the client gets mixed messages.",
+    "Promising a reward or punishment that you cannot keep."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "summary": "Substance use disorders need kind, steady care. This lesson has three short sections. Check for misuse, treat withdrawal and overdose safely, and support recovery.",
+   "sections": [
+    {
+     "id": "sec-assess",
+     "title": "Assessing substance use",
+     "summary": "Ask without judgment. A client who feels judged may hide the truth.",
+     "keyPoints": [
+      {
+       "text": "Ask about alcohol, tobacco, drugs and gambling in a calm, direct way. Ask what, how much, how often and when last.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p02"
+       ]
+      },
+      {
+       "text": "Look for signs: smell of alcohol, shaking, red eyes, unusual sleepiness or excitement, missed work and drug seeking.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p02"
+       ]
+      },
+      {
+       "text": "Assess how the client feels about the diagnosis. Denial, anger, shame and hope are common. Stay supportive and honest.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p01"
+       ]
+      },
+      {
+       "text": "Dependencies without a drug, such as gambling, also harm health and family. Ask about them, and treat them with the same respect.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p05"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: check airway, breathing and level of alertness before any history.",
+     "trap": "Judging or lecturing the client."
+    },
+    {
+     "id": "sec-withdrawal",
+     "title": "Withdrawal and overdose",
+     "summary": "Withdrawal from some substances is dangerous. Overdose is an emergency.",
+     "keyPoints": [
+      {
+       "text": "Alcohol withdrawal can be life-threatening: tremor, sweating, fast pulse, worry, hallucinations, seizures and confusion. Give care and drugs as ordered.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p03",
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p06"
+       ]
+      },
+      {
+       "text": "Sedative and sleeping-drug withdrawal can also cause seizures. Watch closely, protect from falls, and keep suction and oxygen ready.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p03",
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p06"
+       ]
+      },
+      {
+       "text": "Opioid overdose causes slow breathing and a very sleepy client. Support breathing, call for help, and give naloxone as ordered for the opioid.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p03"
+       ]
+      },
+      {
+       "text": "Opioid withdrawal feels like a bad flu with aches, sweating, diarrhea and craving. It is rarely deadly but very uncomfortable; treat symptoms.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p06"
+       ]
+      },
+      {
+       "text": "Nicotine withdrawal brings craving, irritability and poor sleep. Offer replacement therapy as ordered and support.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p03",
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p06"
+       ]
+      }
+     ],
+     "priorityRule": "Airway, breathing and seizures first. Then comfort and the plan for recovery.",
+     "trap": "Leaving a client in alcohol withdrawal alone, or ignoring early tremor and sweating."
+    },
+    {
+     "id": "sec-recovery",
+     "title": "Treatment, teaching and support",
+     "summary": "Recovery takes time and often includes setbacks. Teaching and support groups help.",
+     "keyPoints": [
+      {
+       "text": "Teach the diagnosis, the plan, drugs, triggers and early signs of relapse in simple words. Ask the client to repeat it.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p04"
+       ]
+      },
+      {
+       "text": "Encourage support groups, such as twelve-step groups or peer groups. Offer information and ask what the client prefers.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p07"
+       ]
+      },
+      {
+       "text": "Involve family, with the client's agreement. Teach them about the illness, and not to enable or blame.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p04",
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p07"
+       ]
+      },
+      {
+       "text": "Evaluate often: is the client attending, is craving lower, and is life safer? Change the plan with the client if not.",
+       "points": [
+        "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Safety and honesty first. A relapse is a reason to adjust the plan, not to give up.",
+     "trap": "Treating a relapse as failure, or blaming the client."
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New substance use lesson: please check the facts and the wording, especially withdrawal care."
+  },
+  {
+   "id": "les-psychosocial-integrity--coping-mechanisms",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "summary": "Coping is how a person handles change, illness and loss. Some ways help and some harm. This lesson has three short sections: support and roles, body image, and defense mechanisms.",
+   "sections": [
+    {
+     "id": "sec-support",
+     "title": "Support systems and role changes",
+     "summary": "Illness often changes who does what at home. Support from others eases the change.",
+     "keyPoints": [
+      {
+       "text": "Ask who helps the client, and what community and money resources exist. Weak support raises the risk of poor coping.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p01"
+       ]
+      },
+      {
+       "text": "Illness, a death or a new baby can change roles. Ask who now cares for, earns for, or depends on whom.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p05",
+        "psychosocial-integrity--coping-mechanisms--p02"
+       ]
+      },
+      {
+       "text": "Watch how the client adapts to a lost or new role. Listen for grief, anger and worry, and let the client talk.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p02",
+        "psychosocial-integrity--coping-mechanisms--p04"
+       ]
+      },
+      {
+       "text": "Success looks like acceptance of help, new routines, and stable mood. Praise progress and refer for help if stuck.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: a client who is overwhelmed and hopeless needs a direct safety check.",
+     "trap": "Telling the client to 'just be positive' instead of listening."
+    },
+    {
+     "id": "sec-body-image",
+     "title": "Body image and reactions to illness",
+     "summary": "Hair loss, limb loss and burns can change how people see themselves. Reactions vary and are valid.",
+     "keyPoints": [
+      {
+       "text": "Let the client look at the change when ready. Stay calm, do not hide your reaction, and name feelings without judging.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p06"
+       ]
+      },
+      {
+       "text": "Encourage the client to touch, care for and talk about the changed body. Include family and peer support.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p06"
+       ]
+      },
+      {
+       "text": "Reactions to a mental illness diagnosis may include denial, anger, bargaining, hopefulness or relief. Accept each without argument.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p03"
+       ]
+      },
+      {
+       "text": "Watch for signs of poor coping: withdrawal, refusing care, hopelessness or misuse of alcohol or drugs.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p04",
+        "psychosocial-integrity--coping-mechanisms--p03"
+       ]
+      }
+     ],
+     "priorityRule": "Presence and acceptance first. Do not rush the client to look or to feel better.",
+     "trap": "Saying 'it is not so bad' and so dismissing the client's feelings."
+    },
+    {
+     "id": "sec-defense",
+     "title": "Defense mechanisms",
+     "summary": "Defense mechanisms are mental habits that lower distress. Used in small doses they help; overuse hides problems.",
+     "keyPoints": [
+      {
+       "text": "Denial refuses the facts. Projection blames others for one's own feelings. Rationalization gives a neat excuse for a hurt.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p07"
+       ]
+      },
+      {
+       "text": "Regression returns to childlike behavior. Displacement moves anger to a safe target, such as snapping at a nurse.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p07"
+       ]
+      },
+      {
+       "text": "Sublimation turns a feeling into a useful act, such as exercise or work. This is a healthy defense.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p07"
+       ]
+      },
+      {
+       "text": "Evaluate use: does it lower distress and still let the client work, relate and follow care? Gently help replace harmful ones.",
+       "points": [
+        "psychosocial-integrity--coping-mechanisms--p07",
+        "psychosocial-integrity--coping-mechanisms--p04"
+       ]
+      }
+     ],
+     "priorityRule": "Do not confront or strip a defense away. Offer a safer way to cope first.",
+     "trap": "Arguing the client out of denial before the client is ready."
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New coping lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--crisis-intervention",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "summary": "A crisis is a short, overwhelming time when usual coping fails. Act early. Keep everyone safe, ask directly about harm, and stay calm. Then link the client to help.",
+   "keyPoints": [
+    {
+     "text": "A client in crisis may be tense, tearful, confused, withdrawn or angry, and cannot solve problems as usual. Ask what happened and what changed.",
+     "points": [
+      "psychosocial-integrity--crisis-intervention--p02"
+     ]
+    },
+    {
+     "text": "Assess risk of violence: threats, past violence, a plan, agitation and substance use. Keep a clear exit and call for help early.",
+     "points": [
+      "psychosocial-integrity--crisis-intervention--p01"
+     ]
+    },
+    {
+     "text": "Ask directly and calmly about thoughts of suicide. Asking does not plant the idea. Never give method details, and never promise secrecy.",
+     "points": [
+      "psychosocial-integrity--crisis-intervention--p01",
+      "psychosocial-integrity--crisis-intervention--p04"
+     ]
+    },
+    {
+     "text": "Stay with a client at risk. Remove dangers from the room in general terms, use a low voice, short sentences and simple choices.",
+     "points": [
+      "psychosocial-integrity--crisis-intervention--p03",
+      "psychosocial-integrity--crisis-intervention--p01"
+     ]
+    },
+    {
+     "text": "Help the client name the problem, then one small next step. Apply what you know of the client's mental illness to guide the response.",
+     "points": [
+      "psychosocial-integrity--crisis-intervention--p03",
+      "psychosocial-integrity--crisis-intervention--p04"
+     ]
+    },
+    {
+     "text": "Link the client to family, crisis lines, counselling and community services. Follow up. Involuntary care depends on local law.",
+     "points": [
+      "psychosocial-integrity--crisis-intervention--p05"
+     ],
+     "regional": true
+    }
+   ],
+   "priorityRule": "Safety first: protect the client and others, then talk. Do not leave an unsafe client alone.",
+   "traps": [
+    "Promising to keep a risk of harm secret.",
+    "Asking leading questions that give method details, or avoiding the word suicide for fear of upsetting the client.",
+    "Leaving an agitated client alone, or confronting the client in a crowded space."
+   ],
+   "canadaNote": {
+    "text": "Rules for holding or treating a client against their will differ by province and territory and by mental health law. Follow your facility's policy, and ask your charge nurse.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New mental health lesson: please check the facts, the wording and the Canada note. Reporting and involuntary treatment rules differ by province."
+  },
+  {
+   "id": "les-psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "summary": "Culture shapes how people see illness, food, family and care. Ask each client, do not assume. Respect the answers. Use a qualified interpreter and record what was done.",
+   "keyPoints": [
+    {
+     "text": "Ask the client how they describe their culture or ethnicity. Do not guess from looks, name or country.",
+     "points": [
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p01",
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p03"
+     ]
+    },
+    {
+     "text": "Ask which beliefs, foods, rituals and family roles matter for care. Plan around them when safe.",
+     "points": [
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p01",
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p02"
+     ]
+    },
+    {
+     "text": "Use traditional or home practices when they are safe. If one may harm, explain kindly and look for a safe alternative together.",
+     "points": [
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p02"
+     ]
+    },
+    {
+     "text": "Respect the client's choices without judging. Show respect through greeting, privacy, touch and eye contact as the client prefers.",
+     "points": [
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p03"
+     ]
+    },
+    {
+     "text": "Use a qualified interpreter, not a child or a family member, for care talks. Speak to the client, not the interpreter.",
+     "points": [
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p04"
+     ]
+    },
+    {
+     "text": "Document the language need, the interpreter used, and whether the client understood. Check understanding by asking the client to teach back.",
+     "points": [
+      "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Safety and informed consent still apply. Respect culture, and also check that the practice is safe.",
+   "traps": [
+    "Treating everyone from a group the same way.",
+    "Using a family member or child as the interpreter.",
+    "Dropping a safe plan just because it is unfamiliar, or allowing an unsafe practice just because it is cultural."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--end-of-life-care",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "summary": "End-of-life care is about comfort, dignity and support for the client and family. Ask what matters most. Treat pain and fear. Support the family before and after the death.",
+   "keyPoints": [
+    {
+     "text": "Ask how the client feels about what is coming. Notice fear, anger, calm, or wishes to talk. Never force talk.",
+     "points": [
+      "psychosocial-integrity--end-of-life-care--p01"
+     ]
+    },
+    {
+     "text": "Common needs include relief of pain and breathlessness, fear, loss of control, money worries, role changes and unfinished business.",
+     "points": [
+      "psychosocial-integrity--end-of-life-care--p02"
+     ]
+    },
+    {
+     "text": "Help the client settle issues: forgiveness, goodbyes, wishes, religious rites and legal papers. Offer a chaplain or social worker if wanted.",
+     "points": [
+      "psychosocial-integrity--end-of-life-care--p04"
+     ]
+    },
+    {
+     "text": "Give comfort care: treat symptoms early, give mouth and skin care, position gently, and keep the client clean and warm.",
+     "points": [
+      "psychosocial-integrity--end-of-life-care--p05"
+     ]
+    },
+    {
+     "text": "Teach the family what to expect, such as sleeping more, eating and drinking less, and changes in breathing. Explain it is normal.",
+     "points": [
+      "psychosocial-integrity--end-of-life-care--p05",
+      "psychosocial-integrity--end-of-life-care--p03"
+     ]
+    },
+    {
+     "text": "Support the family: let them stay, listen, allow time and rituals, and offer rest and bereavement help.",
+     "points": [
+      "psychosocial-integrity--end-of-life-care--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Comfort and dignity first. Treat pain and distress promptly and as ordered.",
+   "traps": [
+    "Withholding pain relief out of worry about the drug.",
+    "Talking about the client as if absent, or avoiding the dying client.",
+    "Offering false hope or a cheerful answer instead of honest, kind support."
+   ],
+   "canadaNote": {
+    "text": "Rules on advance care plans, medical assistance in dying and who decides for the client differ by province and territory. Follow policy, and do not give legal advice.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New mental health lesson: please check the facts, the wording and the Canada note. Reporting and involuntary treatment rules differ by province."
+  },
+  {
+   "id": "les-psychosocial-integrity--family-dynamics",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--family-dynamics",
+   "summary": "Every family has its own roles, rules and stress. Look at what helps and what hurts. Include family in care when the client agrees, and help them find resources.",
+   "keyPoints": [
+    {
+     "text": "Ask about stressors: caring for a sick member, divorce, job loss, money worries, and crowded or unsafe housing.",
+     "points": [
+      "psychosocial-integrity--family-dynamics--p01"
+     ]
+    },
+    {
+     "text": "Ask who the client trusts and who can help with the plan of care. Include them with the client's consent.",
+     "points": [
+      "psychosocial-integrity--family-dynamics--p02"
+     ]
+    },
+    {
+     "text": "Ask how parents set rules and handle misbehavior. Praise positive methods. Teach safe discipline, and report abuse or neglect.",
+     "points": [
+      "psychosocial-integrity--family-dynamics--p03"
+     ]
+    },
+    {
+     "text": "Encourage family or group therapy. Everyone gets a chance to speak, and no one is blamed.",
+     "points": [
+      "psychosocial-integrity--family-dynamics--p04"
+     ]
+    },
+    {
+     "text": "Help families welcome a new baby or a blended family. Prepare older children, share tasks and allow time.",
+     "points": [
+      "psychosocial-integrity--family-dynamics--p05"
+     ]
+    },
+    {
+     "text": "Check resources: respite care, counselling, support groups, social workers and community programs. Help the family use them.",
+     "points": [
+      "psychosocial-integrity--family-dynamics--p06",
+      "psychosocial-integrity--family-dynamics--p01"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: if a child or dependent adult is unsafe, act and report before further talk.",
+   "traps": [
+    "Taking sides in a family conflict.",
+    "Sharing client information with family without the client's agreement.",
+    "Judging a family's way of raising children because it is different, when it is not harmful."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--grief-and-loss",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "summary": "Grief is a normal response to loss, and it looks different in every person. Listen and explain what to expect. Do not rush it. Point to support, and watch for harm.",
+   "keyPoints": [
+    {
+     "text": "Stay with the grieving client. Use silence, accept tears, and use simple honest words such as 'I am sorry'.",
+     "points": [
+      "psychosocial-integrity--grief-and-loss--p01"
+     ]
+    },
+    {
+     "text": "Anticipatory grief starts before a loss, as with a terminal illness. Encourage talk, time together and planning for what matters.",
+     "points": [
+      "psychosocial-integrity--grief-and-loss--p02"
+     ]
+    },
+    {
+     "text": "Teach that reactions such as denial, anger, bargaining, sadness, guilt, fear and acceptance are common. They do not come in a set order.",
+     "points": [
+      "psychosocial-integrity--grief-and-loss--p03"
+     ]
+    },
+    {
+     "text": "Offer counselling, support groups, religious or spiritual support, and community resources. Explain how to reach each.",
+     "points": [
+      "psychosocial-integrity--grief-and-loss--p04"
+     ]
+    },
+    {
+     "text": "Evaluate coping: eating and sleep, daily tasks, hopeful talk, and fears. Ask about thoughts of self-harm if the person seems hopeless.",
+     "points": [
+      "psychosocial-integrity--grief-and-loss--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: if grief turns to hopelessness or thoughts of harm, ask directly and get help.",
+   "traps": [
+    "Saying 'she is in a better place' or 'at least you have other children'.",
+    "Pushing the client to 'move on' or telling them how long grief should last.",
+    "Changing the subject because the nurse feels uncomfortable."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--mental-health-concepts",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "summary": "Mental health problems change thinking, mood and behavior. Notice changes, keep the client safe, and teach the plan. This lesson has four short sections: thinking, mood and psychosis, treatment, and older adults.",
+   "sections": [
+    {
+     "id": "sec-cognition",
+     "title": "Cognition and thinking changes",
+     "summary": "Memory, judgment and reasoning can change from illness, drugs or stress. Sort out sudden from slow changes.",
+     "keyPoints": [
+      {
+       "text": "Impaired cognition shows as memory loss, confusion, poor hygiene, poor judgment and trouble with simple tasks.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p01",
+        "psychosocial-integrity--mental-health-concepts--p05"
+       ]
+      },
+      {
+       "text": "A sudden change in thinking may be delirium, from infection, drugs, low oxygen or pain. It is urgent. Report it quickly.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p01",
+        "psychosocial-integrity--mental-health-concepts--p05"
+       ]
+      },
+      {
+       "text": "Assess mood, judgment and reasoning at each contact. Ask simple questions and note what the client says and does.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p05"
+       ]
+      },
+      {
+       "text": "Defense mechanisms such as denial or projection are common. Recognize them, and respond with calm acceptance.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p03"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: a sudden change in thinking is an emergency until a cause is found.",
+     "trap": "Calling a sudden confusion 'just dementia' without looking for a cause."
+    },
+    {
+     "id": "sec-mood",
+     "title": "Mood and psychotic illness",
+     "summary": "Depression, bipolar disorder and schizophrenia have typical signs. Learn them so you can act early.",
+     "keyPoints": [
+      {
+       "text": "Depression: low mood, loss of interest, poor sleep and appetite, poor focus, hopelessness. Ask directly about suicide.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p02",
+        "psychosocial-integrity--mental-health-concepts--p05"
+       ]
+      },
+      {
+       "text": "Mania in bipolar disorder: high energy, little sleep, fast talk, risky acts and poor judgment. Reduce stimulation and set limits.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p02",
+        "psychosocial-integrity--mental-health-concepts--p05"
+       ]
+      },
+      {
+       "text": "Schizophrenia: hallucinations, delusions, disorganized speech, flat feeling and withdrawal. Stay calm, do not argue with delusions.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p02",
+        "psychosocial-integrity--mental-health-concepts--p06"
+       ]
+      },
+      {
+       "text": "Use what you know of each illness in individual, group and family therapy. Match the approach to the person's needs.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p06"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: check for harm to self or others, then respond to symptoms.",
+     "trap": "Arguing with or agreeing with a delusion. Say you do not see it, and focus on feelings."
+    },
+    {
+     "id": "sec-treatment",
+     "title": "Treatment and adherence",
+     "summary": "Care works only when the client can follow it. Find out what gets in the way.",
+     "keyPoints": [
+      {
+       "text": "Ask how the client takes drugs and attends visits. Look for side effects, cost, stigma, poor insight, and memory problems.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p04",
+        "psychosocial-integrity--mental-health-concepts--p08"
+       ]
+      },
+      {
+       "text": "Teach the illness, the drugs, early signs of relapse and when to call. Use plain words and ask for teach-back.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p07"
+       ]
+      },
+      {
+       "text": "Teach that stopping a drug suddenly can be harmful. Ask the prescriber before any change.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p07",
+        "psychosocial-integrity--mental-health-concepts--p08"
+       ]
+      },
+      {
+       "text": "Evaluate: does the client manage the plan, keep appointments and use supports? Solve barriers with the client.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p08",
+        "psychosocial-integrity--mental-health-concepts--p04"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: a client who stops treatment and shows warning signs needs prompt follow-up.",
+     "trap": "Blaming the client for non-adherence, rather than finding the barrier."
+    },
+    {
+     "id": "sec-aging",
+     "title": "Aging and mental health",
+     "summary": "Depression is common and under-recognized in older adults. It can look like dementia.",
+     "keyPoints": [
+      {
+       "text": "Depression in older adults may appear as tiredness, aches, poor appetite, withdrawal, poor memory and confusion.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p09",
+        "psychosocial-integrity--mental-health-concepts--p02"
+       ]
+      },
+      {
+       "text": "It is not a normal part of aging. Report the change, and screen for risk of self-harm.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p09"
+       ]
+      },
+      {
+       "text": "Check for causes: drugs, illness, pain, grief, isolation and money worries. Treat causes and offer company and activity.",
+       "points": [
+        "psychosocial-integrity--mental-health-concepts--p09",
+        "psychosocial-integrity--mental-health-concepts--p07"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: ask directly about thoughts of self-harm in any older adult who seems down.",
+     "trap": "Dismissing low mood as 'normal for her age'."
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording, especially the signs of each illness."
+  },
+  {
+   "id": "les-psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "summary": "Faith and spiritual belief can comfort or trouble a client in illness. Ask what matters. Respect the answer, whatever it is. Never push your own beliefs.",
+   "keyPoints": [
+    {
+     "text": "Ask what beliefs or practices matter, and listen for spiritual distress such as guilt, doubt, anger at God, or loss of meaning.",
+     "points": [
+      "psychosocial-integrity--religious-and-spiritual-influences-on-health--p01"
+     ]
+    },
+    {
+     "text": "Look at other factors too: work, money, home, culture and family. Plan interventions that address them.",
+     "points": [
+      "psychosocial-integrity--religious-and-spiritual-influences-on-health--p02"
+     ]
+    },
+    {
+     "text": "Offer what the client asks for: privacy for prayer, a visit from a faith leader or chaplain, scripture, rites and diet needs.",
+     "points": [
+      "psychosocial-integrity--religious-and-spiritual-influences-on-health--p03"
+     ]
+    },
+    {
+     "text": "If belief conflicts with treatment, such as refusing a treatment, respect the choice, ensure informed consent and involve the team.",
+     "points": [
+      "psychosocial-integrity--religious-and-spiritual-influences-on-health--p03",
+      "psychosocial-integrity--religious-and-spiritual-influences-on-health--p02"
+     ]
+    },
+    {
+     "text": "Evaluate: ask whether the client's needs were met, and change the plan if not.",
+     "points": [
+      "psychosocial-integrity--religious-and-spiritual-influences-on-health--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Respect and informed consent. A client's choice about treatment stays the client's.",
+   "traps": [
+    "Assuming the client's belief from their faith label.",
+    "Sharing your own beliefs, or trying to change the client's.",
+    "Skipping the spiritual question because it feels private."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--sensory-perceptual-alterations",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+   "summary": "Clients may see, hear or believe things others do not. Some lose sight, hearing or clear thinking. Find the cause and when it started. Respond calmly, never mock, and keep the client safe.",
+   "keyPoints": [
+    {
+     "text": "Ask when the symptom started, where the client was, what was happening and what triggered it. Look for patterns.",
+     "points": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p01"
+     ]
+    },
+    {
+     "text": "Teach strategies such as naming the voice as a symptom, listening to music, talking with a trusted person and telling the nurse.",
+     "points": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p02"
+     ]
+    },
+    {
+     "text": "For vision or hearing loss: face the client, speak clearly, reduce noise, use glasses and hearing aids, and announce yourself before touching.",
+     "points": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p03"
+     ]
+    },
+    {
+     "text": "For confused clients: orient gently, keep the room familiar and well lit, and keep a regular routine.",
+     "points": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p03",
+      "psychosocial-integrity--sensory-perceptual-alterations--p05"
+     ]
+    },
+    {
+     "text": "Be calm, respectful and honest. Say you do not hear or see it, but accept that it feels real to the client.",
+     "points": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p04"
+     ]
+    },
+    {
+     "text": "Use reality-based diversions: a walk, a puzzle, music or conversation about real events.",
+     "points": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: if the client hears commands to harm self or others, stay close and get help.",
+   "traps": [
+    "Agreeing that the hallucination is real.",
+    "Arguing or laughing at a delusion.",
+    "Leaving a client with command voices alone."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--stress-management",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--stress-management",
+   "summary": "Stress shows in the body, mind and behavior. Spot the signs and find the cause. Lower what you can. Then teach calming skills.",
+   "keyPoints": [
+    {
+     "text": "Watch for nonverbal cues: clenched hands, fast breathing, restlessness, sweating, poor eye contact and a tense face.",
+     "points": [
+      "psychosocial-integrity--stress-management--p01"
+     ]
+    },
+    {
+     "text": "Ask about stressors: pain, fear, noise, uncertainty, change, and lack of knowledge. Let the client say what bothers them most.",
+     "points": [
+      "psychosocial-integrity--stress-management--p02"
+     ]
+    },
+    {
+     "text": "Lower environmental stress: reduce noise, adjust light and temperature, cluster care, and offer privacy and rest.",
+     "points": [
+      "psychosocial-integrity--stress-management--p03"
+     ]
+    },
+    {
+     "text": "Teach relaxation: slow breathing, muscle relaxation, music, light exercise, meditation and talking with others.",
+     "points": [
+      "psychosocial-integrity--stress-management--p04"
+     ]
+    },
+    {
+     "text": "Evaluate: ask which skills the client used, how it felt, and whether sleep, mood and body signs improved.",
+     "points": [
+      "psychosocial-integrity--stress-management--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: rule out a physical cause, such as pain or low oxygen, before calling it stress.",
+   "traps": [
+    "Assuming restlessness is 'only anxiety' without checking the body.",
+    "Giving advice such as 'relax' without teaching how."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--support-systems",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--support-systems",
+   "summary": "Good decisions need good support. Involve family in planning. Help the client take part in choices. Ask how the client feels about the diagnosis.",
+   "keyPoints": [
+    {
+     "text": "When a client has impaired cognition, such as Alzheimer disease, help the family plan safe care, routines and respite.",
+     "points": [
+      "psychosocial-integrity--support-systems--p01"
+     ]
+    },
+    {
+     "text": "Teach caregivers that behavior changes come from the illness. Give tips on safety, communication and caring for themselves.",
+     "points": [
+      "psychosocial-integrity--support-systems--p01"
+     ]
+    },
+    {
+     "text": "Encourage the client to share in decisions about care. Explain choices in plain words and respect the answer.",
+     "points": [
+      "psychosocial-integrity--support-systems--p02"
+     ]
+    },
+    {
+     "text": "Ask how the client feels about the diagnosis and plan. Listen for fear, anger, hope or confusion.",
+     "points": [
+      "psychosocial-integrity--support-systems--p03"
+     ]
+    },
+    {
+     "text": "Offer links to support groups and community services, and ask if the client wants family involved.",
+     "points": [
+      "psychosocial-integrity--support-systems--p01",
+      "psychosocial-integrity--support-systems--p03"
+     ]
+    }
+   ],
+   "priorityRule": "The client with capacity decides. Do not let family override the client's wishes.",
+   "traps": [
+    "Talking to the family and skipping the client.",
+    "Leaving the caregiver without support or rest.",
+    "Treating the client's feelings as a problem to fix."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--therapeutic-communication",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "summary": "Therapeutic communication is purposeful talk that helps the client. Listen, give time, use open questions, and watch body language. Avoid blocks like false reassurance.",
+   "keyPoints": [
+    {
+     "text": "Notice what the client says and does: words, tone, face, posture and silence. Check for hearing, language and reading needs.",
+     "points": [
+      "psychosocial-integrity--therapeutic-communication--p01"
+     ]
+    },
+    {
+     "text": "Respect the client's values and beliefs, even when they differ from yours. Do not judge or lecture.",
+     "points": [
+      "psychosocial-integrity--therapeutic-communication--p02"
+     ]
+    },
+    {
+     "text": "Allow time. Sit down, face the client, keep eye contact if it suits the culture, and accept silence.",
+     "points": [
+      "psychosocial-integrity--therapeutic-communication--p03"
+     ]
+    },
+    {
+     "text": "Use open questions, reflection, restating, clarifying and summarizing. Avoid 'why' questions that sound like blame.",
+     "points": [
+      "psychosocial-integrity--therapeutic-communication--p04",
+      "psychosocial-integrity--therapeutic-communication--p05"
+     ]
+    },
+    {
+     "text": "Encourage feelings: 'You seem worried. Tell me more.' Name the emotion kindly, and let the client lead.",
+     "points": [
+      "psychosocial-integrity--therapeutic-communication--p05"
+     ]
+    },
+    {
+     "text": "Evaluate: did the client understand, speak more freely and feel heard? Try again another way if not.",
+     "points": [
+      "psychosocial-integrity--therapeutic-communication--p06"
+     ]
+    }
+   ],
+   "priorityRule": "Address the client's feelings and safety first, then give facts.",
+   "traps": [
+    "False reassurance, such as 'everything will be fine'.",
+    "Giving advice, changing the subject, or asking 'why' questions.",
+    "Asking closed questions that end the talk, when the aim is to explore feelings."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-psychosocial-integrity--therapeutic-environment",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "summary": "A therapeutic environment (milieu) is safe, calm and structured. It supports recovery. Remove what blocks healing, and place clients thoughtfully.",
+   "keyPoints": [
+    {
+     "text": "Look for what slows recovery: noise, crowding, family conflict, stress, poor sleep and pain.",
+     "points": [
+      "psychosocial-integrity--therapeutic-environment--p01"
+     ]
+    },
+    {
+     "text": "Assign rooms to support safety and calm. Keep a vulnerable or at-risk client near the nurses' station.",
+     "points": [
+      "psychosocial-integrity--therapeutic-environment--p02"
+     ]
+    },
+    {
+     "text": "Keep a client with infection away from a high-risk client. Keep agitated clients away from very anxious ones.",
+     "points": [
+      "psychosocial-integrity--therapeutic-environment--p02"
+     ]
+    },
+    {
+     "text": "Promote a therapeutic setting: clear routines, respect, privacy, group activities, and a quiet space.",
+     "points": [
+      "psychosocial-integrity--therapeutic-environment--p03"
+     ]
+    },
+    {
+     "text": "Keep the area safe: remove hazards, check belongings by policy, and watch for risk of harm.",
+     "points": [
+      "psychosocial-integrity--therapeutic-environment--p03",
+      "psychosocial-integrity--therapeutic-environment--p01"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: the room should keep the client and others safe, then comfortable.",
+   "traps": [
+    "Placing a client at risk of harm in a room far from staff.",
+    "Letting a loud, crowded unit continue because 'it is always busy'."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New mental health lesson: please check the facts and the wording."
+  }
+ ]
+}

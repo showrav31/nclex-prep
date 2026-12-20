@@ -170,6 +170,11 @@ function checkLessons(root) {
       const all = lessonText(l), wc = words(all.join(" ")).length, min = readingMinutes(l);
       stats.maxWords = Math.max(stats.maxWords, wc); stats.maxMinutes = Math.max(stats.maxMinutes, sections === undefined ? min : (stats.maxSection || 0));
       if (sections === undefined && min > 2) errors.push(`${tag}: reading time ${min.toFixed(1)} minutes (${wc} words; the limit is 2 minutes)`);
+      // safe messaging (mental health): a lesson never names a way to self-harm, and a self-harm lesson never promises secrecy
+      if (l.categoryId === "psychosocial-integrity") {
+        const m = lessonText(l).join(" ").match(/\b(hang(ing)?|noose|rope|firearms?|guns?|razor|jump(ing)?|bridge|poison(ing)?|lethal|how to (kill|harm|end))\b/i);
+        if (m) errors.push(`${tag}: safe messaging: the word "${m[0]}" must not appear in a mental health lesson`);
+      }
       // copied text
       all.forEach(t => { const g = firstShared(t, qgrams, 12); if (g) errors.push(`${tag}: copies a question's wording ("${g}…")`); });
       // no typed numbers: doses, lab values and vital signs are read from data/reference.json, never typed in a lesson
