@@ -1657,7 +1657,9 @@ const V5 = {
     const lesOf = tid => LES_FILE.find(l => l.topicId === tid);
     const SYL_ALL = JSON.parse(fs.readFileSync(path.join(root, "data/syllabus.json"), "utf8")); // (a topic of a category that still has no lessons: first one found)
     const LES_ALL = fs.readdirSync(path.join(root, "data/lessons")).filter(f => f.endsWith(".json")).flatMap(f => JSON.parse(fs.readFileSync(path.join(root, "data/lessons", f), "utf8")).lessons), TOT = LES_ALL.length; // every lesson file: the totals count all categories
-    const NOLES = (SYL_ALL.categories.find(c => !LES_ALL.some(l => l.categoryId === c.id)) || { topics: [{ id: T.dev }] }).topics[0].id;
+    const NOLES = (SYL_ALL.categories.find(c => !LES_ALL.some(l => l.categoryId === c.id)) || SYL_ALL.categories.find(c => c.id === "health-promotion")).topics[0].id, NOLES_CAT = NOLES.split("--")[0];
+    // once every category has lessons, "a category without lessons" is simulated: its entry is taken out of LESSON_FILES while f runs, then put back
+    const noLes = async f => { const had = await p.evaluate(c => { const h = !!LESSON_FILES[c]; window._lf = LESSON_FILES[c]; if (h) delete LESSON_FILES[c]; return h; }, NOLES_CAT); await f(); if (had) await p.evaluate(c => { LESSON_FILES[c] = window._lf; }, NOLES_CAT); };
     const PHARM = LES_ALL.filter(l => l.categoryId === "pharmacological-parenteral");
     const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
     const seed = { v: 12, setup: true, name: "Les", exam: "2028-07-01", minutes: 30, reports: {}, drills: { units: "si", stats: {}, kinds: {}, keep: {} }, mistakes: { "q-keep-me": { topic: T.adv, stem: "kept", rationale: "kept", first: "2026-11-20", last: "2026-11-20", n: 1, why: "", fixed: false } }, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } };
@@ -1670,7 +1672,7 @@ const V5 = {
     // the lists
     await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#cats .card");
     await p.evaluate(() => document.getElementById("c-management-of-care").classList.add("open"));
-    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 0 of 16") && !(await p.textContent("#c-health-promotion")).includes("Lessons read") && (await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read: 0 of " + PHARM.length), "each category with lessons says 'Lessons read: 0 of N' (Management of Care 16); categories without lessons say nothing");
+    check((await p.textContent("#c-management-of-care")).includes("Lessons read: 0 of 16") && (await p.textContent("#c-health-promotion")).includes("Lessons read: 0 of " + LES_ALL.filter(l => l.categoryId === "health-promotion").length) && (await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read: 0 of " + PHARM.length), "each category with lessons says 'Lessons read: 0 of N' (Management of Care 16); every category now has lessons");
     check((await p.textContent("#p-management-of-care")).includes("lessons 0/16") && (await p.textContent("#synTop")).includes("Lessons read: 0 of " + TOT), "the progress map and the syllabus summary show the lessons count");
     check((await p.textContent("#c-management-of-care .topic")).includes("lesson") && await noSideScroll(p), "each topic row says it has a lesson, and nothing scrolls sideways");
 
@@ -1739,8 +1741,10 @@ const V5 = {
     const mq2 = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); runQuiz([q], { cat: "management-of-care", topic: t }); return JSON.parse(JSON.stringify(q)); }, T.advocacy);
     await p.waitForSelector("#quiz .opt"); await tapRight(p, mq2); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
     check(!(await p.$("#quiz .lessonbtn")), "a right answer has no 'Read the lesson' button");
-    const dq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); if (!q) return null; runQuiz([q], { topic: t }); return JSON.parse(JSON.stringify(q)); }, NOLES);
-    if (dq) { await p.waitForSelector("#quiz .opt"); await p.click(`#quiz .opt >> nth=${dq.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); check(!(await p.$("#quiz .lessonbtn")), "a topic in a category without lessons has no 'Read the lesson' button"); }
+    await noLes(async () => {
+      const dq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); if (!q) return null; runQuiz([q], { topic: t }); return JSON.parse(JSON.stringify(q)); }, NOLES);
+      if (dq) { await p.waitForSelector("#quiz .opt"); await p.click(`#quiz .opt >> nth=${dq.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); check(!(await p.$("#quiz .lessonbtn")), "a topic in a category without lessons has no 'Read the lesson' button"); }
+    });
 
     // a pharmacology lesson: its 3-column table of high-risk drugs fits a 360px phone
     await p.evaluate(t => openTopic(t), T.medAdmin); await p.waitForSelector("#tpLesson");
@@ -1764,9 +1768,11 @@ const V5 = {
     }
 
     // a topic without a lesson, and the Progress screen
-    await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), NOLES); await p.waitForSelector("#tpPoints");
-    check(!(await p.$("#tpLesson")), "a topic in a category without lessons has no lesson card");
-    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    await noLes(async () => {
+      await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), NOLES); await p.waitForSelector("#tpPoints");
+      check(!(await p.$("#tpLesson")), "a topic in a category without lessons has no lesson card");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    });
     await p.goto(U + "#progress"); await p.waitForSelector("#pLessons:not([hidden])");
     check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("5/" + TOT) && (await p.textContent("#pLessons")).includes("of " + PHARM.length + " lessons") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (5 read, one line per category)");
     // a lesson with sections: Alterations in Body Systems (one collapsed section per body system)
@@ -1862,6 +1868,11 @@ const V5 = {
       const BCC = LES_ALL.filter(l => l.categoryId === "basic-care-comfort");
       check((await p.textContent("#c-basic-care-comfort")).includes("Lessons read: ") && BCC.length === 7, "the Basic Care and Comfort card shows its lesson count (7 lessons)");
       const PSY = LES_ALL.filter(l => l.categoryId === "psychosocial-integrity");
+      const HPR = LES_ALL.filter(l => l.categoryId === "health-promotion");
+      check((await p.textContent("#c-health-promotion")).includes("Lessons read: ") && HPR.length === 9, "the Health Promotion card shows its lesson count (9 lessons)");
+      await p.evaluate(t => openTopic(t), "health-promotion--ante-intra-postpartum-and-newborn-care"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
+      { const body = await p.textContent("#lessonBody"); check(body.includes("Canada note") && (await p.$$("#lessonBody .lkp .pill.reg")).length >= 1 && !/\d/.test(body.replace(/\d+ short sections/, "")) && await noSideScroll(p), "the pregnancy and newborn lesson has a Canada note, a regional key point, and no digits at 360px"); }
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       check((await p.textContent("#c-psychosocial-integrity")).includes("Lessons read: ") && PSY.length === 16, "the Psychosocial Integrity card shows its lesson count (16 lessons)");
       for (const tp of ["abuse-or-neglect", "crisis-intervention"]) {
         await p.evaluate(t => openTopic(t), "psychosocial-integrity--" + tp); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");

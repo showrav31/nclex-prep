@@ -1,0 +1,744 @@
+{
+ "categoryId": "health-promotion",
+ "lessons": [
+  {
+   "id": "les-health-promotion--aging-process",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--aging-process",
+   "summary": "People change in predictable ways from birth to old age. Know what to expect at each age. Teach and care to suit the stage. Ask how the client feels about change.",
+   "keyPoints": [
+    {
+     "text": "Ask how the client feels about expected changes, such as slower recovery, weaker senses and retirement. A sudden change is not normal aging.",
+     "points": [
+      "health-promotion--aging-process--p01"
+     ]
+    },
+    {
+     "text": "Newborns and infants need feeding, safe sleep on the back, bonding, cord and skin care, and parents who know when to call for help.",
+     "points": [
+      "health-promotion--aging-process--p02"
+     ]
+    },
+    {
+     "text": "Toddlers want independence. Offer limited choices and routines, teach injury prevention and car seats, and follow your province's vaccine schedule.",
+     "points": [
+      "health-promotion--aging-process--p02"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Preschool and school-age children learn through play and plain steps. Let them handle equipment, and give honest short explanations.",
+     "points": [
+      "health-promotion--aging-process--p03"
+     ]
+    },
+    {
+     "text": "Teenagers want privacy and a say. Talk, in private, about body changes, safe sex, drugs, mood, bullying, helmets and seat belts.",
+     "points": [
+      "health-promotion--aging-process--p03"
+     ]
+    },
+    {
+     "text": "Adults: teach healthy eating, activity, sleep, stress control, safe sex, no tobacco, limited alcohol and regular screening.",
+     "points": [
+      "health-promotion--aging-process--p04"
+     ]
+    },
+    {
+     "text": "Older adults: prevent falls, review drugs for side effects, check hearing, vision, nutrition and mood, and protect dignity and choice.",
+     "points": [
+      "health-promotion--aging-process--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: prevent injury in young children and falls and drug problems in older adults.",
+   "traps": [
+    "Treating confusion, falls or low mood as normal aging.",
+    "Leaving a young child alone near water, even briefly.",
+    "Lecturing a teenager or talking about private matters in front of parents without asking."
+   ],
+   "canadaNote": {
+    "text": "Routine check-up and vaccine schedules differ by province and territory. Use your province's current schedule.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New lesson: please check the facts, the wording and the Canada note. Schedules and screening rules differ by province and territory and from US guidance."
+  },
+  {
+   "id": "les-health-promotion--ante-intra-postpartum-and-newborn-care",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "summary": "Pregnancy, labor, birth and the newborn period follow an order. Know each stage, what to watch, and what to teach. This lesson has four short sections.",
+   "sections": [
+    {
+     "id": "sec-prenatal",
+     "title": "Pregnancy: first visit and prenatal care",
+     "summary": "Prenatal care checks the health of mother and baby over time. It also prepares the family.",
+     "keyPoints": [
+      {
+       "text": "Ask how the client feels about the pregnancy: support, plans, money, past loss, mood and coping. Offer support or referral.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p01"
+       ]
+      },
+      {
+       "text": "Work out the due date from the first day of the last normal period using a standard rule or a pregnancy wheel.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p03"
+       ]
+      },
+      {
+       "text": "At visits, check the baby's heart rate by Doppler, count for a full minute, and compare with the normal range.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p04"
+       ]
+      },
+      {
+       "text": "Teach nutrition, safe activity, rest, avoiding alcohol, tobacco and unprescribed drugs. Explain tests, and warning signs to report.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p06"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: bleeding, severe headache, vision change, severe pain, fluid leak or less baby movement need a call right away.",
+     "trap": "Giving the due date as exact. It is an estimate, and ultrasound may change it."
+    },
+    {
+     "id": "sec-labor",
+     "title": "Labor and birth",
+     "summary": "Labor moves from early labor to active labor. Then come pushing, birth and delivery of the placenta.",
+     "keyPoints": [
+      {
+       "text": "Monitor contractions, the baby's heart rate, the mother's vital signs, pain and fluid loss. Report concerns early.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p07"
+       ]
+      },
+      {
+       "text": "Support comfort: position changes, breathing, touch, quiet room, sips or ice as allowed, and a support person.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p07"
+       ]
+      },
+      {
+       "text": "Explain what is happening in simple words. Keep privacy and dignity, and ask for consent before exams.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p07"
+       ]
+      },
+      {
+       "text": "After birth, watch bleeding and the fundus, and keep mother and baby together and warm when both are stable.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p07",
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: a baby's heart rate that is abnormal or a mother's heavy bleeding needs immediate action and help.",
+     "trap": "Leaving a laboring client alone when she is in pain and afraid."
+    },
+    {
+     "id": "sec-postpartum",
+     "title": "Postpartum care",
+     "summary": "The weeks after birth bring recovery. They also bring a risk of bleeding, infection and low mood.",
+     "keyPoints": [
+      {
+       "text": "Check the uterus is firm and low, bleeding is not heavy, and vital signs, pain, bladder and the perineum are normal.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p08",
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p02"
+       ]
+      },
+      {
+       "text": "A soft uterus after birth is the most common cause of heavy bleeding. Massage it as taught, empty the bladder, and call for help.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p02",
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p08"
+       ]
+      },
+      {
+       "text": "Watch for infection: fever, foul discharge, red or painful wound or breasts, and painful urination. Report them.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p02"
+       ]
+      },
+      {
+       "text": "Ask about mood, sleep and support. Sadness that is deep or lasts needs referral. Ask about thoughts of harm.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p01",
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: heavy bleeding, fever or thoughts of harm need action the same day.",
+     "trap": "Dismissing deep sadness as 'baby blues' without asking."
+    },
+    {
+     "id": "sec-newborn",
+     "title": "Newborn care and going home",
+     "summary": "Parents learn by doing. Teach, watch them do it, and give clear signs for when to call.",
+     "keyPoints": [
+      {
+       "text": "Teach feeding on cue, a good latch, burping, bathing, cord care, skin care, and keeping the baby warm.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p05"
+       ]
+      },
+      {
+       "text": "Teach safe sleep: on the back, on a firm flat surface, nothing soft in the bed, and no smoking around the baby.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p05",
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p09"
+       ]
+      },
+      {
+       "text": "Explain the assessment at birth, early screening tests and routine newborn medicines. They differ by province.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p05"
+       ],
+       "regional": true
+      },
+      {
+       "text": "Give discharge teaching for mother and baby, including warning signs, follow-up visits and who to call.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p09"
+       ]
+      },
+      {
+       "text": "Evaluate by teach-back and return demonstration. Offer more help if the parents are unsure.",
+       "points": [
+        "health-promotion--ante-intra-postpartum-and-newborn-care--p10"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: poor feeding, fever, sleepiness, yellow skin or fewer wet diapers need a call right away.",
+     "trap": "Giving teaching only in words and not asking parents to show you."
+    }
+   ],
+   "canadaNote": {
+    "text": "Newborn screening tests, routine newborn medicines and follow-up care differ by province and territory. Use your province's current guidance.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New lesson: please check the facts, the wording and the Canada note. Schedules and screening rules differ by province and territory and from US guidance."
+  },
+  {
+   "id": "les-health-promotion--developmental-stages-and-transitions",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--developmental-stages-and-transitions",
+   "summary": "Each age has its own tasks. Know the usual order, spot delays, and explain things in a way that fits the age. This lesson has four short sections.",
+   "sections": [
+    {
+     "id": "sec-children",
+     "title": "Stages in childhood",
+     "summary": "Children grow in a set order. Each child moves at their own speed.",
+     "keyPoints": [
+      {
+       "text": "Know Erikson's and Piaget's stages by order. Compare the child to what is expected for the stage, and report differences.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p01",
+        "health-promotion--developmental-stages-and-transitions--p04"
+       ]
+      },
+      {
+       "text": "Physical order: head control, rolling, sitting, crawling, standing, then walking and running.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p01"
+       ]
+      },
+      {
+       "text": "Social and language order: smiling, cooing, babbling, first words, phrases, then sentences.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p01"
+       ]
+      },
+      {
+       "text": "Report loss of skills, no response to sound, little eye contact, or marked delay. Early help improves outcomes.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p04",
+        "health-promotion--developmental-stages-and-transitions--p09"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: report loss of a skill the child once had.",
+     "trap": "Telling parents to 'wait and see' when the child has lost skills.",
+     "compareTable": {
+      "title": "Stages in childhood",
+      "columns": [
+       "Stage",
+       "Main task",
+       "Piaget"
+      ],
+      "rows": [
+       [
+        "Infant",
+        "Trust vs mistrust",
+        "Sensorimotor"
+       ],
+       [
+        "Toddler",
+        "Autonomy vs shame and doubt",
+        "Sensorimotor to preoperational"
+       ],
+       [
+        "Preschool",
+        "Initiative vs guilt",
+        "Preoperational"
+       ],
+       [
+        "School-age",
+        "Industry vs inferiority",
+        "Concrete operational"
+       ],
+       [
+        "Adolescent",
+        "Identity vs role confusion",
+        "Formal operational"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "sec-adulthood",
+     "title": "Stages in adulthood",
+     "summary": "Adults have tasks too. They include work, family and a sense of meaning.",
+     "keyPoints": [
+      {
+       "text": "Young adults build relationships and careers. Middle adults guide the next generation. Older adults review life and look for meaning.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p01",
+        "health-promotion--developmental-stages-and-transitions--p06"
+       ]
+      },
+      {
+       "text": "Life transitions include parenthood, puberty, retirement, widowhood and relocation. Ask how the client feels and what helps.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p06"
+       ]
+      },
+      {
+       "text": "Support attachment to a newborn: skin contact, early feeding, and time with the baby. Report poor bonding.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p06"
+       ]
+      },
+      {
+       "text": "Evaluate adjustment: sleep, mood, roles, relationships and daily tasks.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p06",
+        "health-promotion--developmental-stages-and-transitions--p09"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: ask about harm if a client seems hopeless about a transition.",
+     "trap": "Assuming one stage fits every client of the same age.",
+     "compareTable": {
+      "title": "Stages in adulthood",
+      "columns": [
+       "Stage",
+       "Main task"
+      ],
+      "rows": [
+       [
+        "Young adult",
+        "Intimacy vs isolation"
+       ],
+       [
+        "Middle adult",
+        "Generativity vs stagnation"
+       ],
+       [
+        "Older adult",
+        "Integrity vs despair"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "sec-family",
+     "title": "Family structure and change",
+     "summary": "Families take many forms. Change in one member changes the whole family.",
+     "keyPoints": [
+      {
+       "text": "Know family forms: nuclear, extended, single-parent, blended, adoptive, same-sex and foster. Ask who is in the client's family.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p03"
+       ]
+      },
+      {
+       "text": "Illness, divorce, a new baby or a death changes roles and routines. Assess who now does what and who is under strain.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p05"
+       ]
+      },
+      {
+       "text": "Include the family in teaching and in the plan, as the client allows.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p05",
+        "health-promotion--developmental-stages-and-transitions--p03"
+       ]
+      },
+      {
+       "text": "Refer to counselling, social work and community support when the family is struggling.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p05"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: report abuse, neglect or unsafe care in any family.",
+     "trap": "Assuming the 'head of the family' is a particular person or role."
+    },
+    {
+     "id": "sec-body-image",
+     "title": "Body image and care at each age",
+     "summary": "Feelings about the body change with age, pregnancy and illness. Care should fit the age too.",
+     "keyPoints": [
+      {
+       "text": "Expect body image changes in puberty, pregnancy, aging and illness. Ask how the client feels about them.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p02",
+        "health-promotion--developmental-stages-and-transitions--p10"
+       ]
+      },
+      {
+       "text": "Teenagers are very sensitive to their looks. Offer privacy, respect and honest information.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p02",
+        "health-promotion--developmental-stages-and-transitions--p10"
+       ]
+      },
+      {
+       "text": "Pregnancy and aging bring body changes too. Reassure that many are normal. Report unusual ones.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p02",
+        "health-promotion--developmental-stages-and-transitions--p10"
+       ]
+      },
+      {
+       "text": "Explain procedures in words that fit the age, and use pictures, play, or teach-back. Teach staff and families what to expect.",
+       "points": [
+        "health-promotion--developmental-stages-and-transitions--p07",
+        "health-promotion--developmental-stages-and-transitions--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Start from the client's own feelings. Then give facts that fit the age.",
+     "trap": "Using baby talk with older children or adolescents, or adult words with young children."
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."
+  },
+  {
+   "id": "les-health-promotion--health-promotion-disease-prevention",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-promotion-disease-prevention",
+   "summary": "Health promotion helps people stay well. Ask what they already know. Find what stops them learning, then teach in ways that fit. Follow up and check understanding.",
+   "keyPoints": [
+    {
+     "text": "Assess family, community and population risks, such as family history, local hazards, work and habits.",
+     "points": [
+      "health-promotion--health-promotion-disease-prevention--p01"
+     ]
+    },
+    {
+     "text": "Before teaching, ask what the client wants to know. Check readiness, preferred way to learn, language, reading level, hearing, vision and mood.",
+     "points": [
+      "health-promotion--health-promotion-disease-prevention--p02",
+      "health-promotion--health-promotion-disease-prevention--p08"
+     ]
+    },
+    {
+     "text": "Teach healthy actions: stop smoking, eat well, stay active, keep a healthy weight, sleep, limit alcohol, use sun and seat belt protection.",
+     "points": [
+      "health-promotion--health-promotion-disease-prevention--p04",
+      "health-promotion--health-promotion-disease-prevention--p09"
+     ]
+    },
+    {
+     "text": "Teach preventive care: regular check-ups, screening and vaccines. Schedules are regional, so use your province's current advice.",
+     "points": [
+      "health-promotion--health-promotion-disease-prevention--p06"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Plan or join community teaching at schools, clinics and workplaces. Complementary therapies may be used for well clients if safe.",
+     "points": [
+      "health-promotion--health-promotion-disease-prevention--p03",
+      "health-promotion--health-promotion-disease-prevention--p05"
+     ]
+    },
+    {
+     "text": "Follow up after a program. Ask the client to explain or show the skill, then close gaps. Offer interpreters and resources.",
+     "points": [
+      "health-promotion--health-promotion-disease-prevention--p07",
+      "health-promotion--health-promotion-disease-prevention--p08",
+      "health-promotion--health-promotion-disease-prevention--p10"
+     ]
+    }
+   ],
+   "priorityRule": "Start with the client's readiness and goals. Then teach a few things at a time.",
+   "traps": [
+    "Teaching a long list when the client is not ready.",
+    "Assuming a nod means understanding. Ask for teach-back.",
+    "Treating a complementary therapy as safe without asking about drugs and herbs the client takes."
+   ],
+   "canadaNote": {
+    "text": "Vaccine schedules, screening programs and health advice differ by province and territory and from US guidance. Use your province's current schedule.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New lesson: please check the facts, the wording and the Canada note. Schedules and screening rules differ by province and territory and from US guidance."
+  },
+  {
+   "id": "les-health-promotion--health-screening",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-screening",
+   "summary": "Screening finds problems early. Take a careful history, assess risk, and use the right tools. Ask in private, with open questions.",
+   "keyPoints": [
+    {
+     "text": "Know the disease. Screening works best for common conditions that start without symptoms and are treatable when found early.",
+     "points": [
+      "health-promotion--health-screening--p01"
+     ]
+    },
+    {
+     "text": "Take a health history: lifestyle, family and genetic history, past illness, drugs, allergies and risks.",
+     "points": [
+      "health-promotion--health-screening--p02",
+      "health-promotion--health-screening--p04"
+     ]
+    },
+    {
+     "text": "Do targeted screens such as vision, hearing, nutrition, depression, falls and blood pressure. Match the tool to age and risk.",
+     "points": [
+      "health-promotion--health-screening--p03"
+     ]
+    },
+    {
+     "text": "Interview in private, in a calm place, using open questions and plain words. Use an interpreter when needed.",
+     "points": [
+      "health-promotion--health-screening--p04"
+     ]
+    },
+    {
+     "text": "Screening ages and tests differ by province and territory. Use the current program for your area.",
+     "points": [
+      "health-promotion--health-screening--p03"
+     ],
+     "regional": true
+    }
+   ],
+   "priorityRule": "Report any positive screen, such as thoughts of self-harm, quickly to the provider.",
+   "traps": [
+    "Asking sensitive questions while others are in the room.",
+    "Telling the client a normal screen means they never need testing again."
+   ],
+   "canadaNote": {
+    "text": "Which screening tests are offered, at what age and how often differ by province and territory. Use your provincial program, not US guidance.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "New lesson: please check the facts, the wording and the Canada note. Schedules and screening rules differ by province and territory and from US guidance."
+  },
+  {
+   "id": "les-health-promotion--high-risk-behaviors",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--high-risk-behaviors",
+   "summary": "High-risk habits harm health. Examples are too much sun, no exercise, smoking, heavy alcohol and unsafe sex. Ask without judging, help the client see the risk, and teach ways to change.",
+   "keyPoints": [
+    {
+     "text": "Ask about habits: sun, exercise, tobacco, alcohol, drugs, sex, driving and sleep. Ask all clients, in private.",
+     "points": [
+      "health-promotion--high-risk-behaviors--p01"
+     ]
+    },
+    {
+     "text": "Help the client name the risks and what they get from the habit. Ask what they want to change.",
+     "points": [
+      "health-promotion--high-risk-behaviors--p02"
+     ]
+    },
+    {
+     "text": "Teach prevention: sunscreen and cover, regular activity, seat belts and helmets, safer sex, and no impaired driving.",
+     "points": [
+      "health-promotion--high-risk-behaviors--p03"
+     ]
+    },
+    {
+     "text": "Offer treatment and support: counselling, quit programs, support groups and community services. Follow up.",
+     "points": [
+      "health-promotion--high-risk-behaviors--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: if the behavior puts the client or others in danger now, act first.",
+   "traps": [
+    "Lecturing or shaming the client.",
+    "Skipping the question because the client 'looks healthy'."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."
+  },
+  {
+   "id": "les-health-promotion--lifestyle-choices",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--lifestyle-choices",
+   "summary": "Lifestyle, sexuality and family planning are personal. Ask in private and without judgment. Match advice to the client's health and wishes, and check for risks of a chosen method.",
+   "keyPoints": [
+    {
+     "text": "Ask about diet, activity, sleep, work, stress and habits. Notice isolation, a client with few contacts, or unsafe housing.",
+     "points": [
+      "health-promotion--lifestyle-choices--p01",
+      "health-promotion--lifestyle-choices--p06"
+     ]
+    },
+    {
+     "text": "Ask about sexuality in a calm, open way. Do not assume partners, identity or practices.",
+     "points": [
+      "health-promotion--lifestyle-choices--p02"
+     ]
+    },
+    {
+     "text": "Ask whether the client wants contraception, and what matters: ease, side effects, privacy and partner views.",
+     "points": [
+      "health-promotion--lifestyle-choices--p03"
+     ]
+    },
+    {
+     "text": "Check for reasons a method may be unsuitable, such as smoking, certain illnesses, missed doses or allergy. Report them.",
+     "points": [
+      "health-promotion--lifestyle-choices--p04"
+     ]
+    },
+    {
+     "text": "Explain what to expect from each method, including how well it works, side effects and what to do after a missed dose.",
+     "points": [
+      "health-promotion--lifestyle-choices--p05"
+     ]
+    },
+    {
+     "text": "Teach safer sex, family planning, menopause and sexual changes. Offer counselling and testing as needed.",
+     "points": [
+      "health-promotion--lifestyle-choices--p07"
+     ]
+    },
+    {
+     "text": "Ask about massage, acupuncture and herbal products. Ask what the client takes, because herbs can interact with drugs.",
+     "points": [
+      "health-promotion--lifestyle-choices--p08"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: ask about herbs and supplements, and report signs of abuse or coercion.",
+   "traps": [
+    "Assuming that an older, single or married client has no questions about sex.",
+    "Telling the client which method to use. Give options and let them choose."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."
+  },
+  {
+   "id": "les-health-promotion--self-care",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--self-care",
+   "summary": "Self-care is what clients do to stay well at home. Find out what they can do, what they need help with, and who helps. Build the plan around their goals.",
+   "keyPoints": [
+    {
+     "text": "Assess the home: who helps, the layout, safety, money, transport, and how well the client manages tasks and drugs.",
+     "points": [
+      "health-promotion--self-care--p01"
+     ]
+    },
+    {
+     "text": "Look at self-care needs before making or changing the plan: eating, washing, drugs, mobility and toileting.",
+     "points": [
+      "health-promotion--self-care--p02"
+     ]
+    },
+    {
+     "text": "Set goals with the client. Keep the plan simple, and teach one task at a time with return demonstration.",
+     "points": [
+      "health-promotion--self-care--p01",
+      "health-promotion--self-care--p02"
+     ]
+    },
+    {
+     "text": "Support caregivers: teach skills, recognize strain, offer rest and respite, and link them to community help.",
+     "points": [
+      "health-promotion--self-care--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: find out what the client cannot do safely alone.",
+   "traps": [
+    "Doing tasks for a client who can do them and wants to.",
+    "Ignoring caregiver exhaustion."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."
+  },
+  {
+   "id": "les-health-promotion--techniques-of-physical-assessment",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--techniques-of-physical-assessment",
+   "summary": "Physical assessment uses four skills: look, feel, tap and listen. Use the right equipment and the right method for the client's age. Do a full head-to-toe assessment in a steady order.",
+   "keyPoints": [
+    {
+     "text": "Use the four skills: inspection, palpation, percussion and auscultation. The usual order is inspect, palpate, percuss, then listen.",
+     "points": [
+      "health-promotion--techniques-of-physical-assessment--p01"
+     ]
+    },
+    {
+     "text": "For the abdomen, inspect, then listen, then percuss, then palpate. Touching first can change bowel sounds.",
+     "points": [
+      "health-promotion--techniques-of-physical-assessment--p01"
+     ]
+    },
+    {
+     "text": "Pick equipment and methods to suit the client: correct cuff size, thermometer site, and pediatric tools. Clean equipment between clients.",
+     "points": [
+      "health-promotion--techniques-of-physical-assessment--p02"
+     ]
+    },
+    {
+     "text": "Prepare the client: wash your hands, warm the room, explain steps, give privacy and check comfort.",
+     "points": [
+      "health-promotion--techniques-of-physical-assessment--p02",
+      "health-promotion--techniques-of-physical-assessment--p03"
+     ]
+    },
+    {
+     "text": "A comprehensive assessment includes a general survey, vital signs, and each body system, usually head to toe. Compare both sides.",
+     "points": [
+      "health-promotion--techniques-of-physical-assessment--p03"
+     ]
+    },
+    {
+     "text": "Examine painful areas last. Document what you see in clear words and report abnormal findings.",
+     "points": [
+      "health-promotion--techniques-of-physical-assessment--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Check airway, breathing and circulation before a full assessment in an unwell client.",
+   "traps": [
+    "Palpating the abdomen before listening to it.",
+    "Using one size of equipment for every client."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."
+  }
+ ]
+}
