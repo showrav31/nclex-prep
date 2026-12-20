@@ -5,109 +5,378 @@
    "id": "les-physiological-adaptation--alterations-in-body-systems",
    "categoryId": "physiological-adaptation",
    "topicId": "physiological-adaptation--alterations-in-body-systems",
-   "summary": "When a body system is ill, the whole client adapts. Check the client's coping and recovery. Care often includes tubes, drains, airway care and wounds. Set goals, teach, and check the results.",
-   "keyPoints": [
+   "summary": "Many illnesses change how the body works, and the client adapts. This lesson has one short section for each area of care. Open the section you need.",
+   "sections": [
     {
-     "text": "Assess how the client is coping and recovering. Set goals together, teach how to manage long-term illness, and check if goals are met.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p01",
-      "physiological-adaptation--alterations-in-body-systems--p06",
-      "physiological-adaptation--alterations-in-body-systems--p07",
-      "physiological-adaptation--alterations-in-body-systems--p19",
-      "physiological-adaptation--alterations-in-body-systems--p29"
-     ]
+     "id": "sec-coping",
+     "title": "Coping and recovery (every system)",
+     "summary": "Every illness asks the client to adapt. Notice how the client copes, support recovery, and check progress toward goals.",
+     "keyPoints": [
+      {
+       "text": "Ask how the client is coping with the illness. Look at mood, sleep, appetite, energy and support at home.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p01"
+       ]
+      },
+      {
+       "text": "Use your nursing skills and your knowledge of the illness to plan care for the body system that is affected.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p06"
+       ]
+      },
+      {
+       "text": "Teach how to manage a long-term illness: the plan, warning signs, and when to call for help. Ask the client to repeat it back.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p07"
+       ]
+      },
+      {
+       "text": "Help the client move toward recovery with small steps, such as walking, eating and self-care. Praise every gain.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p19"
+       ]
+      },
+      {
+       "text": "Compare results with the goals you set together. If a goal is not met, change the plan.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p29"
+       ]
+      }
+     ],
+     "priorityRule": "Safety and sudden changes first. Then goals, teaching and long-term coping.",
+     "trap": "Teaching a client who is in pain, anxious or very tired, and expecting it to be remembered. Teach when ready, and repeat."
     },
     {
-     "text": "Know infection signs, incubation period and the right isolation. Check wounds for redness, warmth, swelling and pus. Judge response to treatment.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p05",
-      "physiological-adaptation--alterations-in-body-systems--p13",
-      "physiological-adaptation--alterations-in-body-systems--p22",
-      "physiological-adaptation--alterations-in-body-systems--p30"
-     ]
+     "id": "sec-breathing",
+     "title": "Breathing and the chest (respiratory)",
+     "summary": "Some clients need help to breathe or to clear the lungs. Check the airway and breathing first.",
+     "keyPoints": [
+      {
+       "text": "Ventilator: check settings, alarms and tube position. Keep the head of the bed raised and give mouth care as ordered.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p12"
+       ]
+      },
+      {
+       "text": "Suction a tracheostomy or tube only when needed, briefly, with clean technique. Check breath sounds and oxygen level before and after.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p17",
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Deep breathing, coughing and incentive spirometry clear the lungs. Teach the client to breathe in slowly and deeply, then hold.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p23"
+       ]
+      },
+      {
+       "text": "Chest physiotherapy loosens mucus. Give it as ordered, and watch breathing and comfort during it.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p23"
+       ]
+      },
+      {
+       "text": "After a bronchoscopy or thoracentesis, watch breathing, oxygen level and chest pain. After bronchoscopy, nothing by mouth until the gag reflex returns.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p08"
+       ]
+      }
+     ],
+     "priorityRule": "Airway and breathing come first. Deal with a blocked airway or a ventilator alarm before routine care.",
+     "trap": "Silencing a ventilator alarm without finding the cause. Check the client first, then the machine."
     },
     {
-     "text": "Check drains and tubes for amount, color and flow. Keep systems closed. Care for dialysis, ostomy and pressure monitors cleanly. Help with procedures.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p02",
-      "physiological-adaptation--alterations-in-body-systems--p08",
-      "physiological-adaptation--alterations-in-body-systems--p14",
-      "physiological-adaptation--alterations-in-body-systems--p15",
-      "physiological-adaptation--alterations-in-body-systems--p16",
-      "physiological-adaptation--alterations-in-body-systems--p20"
-     ]
+     "id": "sec-tubes",
+     "title": "Tubes, drains and procedures (GI, urinary, renal)",
+     "summary": "Tubes and drains carry fluid out of the body or into it. Check what comes out, protect the site, and keep the system clean.",
+     "keyPoints": [
+      {
+       "text": "Each shift, check the amount, color and smell of drainage and record it. Report a sudden change at once.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p02"
+       ]
+      },
+      {
+       "text": "Keep drains sealed, secure and working. Keep chest drainage upright and below the chest, and do not clamp it unless ordered.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p14"
+       ]
+      },
+      {
+       "text": "Ostomy care: a healthy bowel stoma is pink to red and moist. Report a pale, dark or dry stoma. Keep nearby skin clean.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Peritoneal dialysis needs strict clean technique. Record fluid in and out. Report cloudy fluid, fever or belly pain, which can mean infection.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p16"
+       ]
+      },
+      {
+       "text": "Before an invasive procedure, check consent, allergies and understanding. Help with positioning, then watch the client and the site afterward.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p08"
+       ]
+      }
+     ],
+     "priorityRule": "A tube that stops draining, or a sudden big change in drainage, is reported at once.",
+     "trap": "Clamping a chest tube, or lifting its drainage unit above the chest, without an order.",
+     "compareTable": {
+      "title": "Tubes and drains: key checks",
+      "columns": [
+       "Tube",
+       "Check each shift"
+      ],
+      "rows": [
+       [
+        "Chest tube",
+        "Drainage amount and color, air bubbles, system upright and below the chest"
+       ],
+       [
+        "Surgical wound drain",
+        "Amount, color and smell of drainage; bulb compressed; tube secure"
+       ],
+       [
+        "Urinary catheter",
+        "Urine amount and color; bag below the bladder; tubing not kinked"
+       ]
+      ]
+     }
     },
     {
-     "text": "Ventilator care: check settings, alarms, secretions and mouth care. Suction only when needed, with clean technique. Help with deep breathing, spirometry and chest physiotherapy.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p12",
-      "physiological-adaptation--alterations-in-body-systems--p17",
-      "physiological-adaptation--alterations-in-body-systems--p23"
-     ]
+     "id": "sec-brain",
+     "title": "Brain and nerves (neurological)",
+     "summary": "Seizures and raised pressure inside the head can be dangerous. Protect the airway and the head, and watch for changes in alertness.",
+     "keyPoints": [
+      {
+       "text": "During a seizure, stay with the client, protect the head, loosen tight clothes and time it. Put nothing in the mouth.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p21"
+       ]
+      },
+      {
+       "text": "After a seizure, turn the client on the side, check breathing and alertness, and let the client rest. Record what you saw.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p21"
+       ]
+      },
+      {
+       "text": "Signs of raised pressure in the head: worsening headache, vomiting, new confusion or sleepiness, and changes in the pupils. Report at once.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p25"
+       ]
+      },
+      {
+       "text": "Raise the head of the bed as ordered and keep the neck straight. Avoid straining, and avoid tight lines around the neck.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p25"
+       ]
+      },
+      {
+       "text": "An intracranial pressure monitor needs a sealed, clean site and working alarms. Report a loose line, a leak or signs of infection.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p15"
+       ]
+      }
+     ],
+     "priorityRule": "Airway first. Any new drop in alertness is an emergency: call for help.",
+     "trap": "Holding a seizing client down, or putting something in the mouth."
     },
     {
-     "text": "After surgery, check airway, breathing, pain, vital signs, wound and drains. Change dressings with clean technique. Staples or stitches come out only on order.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p18",
-      "physiological-adaptation--alterations-in-body-systems--p26",
-      "physiological-adaptation--alterations-in-body-systems--p27",
-      "physiological-adaptation--alterations-in-body-systems--p28"
-     ]
+     "id": "sec-surgery",
+     "title": "Surgery and wounds (skin)",
+     "summary": "After surgery the client needs frequent checks. Good wound care prevents infection and helps healing.",
+     "keyPoints": [
+      {
+       "text": "After surgery, check airway, breathing, circulation, pain and alertness first. Then check the wound, drains and lines.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p26"
+       ]
+      },
+      {
+       "text": "Judge the response to surgery: is the client breathing well, passing urine, moving and eating as expected, with pain controlled?",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p28"
+       ]
+      },
+      {
+       "text": "Wound care: wash your hands, use the clean or sterile technique ordered, and look at the wound every time. Record how it looks.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p18"
+       ]
+      },
+      {
+       "text": "Infection signs: redness, warmth, swelling, pain, pus, bad smell and fever. Report them.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p13"
+       ]
+      },
+      {
+       "text": "Remove sutures or staples only with an order and by your facility's policy. Check the wound edges afterward.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p27"
+       ]
+      }
+     ],
+     "priorityRule": "Airway and breathing first, then bleeding and shock, then pain and wound care.",
+     "trap": "Ignoring a small change. More pain, more drainage or a new fever may be the first sign of infection or bleeding."
     },
     {
-     "text": "Seizure: protect the head, time it, nothing in the mouth. Raised brain pressure: headache, vomiting, less alertness. In pregnancy, report bleeding or severe headache.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p21",
-      "physiological-adaptation--alterations-in-body-systems--p25",
-      "physiological-adaptation--alterations-in-body-systems--p04",
-      "physiological-adaptation--alterations-in-body-systems--p24"
-     ]
+     "id": "sec-infection",
+     "title": "Infection (immune system)",
+     "summary": "Infection needs a germ, a way in and a person at risk. Know the usual signs, how long before signs appear, and which precautions apply.",
+     "keyPoints": [
+      {
+       "text": "Know the usual signs of the disease, such as fever, cough, rash or diarrhea. Ask about contact with sick people and recent travel.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p05"
+       ]
+      },
+      {
+       "text": "The incubation period is the time from catching a germ to the first signs. It differs by disease and helps find the exposure.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p05"
+       ]
+      },
+      {
+       "text": "Use standard precautions for every client, and add the right transmission-based precautions. Wash hands, and wear the right gloves, gown or mask.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p22"
+       ]
+      },
+      {
+       "text": "Teach the client and family to wash hands, cover coughs and take every prescribed drug. Follow public health advice.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p22"
+       ]
+      },
+      {
+       "text": "Judge the response to treatment: fever, tests and symptoms. Check the client takes every dose. Drugs for TB or AIDS must never be skipped.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p30"
+       ]
+      }
+     ],
+     "priorityRule": "Protect the client and others. Start precautions when infection is suspected, before the test result.",
+     "trap": "Waiting for the lab result before putting a client with a suspected infection on precautions."
     },
     {
-     "text": "Radiation: protect the skin, avoid sun, plan small meals, watch burns and response. Phototherapy: shield the baby's eyes. Keep body temperature in range.",
-     "points": [
-      "physiological-adaptation--alterations-in-body-systems--p03",
-      "physiological-adaptation--alterations-in-body-systems--p09",
-      "physiological-adaptation--alterations-in-body-systems--p10",
-      "physiological-adaptation--alterations-in-body-systems--p11",
-      "physiological-adaptation--alterations-in-body-systems--p31"
-     ]
+     "id": "sec-radiation",
+     "title": "Radiation treatment (cancer care)",
+     "summary": "Radiation treats cancer but can harm healthy tissue near the treated area. Care protects the skin and the client's energy.",
+     "keyPoints": [
+      {
+       "text": "Check the skin in the treated area for redness, dryness, blisters or peeling. Report changes.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p03"
+       ]
+      },
+      {
+       "text": "Skin care: keep the area clean and dry, wear soft loose clothes, and avoid sun. Do not wash off treatment marks.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p10"
+       ]
+      },
+      {
+       "text": "Offer small, frequent meals and fluids. Treat mouth sores and nausea as ordered. Weigh the client regularly.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p10",
+        "physiological-adaptation--alterations-in-body-systems--p03"
+       ]
+      },
+      {
+       "text": "Check tiredness, appetite, weight and blood tests as ordered, and whether the cancer symptoms are easing.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p31"
+       ]
+      }
+     ],
+     "priorityRule": "Report a severe skin reaction, trouble swallowing or breathing, or bleeding at once.",
+     "trap": "Rubbing the treated skin, or putting heat or creams on it without approval."
+    },
+    {
+     "id": "sec-pregnancy",
+     "title": "Pregnancy and birth (maternal)",
+     "summary": "Some problems in pregnancy or birth need fast action. Know the warning signs and call for help early.",
+     "keyPoints": [
+      {
+       "text": "Warning signs in pregnancy: vaginal bleeding, severe headache, vision change, sudden swelling, belly pain, leaking fluid, or less baby movement. Report at once.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p04"
+       ]
+      },
+      {
+       "text": "Eclampsia can follow high blood pressure in pregnancy. Protect the client from injury, keep the airway clear, and give seizure-prevention drugs as ordered.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p24"
+       ]
+      },
+      {
+       "text": "After birth, heavy bleeding is an emergency. Check the uterus, massage it if it is soft, and call for help.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p24"
+       ]
+      },
+      {
+       "text": "If birth is very fast, stay with the client, call for help, and support the baby's head. Never try to hold the baby back.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p24"
+       ]
+      },
+      {
+       "text": "An intrauterine pressure catheter measures contractions. Check the site and tracing, and report bleeding, leaking fluid or fever.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p15"
+       ]
+      }
+     ],
+     "priorityRule": "Bleeding, seizure or sudden severe headache in pregnancy: call for help first.",
+     "trap": "Leaving a client with severe headache or high blood pressure in pregnancy alone, or waiting to report it."
+    },
+    {
+     "id": "sec-newborn",
+     "title": "Newborn care and body temperature",
+     "summary": "Newborns lose heat fast and may need light treatment for jaundice. Protect the eyes and keep the temperature steady.",
+     "keyPoints": [
+      {
+       "text": "Phototherapy: cover the baby's eyes, keep the skin exposed, turn the baby often, and give feeds on time.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p09"
+       ]
+      },
+      {
+       "text": "During phototherapy, check the baby's temperature, skin and hydration. Report poor feeding or a change in alertness.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p09"
+       ]
+      },
+      {
+       "text": "Keep the newborn warm and dry. Both a chilled baby and an overheated baby are in danger.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p11"
+       ]
+      },
+      {
+       "text": "For adults, adjust blankets and room temperature, and treat fever as ordered. Report a temperature that is too high or too low.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p11"
+       ]
+      }
+     ],
+     "priorityRule": "Check the baby's temperature and breathing first, then feeding and skin.",
+     "trap": "Leaving the baby's eyes uncovered under the light, or stopping the light without an order."
     }
    ],
-   "priorityRule": "Airway, breathing and circulation first, then brain changes, then comfort and routine care. A sudden change comes before a stable, known problem.",
-   "traps": [
-    "Putting something in a seizing client's mouth, or holding the client down.",
-    "Missing a change in alertness. It is the earliest sign of rising pressure in the brain.",
-    "Removing staples or stitches without an order and without the right policy."
-   ],
-   "compareTable": {
-    "title": "Tubes and drains: key checks",
-    "columns": [
-     "Tube",
-     "Check each shift"
-    ],
-    "rows": [
-     [
-      "Chest tube",
-      "Drainage amount and color, air bubbles, system upright and below the chest"
-     ],
-     [
-      "Surgical wound drain",
-      "Amount, color and smell of drainage; bulb compressed; tube secure"
-     ],
-     [
-      "Urinary catheter",
-      "Urine amount and color; bag below the bladder; tubing not kinked"
-     ]
-    ]
-   },
    "canadaNote": {
     "text": "Which infectious diseases must be reported, and who may remove sutures or staples, differ by province and territory. Follow public health rules and your facility's policy.",
     "regional": true
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New lesson on body systems: please check the facts and the wording. This is a broad topic; the lesson is an overview."
+   "reviewNote": "New sectioned lesson (9 short sections): please check the facts and the wording, especially bronchoscopy, stoma color, newborn and birth care."
   },
   {
    "id": "les-physiological-adaptation--fluid-and-electrolyte-imbalances",
@@ -225,7 +494,7 @@
      ]
     },
     {
-     "text": "Read the strip: rate, regular or not, and beat shape. Ventricular tachycardia and ventricular fibrillation are life-threatening.",
+     "text": "Read the strip: rate, regular or not, and beat shape. Ventricular tachycardia and ventricular fibrillation are life-threatening. Always check for a pulse.",
      "points": [
       "physiological-adaptation--hemodynamics--p02"
      ]
@@ -275,8 +544,16 @@
     ],
     "rows": [
      [
-      "Ventricular tachycardia",
-      "Check for a pulse. No pulse: start CPR and defibrillate"
+      "Ventricular tachycardia, no pulse",
+      "Same as cardiac arrest: start CPR and defibrillate at once"
+     ],
+     [
+      "Ventricular tachycardia with a pulse, unstable (low blood pressure, chest pain, confusion)",
+      "Call for help. Follow protocol and orders, such as synchronized cardioversion"
+     ],
+     [
+      "Ventricular tachycardia with a pulse, stable",
+      "Tell the provider at once and follow orders"
      ],
      [
       "Ventricular fibrillation",
@@ -298,7 +575,7 @@
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+   "reviewNote": "New lesson on body systems: please check the facts and the wording, especially the ventricular tachycardia rows."
   },
   {
    "id": "les-physiological-adaptation--illness-management",
@@ -381,10 +658,17 @@
    "id": "les-physiological-adaptation--medical-emergencies",
    "categoryId": "physiological-adaptation",
    "topicId": "physiological-adaptation--medical-emergencies",
-   "summary": "In an emergency, act in order and act fast. Check airway, breathing and circulation first. Call for help early. Explain what you are doing, then document the response.",
+   "summary": "In an emergency, act in order and act fast. In cardiac arrest, call for help and start chest compressions first. For other emergencies, use ABC: airway, breathing, circulation. Explain what you are doing, then record the response.",
    "keyPoints": [
     {
-     "text": "Start with ABC: open the airway, check breathing, check pulse and bleeding. Start CPR or other emergency care as your protocol says.",
+     "text": "For most emergencies, use ABC: open the airway, check breathing, then check pulse and bleeding. Give emergency care as your protocol says.",
+     "points": [
+      "physiological-adaptation--medical-emergencies--p02",
+      "physiological-adaptation--medical-emergencies--p05"
+     ]
+    },
+    {
+     "text": "Cardiac arrest: recognize it, call for help, and start chest compressions first. Then give airway and breathing care. Follow your resuscitation protocol.",
      "points": [
       "physiological-adaptation--medical-emergencies--p02",
       "physiological-adaptation--medical-emergencies--p05"
@@ -421,15 +705,15 @@
      ]
     }
    ],
-   "priorityRule": "Airway, breathing, circulation. Call for help early. Treat what kills fastest first.",
+   "priorityRule": "Cardiac arrest: call for help and start chest compressions first. Other emergencies: airway, breathing, circulation. Call for help early.",
    "traps": [
+    "Starting with airway checks in cardiac arrest and delaying chest compressions.",
     "Pushing exposed organs back into a wound. Cover them with moist sterile gauze.",
-    "Calling for help only after you have tried everything yourself.",
     "Giving food or drink to a client with signs of a stroke."
    ],
    "mnemonic": {
     "name": "ABC",
-    "text": "Airway, Breathing, Circulation."
+    "text": "Airway, Breathing, Circulation. This is the rule for most emergencies, but not for cardiac arrest."
    },
    "compareTable": {
     "title": "First actions in common emergencies",
@@ -452,7 +736,7 @@
      ],
      [
       "Cardiac arrest",
-      "Call for help, start CPR, attach the defibrillator and follow its advice"
+      "Call for help; start compressions first; attach defibrillator; then airway and breathing"
      ],
      [
       "Stroke: FAST (Face, Arms, Speech, Time)",
@@ -466,7 +750,7 @@
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New lesson on body systems: please check the facts and the wording."
+   "reviewNote": "New lesson on body systems: please check the facts and the wording, especially the cardiac arrest order."
   },
   {
    "id": "les-physiological-adaptation--pathophysiology",

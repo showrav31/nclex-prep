@@ -34,7 +34,10 @@ function loadLessons(cid, cb) {
 const lessonOf = tid => { const cid = lessonCatOf(tid); return cid && LES[cid] && LES[cid].byTopic[tid] || null; };
 const lessonById = id => { for (const cid in LES) if (LES[cid].byId[id]) return LES[cid].byId[id]; return null; };
 
-const lessonWords = l => [l.summary].concat(l.keyPoints.map(k => k.text), l.priorityRule || "", l.traps, l.mnemonic ? [l.mnemonic.name, l.mnemonic.text] : [], l.canadaNote ? [l.canadaNote.text] : []).join(" ").split(/\s+/).filter(Boolean).length;
+/* a lesson is either one list of key points, or (sections) one short block per body system: each section has its own summary, key points, priorityRule, trap and optional table */
+const lessonTabText = t => t ? [t.title].concat(t.columns, ...t.rows) : [];
+const lessonWords = l => [l.summary].concat((l.keyPoints || []).map(k => k.text), l.priorityRule || "", l.traps || [], l.mnemonic ? [l.mnemonic.name, l.mnemonic.text] : [], l.canadaNote ? [l.canadaNote.text] : [], lessonTabText(l.compareTable),
+  ...(l.sections || []).map(x => [x.title, x.summary].concat(x.keyPoints.map(k => k.text), x.priorityRule || "", x.trap || "", lessonTabText(x.compareTable)))).join(" ").split(/\s+/).filter(Boolean).length;
 const lessonMinutes = l => Math.max(1, Math.round(lessonWords(l) / 180));
 
 /* Reviewed label and notes: the same logic as questions (see reviewTop in js/qtypes.js), with wording for lessons */
@@ -46,16 +49,19 @@ const lessonEnd = l => !reviewedOk(l) && l.needsReview && l.reviewKind !== "regi
 
 /* a part of a lesson that differs by province, territory or country (keyPoints[].regional, compareTable.regional) */
 const regionalPill = ` <span class="pill reg" title="This part differs by province, territory or country">regional</span>`;
+const lessonTable = tab => `<details class="item ldet"><summary><b>${esc(tab.title)}</b>${tab.regional ? regionalPill : ""}</summary><div class="ltabwrap"><table class="ltab"><thead><tr>${tab.columns.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${tab.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>`;
+const lessonBullets = kps => `<ul class="lkp">${kps.map(k => `<li>${fmt(k.text)}${k.regional ? regionalPill : ""}</li>`).join("")}</ul>`;
+/* one collapsed section of a sectioned lesson */
+const lessonSection = x => `<details class="item ldet lsec"><summary><b>${esc(x.title)}</b></summary><div class="lsecbody"><p class="lsum">${fmt(x.summary)}</p>${lessonBullets(x.keyPoints)}${x.priorityRule ? `<div class="lprio"><b>What comes first?</b> ${fmt(x.priorityRule)}</div>` : ""}${x.trap ? `<div class="ltrap"><b>Common trap.</b> ${fmt(x.trap)}</div>` : ""}${x.compareTable ? lessonTable(x.compareTable) : ""}</div></details>`;
 function lessonHtml(l) {
-  const tab = l.compareTable;
+  const secs = l.sections || [];
   return `${lessonTop(l)}${reportBadge(l.id)}
     <p class="lsum">${fmt(l.summary)}</p>
-    <h5 class="lh">Key points</h5>
-    <ul class="lkp">${l.keyPoints.map(k => `<li>${fmt(k.text)}${k.regional ? regionalPill : ""}</li>`).join("")}</ul>
+    ${secs.length ? `<h5 class="lh">${secs.length} short sections. Tap one to open it.</h5>${secs.map(lessonSection).join("")}` : `<h5 class="lh">Key points</h5>${lessonBullets(l.keyPoints || [])}`}
     ${l.priorityRule ? `<div class="lprio"><b>What comes first?</b> ${fmt(l.priorityRule)}</div>` : ""}
     ${l.mnemonic ? `<div class="lmn"><b>${esc(l.mnemonic.name)}</b> ${fmt(l.mnemonic.text)}</div>` : ""}
-    ${l.traps.length ? `<details class="item ldet"><summary><b>Common traps (${l.traps.length})</b></summary><ul class="lkp">${l.traps.map(t => `<li>${fmt(t)}</li>`).join("")}</ul></details>` : ""}
-    ${tab ? `<details class="item ldet"><summary><b>${esc(tab.title)}</b>${tab.regional ? regionalPill : ""}</summary><div class="ltabwrap"><table class="ltab"><thead><tr>${tab.columns.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${tab.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>` : ""}
+    ${(l.traps || []).length ? `<details class="item ldet"><summary><b>Common traps (${l.traps.length})</b></summary><ul class="lkp">${l.traps.map(t => `<li>${fmt(t)}</li>`).join("")}</ul></details>` : ""}
+    ${l.compareTable ? lessonTable(l.compareTable) : ""}
     ${l.canadaNote ? `<div class="lcan"><span class="pill">regional</span> <b>Canada note.</b> ${fmt(l.canadaNote.text)}</div>` : ""}
     ${lessonEnd(l)}
     <div class="repbar"><button type="button" class="linkbtn" onclick="reportLesson('${esc(l.id)}')">⚑ ${isReported(l.id) ? "Report another problem" : "Report a problem with this lesson"}</button></div>`;
@@ -73,7 +79,7 @@ function lessonCard(tid) {
 function paintLessonHead(tid, open) {
   const head = $("lessonHead"); if (!head || sheetTopic !== tid) return;
   const l = lessonOf(tid), done = lessonRead(tid);
-  $("lessonMeta").textContent = l ? ` · about ${lessonMinutes(l)} min` : "";
+  $("lessonMeta").textContent = !l ? "" : l.sections ? ` · ${l.sections.length} short sections` : ` · about ${lessonMinutes(l)} min`;
   $("lessonGo").textContent = open ? "Hide ▴" : done ? "Read ✓" : "Read ▾";
   $("lessonGo").className = "lgo" + (done ? " done" : "");
   head.setAttribute("aria-expanded", open ? "true" : "false");

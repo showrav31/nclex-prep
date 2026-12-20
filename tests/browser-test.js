@@ -1765,6 +1765,34 @@ const V5 = {
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     await p.goto(U + "#progress"); await p.waitForSelector("#pLessons:not([hidden])");
     check((await p.textContent("#pLessons")).includes("Lessons read") && (await p.textContent("#pLessons")).includes("5/" + TOT) && (await p.textContent("#pLessons")).includes("of " + PHARM.length + " lessons") && await noSideScroll(p), "the Progress screen has a 'Quick lessons' card (5 read, one line per category)");
+    // a lesson with sections: Alterations in Body Systems (one collapsed section per body system)
+    {
+      const alt = PHYS.find(l => l.topicId === "physiological-adaptation--alterations-in-body-systems");
+      await p.evaluate(t => openTopic(t), alt.topicId); await p.waitForSelector("#tpLesson");
+      check((await p.textContent("#lessonHead")).includes("Quick lesson") && (await p.textContent("#lessonHead")).includes(alt.sections.length + " short sections"), "a lesson with sections says how many short sections it has (instead of one reading time)");
+      await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
+      check((await p.$$("#lessonBody .lsec")).length === alt.sections.length && (await p.$$("#lessonBody .lsec[open]")).length === 0 && (await p.textContent("#lessonBody")).includes(alt.summary.slice(0, 40)) && !(await p.$("#lessonBody > .lkp")), "every section is a closed block, with the lesson summary above them and no key-point list outside the sections");
+      check(await noSideScroll(p) && (await p.$$eval("#lessonBody .lsec summary", els => els.every(e => e.getBoundingClientRect().height >= 36 && e.getBoundingClientRect().width <= 360))), "the section headers are easy to tap (36px high) and fit 360px");
+      const sec = alt.sections[2];
+      await p.click("#lessonBody .lsec:nth-of-type(3) > summary");
+      const open = await p.$eval("#lessonBody .lsec:nth-of-type(3)", d => ({ o: d.open, li: d.querySelectorAll(".lkp li").length, prio: !!d.querySelector(".lprio"), trap: !!d.querySelector(".ltrap"), t: d.textContent }));
+      check(open.o && open.li === sec.keyPoints.length && open.prio && open.trap && open.t.includes(sec.summary.slice(0, 30)) && open.t.includes(sec.trap.slice(0, 30)) && await noSideScroll(p), "opening a section shows its summary, every key point, 'What comes first?' and its trap");
+      await p.click("#lessonBody .lsec:nth-of-type(3) .ldet summary");
+      check(await p.$eval("#lessonBody .lsec:nth-of-type(3) .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && (await p.$$("#lessonBody .lsec:nth-of-type(3) .ltab tr")).length === sec.compareTable.rows.length + 1 && await noSideScroll(p), "the table inside a section fits 360px");
+      check((await p.textContent("#lessonBody")).includes("Canada note") && !!(await p.evaluate(() => S.lessons.read[sheetTopic])), "the Canada note is at the end and the lesson is marked as read");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      // the cardiac arrest order, and the new rhythm rows
+      const me = PHYS.find(l => l.topicId === "physiological-adaptation--medical-emergencies"), hd = PHYS.find(l => l.topicId === "physiological-adaptation--hemodynamics");
+      await p.evaluate(t => openTopic(t), me.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      const mt = await p.textContent("#lessonBody");
+      check(mt.includes("chest compressions first") && me.keyPoints.length === 7 && (await p.$$("#lessonBody .lkp >> nth=0 >> li")).length === 7, "Medical emergencies puts chest compressions first in cardiac arrest, and keeps ABC for other emergencies");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      await p.evaluate(t => openTopic(t), hd.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      await p.click("#lessonBody details:last-of-type summary");
+      const ht = await p.textContent("#lessonBody .ltab");
+      check(ht.includes("with a pulse, unstable") && ht.includes("with a pulse, stable") && ht.includes("synchronized cardioversion") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the rhythm table has the ventricular tachycardia rows (with a pulse: unstable and stable) and fits 360px");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    }
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.close();
   }
