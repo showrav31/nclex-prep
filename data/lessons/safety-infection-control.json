@@ -1,0 +1,665 @@
+{
+ "categoryId": "safety-infection-control",
+ "lessons": [
+  {
+   "id": "les-safety-infection-control--accident-error-injury-prevention",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "summary": "Most harm to clients can be prevented. Know who is at risk, check the room, and use safe habits every time. Always confirm the right client and the right order first.",
+   "keyPoints": [
+    {
+     "text": "Use two client identifiers, such as name and date of birth, never the room number. Check allergies and verify every order before you act.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p14",
+      "safety-infection-control--accident-error-injury-prevention--p01",
+      "safety-infection-control--accident-error-injury-prevention--p15",
+      "safety-infection-control--accident-error-injury-prevention--p06"
+     ]
+    },
+    {
+     "text": "Prevent falls: lower and lock the bed, dry the floor, clear the path, and keep the call light in reach. Check the room often.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p02",
+      "safety-infection-control--accident-error-injury-prevention--p09",
+      "safety-infection-control--accident-error-injury-prevention--p10"
+     ]
+    },
+    {
+     "text": "Seizure precautions: keep the bed low, pad rails as policy says, and keep suction and oxygen ready. Show how to call.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p12"
+     ]
+    },
+    {
+     "text": "For a confused client, use a room near the nurses' station. Keep it simple, calm and well lit.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p13"
+     ]
+    },
+    {
+     "text": "Risk rises with age, development, lifestyle, confusion, poor sight, poor hearing and numb feet. Adjust care for each client.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p04",
+      "safety-infection-control--accident-error-injury-prevention--p05"
+     ]
+    },
+    {
+     "text": "Teach clients and staff the safety steps and check they understand. Protect your own back: change position, stretch, and use lifting aids.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p03",
+      "safety-infection-control--accident-error-injury-prevention--p08",
+      "safety-infection-control--accident-error-injury-prevention--p11"
+     ]
+    },
+    {
+     "text": "Use a car seat that fits the child's size and age. Install and use it as its maker and your local law say.",
+     "points": [
+      "safety-infection-control--accident-error-injury-prevention--p07"
+     ]
+    }
+   ],
+   "priorityRule": "Right client and right order first. Then remove the biggest danger, such as a fall risk or a seizure risk.",
+   "traps": [
+    "Naming the client by the room number or the bed. Always use two identifiers.",
+    "Assuming a quiet, sleepy or sedated client is safe. These clients fall and choke too.",
+    "Leaving the call light out of reach, or raising all the bed rails and calling it safe."
+   ],
+   "canadaNote": {
+    "text": "Car seat laws differ by province and territory. Follow your province's law and the seat maker's instructions.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New safety lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-safety-infection-control--emergency-response-plan",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--emergency-response-plan",
+   "summary": "A disaster plan tells each person what to do. Learn the plan and practice it before you need it. In a fire, remember RACE. In a disaster, protect the clients who are most at risk.",
+   "keyPoints": [
+    {
+     "text": "Join drills and know the plan: your role, where to go, who is in charge, and how to reach them.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p05",
+      "safety-infection-control--emergency-response-plan--p04"
+     ]
+    },
+    {
+     "text": "Know your nursing role. Care for clients, follow the chain of command in the plan, and do not act alone outside it.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p02",
+      "safety-infection-control--emergency-response-plan--p04"
+     ],
+     "regional": true
+    },
+    {
+     "text": "In a disaster, decide who can safely go home: clients who are stable and need the least care. Keep the sickest in hospital.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p01",
+      "safety-infection-control--emergency-response-plan--p03"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Fire: use RACE. Rescue clients in danger, sound the Alarm, Contain the fire by closing doors, then Extinguish or Evacuate.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p03",
+      "safety-infection-control--emergency-response-plan--p04"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Extinguisher, PASS: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side. Only fight a small fire.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p04"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Think clearly under stress. Check the danger, protect life first, use the plan, and ask for help early.",
+     "points": [
+      "safety-infection-control--emergency-response-plan--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Rescue clients in immediate danger and raise the alarm before you try to put out a fire.",
+   "traps": [
+    "Fighting the fire first and calling for help later.",
+    "Using an elevator in a fire.",
+    "Acting alone without telling the person in charge."
+   ],
+   "mnemonic": {
+    "name": "RACE",
+    "text": "Rescue, Alarm, Contain, Extinguish or Evacuate."
+   },
+   "compareTable": {
+    "title": "If there is a fire: RACE",
+    "columns": [
+     "Step",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "R: Rescue",
+      "Move clients in immediate danger to safety"
+     ],
+     [
+      "A: Alarm",
+      "Sound the alarm and call for help"
+     ],
+     [
+      "C: Contain",
+      "Close doors and windows; shut off oxygen as the plan says"
+     ],
+     [
+      "E: Extinguish or Evacuate",
+      "Put out a small fire, or move clients by the plan"
+     ]
+    ],
+    "regional": true
+   },
+   "canadaNote": {
+    "text": "Disaster plans, fire codes, overhead alert codes and who is in charge differ by province, territory and facility. Learn your own facility's plan.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Restraint, fire or disaster steps differ by province, territory and facility: please check the facts, the wording and the Canada note."
+  },
+  {
+   "id": "les-safety-infection-control--ergonomic-principles",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--ergonomic-principles",
+   "summary": "Moving clients is a leading cause of nurse injury. Good body habits protect both of you. Check the client's ability before you move them. Use a device or a helper when the move is not safe alone.",
+   "keyPoints": [
+    {
+     "text": "Use good body mechanics: feet apart, knees bent, back straight, load held close, and no twisting.",
+     "points": [
+      "safety-infection-control--ergonomic-principles--p03"
+     ]
+    },
+    {
+     "text": "Raise the bed to working height. Use lifts, slide sheets and extra staff for heavy or unsafe moves.",
+     "points": [
+      "safety-infection-control--ergonomic-principles--p03"
+     ]
+    },
+    {
+     "text": "Before a transfer, check balance, strength, pain, dizziness and understanding. Check that the walker, crutches or cane fit and are in good repair.",
+     "points": [
+      "safety-infection-control--ergonomic-principles--p01"
+     ]
+    },
+    {
+     "text": "Plan the move: clear the path, lock the wheels, use shoes with grip, and move toward the client's stronger side.",
+     "points": [
+      "safety-infection-control--ergonomic-principles--p01"
+     ]
+    },
+    {
+     "text": "Teach clients to change position often, keep wrists and neck neutral, and stretch. This prevents repetitive stress injury at home and work.",
+     "points": [
+      "safety-infection-control--ergonomic-principles--p02"
+     ]
+    }
+   ],
+   "priorityRule": "Check the client's ability first. Then pick the safest aid, and ask for help before the move, not during it.",
+   "traps": [
+    "Lifting a client alone when a lift or helper is needed.",
+    "Starting a transfer before the bed and chair wheels are locked.",
+    "Using crutches, a walker or a cane that is the wrong height for the client."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New safety lesson: please check the facts and the wording."
+  },
+  {
+   "id": "les-safety-infection-control--handling-hazardous-and-infectious-materials",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--handling-hazardous-and-infectious-materials",
+   "summary": "Some materials can burn, poison, infect or give off radiation. Know the labels and the safe steps. Protect yourself first, then others. Report any exposure at once.",
+   "keyPoints": [
+    {
+     "text": "Learn the labels and colors for biohazard, sharps and flammable items. When unsure, read the safety data sheet.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p01"
+     ]
+    },
+    {
+     "text": "Put used needles straight into a puncture-proof sharps box. Never recap or bend them. Replace the box before it is too full.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p02"
+     ]
+    },
+    {
+     "text": "Clean spills of blood or body fluid with gloves on. Absorb, then disinfect as policy says. Put contaminated waste in biohazard bags.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p02"
+     ]
+    },
+    {
+     "text": "Keep flammable liquids in approved cabinets, away from heat. Oxygen feeds fire: no flames, sparks or smoking near it.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p01",
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p02"
+     ]
+    },
+    {
+     "text": "Show staff and clients the safe way, then watch them do it. Correct unsafe steps at once and kindly.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p03"
+     ]
+    },
+    {
+     "text": "Internal radiation: limit time near the client, keep distance, and use shielding. Pregnant staff and visitors stay away, and children stay away.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p04"
+     ]
+    },
+    {
+     "text": "If a radiation implant comes loose, never touch it by hand. Use long forceps, put it in the lead container, and call radiation safety.",
+     "points": [
+      "safety-infection-control--handling-hazardous-and-infectious-materials--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Protect yourself first with the right equipment. Then contain, clean, and report any exposure at once.",
+   "traps": [
+    "Recapping a used needle, or carrying loose sharps to the box.",
+    "Cleaning a spill with bare hands or without the right disinfectant.",
+    "Staying close to a client with an internal radiation source longer than needed."
+   ],
+   "canadaNote": {
+    "text": "In Canada, the WHMIS system sets hazard labels and safety data sheets. Radiation and waste rules differ by province and facility.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New safety lesson: please check the facts and the wording, especially the radiation safety steps."
+  },
+  {
+   "id": "les-safety-infection-control--home-safety",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--home-safety",
+   "summary": "Most injuries at home can be prevented with small changes. Look at the whole home. Match advice to the client's illness. Teach in simple words and check understanding.",
+   "keyPoints": [
+    {
+     "text": "Look for hazards: poor light, loose rugs, stairs without rails, no grab bars, and a slippery bathroom. Suggest changes.",
+     "points": [
+      "safety-infection-control--home-safety--p01"
+     ]
+    },
+    {
+     "text": "Kitchen safety: turn pot handles inward and store chemicals and drugs safely. Clients with memory loss may need stove safety devices.",
+     "points": [
+      "safety-infection-control--home-safety--p01"
+     ]
+    },
+    {
+     "text": "Match advice to the illness. Poor sight or numb feet needs good light, shoes and safe water heat. Oxygen at home means no smoking.",
+     "points": [
+      "safety-infection-control--home-safety--p02"
+     ]
+    },
+    {
+     "text": "Teach with the client's own home in mind. Pick the most important changes first and ask the client to say them back.",
+     "points": [
+      "safety-infection-control--home-safety--p03"
+     ]
+    },
+    {
+     "text": "Encourage protective equipment: helmets for cycling, seat belts, and goggles and gloves for tools and chemicals.",
+     "points": [
+      "safety-infection-control--home-safety--p04"
+     ]
+    },
+    {
+     "text": "Check for fire and gas hazards: working smoke and carbon monoxide alarms, clear exits, no frayed cords, and an escape plan.",
+     "points": [
+      "safety-infection-control--home-safety--p05"
+     ],
+     "regional": true
+    }
+   ],
+   "priorityRule": "Fire and gas dangers first, then falls, then everyday hazards. Fix what is most likely to cause serious harm.",
+   "traps": [
+    "Giving a long list of changes. Start with the few that matter most.",
+    "Assuming a tidy home is a safe home.",
+    "Overloading sockets or using damaged cords and heaters."
+   ],
+   "canadaNote": {
+    "text": "Smoke alarm rules, building codes and the emergency phone number can differ by province, territory and country. Check the local rules.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Restraint, fire or disaster steps differ by province, territory and facility: please check the facts, the wording and the Canada note."
+  },
+  {
+   "id": "les-safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance",
+   "summary": "Reporting makes care safer. Report anything that harmed or could have harmed a client. Be honest about errors and near misses. Report unsafe practice, even when it is a colleague.",
+   "keyPoints": [
+    {
+     "text": "Report any event that harmed or could have harmed a client, visitor or staff: falls, drug errors, equipment failure and near misses.",
+     "points": [
+      "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p01"
+     ]
+    },
+    {
+     "text": "If you make an error, care for the client first. Tell the provider and your manager, and report it honestly. Never hide it.",
+     "points": [
+      "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p02"
+     ]
+    },
+    {
+     "text": "Chart the facts: what you saw, did, and who you told. Do not blame or guess. Leave the incident report out of the chart.",
+     "points": [
+      "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p02"
+     ]
+    },
+    {
+     "text": "A near miss is an error caught before it reaches the client. Report it too, so the system can be fixed.",
+     "points": [
+      "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p02"
+     ]
+    },
+    {
+     "text": "After an event, check the client again and check that the fix worked. Look for why it happened, and change the process.",
+     "points": [
+      "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p03"
+     ]
+    },
+    {
+     "text": "If a colleague seems unsafe, for example impaired or practicing outside scope, protect the client and report up the chain of command.",
+     "points": [
+      "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Client safety first, then tell the provider, then report through the system.",
+   "traps": [
+    "Writing 'incident report completed' in the client's chart.",
+    "Skipping a report because nobody was hurt.",
+    "Talking about a colleague's error in the hall instead of reporting it through the right channel."
+   ],
+   "canadaNote": {
+    "text": "Report forms, rules and legal protection for people who report differ by province, territory and facility. Colleges of nurses may require reporting of unsafe practice.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New safety lesson: please check the facts and the wording. The documentation rule on incident reports can differ by facility."
+  },
+  {
+   "id": "les-safety-infection-control--safe-use-of-equipment",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--safe-use-of-equipment",
+   "summary": "Equipment helps clients, but a faulty device can harm them. Check each item before use. Know how it works, and teach clients to use theirs. Remove anything broken and report it.",
+   "keyPoints": [
+    {
+     "text": "Look before you use: frayed or bent cords, loose or missing parts, cracks, or a missing safety check label. Never use a damaged item.",
+     "points": [
+      "safety-infection-control--safe-use-of-equipment--p01"
+     ]
+    },
+    {
+     "text": "Know how to use each device. Check settings and alarms, keep alarms on, and use the device only for its intended purpose.",
+     "points": [
+      "safety-infection-control--safe-use-of-equipment--p03"
+     ]
+    },
+    {
+     "text": "Oxygen: no smoking, no flames and no sparks near it. Keep it away from heat and check connections and flow.",
+     "points": [
+      "safety-infection-control--safe-use-of-equipment--p03"
+     ]
+    },
+    {
+     "text": "Teach clients to use home equipment, such as walkers, oxygen, glucose meters and pumps. Show it, watch them do it, and give written steps.",
+     "points": [
+      "safety-infection-control--safe-use-of-equipment--p02"
+     ]
+    },
+    {
+     "text": "If a device fails, make the client safe first. Then remove the device, tag it 'do not use', and report it as policy says.",
+     "points": [
+      "safety-infection-control--safe-use-of-equipment--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Make the client safe first. Then remove the faulty device and report it.",
+   "traps": [
+    "Leaving a broken device in the room with an 'out of order' note.",
+    "Mending a damaged cord with tape and using it again.",
+    "Silencing an alarm without checking the client."
+   ],
+   "canadaNote": {
+    "text": "Serious medical device problems may also be reported to Health Canada through your facility. Follow your facility's process.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New safety lesson: please check the facts and the wording. The device reporting route is a Canadian detail to confirm."
+  },
+  {
+   "id": "les-safety-infection-control--security-plan",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--security-plan",
+   "summary": "A security plan protects clients, staff and babies. Follow it every day, not only in a crisis. In a mass emergency, triage decides who is treated first.",
+   "keyPoints": [
+    {
+     "text": "Follow the security plan: wear your ID, control who enters, and never share badges or access codes. Challenge or report people without ID.",
+     "points": [
+      "safety-infection-control--security-plan--p03"
+     ]
+    },
+    {
+     "text": "Newborn security: check ID bands at every hand-off and check visitor badges. Move a baby in a bassinet, never carry it in the hallway.",
+     "points": [
+      "safety-infection-control--security-plan--p03"
+     ]
+    },
+    {
+     "text": "Violence: stay calm, keep your distance and an exit behind you, call for help early, and follow the plan. Never handle a weapon.",
+     "points": [
+      "safety-infection-control--security-plan--p03"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Triage sorts clients by urgency. Those with life threats that can be treated quickly go first. Those with minor injuries wait.",
+     "points": [
+      "safety-infection-control--security-plan--p02"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Evacuation: follow the plan, use the marked route, and take records and ID bands with clients. Count every client at the meeting place.",
+     "points": [
+      "safety-infection-control--security-plan--p02"
+     ],
+     "regional": true
+    },
+    {
+     "text": "When unsure, protect life first: clients and yourself. Follow the plan, call security, and report afterward.",
+     "points": [
+      "safety-infection-control--security-plan--p01"
+     ]
+    }
+   ],
+   "priorityRule": "Protect life first, then follow the plan. Call for help early.",
+   "traps": [
+    "Holding a door open for someone without ID.",
+    "Carrying a newborn in your arms through the hallway.",
+    "Trying to disarm or restrain an aggressive person alone."
+   ],
+   "canadaNote": {
+    "text": "Triage systems, colour codes, who may search or restrain a person, and security rules differ by province, territory and facility. Follow your facility's plan.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Restraint, fire or disaster steps differ by province, territory and facility: please check the facts, the wording and the Canada note."
+  },
+  {
+   "id": "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "summary": "Infection control has three layers. Standard precautions are used for every client. Add precautions that match how the germ spreads. Use sterile technique for sterile tasks.",
+   "keyPoints": [
+    {
+     "text": "Hand hygiene is the best protection: clean hands before and after contact and after gloves. Use soap and water for C. difficile.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
+     ]
+    },
+    {
+     "text": "Standard precautions apply to every client: hand hygiene, gloves, gown, mask or eye protection if splashes are possible, safe sharps and clean equipment.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p02",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
+     ]
+    },
+    {
+     "text": "Add precautions by how the germ spreads: airborne, droplet or contact. Start them when infection is suspected, before the test result.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p02",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
+     ]
+    },
+    {
+     "text": "For an immunocompromised client, protect the client: strict hand hygiene, no sick visitors, a private room, and no fresh flowers or plants.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p06"
+     ]
+    },
+    {
+     "text": "Sterile field: keep it above waist level and in view, never turn your back, and treat the outer edge as not sterile.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p07"
+     ]
+    },
+    {
+     "text": "Watch for errors: bare hands on sterile items, reaching over the field, or sterile items held low. Stop, speak up, and replace the item.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p08",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p09"
+     ]
+    },
+    {
+     "text": "Check the care area for sources of infection and report communicable disease by policy. Teach hand hygiene, cough etiquette and protective equipment use.",
+     "points": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p01",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p04",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Hand hygiene first, always. Start the right precautions when infection is suspected.",
+   "traps": [
+    "Wearing only a surgical mask for an airborne disease.",
+    "Cleaning hands with alcohol rub after caring for a client with C. difficile.",
+    "Using the same equipment on a client on contact precautions and on others without cleaning it."
+   ],
+   "compareTable": {
+    "title": "Transmission-based precautions",
+    "columns": [
+     "Type",
+     "What to wear and where",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Airborne",
+      "N95 respirator; private negative-pressure room, door closed",
+      "TB, measles, chickenpox"
+     ],
+     [
+      "Droplet",
+      "Surgical mask; private room",
+      "Influenza, pertussis, meningitis"
+     ],
+     [
+      "Contact",
+      "Gown and gloves; own equipment; private room",
+      "MRSA, VRE, scabies"
+     ],
+     [
+      "Contact, enteric",
+      "Gown and gloves; wash hands with soap and water",
+      "C. difficile"
+     ]
+    ]
+   },
+   "canadaNote": {
+    "text": "In Canada, standard precautions are often called routine practices, and transmission-based precautions are called additional precautions. Some diseases need more than one type. Follow your facility's list.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New infection control lesson: please check the facts and the wording, especially the precautions table."
+  },
+  {
+   "id": "les-safety-infection-control--use-of-restraints-safety-devices",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--use-of-restraints-safety-devices",
+   "summary": "A restraint limits a client's movement. It is a last choice, not a first one. Try less restrictive ways first. Follow the rules for orders and checks. Remove it as soon as it is safe.",
+   "keyPoints": [
+    {
+     "text": "Try less restrictive ways first: reorient, reduce noise, treat pain, use a sitter or alarms. A restraint is the last choice.",
+     "points": [
+      "safety-infection-control--use-of-restraints-safety-devices--p01"
+     ]
+    },
+    {
+     "text": "Match the device to the need. Never restrain for staff convenience or as punishment. A device the client cannot remove is a restraint.",
+     "points": [
+      "safety-infection-control--use-of-restraints-safety-devices--p01"
+     ]
+    },
+    {
+     "text": "A restraint needs a provider's order, renewed as policy says. In an emergency, apply it and get the order promptly. Explain why.",
+     "points": [
+      "safety-infection-control--use-of-restraints-safety-devices--p02"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Use a quick-release knot tied to the bed frame, never the side rail. Keep it loose enough for fingers to fit under.",
+     "points": [
+      "safety-infection-control--use-of-restraints-safety-devices--p02"
+     ]
+    },
+    {
+     "text": "Check the client often, as policy says: circulation, skin, breathing, comfort, toileting, food and fluids. Release the limbs on schedule.",
+     "points": [
+      "safety-infection-control--use-of-restraints-safety-devices--p03"
+     ],
+     "regional": true
+    },
+    {
+     "text": "Ask each time if it is still needed. Chart the reason, what you tried first, each check and the client's response.",
+     "points": [
+      "safety-infection-control--use-of-restraints-safety-devices--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Try less restrictive ways first. If a restraint is needed, get the order, check often, and remove it as soon as it is safe.",
+   "traps": [
+    "Tying a restraint to the side rail instead of the bed frame.",
+    "Using a restraint because the unit is short of staff.",
+    "Forgetting to check circulation and skin often."
+   ],
+   "canadaNote": {
+    "text": "Restraint laws and rules differ by province, territory and country. Many Canadian settings aim for least or no restraint and require specific orders, consent and checks. Follow your facility's policy.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "regional",
+   "reviewNote": "Restraint, fire or disaster steps differ by province, territory and facility: please check the facts, the wording and the Canada note."
+  }
+ ]
+}
