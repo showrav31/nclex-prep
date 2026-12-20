@@ -1,0 +1,671 @@
+{
+ "categoryId": "basic-care-comfort",
+ "lessons": [
+  {
+   "id": "les-basic-care-comfort--assistive-devices",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "summary": "Assistive devices help clients see, hear, speak and move. Check what each client needs and how well the device works. Keep devices clean, working and within reach. Teach, then watch the client use them.",
+   "keyPoints": [
+    {
+     "text": "Check for trouble with speech, vision or hearing. Notice a client who does not answer, leans in, or mixes up words.",
+     "points": [
+      "basic-care-comfort--assistive-devices--p01"
+     ]
+    },
+    {
+     "text": "Ask which devices the client uses: glasses, hearing aids, dentures, prostheses, canes or walkers. Check that each one fits, works and is clean.",
+     "points": [
+      "basic-care-comfort--assistive-devices--p02"
+     ]
+    },
+    {
+     "text": "Help the client compensate: face the client, speak clearly and slowly, reduce noise, use good light, and write or draw when needed.",
+     "points": [
+      "basic-care-comfort--assistive-devices--p03",
+      "basic-care-comfort--assistive-devices--p01"
+     ]
+    },
+    {
+     "text": "Keep devices within reach. Store dentures and hearing aids in their case, never on a meal tray, and keep batteries fresh.",
+     "points": [
+      "basic-care-comfort--assistive-devices--p04"
+     ]
+    },
+    {
+     "text": "Adapt daily tools: built-up utensils, plate guards, amplified phones and text devices help clients stay independent.",
+     "points": [
+      "basic-care-comfort--assistive-devices--p04",
+      "basic-care-comfort--assistive-devices--p03"
+     ]
+    },
+    {
+     "text": "Watch the client use the device. Check the fit, the skin under a prosthesis, and whether it truly helps. Correct and teach again.",
+     "points": [
+      "basic-care-comfort--assistive-devices--p05"
+     ]
+    }
+   ],
+   "priorityRule": "Safety first: make sure the client can see, hear and call for help, and the device is on and working.",
+   "traps": [
+    "Shouting at a client with hearing loss. Face the client and speak clearly and slowly.",
+    "Putting dentures or a hearing aid on a tray, where it is lost with the meal.",
+    "Taking a client's device away for safekeeping without telling the client or recording it."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording."
+  },
+  {
+   "id": "les-basic-care-comfort--elimination",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "summary": "Bowel and bladder problems affect comfort, skin and dignity. Check the usual pattern, then use the gentlest method first. Protect the skin. Check that normal function returns.",
+   "keyPoints": [
+    {
+     "text": "Ask about the usual pattern, color, amount and pain. Report no urine, blood in urine or stool, black tarry stool, or a hard belly.",
+     "points": [
+      "basic-care-comfort--elimination--p01"
+     ]
+    },
+    {
+     "text": "For constipation, encourage fluids, fiber if allowed, activity, and a regular time. Give laxatives only as ordered.",
+     "points": [
+      "basic-care-comfort--elimination--p01"
+     ]
+    },
+    {
+     "text": "To help a client void, give privacy, a natural position, running water and a drink. Check bladder fullness before a catheter is considered.",
+     "points": [
+      "basic-care-comfort--elimination--p04",
+      "basic-care-comfort--elimination--p01"
+     ]
+    },
+    {
+     "text": "Bladder irrigation: use sterile solution and a gentle flow, let it drain, and record fluid in and out.",
+     "points": [
+      "basic-care-comfort--elimination--p02"
+     ]
+    },
+    {
+     "text": "Eye: wash from the inner corner outward, away from the other eye. Ear: use warm solution, straighten the canal, never force it.",
+     "points": [
+      "basic-care-comfort--elimination--p02"
+     ]
+    },
+    {
+     "text": "For incontinence, wash the skin often with a gentle cleanser, dry it well, and use a barrier cream. Change soiled items quickly.",
+     "points": [
+      "basic-care-comfort--elimination--p03"
+     ]
+    },
+    {
+     "text": "Check if normal function is back: passing urine and stool as usual, skin intact, and the client comfortable. Change the plan if not.",
+     "points": [
+      "basic-care-comfort--elimination--p05"
+     ]
+    }
+   ],
+   "priorityRule": "No urine, a very full bladder, bloody or black stool, or severe belly pain is reported first.",
+   "traps": [
+    "Forcing fluid into an ear or the bladder during irrigation.",
+    "Using a catheter before simpler ways to help voiding.",
+    "Leaving skin wet, or rubbing it hard, in an incontinent client."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording."
+  },
+  {
+   "id": "les-basic-care-comfort--mobility-immobility",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "summary": "Moving keeps the body healthy, and lying still causes problems. This lesson has three short sections. Check how the client moves, protect the skin, and keep devices working.",
+   "sections": [
+    {
+     "id": "sec-immobility",
+     "title": "Immobility and skin",
+     "summary": "Lying still harms many body systems. The skin is hurt first.",
+     "keyPoints": [
+      {
+       "text": "Know the problems of immobility: skin breakdown, stiff joints and contractures, clots, pneumonia, constipation, weakness and low mood.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p01"
+       ]
+      },
+      {
+       "text": "Check skin at every shift, especially bony areas, heels and under devices. Look for redness that does not fade.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p03"
+       ]
+      },
+      {
+       "text": "Reposition as the care plan says, lift the client instead of dragging, and keep skin clean and dry. Use pressure-relieving surfaces.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p03",
+        "basic-care-comfort--mobility-immobility--p04"
+       ]
+      },
+      {
+       "text": "Evaluate: is the skin intact, are joints moving, are lungs clear, and is the client passing stool? Change the plan if not.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p10"
+       ]
+      }
+     ],
+     "priorityRule": "Check for skin damage and circulation first, then give the care that prevents the next problem.",
+     "trap": "Massaging a reddened, bony area. It can hurt the tissue under the skin."
+    },
+    {
+     "id": "sec-moving",
+     "title": "Moving and alignment",
+     "summary": "Safe moving prevents injury and keeps blood moving. Teach the client to help.",
+     "keyPoints": [
+      {
+       "text": "Check mobility, gait, strength and motor skills before the client gets up. Check balance, dizziness and pain.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p02"
+       ]
+      },
+      {
+       "text": "Teach how to be repositioned: bend the knees, use the trapeze or rail if allowed, and tell staff when ready. Ask for a demonstration.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p06"
+       ]
+      },
+      {
+       "text": "Keep the body in good alignment with pillows, rolls and footboards. Support the head, spine, hips and feet in a neutral position.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p07"
+       ]
+      },
+      {
+       "text": "Promote circulation with active or passive range of motion, position changes and early walking. Stockings or devices may be ordered.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p09"
+       ]
+      },
+      {
+       "text": "Use correct body mechanics and lifting aids. Explain each step and move the client smoothly.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p04"
+       ]
+      }
+     ],
+     "priorityRule": "Check dizziness, pain and strength first. Do not stand a client who is unsteady without help.",
+     "trap": "Moving a client who has not been assessed, or without enough helpers."
+    },
+    {
+     "id": "sec-devices",
+     "title": "Braces, casts and traction",
+     "summary": "Orthopedic devices protect healing bones. Check the skin, circulation and the device itself.",
+     "keyPoints": [
+      {
+       "text": "Apply, adjust or remove braces and splints as ordered. Check the skin under them, and circulation, feeling and movement beyond them.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p05"
+       ]
+      },
+      {
+       "text": "Traction: keep ropes in the pulleys, weights hanging free and not resting on the floor or bed, and the client in line.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p08"
+       ]
+      },
+      {
+       "text": "Never remove or lift traction weights unless ordered. Keep the pull steady and report a rope off the pulley.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p08"
+       ]
+      },
+      {
+       "text": "Skeletal traction and external fixator: clean the pin sites as policy says. Report redness, swelling, drainage or fever.",
+       "points": [
+        "basic-care-comfort--mobility-immobility--p08",
+        "basic-care-comfort--mobility-immobility--p05"
+       ]
+      }
+     ],
+     "priorityRule": "Check circulation, feeling and movement below the device first. Report a cold, pale, numb or very painful limb at once.",
+     "trap": "Letting traction weights rest on the floor or the bed, or removing them without an order."
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording."
+  },
+  {
+   "id": "les-basic-care-comfort--nonpharmacological-comfort-interventions",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "summary": "Comfort is more than pain drugs. This lesson has four short sections. Assess comfort, use gentle measures, respect choices, and support comfort at the end of life.",
+   "sections": [
+    {
+     "id": "sec-assess",
+     "title": "Assessing pain and comfort",
+     "summary": "Pain is what the client says it is. Ask, listen, and look for the reasons behind it.",
+     "keyPoints": [
+      {
+       "text": "Ask about place, kind, timing and what makes pain better or worse. Use a pain rating scale that suits the client.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p03"
+       ]
+      },
+      {
+       "text": "People feel and show pain differently, by age, culture, past experience and illness. Never judge pain by how the client looks.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p04"
+       ]
+      },
+      {
+       "text": "For clients who cannot speak, watch the face, sounds, body position, restlessness and breathing. Use a pain scale made for them.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p04",
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p03"
+       ]
+      },
+      {
+       "text": "Plan comfort ahead of painful care. Time measures before moves, dressings and procedures.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p11"
+       ]
+      }
+     ],
+     "priorityRule": "Ask about new or severe pain first. A sudden severe pain is reported at once.",
+     "trap": "Judging pain by the client's face or by the number of visitors."
+    },
+    {
+     "id": "sec-measures",
+     "title": "Comfort measures",
+     "summary": "Simple measures can lower pain and worry. Choose them to match the cause.",
+     "keyPoints": [
+      {
+       "text": "Use position changes, pillows, a quiet room, a back rub and good skin care to ease pain and stiffness.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p12"
+       ]
+      },
+      {
+       "text": "Heat can ease stiff muscles, and cold can ease swelling or a new injury. Check the skin first and limit the time.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p05",
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p12"
+       ]
+      },
+      {
+       "text": "Avoid heat on swollen, bleeding or numb skin, or a new injury. The client may not feel a burn.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p05"
+       ]
+      },
+      {
+       "text": "Teach slow breathing, distraction and relaxation. Music or a calm talk can help during a painful task.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p12",
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p11"
+       ]
+      },
+      {
+       "text": "Evaluate each measure: ask the client to rate the pain again with the same scale. Change the plan if it is not helping.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p13"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: check the skin and the cause of pain before using heat or cold.",
+     "trap": "Using heat on skin that cannot feel, or leaving heat or cold on too long."
+    },
+    {
+     "id": "sec-complementary",
+     "title": "Complementary therapies",
+     "summary": "Some clients use music, massage, aromatherapy or supplements. Ask, respect the choice, and check for harm.",
+     "keyPoints": [
+      {
+       "text": "Ask what the client already uses, including herbs and supplements. Ask without judging, and record it.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p01",
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p07"
+       ]
+      },
+      {
+       "text": "Music, guided imagery, relaxation and massage are low-risk ways to help. Include them in the plan if the client wants them.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p06"
+       ]
+      },
+      {
+       "text": "Know the benefit and the danger. Some herbs and supplements affect bleeding or change how drugs work. Tell the provider.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p07"
+       ]
+      },
+      {
+       "text": "Aromatherapy and acupressure need care with allergy, asthma, pregnancy and broken skin.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p07"
+       ]
+      },
+      {
+       "text": "Check the outcome. Does the client feel better? Any new symptom or reaction? Stop it if there is harm.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p14"
+       ]
+      }
+     ],
+     "priorityRule": "Safety first: a supplement or herb that can harm the client is reported before it is used.",
+     "trap": "Telling a client to stop a supplement without asking the provider, or ignoring a supplement the client uses."
+    },
+    {
+     "id": "sec-palliative",
+     "title": "Palliative and end-of-life care",
+     "summary": "Palliative care aims at comfort and quality of life for serious illness. It is not only for the last days.",
+     "keyPoints": [
+      {
+       "text": "Look for clients who may need palliative care: serious illness, hard symptoms and heavy burden on the client and family.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p02"
+       ]
+      },
+      {
+       "text": "Counsel the client and family on the options, in simple words. Explain that palliative care aims at comfort, not a cure.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p08"
+       ]
+      },
+      {
+       "text": "Respect the client's choices, including declining treatment. Support the client's values and culture without pressure.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p09"
+       ]
+      },
+      {
+       "text": "Manage common end-of-life symptoms: pain, breathlessness, nausea, dry mouth and worry. Give comfort drugs as ordered and often check.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p10",
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p05"
+       ]
+      },
+      {
+       "text": "Evaluate: is the client comfortable, are goals met, and is the family supported? Change the plan as needs change.",
+       "points": [
+        "basic-care-comfort--nonpharmacological-comfort-interventions--p15"
+       ]
+      }
+     ],
+     "priorityRule": "Comfort first: treat pain and breathlessness quickly. Keep the client dignified and the family informed.",
+     "trap": "Withholding comfort drugs from a dying client because of fear of side effects."
+    }
+   ],
+   "canadaNote": {
+    "text": "Palliative care services and medical assistance in dying follow provincial and federal law and facility policy. Know your facility's policy and your role.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording."
+  },
+  {
+   "id": "les-basic-care-comfort--nutrition-and-oral-hydration",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "summary": "Food and water keep the body strong and help healing. This lesson has four short sections. Check how the client eats and drinks. Teach special diets by the idea. Watch intake and tube feeds.",
+   "sections": [
+    {
+     "id": "sec-eating",
+     "title": "Eating and swallowing",
+     "summary": "A client who cannot swallow safely may choke or aspirate. Check first, then help.",
+     "keyPoints": [
+      {
+       "text": "Check chewing and swallowing before the first meal. Signs of trouble: coughing, a wet voice, drooling, or food kept in the cheek.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p01"
+       ]
+      },
+      {
+       "text": "Sit the client upright for meals, give small bites, and stay close. Stop and report coughing or choking.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p01"
+       ]
+      },
+      {
+       "text": "Promote independence: set up the tray, open packages, and use adapted utensils. Allow time and do not feed a client who can feed alone.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p08"
+       ]
+      },
+      {
+       "text": "Ask about food choices, culture and religion, and respect them while keeping the needed diet. Offer a substitute, not a refusal.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p03"
+       ]
+      }
+     ],
+     "priorityRule": "Airway first: a client who coughs or chokes at meals stops eating, and the nurse reports it before feeding again.",
+     "trap": "Feeding a drowsy client, or rushing a client with a weak swallow."
+    },
+    {
+     "id": "sec-diets",
+     "title": "Special diets, drugs and supplements",
+     "summary": "The diet is part of the treatment. Teach the idea behind it and the reasons.",
+     "keyPoints": [
+      {
+       "text": "Low sodium diets help heart, kidney and blood pressure problems. High protein helps healing. Calorie control helps diabetes and weight problems.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p09"
+       ]
+      },
+      {
+       "text": "Soft or pureed diets help with chewing or swallowing problems. Match the diet to the client's diagnosis, culture and preference.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p09",
+        "basic-care-comfort--nutrition-and-oral-hydration--p03"
+       ]
+      },
+      {
+       "text": "Know common food and drug links. For warfarin, keep vitamin K foods steady. Some drugs react with grapefruit or aged cheese.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p02"
+       ]
+      },
+      {
+       "text": "Offer supplements, such as high-protein drinks, between meals or with them, as ordered. Check they fit the diet.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p10"
+       ]
+      }
+     ],
+     "priorityRule": "Check allergies and drug links before a new food or supplement.",
+     "trap": "Changing a diet without an order, or giving a food that clashes with a drug."
+    },
+    {
+     "id": "sec-hydration",
+     "title": "Fluids, intake and output, and calories",
+     "summary": "Check if the body has enough water and food. Measure, compare and act early.",
+     "keyPoints": [
+      {
+       "text": "Dehydration signs: dry mouth, little dark urine, dizziness, weak fast pulse and loose skin. Swelling or a fast weight gain suggest too much fluid.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p04"
+       ]
+      },
+      {
+       "text": "Record all intake and output: drinks, tube feeds, IV fluids, urine, vomit and drains. Compare them and report a big difference.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p13"
+       ]
+      },
+      {
+       "text": "A calorie count records everything eaten and drunk. Tell the dietitian the results.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p05"
+       ]
+      },
+      {
+       "text": "BMI is weight divided by height squared. Weigh at the same time, on the same scale, in similar clothes.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p06"
+       ]
+      },
+      {
+       "text": "Illness changes needs: fever, infection, surgery, cancer, pain and low appetite. Look at weight, intake and labs, and act early.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p07",
+        "basic-care-comfort--nutrition-and-oral-hydration--p14"
+       ]
+      }
+     ],
+     "priorityRule": "Check for dehydration and for fluid overload first, then calories and weight.",
+     "trap": "Estimating intake by guess instead of measuring, or using different scales each day."
+    },
+    {
+     "id": "sec-tube",
+     "title": "Tube feedings",
+     "summary": "A feeding tube carries food into the stomach or gut. The main dangers are aspiration and diarrhea.",
+     "keyPoints": [
+      {
+       "text": "Before each feed, check tube placement as policy says. Raise the head of the bed during and after the feed.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p11"
+       ]
+      },
+      {
+       "text": "Give the formula at the ordered rate and flush as ordered. Keep the feed clean, and do not hang it longer than policy allows.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p11"
+       ]
+      },
+      {
+       "text": "Watch for side effects: diarrhea, nausea, bloating, high glucose, dehydration and aspiration. Stop the feed if the client has trouble breathing.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p12"
+       ]
+      },
+      {
+       "text": "For diarrhea, report it. The formula, rate, drugs or an infection may be the cause. Give water flushes and watch fluids and skin.",
+       "points": [
+        "basic-care-comfort--nutrition-and-oral-hydration--p12"
+       ]
+      }
+     ],
+     "priorityRule": "Airway first: a coughing or breathless client during a feed is stopped, sat up and reported.",
+     "trap": "Feeding through a tube whose position was not checked."
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording."
+  },
+  {
+   "id": "les-basic-care-comfort--personal-hygiene",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "summary": "Hygiene keeps clients clean, comfortable and healthy. Bathing is also a chance to check the body. Let the client do what the client can. Protect privacy and dignity at all times.",
+   "keyPoints": [
+    {
+     "text": "Ask about the client's usual routine, culture and wishes: how often, time of day and favorite products.",
+     "points": [
+      "basic-care-comfort--personal-hygiene--p01"
+     ]
+    },
+    {
+     "text": "Check what the client can do alone in daily activities, such as bathing, dressing, eating, toileting and moving. Help only where needed.",
+     "points": [
+      "basic-care-comfort--personal-hygiene--p02"
+     ]
+    },
+    {
+     "text": "Bathing is an assessment. Look at skin, mouth, nails, feet and hair. Check the water temperature before the client enters.",
+     "points": [
+      "basic-care-comfort--personal-hygiene--p01",
+      "basic-care-comfort--personal-hygiene--p02"
+     ]
+    },
+    {
+     "text": "Suggest adaptations at home: a shower chair, handrails, a raised toilet seat, long-handled tools and a non-slip mat. Teach the family too.",
+     "points": [
+      "basic-care-comfort--personal-hygiene--p03"
+     ]
+    },
+    {
+     "text": "Protect privacy and dignity: close the door and curtain, expose only the part being washed, and explain each step.",
+     "points": [
+      "basic-care-comfort--personal-hygiene--p05"
+     ]
+    },
+    {
+     "text": "Postmortem care: treat the body with respect and follow the family's wishes and policy. Identify the body and leave tubes if the law says.",
+     "points": [
+      "basic-care-comfort--personal-hygiene--p04"
+     ]
+    }
+   ],
+   "priorityRule": "Safety and dignity first: check the water and the floor, and keep the client covered.",
+   "traps": [
+    "Doing everything for a client who can wash alone. Encourage independence.",
+    "Leaving the client uncovered or the door open during a bath.",
+    "Skipping the water temperature check before bathing."
+   ],
+   "canadaNote": {
+    "text": "Postmortem care steps, who must be told, and cases that go to the coroner differ by province and facility. Follow your facility's policy.",
+    "regional": true
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording, especially postmortem care."
+  },
+  {
+   "id": "les-basic-care-comfort--rest-and-sleep",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "summary": "Sleep helps the body heal. Illness, noise and care often break sleep. Ask about sleep, treat causes, and plan care so the client can rest.",
+   "keyPoints": [
+    {
+     "text": "Ask about usual sleep: bedtime, time to fall asleep, waking, naps, snoring, caffeine and night worries.",
+     "points": [
+      "basic-care-comfort--rest-and-sleep--p01"
+     ]
+    },
+    {
+     "text": "Illness disturbs sleep: pain, breathlessness, needing the toilet at night, worry and some drugs. Treat the cause first.",
+     "points": [
+      "basic-care-comfort--rest-and-sleep--p02"
+     ]
+    },
+    {
+     "text": "Report loud snoring with pauses in breathing, or severe daytime sleepiness. These may be signs of sleep apnea.",
+     "points": [
+      "basic-care-comfort--rest-and-sleep--p02"
+     ]
+    },
+    {
+     "text": "Group care tasks together at night. Let the client rest after tests and before meals. Skip routine checks that can safely wait.",
+     "points": [
+      "basic-care-comfort--rest-and-sleep--p03"
+     ]
+    },
+    {
+     "text": "Make the room comfortable: dim light, quiet, a comfortable temperature, a bedtime routine and a warm drink without caffeine.",
+     "points": [
+      "basic-care-comfort--rest-and-sleep--p01"
+     ]
+    },
+    {
+     "text": "Teach sleep habits: regular times, no caffeine, alcohol or large meals late, and quiet activity before bed.",
+     "points": [
+      "basic-care-comfort--rest-and-sleep--p01",
+      "basic-care-comfort--rest-and-sleep--p03"
+     ]
+    }
+   ],
+   "priorityRule": "Needed care and safety checks come before sleep. Never skip a needed check to let a client sleep.",
+   "traps": [
+    "Giving a sleep drug first, before treating pain or other causes.",
+    "Waking the client for routine tasks that can wait.",
+    "Treating loud snoring with pauses in breathing as normal."
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New lesson on basic care: please check the facts and the wording."
+  }
+ ]
+}

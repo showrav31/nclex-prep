@@ -47,3 +47,12 @@ Each entry: lesson id · the number · why it helps. "Regional" means it differs
 - `potential-for-complications-from-surgical-procedures-and-health-alterations` · how soon after surgery to get out of bed; fever limit after surgery.
 - `system-specific-assessments` · blood glucose limits for low and high; how to grade swelling (pitting scale); level of consciousness scores (Glasgow Coma Scale totals).
 - `therapeutic-procedures` · fasting time before surgery; how often to monitor a client having moderate sedation (oxygen level, breathing, rhythm); recovery time before going home · Regional (facility).
+
+## Basic Care and Comfort (`les-basic-care-comfort--…`)
+- `nutrition-and-oral-hydration` · amounts for special diets (sodium limit, protein per day, calories, fluid limits, potassium) and a normal BMI range; how long a tube feed may hang; safe water flush volumes; urine output per hour that shows enough fluid. Only the idea of each diet is taught · amounts differ by diagnosis and facility. Regional (facility policy and Canadian dietary guidance).
+- `mobility-immobility` · how often to reposition a client; how long traction weights may hang; pressure injury stages · commonly tested.
+- `elimination` · normal urine output; how many days without a stool is constipation; bladder scan volume limits; irrigation volumes.
+- `rest-and-sleep` · usual sleep hours by age · helps teaching. 
+- `personal-hygiene` · safe bath water temperature; how long after death postmortem care may begin · Regional.
+- `nonpharmacological-comfort-interventions` · how long heat or cold may stay on the skin; the pain rating scale range (0 to 10, and the scales for children) · commonly tested.
+- `assistive-devices` · none.
