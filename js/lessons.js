@@ -6,7 +6,7 @@
    Reports on lessons use the same system as questions (reportTarget kind "l", id "les-<topicId>", js/reports.js).
    A lesson starts with needsReview: true; only tests/import-review.js adds reviewed: {verdict: "OK", date}. */
 
-const LESSON_FILES = { "management-of-care": "lessons/management-of-care", "pharmacological-parenteral": "lessons/pharmacological-parenteral", "physiological-adaptation": "lessons/physiological-adaptation", "safety-infection-control": "lessons/safety-infection-control", "reduction-risk-potential": "lessons/reduction-risk-potential", "basic-care-comfort": "lessons/basic-care-comfort", "psychosocial-integrity": "lessons/psychosocial-integrity" };
+const LESSON_FILES = { "management-of-care": "lessons/management-of-care", "pharmacological-parenteral": "lessons/pharmacological-parenteral", "physiological-adaptation": "lessons/physiological-adaptation", "safety-infection-control": "lessons/safety-infection-control", "reduction-risk-potential": "lessons/reduction-risk-potential", "basic-care-comfort": "lessons/basic-care-comfort", "psychosocial-integrity": "lessons/psychosocial-integrity", "health-promotion": "lessons/health-promotion" };
 const LES = {};  // categoryId -> {state: "loading" | "ready" | "error", byTopic: {topicId: lesson}, byId: {lessonId: lesson}}
 
 const lessonCatOf = tid => TOPIC[tid] && LESSON_FILES[TOPIC[tid].cat] ? TOPIC[tid].cat : "";
