@@ -58,10 +58,9 @@
        ]
       },
       {
-       "text": "Suction a tracheostomy or tube only when needed, briefly, with clean technique. Check breath sounds and oxygen level before and after.",
+       "text": "Suction only when needed, briefly, with clean technique. Check breath sounds and oxygen level before and after.",
        "points": [
-        "physiological-adaptation--alterations-in-body-systems--p17",
-        "physiological-adaptation--alterations-in-body-systems--p20"
+        "physiological-adaptation--alterations-in-body-systems--p17"
        ]
       },
       {
@@ -145,6 +144,87 @@
        ]
       ]
      }
+    },
+    {
+     "id": "sec-trach",
+     "title": "Tracheostomy care",
+     "summary": "A tracheostomy is an airway tube in the neck. A blocked or loose tube is an emergency.",
+     "keyPoints": [
+      {
+       "text": "Suction a tracheostomy only when secretions need it, briefly, with the clean or sterile technique your policy says.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p17",
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Clean or change the inner cannula as policy says, and keep the skin around the stoma clean and dry.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Give humidified air or oxygen as ordered, so secretions stay thin and do not block the tube.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Keep a spare tube, a smaller spare, the obturator, suction and oxygen at the bedside.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "If the tube comes out or the airway is blocked, stay with the client, call for help at once, and follow the emergency plan.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      }
+     ],
+     "priorityRule": "Airway first. A blocked or loose tube is an emergency: call for help before anything else.",
+     "trap": "Leaving a client with a new tracheostomy without suction and a spare tube at the bedside."
+    },
+    {
+     "id": "sec-enteral",
+     "title": "Enteral (feeding) tubes",
+     "summary": "A feeding tube carries food and drugs straight into the stomach or gut. The main danger is aspiration into the lungs.",
+     "keyPoints": [
+      {
+       "text": "Check tube placement as policy says before every feed, flush or drug. If placement is in doubt, do not use it. Call the provider.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Keep the head of the bed raised during feeds and for a while after. This lowers the risk of aspiration.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Flush the tube as ordered before and after feeds and drugs. Give each drug alone. Never crush a drug that must not be crushed.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      },
+      {
+       "text": "Watch for aspiration: coughing, fast or noisy breathing, vomiting, fever or a falling oxygen level. Stop the feed and call for help.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p20",
+        "physiological-adaptation--alterations-in-body-systems--p02"
+       ]
+      },
+      {
+       "text": "Care for the tube site skin: keep it clean and dry, and look for redness, leaking or pain. Record drainage amount and color.",
+       "points": [
+        "physiological-adaptation--alterations-in-body-systems--p02",
+        "physiological-adaptation--alterations-in-body-systems--p20"
+       ]
+      }
+     ],
+     "priorityRule": "Airway first. A coughing or breathless client during a feed is stopped, sat up and reported at once.",
+     "trap": "Giving a feed or a drug through a tube whose placement was not checked."
     },
     {
      "id": "sec-brain",
@@ -376,7 +456,7 @@
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New sectioned lesson (9 short sections): please check the facts and the wording, especially bronchoscopy, stoma color, newborn and birth care."
+   "reviewNote": "New sectioned lesson (11 short sections): please check the facts and the wording, especially bronchoscopy, stoma color, tracheostomy and feeding tube care, newborn and birth care."
   },
   {
    "id": "les-physiological-adaptation--fluid-and-electrolyte-imbalances",
@@ -668,7 +748,7 @@
      ]
     },
     {
-     "text": "Cardiac arrest: recognize it, call for help, and start chest compressions first. Then give airway and breathing care. Follow your resuscitation protocol.",
+     "text": "Cardiac arrest: recognize it, call for help, start chest compressions, then airway and breathing. Breathing matters more in children and drowning.",
      "points": [
       "physiological-adaptation--medical-emergencies--p02",
       "physiological-adaptation--medical-emergencies--p05"
@@ -705,7 +785,7 @@
      ]
     }
    ],
-   "priorityRule": "Cardiac arrest: call for help and start chest compressions first. Other emergencies: airway, breathing, circulation. Call for help early.",
+   "priorityRule": "Cardiac arrest: call for help and start compressions. In children, drowning and other breathing-related arrests, ventilation matters more. Follow the resuscitation protocol.",
    "traps": [
     "Starting with airway checks in cardiac arrest and delaying chest compressions.",
     "Pushing exposed organs back into a wound. Cover them with moist sterile gauze.",
@@ -736,7 +816,7 @@
      ],
      [
       "Cardiac arrest",
-      "Call for help; start compressions first; attach defibrillator; then airway and breathing"
+      "Call for help; compressions first; defibrillator. Breathing matters more in children"
      ],
      [
       "Stroke: FAST (Face, Arms, Speech, Time)",
@@ -750,7 +830,7 @@
    },
    "needsReview": true,
    "reviewKind": "clinical",
-   "reviewNote": "New lesson on body systems: please check the facts and the wording, especially the cardiac arrest order."
+   "reviewNote": "New lesson on body systems: please check the facts and the wording, especially the cardiac arrest and drowning/children lines."
   },
   {
    "id": "les-physiological-adaptation--pathophysiology",

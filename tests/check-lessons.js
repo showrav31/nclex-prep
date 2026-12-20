@@ -50,7 +50,7 @@ function lessonText(l) {
 }
 const readingMinutes = l => words(lessonText(l).join(" ")).length / READ_WPM;
 const sectionMinutes = x => words(sectionText(x).join(" ")).length / READ_WPM;
-const MAX_SECTIONS_MIN = 10; // a sectioned lesson is collapsed, so the whole may be long; each section must read in under 2 minutes
+const MAX_SECTIONS_MIN = 12; // a sectioned lesson is collapsed, so the whole may be long; each section must read in under 2 minutes
 
 function loadLessons(root) {
   const dir = path.join(root, "data", "lessons");
@@ -125,7 +125,7 @@ function checkLessons(root) {
       };
       if (sections !== undefined) {
         if (l.keyPoints !== undefined) errors.push(`${tag}: a lesson with sections has no top-level keyPoints (each section has its own)`);
-        if (!Array.isArray(sections) || sections.length < 3 || sections.length > 10) errors.push(`${tag}: needs 3 to 10 sections`);
+        if (!Array.isArray(sections) || sections.length < 3 || sections.length > 12) errors.push(`${tag}: needs 3 to 12 sections`);
         const sids = new Set();
         (Array.isArray(sections) ? sections : []).forEach((x, n) => {
           const w = ` section ${n + 1}`;

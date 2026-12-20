@@ -1,0 +1,49 @@
+# Numbers wanted in lessons (not typed)
+
+The Quick lessons never contain a number that is not in `data/reference.json` (a test enforces it). Where a number would help, the lesson teaches the idea in words and the number is listed here. **To use one:** verify it from an official source (NCSBN, Canadian guidelines such as Heart & Stroke, Public Health Agency of Canada, your province or the hospital's policy), add it to `data/reference.json` (or ask for a `refTable`), and ask for the lesson to be updated.
+
+Each entry: lesson id · the number · why it helps. "Regional" means it differs by province, territory, facility or country, so give the source with it.
+
+## Management of Care (`les-management-of-care--…`)
+- `informed-consent` · age of consent / "mature minor" rules by province · tells her who can consent for a young client. Regional.
+- `confidentiality-information-security` · how long records must be kept · Regional.
+- `advance-directives-self-determination-life-planning` · who may witness a directive and its form · Regional (not a number, but a rule that differs).
+
+## Pharmacological and Parenteral Therapies (`les-pharmacological-parenteral--…`)
+- `blood-and-blood-products` · how soon blood must be started after it leaves the blood bank; maximum hours for one unit; when to take vital signs in the first minutes and the rate to start slowly · exact timing is a safety rule. Regional (hospital policy).
+- `medication-administration` · normal time window for "on time" doses (scheduled drug within a set number of minutes) · Regional (policy).
+- `adverse-effects-contraindications-side-effects-interactions` · none needed.
+- `expected-actions-outcomes` · pulse and breathing limits for holding digoxin, beta blockers and opioids · very commonly tested "hold the drug if" values. Regional (policy).
+- `parenteral-intravenous-therapies` · how often to change IV tubing and dressings; how often to check an IV site · Regional (policy).
+- `central-venous-access-devices` · how often to flush or change a central line dressing · Regional (policy).
+- `total-parenteral-nutrition` · how long a TPN bag may hang; the blood glucose check schedule · Regional (policy).
+- `pharmacological-pain-management` · how long after a drug to re-check pain (by route) · commonly tested.
+- `dosage-calculations` · the conversion factors (for example kg to lb, mg to mcg) and drop factors, and the formula examples · already in the Practice drills, not typed in the lesson.
+
+## Physiological Adaptation (`les-physiological-adaptation--…`)
+- `medical-emergencies` · adult, child and infant chest compression rate, depth and ratio to breaths; time to check a pulse; AED pad use · the core CPR numbers. Regional (Heart & Stroke Canada guidelines and local protocol).
+- `hemodynamics` · heart rate limits for bradycardia and tachycardia, and the rate at which ventricular tachycardia is called · helps read a strip.
+- `fluid-and-electrolyte-imbalances` · sodium, potassium and calcium ranges and critical values; safe IV potassium rate and concentration · critical values differ by lab. Regional.
+- `alterations-in-body-systems` · how often to suction, to turn and position, to check a chest tube, drains and a tracheostomy; incubation periods of common infections (for example chickenpox, measles, influenza); time before staples or stitches may be removed · each is a commonly tested number.
+- `illness-management`, `pathophysiology`, `unexpected-response-to-therapies` · normal vital sign and lab limits for "report now" (see Vital signs and Labs below).
+
+## Safety and Infection Control (`les-safety-infection-control--…`)
+- `use-of-restraints-safety-devices` · how long a restraint order lasts by age group, how often to check the client and release the limbs, and how long a client may stay restrained · the exact rules differ by province and facility. Regional.
+- `standard-precautions-transmission-based-precautions-surgical-asepsis` · hand washing time with soap and water and with alcohol rub; N95 fit-test; air changes per hour for a negative-pressure room; how long to stay in precautions for TB, chickenpox, measles, influenza · Regional (public health and policy).
+- `emergency-response-plan` · none typed (RACE and PASS are letters). Number of drills per year · Regional.
+- `accident-error-injury-prevention` · child car seat age, weight and height limits for rear-facing, forward-facing and booster seats · differs by province and territory. Regional.
+- `ergonomic-principles` · safe lifting or transfer weight limits and when a mechanical lift is needed · Regional (workplace policy).
+- `handling-hazardous-and-infectious-materials` · how full a sharps box may be; how long internal radiation implants stay in place, time limits for staff and visitors, safe distance · Regional (radiation safety policy).
+- `home-safety` · hot water heater setting; smoke alarm testing schedule · Regional.
+- `reporting-of-incident-event-irregular-occurrence-variance` · time limit for filing an incident report · Regional.
+- `safe-use-of-equipment`, `security-plan` · none.
+
+## Reduction of Risk Potential (`les-reduction-risk-potential--…`)
+- `changes-abnormalities-in-vital-signs` · fever cut-off in °C; blood pressure limits; time to count an irregular pulse (now written "a minute"); oxygen level to act on; cuff size rule · very commonly tested.
+- `diagnostic-tests` · fasting time before common tests; normal fetal heart rate range and nonstress test rules; how long to watch after a procedure · fetal heart rate range is a standard teaching value. Regional (facility).
+- `laboratory-values` · critical values for potassium, sodium, glucose, calcium and others; platelet count at which bleeding becomes likely; INR and aPTT targets for each drug · critical limits differ by laboratory. Regional.
+- `potential-for-alterations-in-body-systems` · how often to reposition a client (hours); urine output limit per hour · commonly tested.
+- `potential-for-complications-of-diagnostic-tests-treatments-procedures` · how long to keep the leg straight after a groin puncture (cardiac catheterization); how long to watch after a procedure · Regional (facility).
+- `potential-for-complications-from-surgical-procedures-and-health-alterations` · how soon after surgery to get out of bed; fever limit after surgery.
+- `system-specific-assessments` · blood glucose limits for low and high; how to grade swelling (pitting scale); level of consciousness scores (Glasgow Coma Scale totals).
+- `therapeutic-procedures` · fasting time before surgery; how often to monitor a client having moderate sedation (oxygen level, breathing, rhythm); recovery time before going home · Regional (facility).
