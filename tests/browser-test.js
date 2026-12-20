@@ -1653,7 +1653,9 @@ const V5 = {
     const day = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
     const LES_FILE = JSON.parse(fs.readFileSync(path.join(root, "data/lessons/management-of-care.json"), "utf8")).lessons;
     const lesOf = tid => LES_FILE.find(l => l.topicId === tid);
+    const SYL_ALL = JSON.parse(fs.readFileSync(path.join(root, "data/syllabus.json"), "utf8")); // (a topic of a category that still has no lessons: first one found)
     const LES_ALL = fs.readdirSync(path.join(root, "data/lessons")).filter(f => f.endsWith(".json")).flatMap(f => JSON.parse(fs.readFileSync(path.join(root, "data/lessons", f), "utf8")).lessons), TOT = LES_ALL.length; // every lesson file: the totals count all categories
+    const NOLES = (SYL_ALL.categories.find(c => !LES_ALL.some(l => l.categoryId === c.id)) || { topics: [{ id: T.dev }] }).topics[0].id;
     const PHARM = LES_ALL.filter(l => l.categoryId === "pharmacological-parenteral");
     const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
     const seed = { v: 12, setup: true, name: "Les", exam: "2028-07-01", minutes: 30, reports: {}, drills: { units: "si", stats: {}, kinds: {}, keep: {} }, mistakes: { "q-keep-me": { topic: T.adv, stem: "kept", rationale: "kept", first: "2026-11-20", last: "2026-11-20", n: 1, why: "", fixed: false } }, prog: { placeSkip: true, installDismiss: true, since: day(), backupAt: day(), wkLast: "9999-01-01" } };
@@ -1735,7 +1737,7 @@ const V5 = {
     const mq2 = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); runQuiz([q], { cat: "management-of-care", topic: t }); return JSON.parse(JSON.stringify(q)); }, T.advocacy);
     await p.waitForSelector("#quiz .opt"); await tapRight(p, mq2); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat");
     check(!(await p.$("#quiz .lessonbtn")), "a right answer has no 'Read the lesson' button");
-    const dq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); if (!q) return null; runQuiz([q], { topic: t }); return JSON.parse(JSON.stringify(q)); }, T.asepsis);
+    const dq = await p.evaluate(t => { const q = Q.find(x => x.topic === t && x.type === "mcq"); if (!q) return null; runQuiz([q], { topic: t }); return JSON.parse(JSON.stringify(q)); }, NOLES);
     if (dq) { await p.waitForSelector("#quiz .opt"); await p.click(`#quiz .opt >> nth=${dq.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); check(!(await p.$("#quiz .lessonbtn")), "a topic in a category without lessons has no 'Read the lesson' button"); }
 
     // a pharmacology lesson: its 3-column table of high-risk drugs fits a 360px phone
@@ -1760,7 +1762,7 @@ const V5 = {
     }
 
     // a topic without a lesson, and the Progress screen
-    await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), T.dev); await p.waitForSelector("#tpPoints");
+    await p.evaluate(() => go("learn", "syllabus")); await p.evaluate(t => openTopic(t), NOLES); await p.waitForSelector("#tpPoints");
     check(!(await p.$("#tpLesson")), "a topic in a category without lessons has no lesson card");
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     await p.goto(U + "#progress"); await p.waitForSelector("#pLessons:not([hidden])");
@@ -1791,6 +1793,25 @@ const V5 = {
       await p.click("#lessonBody details:last-of-type summary");
       const ht = await p.textContent("#lessonBody .ltab");
       check(ht.includes("with a pulse, unstable") && ht.includes("with a pulse, stable") && ht.includes("synchronized cardioversion") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the rhythm table has the ventricular tachycardia rows (with a pulse: unstable and stable) and fits 360px");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    }
+    // safety and infection control: the 3-column precautions table, and a lesson with regional parts
+    {
+      const SAFE = LES_ALL.filter(l => l.categoryId === "safety-infection-control"), sp = SAFE.find(l => l.topicId === T.asepsis);
+      check((await p.textContent("#c-safety-infection-control")).includes("Lessons read: 0 of " + SAFE.length), "the Safety and Infection Control card says 'Lessons read: 0 of " + SAFE.length + "'");
+      await p.evaluate(t => openTopic(t), T.asepsis); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      await p.click("#lessonBody details:last-of-type summary");
+      const tt = await p.textContent("#lessonBody .ltab");
+      check((await p.$$("#lessonBody .ltab th")).length === 3 && (await p.$$("#lessonBody .ltab tr")).length === sp.compareTable.rows.length + 1 && tt.includes("N95") && tt.includes("negative-pressure") && tt.includes("C. difficile") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.textContent("#sheetBody")).includes("Waiting for a clinical check"), "the precautions table (airborne, droplet, contact) fits 360px and the lesson shows 'Waiting for a clinical check'");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      const rid = "safety-infection-control--use-of-restraints-safety-devices", rl = SAFE.find(l => l.topicId === rid);
+      await p.evaluate(t => openTopic(t), rid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      check((await p.$$("#lessonBody .lkp >> nth=0 >> li")).length === rl.keyPoints.length && (await p.$$("#lessonBody .lkp .pill.reg")).length === rl.keyPoints.filter(k => k.regional).length && rl.keyPoints.some(k => k.regional) && (await p.textContent("#sheetBody")).includes("provincial rules may differ") && await noSideScroll(p), "the restraints lesson marks its rules 'regional' and shows 'provincial rules may differ'");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      const fid = "safety-infection-control--emergency-response-plan", fl = SAFE.find(l => l.topicId === fid);
+      await p.evaluate(t => openTopic(t), fid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+      await p.click("#lessonBody details:last-of-type summary");
+      check((await p.textContent("#lessonBody")).includes("RACE") && (await p.$$("#lessonBody .ltab tr")).length === fl.compareTable.rows.length + 1 && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the fire lesson shows RACE and its table fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     }
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));

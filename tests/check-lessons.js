@@ -148,7 +148,7 @@ function checkLessons(root) {
       if (sections === undefined ? (!Array.isArray(l.traps) || l.traps.length < 1 || l.traps.length > 3) : (l.traps !== undefined && (!Array.isArray(l.traps) || l.traps.length > 3))) errors.push(`${tag}: needs 1 to 3 traps (a lesson with sections may have none, because each section has its own)`);
       (l.traps || []).forEach((t, i) => { if (words(t).length >= 30) errors.push(`${tag}: trap ${i + 1} is too long`); });
       if (l.mnemonic !== undefined) {
-        const ok = ["SBAR", "ABC", "PDSA"]; // the well-known, widely taught ones; a new mnemonic must be added here on purpose, after it was checked
+        const ok = ["SBAR", "ABC", "PDSA", "RACE"]; // the well-known, widely taught ones; a new mnemonic must be added here on purpose, after it was checked
         if (!l.mnemonic.name || !l.mnemonic.text || !ok.includes(l.mnemonic.name)) errors.push(`${tag}: mnemonic "${l.mnemonic && l.mnemonic.name}" is not on the list of well-known mnemonics in tests/check-lessons.js`);
       }
       if (l.compareTable !== undefined) checkTable(l.compareTable, "");
