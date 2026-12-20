@@ -1061,39 +1061,102 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Physiological Adaptation
 - **Topic:** Alterations in Body Systems
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New lesson on body systems: please check the facts and the wording. This is a broad topic; the lesson is an overview.
+- **Reason:** New sectioned lesson (9 short sections): please check the facts and the wording, especially bronchoscopy, stoma color, newborn and birth care.
 
 **Summary**
 
-> When a body system is ill, the whole client adapts. Check the client's coping and recovery. Care often includes tubes, drains, airway care and wounds. Set goals, teach, and check the results.
+> Many illnesses change how the body works, and the client adapts. This lesson has one short section for each area of care. Open the section you need.
 
 **Key points**
 
-> 1. Assess how the client is coping and recovering. Set goals together, teach how to manage long-term illness, and check if goals are met. (covers p01, p06, p07, p19, p29)
-> 2. Know infection signs, incubation period and the right isolation. Check wounds for redness, warmth, swelling and pus. Judge response to treatment. (covers p05, p13, p22, p30)
-> 3. Check drains and tubes for amount, color and flow. Keep systems closed. Care for dialysis, ostomy and pressure monitors cleanly. Help with procedures. (covers p02, p08, p14, p15, p16, p20)
-> 4. Ventilator care: check settings, alarms, secretions and mouth care. Suction only when needed, with clean technique. Help with deep breathing, spirometry and chest physiotherapy. (covers p12, p17, p23)
-> 5. After surgery, check airway, breathing, pain, vital signs, wound and drains. Change dressings with clean technique. Staples or stitches come out only on order. (covers p18, p26, p27, p28)
-> 6. Seizure: protect the head, time it, nothing in the mouth. Raised brain pressure: headache, vomiting, less alertness. In pregnancy, report bleeding or severe headache. (covers p21, p25, p04, p24)
-> 7. Radiation: protect the skin, avoid sun, plan small meals, watch burns and response. Phototherapy: shield the baby's eyes. Keep body temperature in range. (covers p03, p09, p10, p11, p31)
-
-**What comes first**
-
-> Airway, breathing and circulation first, then brain changes, then comfort and routine care. A sudden change comes before a stable, known problem.
-
-**Traps**
-
-> 1. Putting something in a seizing client's mouth, or holding the client down.
-> 2. Missing a change in alertness. It is the earliest sign of rising pressure in the brain.
-> 3. Removing staples or stitches without an order and without the right policy.
-
-**Compare table**
-
-> Tubes and drains: key checks
-> Tube | Check each shift
-> Chest tube | Drainage amount and color, air bubbles, system upright and below the chest
-> Surgical wound drain | Amount, color and smell of drainage; bulb compressed; tube secure
-> Urinary catheter | Urine amount and color; bag below the bladder; tubing not kinked
+> Section 1: Coping and recovery (every system)
+> Every illness asks the client to adapt. Notice how the client copes, support recovery, and check progress toward goals.
+> 1. Ask how the client is coping with the illness. Look at mood, sleep, appetite, energy and support at home. (covers p01)
+> 2. Use your nursing skills and your knowledge of the illness to plan care for the body system that is affected. (covers p06)
+> 3. Teach how to manage a long-term illness: the plan, warning signs, and when to call for help. Ask the client to repeat it back. (covers p07)
+> 4. Help the client move toward recovery with small steps, such as walking, eating and self-care. Praise every gain. (covers p19)
+> 5. Compare results with the goals you set together. If a goal is not met, change the plan. (covers p29)
+> What comes first: Safety and sudden changes first. Then goals, teaching and long-term coping.
+> Trap: Teaching a client who is in pain, anxious or very tired, and expecting it to be remembered. Teach when ready, and repeat.
+>
+> Section 2: Breathing and the chest (respiratory)
+> Some clients need help to breathe or to clear the lungs. Check the airway and breathing first.
+> 1. Ventilator: check settings, alarms and tube position. Keep the head of the bed raised and give mouth care as ordered. (covers p12)
+> 2. Suction a tracheostomy or tube only when needed, briefly, with clean technique. Check breath sounds and oxygen level before and after. (covers p17, p20)
+> 3. Deep breathing, coughing and incentive spirometry clear the lungs. Teach the client to breathe in slowly and deeply, then hold. (covers p23)
+> 4. Chest physiotherapy loosens mucus. Give it as ordered, and watch breathing and comfort during it. (covers p23)
+> 5. After a bronchoscopy or thoracentesis, watch breathing, oxygen level and chest pain. After bronchoscopy, nothing by mouth until the gag reflex returns. (covers p08)
+> What comes first: Airway and breathing come first. Deal with a blocked airway or a ventilator alarm before routine care.
+> Trap: Silencing a ventilator alarm without finding the cause. Check the client first, then the machine.
+>
+> Section 3: Tubes, drains and procedures (GI, urinary, renal)
+> Tubes and drains carry fluid out of the body or into it. Check what comes out, protect the site, and keep the system clean.
+> 1. Each shift, check the amount, color and smell of drainage and record it. Report a sudden change at once. (covers p02)
+> 2. Keep drains sealed, secure and working. Keep chest drainage upright and below the chest, and do not clamp it unless ordered. (covers p14)
+> 3. Ostomy care: a healthy bowel stoma is pink to red and moist. Report a pale, dark or dry stoma. Keep nearby skin clean. (covers p20)
+> 4. Peritoneal dialysis needs strict clean technique. Record fluid in and out. Report cloudy fluid, fever or belly pain, which can mean infection. (covers p16)
+> 5. Before an invasive procedure, check consent, allergies and understanding. Help with positioning, then watch the client and the site afterward. (covers p08)
+> What comes first: A tube that stops draining, or a sudden big change in drainage, is reported at once.
+> Trap: Clamping a chest tube, or lifting its drainage unit above the chest, without an order.
+> Tubes and drains: key checks: Chest tube | Drainage amount and color, air bubbles, system upright and below the chest / Surgical wound drain | Amount, color and smell of drainage; bulb compressed; tube secure / Urinary catheter | Urine amount and color; bag below the bladder; tubing not kinked
+>
+> Section 4: Brain and nerves (neurological)
+> Seizures and raised pressure inside the head can be dangerous. Protect the airway and the head, and watch for changes in alertness.
+> 1. During a seizure, stay with the client, protect the head, loosen tight clothes and time it. Put nothing in the mouth. (covers p21)
+> 2. After a seizure, turn the client on the side, check breathing and alertness, and let the client rest. Record what you saw. (covers p21)
+> 3. Signs of raised pressure in the head: worsening headache, vomiting, new confusion or sleepiness, and changes in the pupils. Report at once. (covers p25)
+> 4. Raise the head of the bed as ordered and keep the neck straight. Avoid straining, and avoid tight lines around the neck. (covers p25)
+> 5. An intracranial pressure monitor needs a sealed, clean site and working alarms. Report a loose line, a leak or signs of infection. (covers p15)
+> What comes first: Airway first. Any new drop in alertness is an emergency: call for help.
+> Trap: Holding a seizing client down, or putting something in the mouth.
+>
+> Section 5: Surgery and wounds (skin)
+> After surgery the client needs frequent checks. Good wound care prevents infection and helps healing.
+> 1. After surgery, check airway, breathing, circulation, pain and alertness first. Then check the wound, drains and lines. (covers p26)
+> 2. Judge the response to surgery: is the client breathing well, passing urine, moving and eating as expected, with pain controlled? (covers p28)
+> 3. Wound care: wash your hands, use the clean or sterile technique ordered, and look at the wound every time. Record how it looks. (covers p18)
+> 4. Infection signs: redness, warmth, swelling, pain, pus, bad smell and fever. Report them. (covers p13)
+> 5. Remove sutures or staples only with an order and by your facility's policy. Check the wound edges afterward. (covers p27)
+> What comes first: Airway and breathing first, then bleeding and shock, then pain and wound care.
+> Trap: Ignoring a small change. More pain, more drainage or a new fever may be the first sign of infection or bleeding.
+>
+> Section 6: Infection (immune system)
+> Infection needs a germ, a way in and a person at risk. Know the usual signs, how long before signs appear, and which precautions apply.
+> 1. Know the usual signs of the disease, such as fever, cough, rash or diarrhea. Ask about contact with sick people and recent travel. (covers p05)
+> 2. The incubation period is the time from catching a germ to the first signs. It differs by disease and helps find the exposure. (covers p05)
+> 3. Use standard precautions for every client, and add the right transmission-based precautions. Wash hands, and wear the right gloves, gown or mask. (covers p22)
+> 4. Teach the client and family to wash hands, cover coughs and take every prescribed drug. Follow public health advice. (covers p22)
+> 5. Judge the response to treatment: fever, tests and symptoms. Check the client takes every dose. Drugs for TB or AIDS must never be skipped. (covers p30)
+> What comes first: Protect the client and others. Start precautions when infection is suspected, before the test result.
+> Trap: Waiting for the lab result before putting a client with a suspected infection on precautions.
+>
+> Section 7: Radiation treatment (cancer care)
+> Radiation treats cancer but can harm healthy tissue near the treated area. Care protects the skin and the client's energy.
+> 1. Check the skin in the treated area for redness, dryness, blisters or peeling. Report changes. (covers p03)
+> 2. Skin care: keep the area clean and dry, wear soft loose clothes, and avoid sun. Do not wash off treatment marks. (covers p10)
+> 3. Offer small, frequent meals and fluids. Treat mouth sores and nausea as ordered. Weigh the client regularly. (covers p10, p03)
+> 4. Check tiredness, appetite, weight and blood tests as ordered, and whether the cancer symptoms are easing. (covers p31)
+> What comes first: Report a severe skin reaction, trouble swallowing or breathing, or bleeding at once.
+> Trap: Rubbing the treated skin, or putting heat or creams on it without approval.
+>
+> Section 8: Pregnancy and birth (maternal)
+> Some problems in pregnancy or birth need fast action. Know the warning signs and call for help early.
+> 1. Warning signs in pregnancy: vaginal bleeding, severe headache, vision change, sudden swelling, belly pain, leaking fluid, or less baby movement. Report at once. (covers p04)
+> 2. Eclampsia can follow high blood pressure in pregnancy. Protect the client from injury, keep the airway clear, and give seizure-prevention drugs as ordered. (covers p24)
+> 3. After birth, heavy bleeding is an emergency. Check the uterus, massage it if it is soft, and call for help. (covers p24)
+> 4. If birth is very fast, stay with the client, call for help, and support the baby's head. Never try to hold the baby back. (covers p24)
+> 5. An intrauterine pressure catheter measures contractions. Check the site and tracing, and report bleeding, leaking fluid or fever. (covers p15)
+> What comes first: Bleeding, seizure or sudden severe headache in pregnancy: call for help first.
+> Trap: Leaving a client with severe headache or high blood pressure in pregnancy alone, or waiting to report it.
+>
+> Section 9: Newborn care and body temperature
+> Newborns lose heat fast and may need light treatment for jaundice. Protect the eyes and keep the temperature steady.
+> 1. Phototherapy: cover the baby's eyes, keep the skin exposed, turn the baby often, and give feeds on time. (covers p09)
+> 2. During phototherapy, check the baby's temperature, skin and hydration. Report poor feeding or a change in alertness. (covers p09)
+> 3. Keep the newborn warm and dry. Both a chilled baby and an overheated baby are in danger. (covers p11)
+> 4. For adults, adjust blankets and room temperature, and treat fever as ordered. Report a temperature that is too high or too low. (covers p11)
+> What comes first: Check the baby's temperature and breathing first, then feeding and skin.
+> Trap: Leaving the baby's eyes uncovered under the light, or stopping the light without an order.
 
 **Canada note**
 
@@ -1162,7 +1225,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Physiological Adaptation
 - **Topic:** Hemodynamics
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New lesson on body systems: please check the facts and the wording.
+- **Reason:** New lesson on body systems: please check the facts and the wording, especially the ventricular tachycardia rows.
 
 **Summary**
 
@@ -1172,7 +1235,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > 1. Low cardiac output: weak pulses, low blood pressure, cool pale or blue skin, slow capillary refill, little urine and confusion. (covers p01)
 > 2. Teach rest and pacing. Watch perfusion, bleeding and clotting: pulses, skin color, bruising, and a swollen painful limb. (covers p04, p10)
-> 3. Read the strip: rate, regular or not, and beat shape. Ventricular tachycardia and ventricular fibrillation are life-threatening. (covers p02)
+> 3. Read the strip: rate, regular or not, and beat shape. Ventricular tachycardia and ventricular fibrillation are life-threatening. Always check for a pulse. (covers p02)
 > 4. On telemetry, check the client before the monitor. For a dangerous rhythm, follow the protocol and call for help. (covers p05, p08)
 > 5. Pressure monitors (central venous, pulmonary artery) show fluid status. With an arterial line, never give drugs through it; check limb color, warmth and pulse. (covers p03, p06)
 > 6. Pacemaker: check pulse and paced beats. Teach the client to carry a device card and report dizziness, fainting or a slow pulse. (covers p07)
@@ -1196,7 +1259,9 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > Rhythms to know
 > Rhythm | What to do
-> Ventricular tachycardia | Check for a pulse. No pulse: start CPR and defibrillate
+> Ventricular tachycardia, no pulse | Same as cardiac arrest: start CPR and defibrillate at once
+> Ventricular tachycardia with a pulse, unstable (low blood pressure, chest pain, confusion) | Call for help. Follow protocol and orders, such as synchronized cardioversion
+> Ventricular tachycardia with a pulse, stable | Tell the provider at once and follow orders
 > Ventricular fibrillation | No pulse: start CPR and defibrillate at once
 > Atrial fibrillation | Irregular and often fast; raises the risk of clots and stroke
 > Sinus bradycardia | Slow rhythm; act if the client has dizziness or weakness
@@ -1257,34 +1322,35 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 - **Category:** Physiological Adaptation
 - **Topic:** Medical Emergencies
 - **Needs review:** Clinical check (real doubt about the clinical answer)
-- **Reason:** New lesson on body systems: please check the facts and the wording.
+- **Reason:** New lesson on body systems: please check the facts and the wording, especially the cardiac arrest order.
 
 **Summary**
 
-> In an emergency, act in order and act fast. Check airway, breathing and circulation first. Call for help early. Explain what you are doing, then document the response.
+> In an emergency, act in order and act fast. In cardiac arrest, call for help and start chest compressions first. For other emergencies, use ABC: airway, breathing, circulation. Explain what you are doing, then record the response.
 
 **Key points**
 
-> 1. Start with ABC: open the airway, check breathing, check pulse and bleeding. Start CPR or other emergency care as your protocol says. (covers p02, p05)
-> 2. Call for help early: the rapid response team or code team. Then tell the provider what you see and what you did, using SBAR. (covers p04)
-> 3. Speak calmly and explain each step in simple words, even if the client seems unaware. Keep the family informed if the client agrees. (covers p03)
-> 4. If a wound opens, cover it with sterile saline-soaked gauze, keep the client in bed with knees bent, and call the provider at once. (covers p06)
-> 5. Think about why it is happening. In shock, blood flow to the organs is low: fast pulse, low blood pressure, pale cool skin, confusion. (covers p01)
-> 6. Check the response: is breathing back, is there a pulse, is bleeding controlled? Record what you did, the times and the response. (covers p07)
+> 1. For most emergencies, use ABC: open the airway, check breathing, then check pulse and bleeding. Give emergency care as your protocol says. (covers p02, p05)
+> 2. Cardiac arrest: recognize it, call for help, and start chest compressions first. Then give airway and breathing care. Follow your resuscitation protocol. (covers p02, p05)
+> 3. Call for help early: the rapid response team or code team. Then tell the provider what you see and what you did, using SBAR. (covers p04)
+> 4. Speak calmly and explain each step in simple words, even if the client seems unaware. Keep the family informed if the client agrees. (covers p03)
+> 5. If a wound opens, cover it with sterile saline-soaked gauze, keep the client in bed with knees bent, and call the provider at once. (covers p06)
+> 6. Think about why it is happening. In shock, blood flow to the organs is low: fast pulse, low blood pressure, pale cool skin, confusion. (covers p01)
+> 7. Check the response: is breathing back, is there a pulse, is bleeding controlled? Record what you did, the times and the response. (covers p07)
 
 **What comes first**
 
-> Airway, breathing, circulation. Call for help early. Treat what kills fastest first.
+> Cardiac arrest: call for help and start chest compressions first. Other emergencies: airway, breathing, circulation. Call for help early.
 
 **Traps**
 
-> 1. Pushing exposed organs back into a wound. Cover them with moist sterile gauze.
-> 2. Calling for help only after you have tried everything yourself.
+> 1. Starting with airway checks in cardiac arrest and delaying chest compressions.
+> 2. Pushing exposed organs back into a wound. Cover them with moist sterile gauze.
 > 3. Giving food or drink to a client with signs of a stroke.
 
 **Mnemonic**
 
-> ABC: Airway, Breathing, Circulation.
+> ABC: Airway, Breathing, Circulation. This is the rule for most emergencies, but not for cardiac arrest.
 
 **Compare table**
 
@@ -1293,7 +1359,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Choking, cannot speak or breathe | Abdominal thrusts (back blows and chest thrusts for an infant)
 > Severe bleeding | Direct pressure on the wound; call for help
 > Severe allergic reaction | Epinephrine as ordered or by protocol; airway; call for help
-> Cardiac arrest | Call for help, start CPR, attach the defibrillator and follow its advice
+> Cardiac arrest | Call for help; start compressions first; attach defibrillator; then airway and breathing
 > Stroke: FAST (Face, Arms, Speech, Time) | Note the time last seen well; call for help; nothing by mouth
 > Seizure | Protect the head, time it, nothing in the mouth
 

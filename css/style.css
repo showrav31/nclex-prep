@@ -380,6 +380,9 @@ tr.cnew td,tr.cnew th{background:var(--asoft)}
 .lprio{background:var(--asoft);border:1px solid var(--tipline);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.92rem}
 .lmn{background:var(--subtle);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.92rem}
 .ldet{margin:8px 0}
+.lsecbody{padding:2px 4px 8px}
+.lsecbody .lsum{margin:6px 0 2px}
+.ltrap{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:.92rem}
 .ldet summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
 .ltabwrap{overflow-x:auto;margin-top:6px}
 .ltab th,.ltab td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left;font-size:.86rem}

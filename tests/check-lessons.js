@@ -7,6 +7,7 @@
    - no number of any kind that is not read from data/reference.json (no typed doses, lab values or vital signs), no spelled-out dose such as "five milligrams"
    - every antidote named (protamine, naloxone, ...) sits in the same sentence or table row as the drug it belongs to (the pairs agree with data/reference.json highAlert)
    - parts marked regional: true (a key point or the compare table) need a regional lesson with a Canada note
+   - a lesson may have `sections` instead of `keyPoints` (one short block per body system: title, summary, 3 to 5 key points, priorityRule, trap, optional table). Each section is checked like a small lesson (limits, reading time under 2 minutes, numbers, antidotes), and the learning points are covered by the key points of all its sections together
    - needsReview on every lesson that has not been reviewed (reviewed: {verdict: "OK", date} is written only by tests/import-review.js); regional lessons have a regional canadaNote */
 const fs = require("fs"), path = require("path");
 
@@ -32,17 +33,23 @@ const ANTIDOTES = [
 function textUnits(l) {
   const sents = t => String(t || "").split(/(?<=[.!?])\s+/).filter(Boolean);
   const u = [].concat(sents(l.summary), ...(l.keyPoints || []).map(k => sents(k.text)), sents(l.priorityRule), ...(l.traps || []).map(sents), l.mnemonic ? sents(l.mnemonic.text) : [], l.canadaNote ? sents(l.canadaNote.text) : []);
-  if (l.compareTable) { u.push(l.compareTable.title + " " + l.compareTable.columns.join(" ")); l.compareTable.rows.forEach(r => u.push(r.join(" | "))); }
+  const tab = t => { u.push(t.title + " " + t.columns.join(" ")); t.rows.forEach(r => u.push(r.join(" | "))); };
+  if (l.compareTable) tab(l.compareTable);
+  (l.sections || []).forEach(x => { u.push(...sents(x.title), ...sents(x.summary), ...x.keyPoints.flatMap(k => sents(k.text)), ...sents(x.priorityRule), ...sents(x.trap)); if (x.compareTable) tab(x.compareTable); });
   return u;
 }
 
 /* every piece of text of a lesson, for the copy and length checks */
+const tableText = t => t ? [t.title, ...t.columns, ...t.rows.flat()] : [];
+const sectionText = x => [x.title, x.summary].concat((x.keyPoints || []).map(k => k.text), x.priorityRule ? [x.priorityRule] : [], x.trap ? [x.trap] : [], tableText(x.compareTable)).filter(Boolean);
 function lessonText(l) {
-  const t = [l.summary].concat((l.keyPoints || []).map(k => k.text), l.priorityRule ? [l.priorityRule] : [], l.traps || [], l.mnemonic ? [l.mnemonic.name, l.mnemonic.text] : [], l.canadaNote ? [l.canadaNote.text] : []);
-  if (l.compareTable) t.push(l.compareTable.title, ...l.compareTable.columns, ...l.compareTable.rows.flat());
+  const t = [l.summary].concat((l.keyPoints || []).map(k => k.text), l.priorityRule ? [l.priorityRule] : [], l.traps || [], l.mnemonic ? [l.mnemonic.name, l.mnemonic.text] : [], l.canadaNote ? [l.canadaNote.text] : [], tableText(l.compareTable));
+  (l.sections || []).forEach(x => t.push(...sectionText(x)));
   return t.filter(Boolean);
 }
 const readingMinutes = l => words(lessonText(l).join(" ")).length / READ_WPM;
+const sectionMinutes = x => words(sectionText(x).join(" ")).length / READ_WPM;
+const MAX_SECTIONS_MIN = 10; // a sectioned lesson is collapsed, so the whole may be long; each section must read in under 2 minutes
 
 function loadLessons(root) {
   const dir = path.join(root, "data", "lessons");
@@ -97,34 +104,55 @@ function checkLessons(root) {
       if (!l.summary || sw >= 60) errors.push(`${tag}: the summary has ${sw} words (needs fewer than 60)`);
       if (ss.length < 3 || ss.length > 5) errors.push(`${tag}: the summary has ${ss.length} sentences (needs 3 to 5)`);
       ss.forEach(s => { if (words(s).length > 16) errors.push(`${tag}: a summary sentence is too long (${words(s).length} words): "${s}"`); });
-      // key points
-      const kps = l.keyPoints || [];
-      if (kps.length < 4 || kps.length > 7) errors.push(`${tag}: ${kps.length} key points (needs 4 to 7)`);
-      stats.bullets += kps.length;
-      const covered = new Set();
-      kps.forEach((k, i) => {
-        if (words(k.text).length >= 25) errors.push(`${tag}: key point ${i + 1} has ${words(k.text).length} words (needs fewer than 25)`);
-        if (!Array.isArray(k.points) || !k.points.length) errors.push(`${tag}: key point ${i + 1} names no learning point`);
-        (k.points || []).forEach(p => { if (!points[p]) errors.push(`${tag}: key point ${i + 1} names ${p}, which is not in the syllabus`); else if (points[p].topic !== l.topicId) errors.push(`${tag}: key point ${i + 1} names ${p}, which belongs to another topic`); else covered.add(p); });
-        if (k.regional !== undefined && k.regional !== true) errors.push(`${tag}: key point ${i + 1}: regional can only be true`);
-        const lp = firstShared(k.text, lpGrams, 9); if (lp) errors.push(`${tag}: key point ${i + 1} repeats the syllabus wording ("${lp}…")`);
-      });
+      // key points: one list, or sections (each with its own key points)
+      const sections = l.sections, covered = new Set();
+      const checkKps = (kps, where, lo, hi) => {
+        if (kps.length < lo || kps.length > hi) errors.push(`${tag}${where}: ${kps.length} key points (needs ${lo} to ${hi})`);
+        stats.bullets += kps.length;
+        kps.forEach((k, i) => {
+          if (words(k.text).length >= 25) errors.push(`${tag}${where}: key point ${i + 1} has ${words(k.text).length} words (needs fewer than 25)`);
+          if (!Array.isArray(k.points) || !k.points.length) errors.push(`${tag}${where}: key point ${i + 1} names no learning point`);
+          (k.points || []).forEach(p => { if (!points[p]) errors.push(`${tag}${where}: key point ${i + 1} names ${p}, which is not in the syllabus`); else if (points[p].topic !== l.topicId) errors.push(`${tag}${where}: key point ${i + 1} names ${p}, which belongs to another topic`); else covered.add(p); });
+          if (k.regional !== undefined && k.regional !== true) errors.push(`${tag}${where}: key point ${i + 1}: regional can only be true`);
+          const lp = firstShared(k.text, lpGrams, 9); if (lp) errors.push(`${tag}${where}: key point ${i + 1} repeats the syllabus wording ("${lp}…")`);
+        });
+      };
+      const checkTable = (t, where) => {
+        if (!t.title || !Array.isArray(t.columns) || t.columns.length < 2 || t.columns.length > 3 || !Array.isArray(t.rows) || t.rows.length < 2 || t.rows.length > 7 || t.rows.some(r => !Array.isArray(r) || r.length !== t.columns.length)) errors.push(`${tag}${where}: compareTable needs a title, 2 or 3 columns and 2 to 7 rows that fit the columns`);
+        else if ([...t.columns, ...t.rows.flat()].some(c => words(c).length > 14)) errors.push(`${tag}${where}: a table cell is too long (14 words at most, so it fits a phone)`);
+        if (t.regional !== undefined && t.regional !== true) errors.push(`${tag}${where}: compareTable.regional can only be true`);
+      };
+      if (sections !== undefined) {
+        if (l.keyPoints !== undefined) errors.push(`${tag}: a lesson with sections has no top-level keyPoints (each section has its own)`);
+        if (!Array.isArray(sections) || sections.length < 3 || sections.length > 10) errors.push(`${tag}: needs 3 to 10 sections`);
+        const sids = new Set();
+        (Array.isArray(sections) ? sections : []).forEach((x, n) => {
+          const w = ` section ${n + 1}`;
+          if (!/^sec-[a-z0-9-]+$/.test(x.id || "") || sids.has(x.id)) errors.push(`${tag}${w}: needs a unique id like "sec-breathing"`); sids.add(x.id);
+          if (!x.title || words(x.title).length > 8) errors.push(`${tag}${w}: needs a short title`);
+          const xs = sentences(x.summary || ""); if (!x.summary || words(x.summary).length >= 45 || xs.length < 2 || xs.length > 3) errors.push(`${tag}${w}: the summary needs 2 or 3 sentences and under 45 words`);
+          xs.forEach(q => { if (words(q).length > 16) errors.push(`${tag}${w}: a summary sentence is too long ("${q}")`); });
+          checkKps(x.keyPoints || [], w, 3, 5);
+          if (typeof x.priorityRule !== "string" || !x.priorityRule.trim() || words(x.priorityRule).length > 30) errors.push(`${tag}${w}: needs a priorityRule of one short line (30 words at most)`);
+          if (typeof x.trap !== "string" || !x.trap.trim() || words(x.trap).length >= 30) errors.push(`${tag}${w}: needs one trap (under 30 words)`);
+          if (x.compareTable !== undefined) checkTable(x.compareTable, w);
+          if (sectionMinutes(x) > 2) errors.push(`${tag}${w}: reading time ${sectionMinutes(x).toFixed(1)} minutes (the limit is 2 minutes for each section)`);
+          if (new Set((x.keyPoints || []).flatMap(k => k.points || [])).size < 2) errors.push(`${tag}${w}: covers fewer than 2 learning points`);
+          stats.sections = (stats.sections || 0) + 1; stats.maxSection = Math.max(stats.maxSection || 0, sectionMinutes(x));
+        });
+        if (readingMinutes(l) > MAX_SECTIONS_MIN) errors.push(`${tag}: the whole lesson reads in ${readingMinutes(l).toFixed(1)} minutes (the limit is ${MAX_SECTIONS_MIN})`);
+      } else checkKps(l.keyPoints || [], "", 4, 7);
       topics[l.topicId].lps.forEach(p => { if (!covered.has(p.id)) uncovered.push({ lesson: l.id, point: p.id, text: p.text }); });
       // optional parts
       if (l.priorityRule !== undefined && (typeof l.priorityRule !== "string" || !l.priorityRule.trim() || words(l.priorityRule).length > 30)) errors.push(`${tag}: priorityRule must be one short line (30 words at most)`);
-      if (!Array.isArray(l.traps) || l.traps.length < 1 || l.traps.length > 3) errors.push(`${tag}: needs 1 to 3 traps`);
+      if (sections === undefined ? (!Array.isArray(l.traps) || l.traps.length < 1 || l.traps.length > 3) : (l.traps !== undefined && (!Array.isArray(l.traps) || l.traps.length > 3))) errors.push(`${tag}: needs 1 to 3 traps (a lesson with sections may have none, because each section has its own)`);
       (l.traps || []).forEach((t, i) => { if (words(t).length >= 30) errors.push(`${tag}: trap ${i + 1} is too long`); });
       if (l.mnemonic !== undefined) {
         const ok = ["SBAR", "ABC", "PDSA"]; // the well-known, widely taught ones; a new mnemonic must be added here on purpose, after it was checked
         if (!l.mnemonic.name || !l.mnemonic.text || !ok.includes(l.mnemonic.name)) errors.push(`${tag}: mnemonic "${l.mnemonic && l.mnemonic.name}" is not on the list of well-known mnemonics in tests/check-lessons.js`);
       }
-      if (l.compareTable !== undefined) {
-        const t = l.compareTable;
-        if (!t.title || !Array.isArray(t.columns) || t.columns.length < 2 || t.columns.length > 3 || !Array.isArray(t.rows) || t.rows.length < 2 || t.rows.length > 6 || t.rows.some(r => !Array.isArray(r) || r.length !== t.columns.length)) errors.push(`${tag}: compareTable needs a title, 2 or 3 columns and 2 to 6 rows that fit the columns`);
-        else if ([...t.columns, ...t.rows.flat()].some(c => words(c).length > 14)) errors.push(`${tag}: a table cell is too long (14 words at most, so it fits a phone)`);
-      }
-      if (l.compareTable && l.compareTable.regional !== undefined && l.compareTable.regional !== true) errors.push(`${tag}: compareTable.regional can only be true`);
-      if (((l.keyPoints || []).some(k => k.regional) || (l.compareTable && l.compareTable.regional)) && (l.reviewKind !== "regional" || !l.canadaNote)) errors.push(`${tag}: a part marked regional needs reviewKind "regional" and a canadaNote that says what differs`);
+      if (l.compareTable !== undefined) checkTable(l.compareTable, "");
+      if (((l.keyPoints || []).some(k => k.regional) || (l.compareTable && l.compareTable.regional) || (l.sections || []).some(x => x.keyPoints.some(k => k.regional) || (x.compareTable && x.compareTable.regional))) && (l.reviewKind !== "regional" || !l.canadaNote)) errors.push(`${tag}: a part marked regional needs reviewKind "regional" and a canadaNote that says what differs`);
       if (l.canadaNote !== undefined && (!l.canadaNote.text || l.canadaNote.regional !== true || words(l.canadaNote.text).length > 45)) errors.push(`${tag}: canadaNote needs text (45 words at most) and regional: true`);
       // review state
       if (l.reviewed !== undefined) { if (!l.reviewed || l.reviewed.verdict !== "OK" || !/^\d{4}-\d{2}-\d{2}$/.test(l.reviewed.date || "") || Object.keys(l.reviewed).length !== 2) errors.push(`${tag}: reviewed must be {verdict: "OK", date: "YYYY-MM-DD"}`); }
@@ -134,8 +162,8 @@ function checkLessons(root) {
       if (l.reviewKind === "regional" && !l.canadaNote) errors.push(`${tag}: a regional lesson needs a canadaNote saying what differs`);
       // length and reading time
       const all = lessonText(l), wc = words(all.join(" ")).length, min = readingMinutes(l);
-      stats.maxWords = Math.max(stats.maxWords, wc); stats.maxMinutes = Math.max(stats.maxMinutes, min);
-      if (min > 2) errors.push(`${tag}: reading time ${min.toFixed(1)} minutes (${wc} words; the limit is 2 minutes)`);
+      stats.maxWords = Math.max(stats.maxWords, wc); stats.maxMinutes = Math.max(stats.maxMinutes, sections === undefined ? min : (stats.maxSection || 0));
+      if (sections === undefined && min > 2) errors.push(`${tag}: reading time ${min.toFixed(1)} minutes (${wc} words; the limit is 2 minutes)`);
       // copied text
       all.forEach(t => { const g = firstShared(t, qgrams, 12); if (g) errors.push(`${tag}: copies a question's wording ("${g}…")`); });
       // no typed numbers: doses, lab values and vital signs are read from data/reference.json, never typed in a lesson
@@ -151,11 +179,12 @@ function checkLessons(root) {
   return { errors, uncovered, stats };
 }
 
-module.exports = { checkLessons, referenceNumbers, ANTIDOTES, textUnits, loadLessons, lessonText, readingMinutes, words, norm };
+module.exports = { sectionMinutes, checkLessons, referenceNumbers, ANTIDOTES, textUnits, loadLessons, lessonText, readingMinutes, words, norm };
 
 if (require.main === module) {
   const r = checkLessons(path.join(__dirname, ".."));
-  console.log(`${r.stats.lessons} lessons, ${r.stats.bullets} key points; longest lesson ${r.stats.maxWords} words (${r.stats.maxMinutes.toFixed(1)} min to read)`);
+  console.log(`${r.stats.lessons} lessons, ${r.stats.bullets} key points; longest lesson ${r.stats.maxWords} words (${r.stats.maxMinutes.toFixed(1)} min to read; for a lesson with sections: its longest section)`);
+  if (r.stats.sections) console.log(`${r.stats.sections} sections in sectioned lessons; the longest reads in ${r.stats.maxSection.toFixed(1)} min`);
   if (r.uncovered.length) { console.log(`\n${r.uncovered.length} learning point(s) not covered by any key point:`); r.uncovered.forEach(u => console.log(`  ${u.point}: ${u.text}`)); }
   else console.log("Every learning point of every lesson topic is covered by a key point.");
   if (r.errors.length) { console.log("\nProblems:"); r.errors.forEach(e => console.log("  ✘ " + e)); process.exit(1); }
