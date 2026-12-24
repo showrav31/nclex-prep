@@ -20,7 +20,8 @@ const READ_WPM = 180; // a slow, careful reader (second language)
 /* every number (as written) that data/reference.json contains: the only numbers a lesson may use, because they are read from there */
 function referenceNumbers(root) {
   const set = new Set(), walk = v => { if (typeof v === "string") (v.replace(/<[^>]+>/g, " ").match(/\d+(?:[.,]\d+)?/g) || []).forEach(n => set.add(n)); else if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === "object") Object.values(v).forEach(walk); };
-  walk(JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")));
+  const ref = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")); delete ref.keyNumbers; // key numbers are shown by reading them from the data (refTable), never typed in a lesson
+  walk(ref);
   return set;
 }
 const NUMBER_WORDS = /\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|hundred|thousand|half)\s+(milligrams?|micrograms?|grams?|kilograms?|millilit(?:er|re)s?|litres?|liters?|units?|millimoles?|milliequivalents?|mmol|meq|mg|mcg|ml|mmhg|beats|breaths|degrees|percent|per cent)\b/i;
@@ -84,7 +85,7 @@ function checkLessons(root) {
   const qgrams = grams(questionTexts(root), 12), lpGrams = grams(Object.values(points).map(p => p.text).concat((syl.activityStatements || []).map(a => a.text)), 9);
   const qIds = new Set();
   fs.readdirSync(path.join(root, "data/questions")).filter(f => f.endsWith(".json")).forEach(f => JSON.parse(fs.readFileSync(path.join(root, "data/questions", f), "utf8")).questions.forEach(q => qIds.add(q.id)));
-  const seenIds = new Set(), seenTopics = new Set(), refNums = referenceNumbers(root);
+  const seenIds = new Set(), seenTopics = new Set(), refNums = referenceNumbers(root), keyShown = {};
   const refData = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")), high = refData.highAlert;
   ANTIDOTES.forEach(([a, d]) => { if (!high.some(h => a.test(h.antidote) && d.test(h.drug))) errors.push(`the antidote list in tests/check-lessons.js (${a}) does not match highAlert in data/reference.json`); });
   files.forEach(({ file, raw }) => {
@@ -153,10 +154,22 @@ function checkLessons(root) {
         if (!l.mnemonic.name || !l.mnemonic.text || !ok.includes(l.mnemonic.name)) errors.push(`${tag}: mnemonic "${l.mnemonic && l.mnemonic.name}" is not on the list of well-known mnemonics in tests/check-lessons.js`);
       }
       if (l.compareTable !== undefined) checkTable(l.compareTable, "");
-      if (l.refTable !== undefined) { // a table read live from data/reference.json: only the source and the ids are stored, never a number
-        const rt = l.refTable, list = rt && refData[rt.source];
-        if (!rt || !rt.title || !Array.isArray(list)) errors.push(`${tag}: refTable needs a title and a source that exists in data/reference.json (labs or vitals)`);
-        else { Object.keys(rt).forEach(k => { if (!["title", "source", "ids"].includes(k)) errors.push(`${tag}: refTable has an unknown field ${k}`); }); (rt.ids || []).forEach(id => { if (!list.some(x => x.id === id)) errors.push(`${tag}: refTable names ${id}, which is not in data/reference.json`); }); if (rt.source === "labs" && (!rt.ids || !rt.ids.length)) errors.push(`${tag}: a labs refTable must list the tests it shows (ids)`); }
+      if (l.refTable !== undefined) { // tables read live from data/reference.json: only the source and the ids are stored, never a number
+        [].concat(l.refTable).forEach(rt => {
+          const list = rt && (rt.source === "keyNumbers" ? (refData.keyNumbers || {}).items : refData[rt.source]);
+          if (!rt || !rt.title || !Array.isArray(list)) { errors.push(`${tag}: refTable needs a title and a source that exists in data/reference.json (labs, vitals or keyNumbers)`); return; }
+          Object.keys(rt).forEach(k => { if (!["title", "source", "ids", "note", "layout"].includes(k)) errors.push(`${tag}: refTable has an unknown field ${k}`); });
+          (rt.ids || []).forEach(id => { if (!list.some(x => x.id === id)) errors.push(`${tag}: refTable names ${id}, which is not in data/reference.json`); });
+          if ((rt.source === "labs" || rt.source === "keyNumbers") && (!rt.ids || !rt.ids.length)) errors.push(`${tag}: a ${rt.source} refTable must list what it shows (ids)`);
+          if (rt.source !== "keyNumbers" && (rt.note !== undefined || rt.layout !== undefined)) errors.push(`${tag}: note and layout belong to keyNumbers tables only`);
+          if (rt.layout !== undefined && rt.layout !== "schedule") errors.push(`${tag}: refTable layout must be "schedule"`);
+          if (rt.source === "keyNumbers") {
+            const topic = l.topicId.split("--")[1];
+            (rt.ids || []).forEach(id => { const it = list.find(x => x.id === id); if (it && !(it.lessonIds || []).includes(topic)) errors.push(`${tag}: key number ${id} is not meant for this lesson (its lessonIds are ${(it.lessonIds || []).join(", ")})`); keyShown[id] = (keyShown[id] || new Set()).add(topic); });
+            // the only digits a note may repeat are the ones in the region of the numbers shown ("US (AHA 2025)")
+            if (rt.note) { const ok = new Set(); (rt.ids || []).forEach(id => { const it = list.find(x => x.id === id); ((it && it.region) || "").replace(/<[^>]+>/g, " ").match(/\d+(?:[.,]\d+)?/g)?.forEach(n => ok.add(n)); }); (rt.note.match(/\d+(?:[.,]\d+)?/g) || []).forEach(n => { if (!ok.has(n)) errors.push(`${tag}: the refTable note has the number ${n}, which is not in the region text of the numbers shown`); }); }
+          }
+        });
       }
       if (((l.keyPoints || []).some(k => k.regional) || (l.compareTable && l.compareTable.regional) || (l.sections || []).some(x => x.keyPoints.some(k => k.regional) || (x.compareTable && x.compareTable.regional))) && (l.reviewKind !== "regional" || !l.canadaNote)) errors.push(`${tag}: a part marked regional needs reviewKind "regional" and a canadaNote that says what differs`);
       if (l.canadaNote !== undefined && (!l.canadaNote.text || l.canadaNote.regional !== true || words(l.canadaNote.text).length > 45)) errors.push(`${tag}: canadaNote needs text (45 words at most) and regional: true`);
@@ -187,6 +200,33 @@ function checkLessons(root) {
     });
     cat.topics.forEach(t => { if (!got.has(t.id)) errors.push(`lessons/${file}: no lesson for topic ${t.id}`); });
   });
+  // key numbers (data/reference.json "keyNumbers"): every item has a source and a confidence, every link is https, and they match the source file exactly
+  const kn = refData.keyNumbers;
+  if (!kn || !Array.isArray(kn.items) || !Array.isArray(kn.sources)) errors.push("data/reference.json: keyNumbers (items and sources) is missing");
+  else {
+    const CONF = ["verified", "verified-with-variation", "verified-with-discrepancy", "secondary"], srcIds = new Set(), itemIds = new Set();
+    kn.sources.forEach(x => { if (srcIds.has(x.id)) errors.push(`keyNumbers: duplicate source id ${x.id}`); srcIds.add(x.id); if (!x.title || !/^https:\/\//.test(x.url || "")) errors.push(`keyNumbers: source ${x.id} needs a title and an https link`); });
+    kn.items.forEach(it => {
+      if (itemIds.has(it.id)) errors.push(`keyNumbers: duplicate id ${it.id}`); itemIds.add(it.id);
+      if (!it.label || !it.value || !it.region) errors.push(`keyNumbers: ${it.id} needs a label, a value and a region`);
+      if (!CONF.includes(it.confidence)) errors.push(`keyNumbers: ${it.id} has no valid confidence`);
+      if (!Array.isArray(it.sourceIds) || !it.sourceIds.length) errors.push(`keyNumbers: ${it.id} has no source`);
+      (it.sourceIds || []).forEach(sid => { if (!srcIds.has(sid)) errors.push(`keyNumbers: ${it.id} names the unknown source ${sid}`); });
+      if (!(it.lessonIds || []).length) errors.push(`keyNumbers: ${it.id} names no lesson`);
+      // every lesson an item is meant for shows it, and no other lesson does
+      const shown = keyShown[it.id] || new Set();
+      (it.lessonIds || []).forEach(t => { if (!shown.has(t)) errors.push(`keyNumbers: ${it.id} is meant for the lesson ${t}, which does not show it`); });
+      shown.forEach(t => { if (!(it.lessonIds || []).includes(t)) errors.push(`keyNumbers: ${it.id} is shown in ${t}, which is not in its lessonIds`); });
+    });
+    ["pendingVerification", "teachInWordsOnly_followPolicy"].forEach(k => { if (refData[k] || kn[k]) errors.push(`data/reference.json: ${k} must not be in the data (those items are not verified; see review/numbers-pending.md)`); });
+    const srcFile = path.join(root, "source/key-numbers-set1.json");
+    if (fs.existsSync(srcFile)) { // exact copy: no value, wording, id, source or note is changed
+      const sf = JSON.parse(fs.readFileSync(srcFile, "utf8"));
+      if (JSON.stringify(sf.items) !== JSON.stringify(kn.items)) errors.push("data/reference.json keyNumbers.items differ from source/key-numbers-set1.json (copy them exactly)");
+      if (JSON.stringify(sf.sources) !== JSON.stringify(kn.sources)) errors.push("data/reference.json keyNumbers.sources differ from source/key-numbers-set1.json");
+      if (sf.items.length !== 22) errors.push("source/key-numbers-set1.json should hold the 22 items of set 1");
+    }
+  }
   return { errors, uncovered, stats };
 }
 

@@ -1,5 +1,7 @@
 # Numbers wanted in lessons (not typed)
 
+> **Set 1 is done:** CPR, Apgar, pregnancy length and Naegele's rule, GCS, pressure injury stages, lithium, Piaget ages, INR targets and the Alberta immunization schedule are now in `data/reference.json` (`keyNumbers`) and shown in the lessons. Everything else below is still wanted. The items waiting for verification are listed in `review/numbers-pending.md`.
+
 The Quick lessons never contain a number that is not in `data/reference.json` (a test enforces it). Where a number would help, the lesson teaches the idea in words and the number is listed here. **To use one:** verify it from an official source (NCSBN, Canadian guidelines such as Heart & Stroke, Public Health Agency of Canada, your province or the hospital's policy), add it to `data/reference.json` (or ask for a `refTable`), and ask for the lesson to be updated.
 
 Each entry: lesson id · the number · why it helps. "Regional" means it differs by province, territory, facility or country, so give the source with it.

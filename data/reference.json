@@ -157,8 +157,8 @@
   {
    "id": "iso-airborne",
    "type": "Airborne",
-   "examples": "TB, measles, varicella",
-   "ppe": "N95, negative-pressure room"
+   "examples": "TB, measles; chickenpox (varicella) and disseminated shingles need <b>airborne and contact</b>",
+   "ppe": "N95, negative-pressure room; for chickenpox and disseminated shingles <b>also</b> gown + gloves"
   },
   {
    "id": "iso-droplet",
@@ -268,5 +268,510 @@
    "more": "BP below 120/80 · Temp 36.5–37.5 °C · SpO₂ 95–100%"
   }
  ],
- "vitalsNote": "Typical resting ranges. Children's ranges differ a little between textbooks: learn the ones in your course textbook."
+ "vitalsNote": "Typical resting ranges. Children's ranges differ a little between textbooks: learn the ones in your course textbook.",
+ "keyNumbers": {
+  "meta": {
+   "title": "Key numbers for NCLEX-RN lessons: verified set 1",
+   "lastVerified": "2026-12-24",
+   "confidenceKey": {
+    "verified": "confirmed on official or well-established sources",
+    "verified-with-variation": "confirmed, but sources or labs differ slightly; teach the stated version and tell the student ranges vary",
+    "verified-with-discrepancy": "sources disagree; teach the stated version and have the instructor confirm",
+    "secondary": "only a secondary source found; confirm with the instructor"
+   },
+   "disclaimer": "US (AHA, ACOG, NPIAP) values are not automatically the Canadian rule. Where Canadian or Alberta guidance was checked it is marked. Instructor must still review."
+  },
+  "items": [
+   {
+    "id": "cpr-rate",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "Chest compression rate, all ages",
+    "value": "100 to 120 per minute",
+    "region": "US (AHA 2025); Canadian guidance not checked",
+    "sourceIds": [
+     "aha-heartsaver-2025"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "cpr-depth-adult",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "Adult compression depth",
+    "value": "At least 2 inches (about 5 cm, converted); do not exceed 2.4 inches (about 6 cm, converted)",
+    "region": "US (AHA 2025)",
+    "sourceIds": [
+     "aha-heartsaver-2025",
+     "aha-stepbystep-ucdavis"
+    ],
+    "confidence": "verified",
+    "note": "Centimetre values are my conversion of the inch figures; the sources give inches."
+   },
+   {
+    "id": "cpr-depth-child-infant",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "Child and infant compression depth",
+    "value": "Child: about 2 inches, or at least one third of chest depth. Infant: about 1.5 inches, or at least one third of chest depth.",
+    "region": "US (AHA 2025)",
+    "sourceIds": [
+     "aha-heartsaver-2025"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "cpr-age-groups",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "Age groups used in CPR",
+    "value": "Infant: younger than about 1 year (not newborn). Child: 1 year to puberty. Adult: puberty and beyond.",
+    "region": "US (AHA 2025)",
+    "sourceIds": [
+     "aha-heartsaver-2025",
+     "aha-peds-bls-2025",
+     "aha-bls-summary-ucdavis"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "cpr-ratio",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "Compression to breath ratio, no advanced airway",
+    "value": "Adult, 1 or 2 rescuers: 30:2. Child or infant: 1 rescuer 30:2; 2 rescuers 15:2.",
+    "region": "US (AHA 2025)",
+    "sourceIds": [
+     "aha-bls-summary-ucdavis"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "cpr-advanced-airway",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "With an advanced airway",
+    "value": "Continuous compressions at 100 to 120 per minute. Adult: 1 breath every 6 seconds (10 per minute). Infant or child: 1 breath every 2 to 3 seconds (20 to 30 per minute).",
+    "region": "US (AHA 2025)",
+    "sourceIds": [
+     "aha-bls-summary-ucdavis",
+     "aha-peds-bls-2025"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "aed-pads",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "AED pad size",
+    "value": "Adult pads for age 8 and older. Child pads if under 8 (adult pads if child pads are not available).",
+    "region": "US (AHA 2025)",
+    "sourceIds": [
+     "aha-stepbystep-ucdavis"
+    ],
+    "confidence": "verified",
+    "note": "From an institutional summary of the 2025 guidelines, not the guideline text itself."
+   },
+   {
+    "id": "apgar-structure",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Apgar score structure",
+    "value": "Five signs: colour, heart rate, reflexes, muscle tone, respiration. Each scored 0, 1 or 2. Recorded at 1 and 5 minutes. Total 0 to 10.",
+    "region": "General",
+    "sourceIds": [
+     "apgar-statpearls",
+     "apgar-msd"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "apgar-interpretation",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Apgar interpretation (at 5 minutes)",
+    "value": "7 to 10: reassuring/normal. 4 to 6: intermediate (moderately abnormal). 0 to 3: low.",
+    "region": "General",
+    "sourceIds": [
+     "apgar-statpearls",
+     "apgar-msd"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "apgar-heart-rate-resp",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Apgar scoring: two of the five signs",
+    "value": "Heart rate: absent = 0; under 100 per minute = 1; over 100 per minute = 2. Respiratory effort: absent = 0; weak or irregular = 1; strong cry = 2.",
+    "region": "General",
+    "sourceIds": [
+     "apgar-msd",
+     "apgar-statpearls"
+    ],
+    "confidence": "verified",
+    "note": "Colour, muscle tone and reflex scoring rows were NOT checked yet; do not teach them until verified."
+   },
+   {
+    "id": "apgar-expanded",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Repeat Apgar scoring",
+    "value": "If the 5-minute score is below 7 (ACOG/AAP), repeat scoring every 5 minutes. One source writes this as 7 or below.",
+    "region": "US (ACOG/AAP)",
+    "sourceIds": [
+     "apgar-statpearls",
+     "apgar-openstax"
+    ],
+    "confidence": "verified-with-discrepancy",
+    "note": "Sources differ on '7 or below' versus 'below 7'. Teach 'below 7' and have the instructor confirm."
+   },
+   {
+    "id": "pregnancy-length",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Length of pregnancy",
+    "value": "About 280 days or 40 weeks, counted from the first day of the last normal menstrual period.",
+    "region": "General",
+    "sourceIds": [
+     "naegele-hopkins"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "naegele",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Naegele's rule",
+    "value": "First day of last menstrual period; count back 3 calendar months; add 7 days (and 1 year). Assumes a 28-day cycle; adjust for longer or shorter cycles. Estimates can be off by up to about 3 weeks; ultrasound is used when dates are unknown or cycles are irregular.",
+    "region": "General",
+    "sourceIds": [
+     "naegele-hopkins",
+     "naegele-ncbi"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "gcs-structure",
+    "lessonIds": [
+     "system-specific-assessments"
+    ],
+    "label": "Glasgow Coma Scale structure",
+    "value": "Eye opening 1 to 4, verbal response 1 to 5, motor response 1 to 6. Total 3 (worst) to 15 (best). Document the parts, for example E3 V3 M5 = 11.",
+    "region": "General",
+    "sourceIds": [
+     "gcs-bmj",
+     "gcs-healthmil"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "gcs-descriptors",
+    "lessonIds": [
+     "system-specific-assessments"
+    ],
+    "label": "GCS responses",
+    "value": "Eyes: 4 spontaneous, 3 to sound or voice, 2 to pressure or pain, 1 none. Verbal: 5 oriented, 4 confused, 3 words, 2 sounds, 1 none. Motor: 6 obeys commands, 5 localises pain, 4 withdraws or normal flexion, 3 abnormal flexion, 2 extension, 1 none.",
+    "region": "General",
+    "sourceIds": [
+     "gcs-nottingham",
+     "gcs-healthmil"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "gcs-severity",
+    "lessonIds": [
+     "system-specific-assessments"
+    ],
+    "label": "GCS severity bands (head injury)",
+    "value": "Severe: 8 or less. Moderate: 9 to 12. Mild: 13 to 15.",
+    "region": "General",
+    "sourceIds": [
+     "gcs-severity"
+    ],
+    "confidence": "secondary",
+    "note": "Only a secondary source was found; confirm with the instructor."
+   },
+   {
+    "id": "pressure-injury-stages",
+    "lessonIds": [
+     "mobility-immobility",
+     "potential-for-alterations-in-body-systems"
+    ],
+    "label": "Pressure injury stages (NPIAP 2016)",
+    "value": "Stage 1: intact skin, non-blanchable redness. Stage 2: partial-thickness skin loss with exposed dermis (may be an intact blister). Stage 3: full-thickness skin loss; fat visible; no fascia, muscle, tendon, ligament, cartilage or bone exposed. Stage 4: full-thickness loss with fascia, muscle, tendon, ligament, cartilage or bone exposed. Unstageable: wound base covered by slough or eschar. Deep tissue injury: persistent non-blanchable deep red, maroon or purple discolouration.",
+    "region": "US (NPIAP); Alberta Health uses the same four stages",
+    "sourceIds": [
+     "npiap-poster",
+     "npiap-table-surgeon"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "lithium-range",
+    "lessonIds": [
+     "mental-health-concepts"
+    ],
+    "label": "Lithium therapeutic blood level",
+    "value": "0.6 to 1.2 mEq/L (same number in mmol/L). Ranges vary by lab and by the reason for treatment (for example maintenance 0.6 to 0.8; acute mania higher). Toxicity risk rises above about 1.5.",
+    "region": "General; lab-specific",
+    "sourceIds": [
+     "lithium-cjasn",
+     "lithium-sps",
+     "lithium-pressbook",
+     "lithium-southtees"
+    ],
+    "confidence": "verified-with-variation",
+    "note": "Teach: use the lab's printed range and the prescriber's target."
+   },
+   {
+    "id": "lithium-timing",
+    "lessonIds": [
+     "mental-health-concepts"
+    ],
+    "label": "When to draw a lithium level",
+    "value": "About 12 hours after the last dose (trough, just before the next dose). One textbook says 10 to 12 hours.",
+    "region": "General",
+    "sourceIds": [
+     "lithium-sps",
+     "lithium-pressbook"
+    ],
+    "confidence": "verified"
+   },
+   {
+    "id": "piaget-ages",
+    "lessonIds": [
+     "developmental-stages-and-transitions"
+    ],
+    "label": "Piaget stages",
+    "value": "Sensorimotor: birth to about 2 years. Preoperational: about 2 to 7 years. Concrete operations: about 7 to 11 years. Formal operations: about 12 years and older.",
+    "region": "General (ages are approximate)",
+    "sourceIds": [
+     "piaget-fscj",
+     "piaget-lumen"
+    ],
+    "confidence": "verified-with-variation",
+    "note": "One text ends preoperational at 6; teach 'about 2 to 7'."
+   },
+   {
+    "id": "inr-targets",
+    "lessonIds": [
+     "laboratory-values",
+     "medication-administration",
+     "expected-actions-outcomes"
+    ],
+    "label": "Warfarin INR targets",
+    "value": "Most indications: 2.0 to 3.0. Higher-risk mechanical valves and recurrent systemic emboli: 2.5 to 3.5. The prescriber sets the exact target.",
+    "region": "General (guidelines vary by valve type)",
+    "sourceIds": [
+     "inr-pmc1305837",
+     "inr-hawaii",
+     "inr-valve-pmc3699194"
+    ],
+    "confidence": "verified-with-variation"
+   },
+   {
+    "id": "ab-immunization-schedule",
+    "lessonIds": [
+     "aging-process",
+     "health-promotion-disease-prevention"
+    ],
+    "label": "Alberta routine immunization schedule (effective June 18, 2025)",
+    "value": "2 months: DTaP-IPV-Hib-HB, pneumococcal conjugate, rotavirus. 4 months: DTaP-IPV-Hib-HB, pneumococcal conjugate, meningococcal conjugate (MenC), rotavirus. 6 months: DTaP-IPV-Hib-HB; pneumococcal only for high-risk children. 12 months: MMR-Var, pneumococcal conjugate, MenC. 18 months: DTaP-IPV-Hib, MMR-Var. 4 years: Tdap-IPV. Grade 6: hepatitis B (2 doses), HPV (2 doses; 3 if immune system weakened). Grade 9: Tdap, MenC-ACYW. Influenza yearly from 6 months (2 doses 4 weeks apart for under 9 years the first time). Adults: Tdap booster every 10 years.",
+    "region": "Alberta only; other provinces differ and the schedule changes",
+    "sourceIds": [
+     "ab-immunization",
+     "ahs-imm-schedule",
+     "ab-myhealth-schedule",
+     "calgary-guide"
+    ],
+    "confidence": "verified",
+    "note": "Always show with the effective date and the link, because the schedule changes. Read live from data, never typed into a lesson."
+   }
+  ],
+  "sources": [
+   {
+    "id": "aha-heartsaver-2025",
+    "title": "AHA 2025 Heartsaver CPR AED – summary of high-quality CPR components (Vanderbilt posting)",
+    "url": "https://www.vumc.org/resuscitation-program/sites/default/files/public_files/BLS/Heartsaver/Heartsaver-CPR-AED-Summary-High-Quality-CPR%20Components-2025-Guidelines.pdf",
+    "type": "official-summary"
+   },
+   {
+    "id": "aha-bls-summary-ucdavis",
+    "title": "Summary of CPR, AHA 2025 guidelines (UC Davis Health)",
+    "url": "https://health.ucdavis.edu/cppn/documents/classes/cpr/Summary-of-CPR.pdf",
+    "type": "institutional-summary"
+   },
+   {
+    "id": "aha-stepbystep-ucdavis",
+    "title": "Healthcare provider CPR step-by-step guide, AHA 2025 (UC Davis Health)",
+    "url": "https://health.ucdavis.edu/media-resources/cppn/documents/pdfs/ucdh-cpr-guidelines.pdf",
+    "type": "institutional-summary"
+   },
+   {
+    "id": "aha-peds-bls-2025",
+    "title": "AHA/AAP 2025 Part 6: Pediatric Basic Life Support",
+    "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+    "type": "official"
+   },
+   {
+    "id": "apgar-statpearls",
+    "title": "StatPearls / NCBI Bookshelf: Apgar Score",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK470569",
+    "type": "reference"
+   },
+   {
+    "id": "apgar-msd",
+    "title": "MSD Manual: Apgar score table",
+    "url": "https://www.msdmanuals.com/professional/multimedia/table/apgar-score",
+    "type": "reference"
+   },
+   {
+    "id": "apgar-openstax",
+    "title": "OpenStax Maternal Newborn Nursing 22.1 Apgar scoring",
+    "url": "https://openstax.org/books/maternal-newborn-nursing/pages/22-1-apgar-scoring",
+    "type": "textbook"
+   },
+   {
+    "id": "naegele-hopkins",
+    "title": "Johns Hopkins Medicine: Calculating a due date",
+    "url": "https://www.hopkinsmedicine.org/health/wellness-and-prevention/calculating-a-due-date",
+    "type": "reference"
+   },
+   {
+    "id": "naegele-ncbi",
+    "title": "NCBI Bookshelf: Naegele's rule and estimating the due date",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK536986/",
+    "type": "reference"
+   },
+   {
+    "id": "gcs-bmj",
+    "title": "BMJ 2019: Glasgow coma scale explained",
+    "url": "https://www.bmj.com/content/365/bmj.l1296.full",
+    "type": "reference"
+   },
+   {
+    "id": "gcs-healthmil",
+    "title": "US Military Health System: Glasgow Coma Score",
+    "url": "https://health.mil/Reference-Center/Publications/2020/07/31/Glasgow-Coma-Scale-GCS",
+    "type": "official"
+   },
+   {
+    "id": "gcs-nottingham",
+    "title": "University of Nottingham: Glasgow Coma Scale scoring table",
+    "url": "https://nottingham.ac.uk/nmp/sonet/rlos/neuro/gcs/gcs-part3.html",
+    "type": "university"
+   },
+   {
+    "id": "gcs-severity",
+    "title": "Illinois State University GCS summary (severity bands; secondary source)",
+    "url": "https://psychology.illinoisstate.edu/aehouse/539/539Glasgow.htm",
+    "type": "secondary"
+   },
+   {
+    "id": "npiap-poster",
+    "title": "NPIAP pressure injury staging poster",
+    "url": "https://www.vumc.org/pip/sites/default/files/NPIAP-Staging-Poster.pdf",
+    "type": "official"
+   },
+   {
+    "id": "npiap-table-surgeon",
+    "title": "NPUAP 2016 classification table (The Surgeon, 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8346355/table/tbl2",
+    "type": "reference"
+   },
+   {
+    "id": "lithium-cjasn",
+    "title": "CJASN 2015 Lithium toxicokinetics table (therapeutic 0.6-1.2 mEq/L)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/table/t2",
+    "type": "reference"
+   },
+   {
+    "id": "lithium-sps",
+    "title": "NHS Specialist Pharmacy Service: Lithium",
+    "url": "https://www.sps.nhs.uk/medicines/lithium/",
+    "type": "official"
+   },
+   {
+    "id": "lithium-pressbook",
+    "title": "WTCS nursing mental health: Mood stabilizer lithium",
+    "url": "https://wtcs.pressbooks.pub/nursingmhcc/chapter/6-4-mood-stabilizers/",
+    "type": "textbook"
+   },
+   {
+    "id": "lithium-southtees",
+    "title": "South Tees NHS lithium reference ranges (example of a lab-specific range)",
+    "url": "https://www.southtees.nhs.uk/services/pathology/tests/lithium/",
+    "type": "lab"
+   },
+   {
+    "id": "piaget-fscj",
+    "title": "FSCJ Child Psychology: stages of development quick reference",
+    "url": "https://fscj.pressbooks.pub/childpsychology/?p=31",
+    "type": "textbook"
+   },
+   {
+    "id": "piaget-lumen",
+    "title": "Lumen Learning: Piaget cognitive development table",
+    "url": "https://courses.lumenlearning.com/psychx33/chapter/lifespan-theories-cognitive-development/",
+    "type": "textbook"
+   },
+   {
+    "id": "inr-pmc1305837",
+    "title": "Recommended therapeutic INR ranges for oral anticoagulants (PMC1305837)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1305837/",
+    "type": "reference"
+   },
+   {
+    "id": "inr-hawaii",
+    "title": "Monitoring anticoagulants handout (University of Hawaii)",
+    "url": "https://laulima.hawaii.edu/access/content/user/abeale/PHRM203/Handouts/Monitoring%20Anticoagulants.pdf",
+    "type": "university"
+   },
+   {
+    "id": "inr-valve-pmc3699194",
+    "title": "INR by valve type, guideline comparison (PMC3699194)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699194/table/T4",
+    "type": "reference"
+   },
+   {
+    "id": "ab-immunization",
+    "title": "Alberta.ca: Routine immunization schedule (effective June 18, 2025)",
+    "url": "https://www.alberta.ca/immunization-routine-schedule",
+    "type": "official"
+   },
+   {
+    "id": "ahs-imm-schedule",
+    "title": "Alberta Health Services routine immunization schedule (revised Aug 27, 2025)",
+    "url": "https://www.albertahealthservices.ca/assets/info/hp/cdc/if-hp-cdc-ipsm-routine-imm-schedule.pdf",
+    "type": "official"
+   },
+   {
+    "id": "ab-myhealth-schedule",
+    "title": "MyHealth.Alberta.ca: routine schedule at a glance (adult Tdap)",
+    "url": "https://myhealth.alberta.ca/topic/immunization/pages/routine-schedule-ataglance.aspx",
+    "type": "official"
+   },
+   {
+    "id": "calgary-guide",
+    "title": "University of Calgary guide: AHS childhood immunization schedule",
+    "url": "https://calgaryguide.ucalgary.ca/search/Childhood-Immunization-Schedule",
+    "type": "university"
+   }
+  ]
+ }
 }

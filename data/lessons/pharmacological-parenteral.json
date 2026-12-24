@@ -375,6 +375,13 @@
      ]
     ]
    },
+   "refTable": {
+    "title": "Warfarin INR targets",
+    "source": "keyNumbers",
+    "ids": [
+     "inr-targets"
+    ]
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New pharmacology lesson: please check the facts and the wording."
@@ -478,6 +485,13 @@
       "Dilute; use a pump",
       "Never IV push; no antidote"
      ]
+    ]
+   },
+   "refTable": {
+    "title": "Warfarin INR targets",
+    "source": "keyNumbers",
+    "ids": [
+     "inr-targets"
     ]
    },
    "canadaNote": {

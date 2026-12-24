@@ -782,6 +782,14 @@
      "trap": "Dismissing low mood as 'normal for her age'."
     }
    ],
+   "refTable": {
+    "title": "Lithium blood level and timing",
+    "source": "keyNumbers",
+    "ids": [
+     "lithium-range",
+     "lithium-timing"
+    ]
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New mental health lesson: please check the facts and the wording, especially the signs of each illness."

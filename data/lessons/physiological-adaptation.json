@@ -828,6 +828,20 @@
      ]
     ]
    },
+   "refTable": {
+    "title": "CPR key numbers (US guidelines)",
+    "source": "keyNumbers",
+    "ids": [
+     "cpr-rate",
+     "cpr-depth-adult",
+     "cpr-depth-child-infant",
+     "cpr-age-groups",
+     "cpr-ratio",
+     "cpr-advanced-airway",
+     "aed-pads"
+    ],
+    "note": "These are US (AHA 2025) numbers. Canadian guidance should be checked."
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson on body systems: please check the facts and the wording, especially the cardiac arrest and drowning/children lines."
