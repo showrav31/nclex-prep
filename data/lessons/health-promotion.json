@@ -57,6 +57,14 @@
     "Leaving a young child alone near water, even briefly.",
     "Lecturing a teenager or talking about private matters in front of parents without asking."
    ],
+   "refTable": {
+    "title": "Alberta routine immunization schedule",
+    "source": "keyNumbers",
+    "ids": [
+     "ab-immunization-schedule"
+    ],
+    "layout": "schedule"
+   },
    "canadaNote": {
     "text": "Routine check-up and vaccine schedules differ by province and territory. Use your province's current schedule.",
     "regional": true
@@ -216,6 +224,18 @@
      "trap": "Giving teaching only in words and not asking parents to show you."
     }
    ],
+   "refTable": {
+    "title": "Apgar score, length of pregnancy and due date rule",
+    "source": "keyNumbers",
+    "ids": [
+     "apgar-structure",
+     "apgar-interpretation",
+     "apgar-heart-rate-resp",
+     "apgar-expanded",
+     "pregnancy-length",
+     "naegele"
+    ]
+   },
    "canadaNote": {
     "text": "Newborn screening tests, routine newborn medicines and follow-up care differ by province and territory. Use your province's current guidance.",
     "regional": true
@@ -428,6 +448,13 @@
      "trap": "Using baby talk with older children or adolescents, or adult words with young children."
     }
    ],
+   "refTable": {
+    "title": "Piaget stages and ages",
+    "source": "keyNumbers",
+    "ids": [
+     "piaget-ages"
+    ]
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."
@@ -487,6 +514,14 @@
     "Assuming a nod means understanding. Ask for teach-back.",
     "Treating a complementary therapy as safe without asking about drugs and herbs the client takes."
    ],
+   "refTable": {
+    "title": "Alberta routine immunization schedule",
+    "source": "keyNumbers",
+    "ids": [
+     "ab-immunization-schedule"
+    ],
+    "layout": "schedule"
+   },
    "canadaNote": {
     "text": "Vaccine schedules, screening programs and health advice differ by province and territory and from US guidance. Use your province's current schedule.",
     "regional": true

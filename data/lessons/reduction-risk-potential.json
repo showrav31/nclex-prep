@@ -185,22 +185,31 @@
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson on risk reduction: please check the facts and the wording.",
-   "refTable": {
-    "title": "Normal ranges (from the lab values flashcards)",
-    "source": "labs",
-    "ids": [
-     "lab-sodium",
-     "lab-potassium",
-     "lab-calcium",
-     "lab-magnesium",
-     "lab-glucose-fasting",
-     "lab-creatinine",
-     "lab-hemoglobin",
-     "lab-wbc",
-     "lab-platelets",
-     "lab-inr"
-    ]
-   }
+   "refTable": [
+    {
+     "title": "Normal ranges (from the lab values flashcards)",
+     "source": "labs",
+     "ids": [
+      "lab-sodium",
+      "lab-potassium",
+      "lab-calcium",
+      "lab-magnesium",
+      "lab-glucose-fasting",
+      "lab-creatinine",
+      "lab-hemoglobin",
+      "lab-wbc",
+      "lab-platelets",
+      "lab-inr"
+     ]
+    },
+    {
+     "title": "Warfarin INR targets",
+     "source": "keyNumbers",
+     "ids": [
+      "inr-targets"
+     ]
+    }
+   ]
   },
   {
    "id": "les-reduction-risk-potential--potential-for-alterations-in-body-systems",
@@ -251,6 +260,13 @@
     "Massaging a reddened, bony area.",
     "Looking only at today's numbers and ignoring the baseline."
    ],
+   "refTable": {
+    "title": "Pressure injury stages",
+    "source": "keyNumbers",
+    "ids": [
+     "pressure-injury-stages"
+    ]
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson on risk reduction: please check the facts and the wording."
@@ -598,6 +614,15 @@
       "Often comes on fast",
       "Often comes on slowly"
      ]
+    ]
+   },
+   "refTable": {
+    "title": "Glasgow Coma Scale numbers",
+    "source": "keyNumbers",
+    "ids": [
+     "gcs-structure",
+     "gcs-descriptors",
+     "gcs-severity"
     ]
    },
    "needsReview": true,

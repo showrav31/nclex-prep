@@ -1752,7 +1752,7 @@ const V5 = {
     const ma = PHARM.find(l => l.topicId === T.medAdmin);
     check((await p.textContent("#lessonBody")).includes(ma.summary.slice(0, 40)) && (await p.$$("#lessonBody .lkp >> nth=0 >> li")).length === ma.keyPoints.length && (await p.textContent("#sheetBody")).includes("Waiting for a clinical check"), "a pharmacology lesson opens, and it shows 'Waiting for a clinical check'");
     await p.click("#lessonBody details:nth-of-type(2) summary");
-    check((await p.$$("#lessonBody .ltab th")).length === 3 && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.textContent("#lessonBody .ltab")).includes("Protamine sulfate"), "the 3-column table of high-risk drugs fits a 360px phone");
+    check((await p.$$("#lessonBody .ltab:not(.kn) th")).length === 3 && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p) && (await p.textContent("#lessonBody .ltab")).includes("Protamine sulfate"), "the 3-column table of high-risk drugs fits a 360px phone");
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     check((await p.textContent("#c-pharmacological-parenteral")).includes("Lessons read: 1 of " + PHARM.length), "reading it counts in the Pharmacological and Parenteral card");
 
@@ -1834,9 +1834,9 @@ const V5 = {
       check((await p.textContent("#c-reduction-risk-potential")).includes("Lessons read: 0 of " + RRP.length), "the Reduction of Risk Potential card says 'Lessons read: 0 of " + RRP.length + "'");
       const lab = RRP.find(l => l.topicId === "reduction-risk-potential--laboratory-values"), lid = lab.topicId;
       await p.evaluate(t => openTopic(t), lid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
-      await p.click("#lessonBody details:last-of-type summary");
-      const lt = await p.textContent("#lessonBody .ltab"), want = REFD.labs.filter(x => lab.refTable.ids.includes(x.id));
-      check((await p.$$("#lessonBody .ltab tr")).length === want.length + 1 && want.every(x => lt.includes(x.range)) && (await p.textContent("#lessonBody")).includes("Read from the reference data") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the lab table shows exactly the ranges of data/reference.json (read live, none typed in the lesson) and fits 360px");
+      await p.click("#lessonBody details:nth-last-of-type(2) summary"); // the lab table comes before the INR key-numbers table
+      const lt = await p.textContent("#lessonBody .ltab:not(.kn)"), want = REFD.labs.filter(x => [].concat(lab.refTable)[0].ids.includes(x.id));
+      check((await p.$$("#lessonBody .ltab:not(.kn) tr")).length === want.length + 1 && want.every(x => lt.includes(x.range)) && (await p.textContent("#lessonBody")).includes("Read from the reference data") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the lab table shows exactly the ranges of data/reference.json (read live, none typed in the lesson) and fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       await p.evaluate(t => openTopic(t), "reduction-risk-potential--changes-abnormalities-in-vital-signs"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
       await p.click("#lessonBody details:last-of-type summary");
@@ -1850,7 +1850,7 @@ const V5 = {
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       const tid2 = "reduction-risk-potential--system-specific-assessments";
       await p.evaluate(t => openTopic(t), tid2); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
-      await p.click("#lessonBody details:last-of-type summary");
+      await p.click("#lessonBody details:nth-last-of-type(2) summary");
       check(await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && (await p.textContent("#lessonBody .ltab")).includes("Low glucose") && await noSideScroll(p), "the low or high glucose table fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     }
@@ -1871,7 +1871,7 @@ const V5 = {
       const HPR = LES_ALL.filter(l => l.categoryId === "health-promotion");
       check((await p.textContent("#c-health-promotion")).includes("Lessons read: ") && HPR.length === 9, "the Health Promotion card shows its lesson count (9 lessons)");
       await p.evaluate(t => openTopic(t), "health-promotion--ante-intra-postpartum-and-newborn-care"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
-      { const body = await p.textContent("#lessonBody"); check(body.includes("Canada note") && (await p.$$("#lessonBody .lkp .pill.reg")).length >= 1 && !/\d/.test(body.replace(/\d+ short sections/, "")) && await noSideScroll(p), "the pregnancy and newborn lesson has a Canada note, a regional key point, and no digits at 360px"); }
+      { const body = await p.evaluate(() => { const c = document.getElementById("lessonBody").cloneNode(true); c.querySelectorAll("details.knd").forEach(d => d.remove()); return c.textContent; }); check(body.includes("Canada note") && (await p.$$("#lessonBody .lkp .pill.reg")).length >= 1 && !/\d/.test(body.replace(/\d+ short sections/, "")) && await noSideScroll(p), "the pregnancy and newborn lesson has a Canada note, a regional key point, and no digits at 360px"); }
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       check((await p.textContent("#c-psychosocial-integrity")).includes("Lessons read: ") && PSY.length === 16, "the Psychosocial Integrity card shows its lesson count (16 lessons)");
       for (const tp of ["abuse-or-neglect", "crisis-intervention"]) {
@@ -1880,6 +1880,42 @@ const V5 = {
         check(body.includes("Canada note") && (await p.$$("#lessonBody .lkp .pill.reg")).length >= 1 && !/promise (secrecy|to keep)/i.test(body.replace(/never promise|Promising to keep/gi, "")) && await noSideScroll(p), "the " + tp + " lesson shows a regional key point and a Canada note at 360px");
         await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       }
+    }
+    // key numbers in lessons (data/reference.json "keyNumbers"): value, confidence label, region and https source links, read from the data
+    {
+      const REFK = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")).keyNumbers, byT = {}, bad = [];
+      REFK.items.forEach(it => it.lessonIds.forEach(t => (byT[t] = byT[t] || []).push(it)));
+      const LAB = { "verified": "verified", "verified-with-variation": "verified, ranges vary", "verified-with-discrepancy": "instructor to confirm", "secondary": "instructor to confirm" };
+      check(REFK.items.length === 22 && Object.keys(byT).length === 12, "key numbers: 22 items for 12 lessons are in the data");
+      for (const t of Object.keys(byT)) {
+        const l = LES_ALL.find(x => x.topicId.endsWith("--" + t)), items = byT[t];
+        await p.evaluate(x => openTopic(x), l.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+        const closed = (await p.$$("#lessonBody details.knd[open]")).length === 0 && (await p.$$("#lessonBody details.knd")).length >= 1;
+        await p.evaluate(() => document.querySelectorAll("#lessonBody details").forEach(d => { if (d.classList.contains("knd")) d.open = true; }));
+        const txt = await p.textContent("#lessonBody"), links = await p.$$eval("#lessonBody details.knd a", as => as.map(a => ({ href: a.href, target: a.target, rel: a.rel })));
+        const sched = items.some(i => i.id === "ab-immunization-schedule");
+        const miss = [];
+        for (const it of items) {
+          if (!sched && !txt.includes(it.value)) miss.push(it.id + " value");
+          if (!txt.includes(it.label) || !txt.includes(LAB[it.confidence]) || !txt.includes(it.region)) miss.push(it.id + " label/confidence/region");
+          if (it.note && !txt.includes(it.note)) miss.push(it.id + " note");
+          it.sourceIds.forEach(sid => { const src = REFK.sources.find(x => x.id === sid); if (!links.some(k => k.href === new URL(src.url).href)) miss.push(it.id + " link " + sid); });
+        }
+        if (sched) { const rows = await p.$$eval("#lessonBody details.knd tbody tr", trs => trs.map(tr => [...tr.children].map(c => c.textContent).join(": "))); if (rows.join(". ") + "." !== items[0].value) miss.push("schedule rows do not rebuild the value"); if (!(await p.$eval("#lessonBody details.knd summary", e => e.textContent.includes("regional: Alberta")))) miss.push("Alberta badge"); if (!links.some(k => /^https:\/\/www\.alberta\.ca\//.test(k.href)) || !txt.includes("alberta.ca")) miss.push("alberta.ca link"); if (!txt.includes("effective June 18, 2025")) miss.push("effective date"); }
+        const nAsk = items.filter(i => LAB[i.confidence] === "instructor to confirm").length;
+        if ((await p.$$("#lessonBody .pill.kn-ask")).length !== nAsk) miss.push("instructor-to-confirm label count");
+        if (!links.length || !links.every(k => /^https:/.test(k.href) && k.target === "_blank" && /noopener/.test(k.rel) && /noreferrer/.test(k.rel))) miss.push("links not https / new tab / noopener noreferrer");
+        if (!txt.includes("source links need internet")) miss.push("internet sentence");
+        if (!(await p.$$eval("#lessonBody .ltabwrap", w => w.every(x => x.scrollWidth <= x.clientWidth + 1))) || !(await noSideScroll(p))) miss.push("sideways scroll");
+        if (t === "medical-emergencies" && !(txt.includes("These are US (AHA 2025) numbers.") && txt.includes("Canadian guidance should be checked."))) miss.push("CPR US-numbers sentence");
+        if (!closed) miss.push("tables should start closed");
+        if (miss.length) bad.push(t + ": " + miss.join(", "));
+        await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      }
+      check(bad.length === 0, "key numbers in 12 lessons: each value, label, confidence, region and https source links are shown, tables start closed, no sideways scroll at 360px" + (bad.length ? ": " + bad.join(" | ") : ""));
+      await p.evaluate(() => go("learn", "quick"));
+      const iso = await p.textContent("#iso");
+      check(/chickenpox[^|]*disseminated shingles need airborne and contact/.test(iso.replace(/\s+/g, " ")) && /also gown \+ gloves/.test(iso), "the isolation table shows chickenpox and disseminated shingles as airborne and contact");
     }
     check(clean(p.errs).length === 0, "no console errors (lessons)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.close();
@@ -1899,6 +1935,10 @@ const V5 = {
     await p.evaluate(t => openTopic(t), T.delegation); await p.waitForSelector("#tpLesson");
     await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum", { timeout: 10000 });
     check((await p.textContent("#lessonBody")).includes("Delegation") && await p.evaluate(() => S.lessons.read[sheetTopic] === dayKey()), "offline: a lesson opens, reads from the saved copy and is marked as read");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    await p.evaluate(t => openTopic(t), "physiological-adaptation--medical-emergencies"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
+    await p.evaluate(() => document.querySelector("#lessonBody details.knd").open = true);
+    { const kt = await p.textContent("#lessonBody"); check(kt.includes("100 to 120 per minute") && kt.includes("source links need internet") && kt.includes("These are US (AHA 2025) numbers.") && (await p.$$("#lessonBody details.knd a")).length >= 3, "offline: the CPR key numbers show with their labels and links, and say the links need internet"); }
     check(await p.$eval("#offlinePill", e => !e.hidden) && await noSideScroll(p) && clean(p.errs).length === 0, "offline: the 'You're offline' pill shows, nothing scrolls sideways and there are no console errors" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.setOffline(false); await ctx.close();
   }

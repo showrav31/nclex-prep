@@ -1131,6 +1131,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 2. Leaving a young child alone near water, even briefly.
 > 3. Lecturing a teenager or talking about private matters in front of parents without asking.
 
+**Reference table**
+
+> Alberta routine immunization schedule: read from data/reference.json (keyNumbers: ab-immunization-schedule)
+> - Alberta routine immunization schedule (effective June 18, 2025): 2 months: DTaP-IPV-Hib-HB, pneumococcal conjugate, rotavirus. 4 months: DTaP-IPV-Hib-HB, pneumococcal conjugate, meningococcal conjugate (MenC), rotavirus. 6 months: DTaP-IPV-Hib-HB; pneumococcal only for high-risk children. 12 months: MMR-Var, pneumococcal conjugate, MenC. 18 months: DTaP-IPV-Hib, MMR-Var. 4 years: Tdap-IPV. Grade 6: hepatitis B (2 doses), HPV (2 doses; 3 if immune system weakened). Grade 9: Tdap, MenC-ACYW. Influenza yearly from 6 months (2 doses 4 weeks apart for under 9 years the first time). Adults: Tdap booster every 10 years. [verified; Alberta only; other provinces differ and the schedule changes]
+
 **Canada note**
 
 > Routine check-up and vaccine schedules differ by province and territory. Use your province's current schedule. [regional]
@@ -1190,6 +1195,16 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 5. Evaluate by teach-back and return demonstration. Offer more help if the parents are unsure. (covers p10)
 > What comes first: Safety first: poor feeding, fever, sleepiness, yellow skin or fewer wet diapers need a call right away.
 > Trap: Giving teaching only in words and not asking parents to show you.
+
+**Reference table**
+
+> Apgar score, length of pregnancy and due date rule: read from data/reference.json (keyNumbers: apgar-structure, apgar-interpretation, apgar-heart-rate-resp, apgar-expanded, pregnancy-length, naegele)
+> - Apgar score structure: Five signs: colour, heart rate, reflexes, muscle tone, respiration. Each scored 0, 1 or 2. Recorded at 1 and 5 minutes. Total 0 to 10. [verified; General]
+> - Apgar interpretation (at 5 minutes): 7 to 10: reassuring/normal. 4 to 6: intermediate (moderately abnormal). 0 to 3: low. [verified; General]
+> - Apgar scoring: two of the five signs: Heart rate: absent = 0; under 100 per minute = 1; over 100 per minute = 2. Respiratory effort: absent = 0; weak or irregular = 1; strong cry = 2. [verified; General]
+> - Repeat Apgar scoring: If the 5-minute score is below 7 (ACOG/AAP), repeat scoring every 5 minutes. One source writes this as 7 or below. [verified-with-discrepancy; US (ACOG/AAP)]
+> - Length of pregnancy: About 280 days or 40 weeks, counted from the first day of the last normal menstrual period. [verified; General]
+> - Naegele's rule: First day of last menstrual period; count back 3 calendar months; add 7 days (and 1 year). Assumes a 28-day cycle; adjust for longer or shorter cycles. Estimates can be off by up to about 3 weeks; ultrasound is used when dates are unknown or cycles are irregular. [verified; General]
 
 **Canada note**
 
@@ -1252,6 +1267,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Start from the client's own feelings. Then give facts that fit the age.
 > Trap: Using baby talk with older children or adolescents, or adult words with young children.
 
+**Reference table**
+
+> Piaget stages and ages: read from data/reference.json (keyNumbers: piaget-ages)
+> - Piaget stages: Sensorimotor: birth to about 2 years. Preoperational: about 2 to 7 years. Concrete operations: about 7 to 11 years. Formal operations: about 12 years and older. [verified-with-variation; General (ages are approximate)]
+
 **Reviewer verdict:** 
 
 **Comments:** 
@@ -1287,6 +1307,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 1. Teaching a long list when the client is not ready.
 > 2. Assuming a nod means understanding. Ask for teach-back.
 > 3. Treating a complementary therapy as safe without asking about drugs and herbs the client takes.
+
+**Reference table**
+
+> Alberta routine immunization schedule: read from data/reference.json (keyNumbers: ab-immunization-schedule)
+> - Alberta routine immunization schedule (effective June 18, 2025): 2 months: DTaP-IPV-Hib-HB, pneumococcal conjugate, rotavirus. 4 months: DTaP-IPV-Hib-HB, pneumococcal conjugate, meningococcal conjugate (MenC), rotavirus. 6 months: DTaP-IPV-Hib-HB; pneumococcal only for high-risk children. 12 months: MMR-Var, pneumococcal conjugate, MenC. 18 months: DTaP-IPV-Hib, MMR-Var. 4 years: Tdap-IPV. Grade 6: hepatitis B (2 doses), HPV (2 doses; 3 if immune system weakened). Grade 9: Tdap, MenC-ACYW. Influenza yearly from 6 months (2 doses 4 weeks apart for under 9 years the first time). Adults: Tdap booster every 10 years. [verified; Alberta only; other provinces differ and the schedule changes]
 
 **Canada note**
 
@@ -1879,6 +1904,12 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Safety first: ask directly about thoughts of self-harm in any older adult who seems down.
 > Trap: Dismissing low mood as 'normal for her age'.
 
+**Reference table**
+
+> Lithium blood level and timing: read from data/reference.json (keyNumbers: lithium-range, lithium-timing)
+> - Lithium therapeutic blood level: 0.6 to 1.2 mEq/L (same number in mmol/L). Ranges vary by lab and by the reason for treatment (for example maintenance 0.6 to 0.8; acute mania higher). Toxicity risk rises above about 1.5. [verified-with-variation; General; lab-specific]
+> - When to draw a lithium level: About 12 hours after the last dose (trough, just before the next dose). One textbook says 10 to 12 hours. [verified; General]
+
 **Reviewer verdict:** 
 
 **Comments:** 
@@ -2208,6 +2239,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 4. Skeletal traction and external fixator: clean the pin sites as policy says. Report redness, swelling, drainage or fever. (covers p08, p05)
 > What comes first: Check circulation, feeling and movement below the device first. Report a cold, pale, numb or very painful limb at once.
 > Trap: Letting traction weights rest on the floor or the bed, or removing them without an order.
+
+**Reference table**
+
+> Pressure injury stages: read from data/reference.json (keyNumbers: pressure-injury-stages)
+> - Pressure injury stages (NPIAP 2016): Stage 1: intact skin, non-blanchable redness. Stage 2: partial-thickness skin loss with exposed dermis (may be an intact blister). Stage 3: full-thickness skin loss; fat visible; no fascia, muscle, tendon, ligament, cartilage or bone exposed. Stage 4: full-thickness loss with fascia, muscle, tendon, ligament, cartilage or bone exposed. Unstageable: wound base covered by slough or eschar. Deep tissue injury: persistent non-blanchable deep red, maroon or purple discolouration. [verified; US (NPIAP); Alberta Health uses the same four stages]
 
 **Reviewer verdict:** 
 
@@ -2618,6 +2654,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Loop diuretic | Blood pressure and potassium | Dizziness, weight, low potassium
 > Blood pressure drug | Blood pressure and pulse | Dizziness when standing
 
+**Reference table**
+
+> Warfarin INR targets: read from data/reference.json (keyNumbers: inr-targets)
+> - Warfarin INR targets: Most indications: 2.0 to 3.0. Higher-risk mechanical valves and recurrent systemic emboli: 2.5 to 3.5. The prescriber sets the exact target. [verified-with-variation; General (guidelines vary by valve type)]
+
 **Reviewer verdict:** 
 
 **Comments:** 
@@ -2665,6 +2706,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Insulin | Blood glucose; low-glucose signs | Fast sugar if awake; glucagon or IV dextrose if not
 > Digoxin | Pulse; potassium level | Digoxin immune fab
 > IV potassium | Dilute; use a pump | Never IV push; no antidote
+
+**Reference table**
+
+> Warfarin INR targets: read from data/reference.json (keyNumbers: inr-targets)
+> - Warfarin INR targets: Most indications: 2.0 to 3.0. Higher-risk mechanical valves and recurrent systemic emboli: 2.5 to 3.5. The prescriber sets the exact target. [verified-with-variation; General (guidelines vary by valve type)]
 
 **Canada note**
 
@@ -2926,6 +2972,8 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 **Reference table**
 
 > Normal ranges (from the lab values flashcards): read from data/reference.json (labs: lab-sodium, lab-potassium, lab-calcium, lab-magnesium, lab-glucose-fasting, lab-creatinine, lab-hemoglobin, lab-wbc, lab-platelets, lab-inr)
+> Warfarin INR targets: read from data/reference.json (keyNumbers: inr-targets)
+> - Warfarin INR targets: Most indications: 2.0 to 3.0. Higher-risk mechanical valves and recurrent systemic emboli: 2.5 to 3.5. The prescriber sets the exact target. [verified-with-variation; General (guidelines vary by valve type)]
 
 **Canada note**
 
@@ -2966,6 +3014,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 1. Feeding a drowsy client who cannot stay awake.
 > 2. Massaging a reddened, bony area.
 > 3. Looking only at today's numbers and ignoring the baseline.
+
+**Reference table**
+
+> Pressure injury stages: read from data/reference.json (keyNumbers: pressure-injury-stages)
+> - Pressure injury stages (NPIAP 2016): Stage 1: intact skin, non-blanchable redness. Stage 2: partial-thickness skin loss with exposed dermis (may be an intact blister). Stage 3: full-thickness skin loss; fat visible; no fascia, muscle, tendon, ligament, cartilage or bone exposed. Stage 4: full-thickness loss with fascia, muscle, tendon, ligament, cartilage or bone exposed. Unstageable: wound base covered by slough or eschar. Deep tissue injury: persistent non-blanchable deep red, maroon or purple discolouration. [verified; US (NPIAP); Alberta Health uses the same four stages]
 
 **Reviewer verdict:** 
 
@@ -3122,6 +3175,13 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Shaky, sweaty, hungry | Very thirsty, passing much urine
 > Fast pulse, confusion | Tired, blurred vision
 > Often comes on fast | Often comes on slowly
+
+**Reference table**
+
+> Glasgow Coma Scale numbers: read from data/reference.json (keyNumbers: gcs-structure, gcs-descriptors, gcs-severity)
+> - Glasgow Coma Scale structure: Eye opening 1 to 4, verbal response 1 to 5, motor response 1 to 6. Total 3 (worst) to 15 (best). Document the parts, for example E3 V3 M5 = 11. [verified; General]
+> - GCS responses: Eyes: 4 spontaneous, 3 to sound or voice, 2 to pressure or pain, 1 none. Verbal: 5 oriented, 4 confused, 3 words, 2 sounds, 1 none. Motor: 6 obeys commands, 5 localises pain, 4 withdraws or normal flexion, 3 abnormal flexion, 2 extension, 1 none. [verified; General]
+> - GCS severity bands (head injury): Severe: 8 or less. Moderate: 9 to 12. Mild: 13 to 15. [secondary; General]
 
 **Reviewer verdict:** 
 
@@ -3512,6 +3572,17 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Cardiac arrest | Call for help; compressions first; defibrillator. Breathing matters more in children
 > Stroke: FAST (Face, Arms, Speech, Time) | Note the time last seen well; call for help; nothing by mouth
 > Seizure | Protect the head, time it, nothing in the mouth
+
+**Reference table**
+
+> CPR key numbers (US guidelines): read from data/reference.json (keyNumbers: cpr-rate, cpr-depth-adult, cpr-depth-child-infant, cpr-age-groups, cpr-ratio, cpr-advanced-airway, aed-pads) Note under the table: These are US (AHA 2025) numbers. Canadian guidance should be checked.
+> - Chest compression rate, all ages: 100 to 120 per minute [verified; US (AHA 2025); Canadian guidance not checked]
+> - Adult compression depth: At least 2 inches (about 5 cm, converted); do not exceed 2.4 inches (about 6 cm, converted) [verified; US (AHA 2025)]
+> - Child and infant compression depth: Child: about 2 inches, or at least one third of chest depth. Infant: about 1.5 inches, or at least one third of chest depth. [verified; US (AHA 2025)]
+> - Age groups used in CPR: Infant: younger than about 1 year (not newborn). Child: 1 year to puberty. Adult: puberty and beyond. [verified; US (AHA 2025)]
+> - Compression to breath ratio, no advanced airway: Adult, 1 or 2 rescuers: 30:2. Child or infant: 1 rescuer 30:2; 2 rescuers 15:2. [verified; US (AHA 2025)]
+> - With an advanced airway: Continuous compressions at 100 to 120 per minute. Adult: 1 breath every 6 seconds (10 per minute). Infant or child: 1 breath every 2 to 3 seconds (20 to 30 per minute). [verified; US (AHA 2025)]
+> - AED pad size: Adult pads for age 8 and older. Child pads if under 8 (adult pads if child pads are not available). [verified; US (AHA 2025)]
 
 **Reviewer verdict:** 
 

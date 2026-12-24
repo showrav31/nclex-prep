@@ -50,13 +50,41 @@ const lessonEnd = l => !reviewedOk(l) && l.needsReview && l.reviewKind !== "regi
 /* a part of a lesson that differs by province, territory or country (keyPoints[].regional, compareTable.regional) */
 const regionalPill = ` <span class="pill reg" title="This part differs by province, territory or country">regional</span>`;
 const lessonTable = tab => `<details class="item ldet"><summary><b>${esc(tab.title)}</b>${tab.regional ? regionalPill : ""}</summary><div class="ltabwrap"><table class="ltab"><thead><tr>${tab.columns.map(c => `<th>${fmt(c)}</th>`).join("")}</tr></thead><tbody>${tab.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>`;
-/* a table read live from data/reference.json (lesson.refTable = {title, source: "labs" | "vitals", ids?}): the numbers are never typed in a lesson */
+/* a table read live from data/reference.json (lesson.refTable = {title, source: "labs" | "vitals" | "keyNumbers", ids?, note?, layout?}): the numbers are never typed in a lesson.
+   lesson.refTable may be one such object or a list of them. */
 function refTableRows(rt) {
   if (rt.source === "labs") return { cols: ["Test", "Normal range"], rows: (REF.labs || []).filter(l => !rt.ids || rt.ids.includes(l.id)).map(l => [l.name, l.range]) };
   if (rt.source === "vitals") return { cols: ["Age", "Heart rate and breathing rate"], rows: (REF.vitals || []).map(v => [v.age, `HR ${v.hr} · RR ${v.rr}${v.more ? ` · ${v.more}` : ""}`]) };
   return null;
 }
-const lessonRefTable = rt => { const t = refTableRows(rt); return t && t.rows.length ? lessonTable({ title: rt.title, columns: t.cols, rows: t.rows }).replace("</table></div>", `</table></div><p class="note" style="margin:6px 0 0">Read from the reference data. Ranges differ a little between labs, books and countries.</p>`) : ""; };
+/* key numbers (data/reference.json "keyNumbers"): each value is shown with how sure we are, where it applies, and links to its sources */
+const KN_LABEL = { "verified": ["verified", "ok"], "verified-with-variation": ["verified, ranges vary", "var"], "verified-with-discrepancy": ["instructor to confirm", "ask"], "secondary": ["instructor to confirm", "ask"] };
+const knItem = id => ((REF.keyNumbers || {}).items || []).find(x => x.id === id);
+const knSource = id => ((REF.keyNumbers || {}).sources || []).find(x => x.id === id);
+const knHttps = u => /^https:\/\//.test(u || "");
+const knLinks = it => (it.sourceIds || []).map(knSource).filter(x => x && knHttps(x.url)).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>`);
+const knMeta = it => { const c = KN_LABEL[it.confidence] || ["instructor to confirm", "ask"], links = knLinks(it);
+  return `<div class="knm"><span class="pill kn kn-${c[1]}">${c[0]}</span> <span class="knr">${esc(it.region || "")}</span>${it.note ? `<div class="knn">${esc(it.note)}</div>` : ""}${links.length ? `<div class="kns">Sources: ${links.join(" · ")}</div>` : ""}</div>`; };
+const knAlberta = it => /^Alberta/.test(it.region || "") ? ` <span class="pill reg" title="This part differs by province, territory or country">regional: Alberta</span>` : "";
+/* a schedule written as "age: vaccines. age: vaccines." becomes rows; a sentence without a colon fills a whole row */
+function knScheduleRows(value) {
+  return value.replace(/\.$/, "").split(/\.\s+(?=[A-Z0-9])/).map(t => { const i = t.indexOf(": "); return i > 0 ? `<tr><td><b>${esc(t.slice(0, i))}</b></td><td>${esc(t.slice(i + 2))}</td></tr>` : `<tr><td colspan="2">${esc(t)}</td></tr>`; }).join("");
+}
+function lessonKeyNumbers(rt) {
+  const items = (rt.ids || []).map(knItem).filter(Boolean);
+  if (!items.length) return "";
+  const net = `<p class="note knnet">The source links need internet. The numbers on this page work offline.</p>`, note = rt.note ? `<p class="note knnote">${esc(rt.note)}</p>` : "";
+  if (rt.layout === "schedule") {
+    const it = items[0], src = knSource((it.sourceIds || [])[0]), host = src && knHttps(src.url) ? new URL(src.url).hostname.replace(/^www\./, "") : "";
+    return `<details class="item ldet knd"><summary><b>${esc(rt.title)}</b>${knAlberta(it)}</summary><div class="ltabwrap"><p class="knh"><b>${esc(it.label)}</b></p><table class="ltab kn"><thead><tr><th>Age</th><th>Vaccines</th></tr></thead><tbody>${knScheduleRows(it.value)}</tbody></table>${knMeta(it)}</div>${src && host ? `<p class="note">Schedules change. Check the current one on <a href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(host)}</a>.</p>` : ""}${net}${note}</details>`;
+  }
+  return `<details class="item ldet knd"><summary><b>${esc(rt.title)}</b>${items.some(knAlberta) ? knAlberta(items.find(knAlberta)) : ""}</summary><div class="ltabwrap"><table class="ltab kn"><thead><tr><th>What</th><th>Number</th></tr></thead><tbody>${items.map(it => `<tr><td><b>${esc(it.label)}</b></td><td>${esc(it.value)}${knMeta(it)}</td></tr>`).join("")}</tbody></table></div>${note}${net}</details>`;
+}
+const lessonRefTable = rt => {
+  if (rt.source === "keyNumbers") return lessonKeyNumbers(rt);
+  const t = refTableRows(rt); return t && t.rows.length ? lessonTable({ title: rt.title, columns: t.cols, rows: t.rows }).replace("</table></div>", `</table></div><p class="note" style="margin:6px 0 0">Read from the reference data. Ranges differ a little between labs, books and countries.</p>`) : "";
+};
+const lessonRefTables = l => [].concat(l.refTable || []).map(lessonRefTable).join("");
 const lessonBullets = kps => `<ul class="lkp">${kps.map(k => `<li>${fmt(k.text)}${k.regional ? regionalPill : ""}</li>`).join("")}</ul>`;
 /* one collapsed section of a sectioned lesson */
 const lessonSection = x => `<details class="item ldet lsec"><summary><b>${esc(x.title)}</b></summary><div class="lsecbody"><p class="lsum">${fmt(x.summary)}</p>${lessonBullets(x.keyPoints)}${x.priorityRule ? `<div class="lprio"><b>What comes first?</b> ${fmt(x.priorityRule)}</div>` : ""}${x.trap ? `<div class="ltrap"><b>Common trap.</b> ${fmt(x.trap)}</div>` : ""}${x.compareTable ? lessonTable(x.compareTable) : ""}</div></details>`;
@@ -69,7 +97,7 @@ function lessonHtml(l) {
     ${l.mnemonic ? `<div class="lmn"><b>${esc(l.mnemonic.name)}</b> ${fmt(l.mnemonic.text)}</div>` : ""}
     ${(l.traps || []).length ? `<details class="item ldet"><summary><b>Common traps (${l.traps.length})</b></summary><ul class="lkp">${l.traps.map(t => `<li>${fmt(t)}</li>`).join("")}</ul></details>` : ""}
     ${l.compareTable ? lessonTable(l.compareTable) : ""}
-    ${l.refTable ? lessonRefTable(l.refTable) : ""}
+    ${lessonRefTables(l)}
     ${l.canadaNote ? `<div class="lcan"><span class="pill">regional</span> <b>Canada note.</b> ${fmt(l.canadaNote.text)}</div>` : ""}
     ${lessonEnd(l)}
     <div class="repbar"><button type="button" class="linkbtn" onclick="reportLesson('${esc(l.id)}')">⚑ ${isReported(l.id) ? "Report another problem" : "Report a problem with this lesson"}</button></div>`;

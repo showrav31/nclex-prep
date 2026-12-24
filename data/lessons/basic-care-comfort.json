@@ -230,6 +230,13 @@
      "trap": "Letting traction weights rest on the floor or the bed, or removing them without an order."
     }
    ],
+   "refTable": {
+    "title": "Pressure injury stages",
+    "source": "keyNumbers",
+    "ids": [
+     "pressure-injury-stages"
+    ]
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson on basic care: please check the facts and the wording."

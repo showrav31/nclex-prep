@@ -140,6 +140,7 @@ function build() {
 // ---- quick lessons: review/lesson-review.csv and .md (same reviewer verdict / comments columns; tests/import-review.js reads the CSV)
 function buildLessons() {
   const syl = JSON.parse(fs.readFileSync(path.join(root, "data/syllabus.json"), "utf8"));
+  const REFJ = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8"));
   const catName = {}, topicName = {}, order = {};
   syl.categories.forEach((c, ci) => { catName[c.id] = c.name; c.topics.forEach((t, ti) => { topicName[t.id] = t.name; order[t.id] = ci * 100 + ti; }); });
   const dir = path.join(root, "data/lessons"), rows = [];
@@ -155,7 +156,7 @@ function buildLessons() {
         priority: plain(l.priorityRule || ""),
         traps: (l.traps || []).map((t, i) => `${i + 1}. ${plain(t)}`).join("\n"),
         mnemonic: l.mnemonic ? `${plain(l.mnemonic.name)}: ${plain(l.mnemonic.text)}` : "",
-        refTable: l.refTable ? `${plain(l.refTable.title)}: read from data/reference.json (${l.refTable.source}${l.refTable.ids ? ": " + l.refTable.ids.join(", ") : ""})` : "",
+        refTable: [].concat(l.refTable || []).map(rt => `${plain(rt.title)}: read from data/reference.json (${rt.source}${rt.ids ? ": " + rt.ids.join(", ") : ""})${rt.note ? " Note under the table: " + plain(rt.note) : ""}` + (rt.source === "keyNumbers" ? (rt.ids || []).map(id => { const it = (REFJ.keyNumbers.items || []).find(x => x.id === id); return it ? `\n- ${plain(it.label)}: ${plain(it.value)} [${it.confidence}; ${plain(it.region)}]` : ""; }).join("") : "")).join("\n"),
         table: tab ? `${plain(tab.title)}${tab.regional ? " [regional]" : ""}\n${tab.columns.map(plain).join(" | ")}\n${tab.rows.map(r => r.map(plain).join(" | ")).join("\n")}` : "",
         canada: l.canadaNote ? plain(l.canadaNote.text) + " [regional]" : "",
         review: l.needsReview ? (l.reviewKind === "clinical" ? "Clinical check (real doubt about the clinical answer)" : "Regional (NCLEX model: provincial rules may differ)") : "",
