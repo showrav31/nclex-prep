@@ -6085,7 +6085,7 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 **Rationale**
 
-> The type of precautions depends on how the organism spreads. Airborne organisms (tuberculosis, measles, chickenpox) stay in the air. Droplet organisms (pertussis, mumps, many respiratory viruses) travel only a short distance. Contact organisms (MRSA, C. difficile) spread by touch. Some infections need more than one type.
+> The type of precautions depends on how the organism spreads. Airborne organisms (tuberculosis, measles) stay in the air. Droplet organisms (pertussis, mumps, many respiratory viruses) travel only a short distance. Contact organisms (MRSA, C. difficile) spread by touch. Some infections need more than one type: chickenpox (varicella) and disseminated shingles need both airborne and contact precautions.
 
 **Why each choice**
 
@@ -6294,7 +6294,7 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 **Rationale**
 
-> TB, measles and varicella are airborne: fit-tested N95 and a negative-pressure (AIIR) room. The client wears a surgical mask when outside the room.
+> TB and measles need airborne precautions: fit-tested N95 and a negative-pressure (AIIR) room. A client with TB wears a surgical mask when outside the room. Varicella (chickenpox) needs airborne and contact precautions.
 
 **Reviewer verdict:** 
 

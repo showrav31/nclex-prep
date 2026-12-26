@@ -840,7 +840,9 @@
      "cpr-advanced-airway",
      "aed-pads"
     ],
-    "note": "These are US (AHA 2025) numbers. Canadian guidance should be checked."
+    "under": [
+     "cpr-canada"
+    ]
    },
    "needsReview": true,
    "reviewKind": "clinical",

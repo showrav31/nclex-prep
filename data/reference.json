@@ -163,7 +163,7 @@
   {
    "id": "iso-droplet",
    "type": "Droplet",
-   "examples": "Influenza, pertussis, meningitis",
+   "examples": "Influenza, pertussis, suspected bacterial meningitis",
    "ppe": "Surgical mask, private room"
   },
   {
@@ -271,11 +271,12 @@
  "vitalsNote": "Typical resting ranges. Children's ranges differ a little between textbooks: learn the ones in your course textbook.",
  "keyNumbers": {
   "meta": {
-   "title": "Key numbers for NCLEX-RN lessons: verified set 1",
+   "title": "Key numbers for NCLEX-RN lessons: verified sets 1 and 2",
    "lastVerified": "2026-12-24",
    "confidenceKey": {
     "verified": "confirmed on official or well-established sources",
     "verified-with-variation": "confirmed, but sources or labs differ slightly; teach the stated version and tell the student ranges vary",
+    "partly-verified": "part confirmed; see devNote",
     "verified-with-discrepancy": "sources disagree; teach the stated version and have the instructor confirm",
     "secondary": "only a secondary source found; confirm with the instructor"
    },
@@ -308,7 +309,7 @@
      "aha-stepbystep-ucdavis"
     ],
     "confidence": "verified",
-    "note": "Centimetre values are my conversion of the inch figures; the sources give inches."
+    "studentNote": "Centimetres are converted from inches."
    },
    {
     "id": "cpr-depth-child-infant",
@@ -377,7 +378,7 @@
      "aha-stepbystep-ucdavis"
     ],
     "confidence": "verified",
-    "note": "From an institutional summary of the 2025 guidelines, not the guideline text itself."
+    "devNote": "From an institutional summary of the 2025 guidelines, not the guideline text."
    },
    {
     "id": "apgar-structure",
@@ -413,14 +414,15 @@
      "ante-intra-postpartum-and-newborn-care"
     ],
     "label": "Apgar scoring: two of the five signs",
-    "value": "Heart rate: absent = 0; under 100 per minute = 1; over 100 per minute = 2. Respiratory effort: absent = 0; weak or irregular = 1; strong cry = 2.",
+    "value": "Heart rate: absent = 0; under 100 per minute = 1; 100 or more per minute = 2. Respiratory effort: absent = 0; weak or irregular = 1; strong cry = 2.",
     "region": "General",
     "sourceIds": [
      "apgar-msd",
      "apgar-statpearls"
     ],
-    "confidence": "verified",
-    "note": "Colour, muscle tone and reflex scoring rows were NOT checked yet; do not teach them until verified."
+    "confidence": "verified-with-variation",
+    "studentNote": "Some books write 'over 100' for a score of 2. A heart rate of exactly 100 scores 2.",
+    "devNote": "MSD table prints '>100'. Standard teaching scores 100 as 2. The colour, tone and reflex rows are not verified yet, so they stay out of the app."
    },
    {
     "id": "apgar-expanded",
@@ -428,14 +430,15 @@
      "ante-intra-postpartum-and-newborn-care"
     ],
     "label": "Repeat Apgar scoring",
-    "value": "If the 5-minute score is below 7 (ACOG/AAP), repeat scoring every 5 minutes. One source writes this as 7 or below.",
+    "value": "If the 5-minute score is below 7 (ACOG/AAP), repeat scoring every 5 minutes. Some older books write this as 7 or below.",
     "region": "US (ACOG/AAP)",
     "sourceIds": [
      "apgar-statpearls",
      "apgar-openstax"
     ],
     "confidence": "verified-with-discrepancy",
-    "note": "Sources differ on '7 or below' versus 'below 7'. Teach 'below 7' and have the instructor confirm."
+    "studentNote": "Books differ on the exact cut-off. Your instructor will confirm.",
+    "devNote": "The current StatPearls text (updated Jan 2026) says less than 7, matching ACOG/AAP. An older source said 7 or below. Kept as discrepancy until the instructor confirms."
    },
    {
     "id": "pregnancy-length",
@@ -504,7 +507,8 @@
      "gcs-severity"
     ],
     "confidence": "secondary",
-    "note": "Only a secondary source was found; confirm with the instructor."
+    "studentNote": "Instructor to confirm these bands.",
+    "devNote": "Only a secondary source found."
    },
    {
     "id": "pressure-injury-stages",
@@ -536,7 +540,7 @@
      "lithium-southtees"
     ],
     "confidence": "verified-with-variation",
-    "note": "Teach: use the lab's printed range and the prescriber's target."
+    "studentNote": "Labs differ. Use the range printed by your lab and the prescriber's target."
    },
    {
     "id": "lithium-timing",
@@ -558,14 +562,15 @@
      "developmental-stages-and-transitions"
     ],
     "label": "Piaget stages",
-    "value": "Sensorimotor: birth to about 2 years. Preoperational: about 2 to 7 years. Concrete operations: about 7 to 11 years. Formal operations: about 12 years and older.",
+    "value": "Sensorimotor: birth to about 2 years. Preoperational: about 2 to 7 years. Concrete operations: about 7 to 11 years. Formal operations: about 11 or 12 years and older.",
     "region": "General (ages are approximate)",
     "sourceIds": [
      "piaget-fscj",
      "piaget-lumen"
     ],
     "confidence": "verified-with-variation",
-    "note": "One text ends preoperational at 6; teach 'about 2 to 7'."
+    "studentNote": "Ages are approximate and books differ by about a year.",
+    "devNote": "Sources start formal operations at 11 or 12. tests/reference-ranges.js must use the same wording."
    },
    {
     "id": "inr-targets",
@@ -579,10 +584,10 @@
     "region": "General (guidelines vary by valve type)",
     "sourceIds": [
      "inr-pmc1305837",
-     "inr-hawaii",
      "inr-valve-pmc3699194"
     ],
-    "confidence": "verified-with-variation"
+    "confidence": "verified-with-variation",
+    "studentNote": "The prescriber sets the exact target."
    },
    {
     "id": "ab-immunization-schedule",
@@ -600,7 +605,111 @@
      "calgary-guide"
     ],
     "confidence": "verified",
-    "note": "Always show with the effective date and the link, because the schedule changes. Read live from data, never typed into a lesson."
+    "studentNote": "The schedule changes. Check alberta.ca for the current one.",
+    "devNote": "Read live from data; never type into a lesson."
+   },
+   {
+    "id": "erikson-ages",
+    "lessonIds": [
+     "developmental-stages-and-transitions"
+    ],
+    "label": "Erikson's eight stages, typical ages",
+    "value": "Trust vs mistrust: infancy, birth to about 1 year (some books to 18 months). Autonomy vs shame and doubt: toddler, about 1 to 3 years. Initiative vs guilt: preschool, about 3 to 6 years. Industry vs inferiority: school age, about 6 to 12 years. Identity vs role confusion: adolescence, about 12 to 18 years. Intimacy vs isolation: young adult, about 18 to 40 years. Generativity vs stagnation: middle adult, about 40 to 65 years. Integrity vs despair: older adult, about 65 years and older.",
+    "region": "General (ages are approximate)",
+    "sourceIds": [
+     "erikson-cnm",
+     "erikson-arcc",
+     "erikson-ncbi",
+     "erikson-ecampus"
+    ],
+    "confidence": "verified-with-variation",
+    "studentNote": "Ages are approximate. Books differ by a year or two, and Erikson himself did not fix exact ages. Learn the order and the task of each stage.",
+    "devNote": "Sources vary: trust 0-1 or to 18 months; industry 5-12, 6-11 or 7-11; intimacy 18/19/20 to 29/39/40. The stated values are the common middle."
+   },
+   {
+    "id": "trimesters",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Trimesters by weeks of pregnancy",
+    "value": "First trimester: from the first day of the last period to 13 weeks 6 days. Second trimester: 14 weeks 0 days to 27 weeks 6 days. Third trimester: 28 weeks 0 days until birth.",
+    "region": "General (ACOG-style definition)",
+    "sourceIds": [
+     "trimester-msd",
+     "trimester-perinatology"
+    ],
+    "confidence": "verified-with-variation",
+    "studentNote": "Some books start the second trimester at week 13. Your instructor's book may differ by a few days.",
+    "devNote": "Cedars-Sinai lists an older 42-week method (0-12, 13-27, 28-42). Not used."
+   },
+   {
+    "id": "term-definitions",
+    "lessonIds": [
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Term definitions by gestational age",
+    "value": "Early term: 37 weeks to 38 weeks 6 days. Full term: 39 weeks to 40 weeks 6 days. Late term: 41 weeks to 41 weeks 6 days. Postterm: after 42 weeks.",
+    "region": "General",
+    "sourceIds": [
+     "term-cedars"
+    ],
+    "confidence": "verified",
+    "devNote": "Single institutional source. Preterm (before 37 weeks) was not in the source text; confirm before teaching a number for it."
+   },
+   {
+    "id": "infant-birth-weight",
+    "lessonIds": [
+     "developmental-stages-and-transitions",
+     "ante-intra-postpartum-and-newborn-care"
+    ],
+    "label": "Infant weight pattern",
+    "value": "Newborns lose about 5 to 8 percent of birth weight in the first few days and regain it by about 10 to 14 days. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months.",
+    "region": "General; Canadian sources agree",
+    "sourceIds": [
+     "weight-aboutkids",
+     "weight-msd",
+     "weight-healthlinkbc",
+     "weight-mayo"
+    ],
+    "confidence": "verified-with-variation",
+    "studentNote": "Books say doubling happens between 4 and 6 months. Babies grow at their own pace."
+   },
+   {
+    "id": "aptt-heparin",
+    "lessonIds": [
+     "laboratory-values",
+     "medication-administration",
+     "expected-actions-outcomes"
+    ],
+    "label": "Heparin and the aPTT target",
+    "value": "Many textbooks teach a target of 1.5 to 2.5 times the control (or mean normal) aPTT. Labs now often set the target range to match an anti-Xa level of 0.3 to 0.7 units/mL, because aPTT results vary by lab and reagent. Use the target range your lab and protocol give.",
+    "region": "General; lab- and protocol-specific",
+    "sourceIds": [
+     "aptt-pubmed2006",
+     "aptt-utmb",
+     "aptt-uiowa",
+     "aptt-ccjm"
+    ],
+    "confidence": "verified-with-variation",
+    "studentNote": "Check the target range your lab and hospital use. It is set by protocol.",
+    "devNote": "Some protocols quote 2 to 2.5 times control for VTE, or a fixed range in seconds. Do not type a seconds range into a lesson."
+   },
+   {
+    "id": "cpr-canada",
+    "lessonIds": [
+     "medical-emergencies"
+    ],
+    "label": "CPR in Canada",
+    "value": "Heart & Stroke is the guidelines-setting body for Canada and publishes a Canadian edition of the 2025 AHA guidelines, with Canadian changes marked by an asterisk. Earlier Canadian guidance also gave 100 to 120 compressions per minute and an adult depth of at least 5 cm but not more than 6 cm. The Canadian Paediatric Society describes pediatric depth as at least one third of chest depth, about 4 cm in infants and 5 cm in children.",
+    "region": "Canada",
+    "sourceIds": [
+     "hs-2025",
+     "hs-2017",
+     "cps-peds"
+    ],
+    "confidence": "partly-verified",
+    "studentNote": "Use Canadian course material if it differs from these US numbers.",
+    "devNote": "I confirmed the Canadian edition exists but did not read its asterisked changes. CPS and 2017 pages are older; check the 2025 Canadian edition before treating the pediatric centimetre values as current."
    }
   ],
   "sources": [
@@ -631,7 +740,7 @@
    {
     "id": "apgar-statpearls",
     "title": "StatPearls / NCBI Bookshelf: Apgar Score",
-    "url": "https://ncbi.nlm.nih.gov/books/NBK470569",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470569/",
     "type": "reference"
    },
    {
@@ -737,12 +846,6 @@
     "type": "reference"
    },
    {
-    "id": "inr-hawaii",
-    "title": "Monitoring anticoagulants handout (University of Hawaii)",
-    "url": "https://laulima.hawaii.edu/access/content/user/abeale/PHRM203/Handouts/Monitoring%20Anticoagulants.pdf",
-    "type": "university"
-   },
-   {
     "id": "inr-valve-pmc3699194",
     "title": "INR by valve type, guideline comparison (PMC3699194)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3699194/table/T4",
@@ -771,6 +874,114 @@
     "title": "University of Calgary guide: AHS childhood immunization schedule",
     "url": "https://calgaryguide.ucalgary.ca/search/Childhood-Immunization-Schedule",
     "type": "university"
+   },
+   {
+    "id": "erikson-cnm",
+    "title": "Erikson stages with ages (CNM text, 0-1, 1-3, 12-18 and adult stages)",
+    "url": "https://mytext.cnm.edu/?p=12075",
+    "type": "textbook"
+   },
+   {
+    "id": "erikson-arcc",
+    "title": "Erikson's psychosocial stages table, Lifespan Development (Lumen/ARCC)",
+    "url": "https://pressbooks.pub/arccversionlumen/?p=381",
+    "type": "textbook"
+   },
+   {
+    "id": "erikson-ncbi",
+    "title": "StatPearls/NCBI: Erikson's stages (Erikson did not fix exact ages)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK556096/",
+    "type": "reference"
+   },
+   {
+    "id": "erikson-ecampus",
+    "title": "eCampusOntario: Psychosocial theory, ages by stage",
+    "url": "https://ecampusontario.pressbooks.pub/alwaysdeveloping/?p=77",
+    "type": "textbook"
+   },
+   {
+    "id": "trimester-msd",
+    "title": "MSD Manual: pregnancy week by week (trimester limits)",
+    "url": "https://msdmanuals.com/home/multimedia/table/pregnancy-week-by-week",
+    "type": "reference"
+   },
+   {
+    "id": "trimester-perinatology",
+    "title": "Perinatology.com: when does each trimester begin",
+    "url": "https://perinatology.com/Q&A/When%20does%20each%20trimester%20begin.htm",
+    "type": "reference"
+   },
+   {
+    "id": "term-cedars",
+    "title": "Cedars-Sinai: pregnancy overview (term definitions)",
+    "url": "https://www.cedars-sinai.org/health-topics/pregnancy-overview",
+    "type": "institutional"
+   },
+   {
+    "id": "weight-aboutkids",
+    "title": "AboutKidsHealth (SickKids): growth in the first year",
+    "url": "https://aboutkidshealth.ca/growth-in-the-first-year",
+    "type": "official-canadian"
+   },
+   {
+    "id": "weight-msd",
+    "title": "MSD Manual (home): physical growth of infants and children",
+    "url": "https://msdmanuals.com/home/children-s-health-issues/growth-and-development/physical-growth-of-infants-and-children",
+    "type": "reference"
+   },
+   {
+    "id": "weight-healthlinkbc",
+    "title": "HealthLink BC: infant growth",
+    "url": "https://www.healthlinkbc.ca/node/7180",
+    "type": "official-canadian"
+   },
+   {
+    "id": "weight-mayo",
+    "title": "Mayo Clinic Care Network: infant growth",
+    "url": "https://mymlc.com/health-information/faqs/i/infant-growth-whats-normal",
+    "type": "reference"
+   },
+   {
+    "id": "aptt-pubmed2006",
+    "title": "Thromb Haemost 2006: monitoring unfractionated heparin with the aPTT",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17080209/",
+    "type": "journal"
+   },
+   {
+    "id": "aptt-utmb",
+    "title": "UTMB: laboratory monitoring of heparin therapy",
+    "url": "https://m.utmb.edu/LSG/Pages/Heparin_Therapy.aspx",
+    "type": "university"
+   },
+   {
+    "id": "aptt-uiowa",
+    "title": "University of Iowa pathology handbook: heparin therapy",
+    "url": "https://www.healthcare.uiowa.edu/path_handbook/Appendix/Heme/HEPARIN_THERAPY.html",
+    "type": "university"
+   },
+   {
+    "id": "aptt-ccjm",
+    "title": "Cleveland Clinic Journal of Medicine 2019: anti-Xa and aPTT monitoring",
+    "url": "https://www.ccjm.org/content/ccjom/86/6/417.full-text.pdf",
+    "type": "journal"
+   },
+   {
+    "id": "hs-2025",
+    "title": "Heart & Stroke: Highlights of the 2025 AHA Guidelines, Canadian edition",
+    "url": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025",
+    "type": "official-canadian"
+   },
+   {
+    "id": "hs-2017",
+    "title": "Heart and Stroke Foundation 2017 highlights (rate 100-120, depth at least 5 cm, not over 6 cm)",
+    "url": "https://www.heartandstroke.ca/-/media/pdf-files/canada/cpr-2017/resus-pdf-highlights-at-a-glanceen.ashx",
+    "type": "official-canadian"
+   },
+   {
+    "id": "cps-peds",
+    "title": "Canadian Paediatric Society: paediatric basic and advanced life support",
+    "url": "https://cps.ca/en/documents/position/paediatric-basic-advanced-life-support",
+    "type": "official-canadian"
    }
   ]
  }
