@@ -208,6 +208,14 @@
      "ids": [
       "inr-targets"
      ]
+    },
+    {
+     "title": "Heparin and the aPTT target",
+     "source": "keyNumbers",
+     "ids": [
+      "aptt-heparin"
+     ],
+     "layout": "list"
     }
    ]
   },

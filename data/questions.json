@@ -148,7 +148,7 @@
    "answer": [
     2
    ],
-   "rationale": "TB, measles and varicella are <b>airborne</b>: fit-tested N95 and a negative-pressure (AIIR) room. The client wears a surgical mask when outside the room."
+   "rationale": "TB and measles need <b>airborne</b> precautions: fit-tested N95 and a negative-pressure (AIIR) room. A client with TB wears a surgical mask when outside the room. Varicella (chickenpox) needs <b>airborne and contact</b> precautions."
   },
   {
    "id": "q-health-infant-weight",

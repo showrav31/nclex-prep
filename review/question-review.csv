@@ -1501,7 +1501,7 @@ Rows:
 3. It is spread by touching the client, the wound drainage or objects in the room. Staff wear a gown and gloves when they enter.
 4. The virus stays in the air for a long time after the client has left a room, so airborne precautions are used. Only staff who are immune should care for the client.
 5. The spores spread on hands, equipment and surfaces. The client has contact (enteric) precautions with a gown and gloves, a private room with a toilet, and hand washing with soap and water.
-6. The virus spreads by respiratory droplets, so a surgical mask is worn when close to the client.","The type of precautions depends on how the organism spreads. Airborne organisms (tuberculosis, measles, chickenpox) stay in the air. Droplet organisms (pertussis, mumps, many respiratory viruses) travel only a short distance. Contact organisms (MRSA, C. difficile) spread by touch. Some infections need more than one type.","","","","",""
+6. The virus spreads by respiratory droplets, so a surgical mask is worn when close to the client.","The type of precautions depends on how the organism spreads. Airborne organisms (tuberculosis, measles) stay in the air. Droplet organisms (pertussis, mumps, many respiratory viruses) travel only a short distance. Contact organisms (MRSA, C. difficile) spread by touch. Some infections need more than one type: chickenpox (varicella) and disseminated shingles need both airborne and contact precautions.","","","","",""
 "q-safe-prec-03","Safety and Infection Prevention and Control","Standard Precautions/Transmission-Based Precautions/Surgical Asepsis","dragdrop order","A nurse is teaching a nursing student how to put on personal protective equipment (PPE) before going into the room of a client on droplet and contact precautions. Place the steps in the correct order.","Shown in this (mixed) order:
 1. Put on the mask and mould it to the nose and the face.
 2. Perform hand hygiene.
@@ -1554,7 +1554,7 @@ D. Gloves alone are enough","A","","C. difficile spores are not killed by alcoho
 "q-safety-tb-precautions","Safety and Infection Prevention and Control","Standard Precautions/Transmission-Based Precautions/Surgical Asepsis","mcq","A client with suspected pulmonary tuberculosis is admitted. Which precautions should the nurse implement?","A. Droplet: surgical mask
 B. Contact: gown and gloves
 C. Airborne: N95 respirator and negative-pressure room
-D. Standard precautions only","C","","TB, measles and varicella are airborne: fit-tested N95 and a negative-pressure (AIIR) room. The client wears a surgical mask when outside the room.","","","","",""
+D. Standard precautions only","C","","TB and measles need airborne precautions: fit-tested N95 and a negative-pressure (AIIR) room. A client with TB wears a surgical mask when outside the room. Varicella (chickenpox) needs airborne and contact precautions.","","","","",""
 "q-safe-restr-02","Safety and Infection Prevention and Control","Use of Restraints/Safety Devices","sata","A client is in soft wrist restraints, ordered to protect an IV line. Which actions are correct? Select all that apply.","A. Leave the client flat on the back so that the client cannot get up.
 B. Document the reason, the less restrictive measures tried, the order, the checks and the client's response.
 C. Remove the restraint at regular intervals as the policy says, to move the limbs through their range of motion and to offer toileting, fluids and food.

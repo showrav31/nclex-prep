@@ -9,7 +9,9 @@
    "verified-with-discrepancy": "sources disagree; teach the stated version and have the instructor confirm",
    "secondary": "only a secondary source found; confirm with the instructor"
   },
-  "disclaimer": "US (AHA, ACOG, NPIAP) values are not automatically the Canadian rule. Where Canadian or Alberta guidance was checked it is marked. Instructor must still review."
+  "disclaimer": "US (AHA, ACOG, NPIAP) values are not automatically the Canadian rule. Where Canadian or Alberta guidance was checked it is marked. Instructor must still review.",
+  "revision": 2,
+  "fields": "studentNote is shown to students under the value. devNote is for developers and must never be shown in the app."
  },
  "items": [
   {
@@ -38,7 +40,7 @@
     "aha-stepbystep-ucdavis"
    ],
    "confidence": "verified",
-   "note": "Centimetre values are my conversion of the inch figures; the sources give inches."
+   "studentNote": "Centimetres are converted from inches."
   },
   {
    "id": "cpr-depth-child-infant",
@@ -107,7 +109,7 @@
     "aha-stepbystep-ucdavis"
    ],
    "confidence": "verified",
-   "note": "From an institutional summary of the 2025 guidelines, not the guideline text itself."
+   "devNote": "From an institutional summary of the 2025 guidelines, not the guideline text."
   },
   {
    "id": "apgar-structure",
@@ -143,14 +145,15 @@
     "ante-intra-postpartum-and-newborn-care"
    ],
    "label": "Apgar scoring: two of the five signs",
-   "value": "Heart rate: absent = 0; under 100 per minute = 1; over 100 per minute = 2. Respiratory effort: absent = 0; weak or irregular = 1; strong cry = 2.",
+   "value": "Heart rate: absent = 0; under 100 per minute = 1; 100 or more per minute = 2. Respiratory effort: absent = 0; weak or irregular = 1; strong cry = 2.",
    "region": "General",
    "sourceIds": [
     "apgar-msd",
     "apgar-statpearls"
    ],
-   "confidence": "verified",
-   "note": "Colour, muscle tone and reflex scoring rows were NOT checked yet; do not teach them until verified."
+   "confidence": "verified-with-variation",
+   "studentNote": "Some books write 'over 100' for a score of 2. A heart rate of exactly 100 scores 2.",
+   "devNote": "MSD table prints '>100'. Standard teaching scores 100 as 2. The colour, tone and reflex rows are not verified yet, so they stay out of the app."
   },
   {
    "id": "apgar-expanded",
@@ -158,14 +161,15 @@
     "ante-intra-postpartum-and-newborn-care"
    ],
    "label": "Repeat Apgar scoring",
-   "value": "If the 5-minute score is below 7 (ACOG/AAP), repeat scoring every 5 minutes. One source writes this as 7 or below.",
+   "value": "If the 5-minute score is below 7 (ACOG/AAP), repeat scoring every 5 minutes. Some older books write this as 7 or below.",
    "region": "US (ACOG/AAP)",
    "sourceIds": [
     "apgar-statpearls",
     "apgar-openstax"
    ],
    "confidence": "verified-with-discrepancy",
-   "note": "Sources differ on '7 or below' versus 'below 7'. Teach 'below 7' and have the instructor confirm."
+   "studentNote": "Books differ on the exact cut-off. Your instructor will confirm.",
+   "devNote": "The current StatPearls text (updated Jan 2026) says less than 7, matching ACOG/AAP. An older source said 7 or below. Kept as discrepancy until the instructor confirms."
   },
   {
    "id": "pregnancy-length",
@@ -234,7 +238,8 @@
     "gcs-severity"
    ],
    "confidence": "secondary",
-   "note": "Only a secondary source was found; confirm with the instructor."
+   "studentNote": "Instructor to confirm these bands.",
+   "devNote": "Only a secondary source found."
   },
   {
    "id": "pressure-injury-stages",
@@ -266,7 +271,7 @@
     "lithium-southtees"
    ],
    "confidence": "verified-with-variation",
-   "note": "Teach: use the lab's printed range and the prescriber's target."
+   "studentNote": "Labs differ. Use the range printed by your lab and the prescriber's target."
   },
   {
    "id": "lithium-timing",
@@ -288,14 +293,15 @@
     "developmental-stages-and-transitions"
    ],
    "label": "Piaget stages",
-   "value": "Sensorimotor: birth to about 2 years. Preoperational: about 2 to 7 years. Concrete operations: about 7 to 11 years. Formal operations: about 12 years and older.",
+   "value": "Sensorimotor: birth to about 2 years. Preoperational: about 2 to 7 years. Concrete operations: about 7 to 11 years. Formal operations: about 11 or 12 years and older.",
    "region": "General (ages are approximate)",
    "sourceIds": [
     "piaget-fscj",
     "piaget-lumen"
    ],
    "confidence": "verified-with-variation",
-   "note": "One text ends preoperational at 6; teach 'about 2 to 7'."
+   "studentNote": "Ages are approximate and books differ by about a year.",
+   "devNote": "Sources start formal operations at 11 or 12. tests/reference-ranges.js must use the same wording."
   },
   {
    "id": "inr-targets",
@@ -309,10 +315,10 @@
    "region": "General (guidelines vary by valve type)",
    "sourceIds": [
     "inr-pmc1305837",
-    "inr-hawaii",
     "inr-valve-pmc3699194"
    ],
-   "confidence": "verified-with-variation"
+   "confidence": "verified-with-variation",
+   "studentNote": "The prescriber sets the exact target."
   },
   {
    "id": "ab-immunization-schedule",
@@ -330,33 +336,11 @@
     "calgary-guide"
    ],
    "confidence": "verified",
-   "note": "Always show with the effective date and the link, because the schedule changes. Read live from data, never typed into a lesson."
+   "studentNote": "The schedule changes. Check alberta.ca for the current one.",
+   "devNote": "Read live from data; never type into a lesson."
   }
  ],
  "pendingVerification": [
-  {
-   "lessonIds": [
-    "developmental-stages-and-transitions"
-   ],
-   "items": [
-    "Erikson stage ages",
-    "developmental milestones by age (CDC checklists)",
-    "birth weight doubling and tripling"
-   ],
-   "plan": "I will verify next from CDC, AAP and the Canadian Paediatric Society."
-  },
-  {
-   "lessonIds": [
-    "ante-intra-postpartum-and-newborn-care"
-   ],
-   "items": [
-    "trimester week ranges",
-    "Apgar muscle tone, reflex and colour scoring rows",
-    "labour stages",
-    "fundal height and postpartum bleeding limits"
-   ],
-   "plan": "Verify from ACOG and SOGC."
-  },
   {
    "lessonIds": [
     "laboratory-values",
@@ -416,6 +400,20 @@
     "IV potassium rate and concentration limits"
    ],
    "plan": "Facility policy; teach the safety rule (never IV push, use a pump, dilute) without typing rates."
+  },
+  {
+   "lessonIds": [
+    "laboratory-values",
+    "hemodynamics",
+    "changes-abnormalities-in-vital-signs"
+   ],
+   "items": [
+    "bradycardia and tachycardia cut-offs by age",
+    "fever cut-off",
+    "oxygen saturation action level",
+    "digoxin and beta-blocker hold parameters"
+   ],
+   "plan": "Verify next; many are protocol-specific."
   }
  ],
  "teachInWordsOnly_followPolicy": [
@@ -457,7 +455,7 @@
   {
    "id": "apgar-statpearls",
    "title": "StatPearls / NCBI Bookshelf: Apgar Score",
-   "url": "https://ncbi.nlm.nih.gov/books/NBK470569",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470569/",
    "type": "reference"
   },
   {
@@ -561,12 +559,6 @@
    "title": "Recommended therapeutic INR ranges for oral anticoagulants (PMC1305837)",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1305837/",
    "type": "reference"
-  },
-  {
-   "id": "inr-hawaii",
-   "title": "Monitoring anticoagulants handout (University of Hawaii)",
-   "url": "https://laulima.hawaii.edu/access/content/user/abeale/PHRM203/Handouts/Monitoring%20Anticoagulants.pdf",
-   "type": "university"
   },
   {
    "id": "inr-valve-pmc3699194",

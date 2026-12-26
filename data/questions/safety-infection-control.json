@@ -509,7 +509,7 @@
      "why": "The virus spreads by respiratory droplets, so a surgical mask is worn when close to the client."
     }
    ],
-   "rationale": "The type of precautions depends on how the organism spreads. Airborne organisms (tuberculosis, measles, chickenpox) stay in the air. Droplet organisms (pertussis, mumps, many respiratory viruses) travel only a short distance. Contact organisms (MRSA, C. difficile) spread by touch. Some infections need more than one type.",
+   "rationale": "The type of precautions depends on how the organism spreads. Airborne organisms (tuberculosis, measles) stay in the air. Droplet organisms (pertussis, mumps, many respiratory viruses) travel only a short distance. Contact organisms (MRSA, C. difficile) spread by touch. Some infections need more than one type: chickenpox (varicella) and disseminated shingles need both airborne and contact precautions.",
    "needsReview": false
   },
   {

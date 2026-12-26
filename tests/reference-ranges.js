@@ -43,7 +43,10 @@ const ERIKSON = { // [from, to] in years
   "trust versus mistrust": [0, 1], "autonomy versus shame and doubt": [1, 3], "initiative versus guilt": [3, 6], "industry versus inferiority": [6, 12],
   "identity versus role confusion": [12, 19], "intimacy versus isolation": [19, 40], "generativity versus stagnation": [40, 65], "integrity versus despair": [65, 120]
 };
-const PIAGET = { "sensorimotor": [0, 2], "preoperational": [2, 7], "concrete operational": [7, 11], "formal operational": [11, 18] };
+// Piaget ages as in keyNumbers "piaget-ages" (tests/check-lessons.js checks that they agree). Formal operations start "about 11 or 12 years and older",
+// so PIAGET starts it at 12 (a check needs an age clearly inside a stage: 11 to 12 is rejected as ambiguous).
+const PIAGET_FORMAL_FROM = "about 11 or 12 years and older";
+const PIAGET = { "sensorimotor": [0, 2], "preoperational": [2, 7], "concrete operational": [7, 11], "formal operational": [12, 120] };
 const FETAL_HR = [110, 160];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const fmtDate = d => `${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
@@ -129,4 +132,4 @@ function verify(c, ctx) {
 }
 const KINDS = ["peds-vital", "fhr", "weight-milestone", "newborn-weight", "milestone", "stage", "apgar", "edd", "gestational-age"];
 
-module.exports = { PEDS_VITALS, pedsGroup, pedsFlag, MILESTONES, ERIKSON, PIAGET, FETAL_HR, naegele, fmtDate, verify, KINDS };
+module.exports = { PEDS_VITALS, pedsGroup, pedsFlag, MILESTONES, ERIKSON, PIAGET, PIAGET_FORMAL_FROM, FETAL_HR, naegele, fmtDate, verify, KINDS };

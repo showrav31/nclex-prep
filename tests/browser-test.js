@@ -1885,8 +1885,8 @@ const V5 = {
     {
       const REFK = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")).keyNumbers, byT = {}, bad = [];
       REFK.items.forEach(it => it.lessonIds.forEach(t => (byT[t] = byT[t] || []).push(it)));
-      const LAB = { "verified": "verified", "verified-with-variation": "verified, ranges vary", "verified-with-discrepancy": "instructor to confirm", "secondary": "instructor to confirm" };
-      check(REFK.items.length === 22 && Object.keys(byT).length === 12, "key numbers: 22 items for 12 lessons are in the data");
+      const LAB = { "verified": "verified", "verified-with-variation": "verified, ranges vary", "verified-with-discrepancy": "instructor to confirm", "secondary": "instructor to confirm", "partly-verified": "partly verified, instructor to confirm" };
+      check(REFK.items.length === 28 && Object.keys(byT).length === 12 && !REFK.items.some(i => "note" in i), "key numbers: 28 items for 12 lessons are in the data, none with the old note field");
       for (const t of Object.keys(byT)) {
         const l = LES_ALL.find(x => x.topicId.endsWith("--" + t)), items = byT[t];
         await p.evaluate(x => openTopic(x), l.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
@@ -1898,22 +1898,33 @@ const V5 = {
         for (const it of items) {
           if (!sched && !txt.includes(it.value)) miss.push(it.id + " value");
           if (!txt.includes(it.label) || !txt.includes(LAB[it.confidence]) || !txt.includes(it.region)) miss.push(it.id + " label/confidence/region");
-          if (it.note && !txt.includes(it.note)) miss.push(it.id + " note");
+          if (it.studentNote && !txt.includes(it.studentNote)) miss.push(it.id + " studentNote");
           it.sourceIds.forEach(sid => { const src = REFK.sources.find(x => x.id === sid); if (!links.some(k => k.href === new URL(src.url).href)) miss.push(it.id + " link " + sid); });
         }
-        if (sched) { const rows = await p.$$eval("#lessonBody details.knd tbody tr", trs => trs.map(tr => [...tr.children].map(c => c.textContent).join(": "))); if (rows.join(". ") + "." !== items[0].value) miss.push("schedule rows do not rebuild the value"); if (!(await p.$eval("#lessonBody details.knd summary", e => e.textContent.includes("regional: Alberta")))) miss.push("Alberta badge"); if (!links.some(k => /^https:\/\/www\.alberta\.ca\//.test(k.href)) || !txt.includes("alberta.ca")) miss.push("alberta.ca link"); if (!txt.includes("effective June 18, 2025")) miss.push("effective date"); }
-        const nAsk = items.filter(i => LAB[i.confidence] === "instructor to confirm").length;
-        if ((await p.$$("#lessonBody .pill.kn-ask")).length !== nAsk) miss.push("instructor-to-confirm label count");
+        if (sched) { const rows = await p.$$eval("#lessonBody details.knd tbody tr", trs => trs.map(tr => [...tr.children].map(c => c.textContent).join(": "))); if (rows.join(". ") + "." !== items.find(i => i.id === "ab-immunization-schedule").value) miss.push("schedule rows do not rebuild the value"); if (!(await p.$eval("#lessonBody details.knd summary", e => e.textContent.includes("regional: Alberta")))) miss.push("Alberta badge"); if (!links.some(k => /^https:\/\/www\.alberta\.ca\//.test(k.href)) || !txt.includes("alberta.ca")) miss.push("alberta.ca link"); if (!txt.includes("effective June 18, 2025")) miss.push("effective date"); }
+        const nAsk = items.filter(i => LAB[i.confidence].endsWith("instructor to confirm")).length;
+        if ((await p.$$("#lessonBody details.knd .pill.kn-ask")).length !== nAsk) miss.push("instructor-to-confirm label count");
         if (!links.length || !links.every(k => /^https:/.test(k.href) && k.target === "_blank" && /noopener/.test(k.rel) && /noreferrer/.test(k.rel))) miss.push("links not https / new tab / noopener noreferrer");
         if (!txt.includes("source links need internet")) miss.push("internet sentence");
         if (!(await p.$$eval("#lessonBody .ltabwrap", w => w.every(x => x.scrollWidth <= x.clientWidth + 1))) || !(await noSideScroll(p))) miss.push("sideways scroll");
-        if (t === "medical-emergencies" && !(txt.includes("These are US (AHA 2025) numbers.") && txt.includes("Canadian guidance should be checked."))) miss.push("CPR US-numbers sentence");
+        if (t === "medical-emergencies" && (txt.includes("Canadian guidance should be checked") || !(await p.evaluate(() => { const d = [...document.querySelectorAll("#lessonBody details.knd")].find(x => x.querySelector("summary").textContent.includes("CPR key numbers")); const w = d && d.querySelector(".ltabwrap"), u = w && w.nextElementSibling; return !!u && u.classList.contains("knb") && u.textContent.includes("CPR in Canada"); })))) miss.push("CPR in Canada item directly under the CPR table (the old sentence gone)");
         if (!closed) miss.push("tables should start closed");
         if (miss.length) bad.push(t + ": " + miss.join(", "));
         await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       }
-      check(bad.length === 0, "key numbers in 12 lessons: each value, label, confidence, region and https source links are shown, tables start closed, no sideways scroll at 360px" + (bad.length ? ": " + bad.join(" | ") : ""));
+      check(bad.length === 0, "key numbers in 12 lessons: each value, studentNote, label, confidence, region and https source links are shown, tables start closed, no sideways scroll at 360px" + (bad.length ? ": " + bad.join(" | ") : ""));
+      // devNote is for developers: not in any rendered lesson (all of them, every table), any flashcard or the reference tables
+      const { devPhrases, plainText } = require("./check-lessons.js");
+      const seen = await p.evaluate(ls => {
+        const all = el => el.textContent + " " + [...el.querySelectorAll("*")].flatMap(e => [...e.attributes].map(a => a.value)).join(" ");
+        const draw = html => { const d = document.createElement("div"); d.innerHTML = html; return all(d); };
+        return { lessons: ls.map(l => draw(lessonHtml(l))).join(" "), cards: draw(allDecks().flatMap(d => d.cards).map(c => c.front + " " + c.back).join(" ")), n: allDecks().reduce((a, d) => a + d.cards.length, 0) };
+      }, LES_ALL);
       await p.evaluate(() => go("learn", "quick"));
+      const page = await p.evaluate(() => document.body.textContent), phrases = devPhrases(REFK.items);
+      const leaked = phrases.filter(ph => [seen.lessons, seen.cards, page].some(t => plainText(t).includes(ph)));
+      check(phrases.length >= 10 && seen.n > 50 && seen.lessons.includes("CPR in Canada") && leaked.length === 0, "no devNote text in any rendered lesson or table (all " + LES_ALL.length + "), flashcard or reference table" + (leaked.length ? ": " + leaked.join(" | ") : ""));
+      check(/suspected bacterial meningitis/.test(await p.textContent("#iso")) && seen.cards.includes("pertussis, suspected bacterial meningitis"), "the droplet row and its flashcard say suspected bacterial meningitis");
       const iso = await p.textContent("#iso");
       check(/chickenpox[^|]*disseminated shingles need airborne and contact/.test(iso.replace(/\s+/g, " ")) && /also gown \+ gloves/.test(iso), "the isolation table shows chickenpox and disseminated shingles as airborne and contact");
     }
@@ -1938,7 +1949,11 @@ const V5 = {
     await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
     await p.evaluate(t => openTopic(t), "physiological-adaptation--medical-emergencies"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
     await p.evaluate(() => document.querySelector("#lessonBody details.knd").open = true);
-    { const kt = await p.textContent("#lessonBody"); check(kt.includes("100 to 120 per minute") && kt.includes("source links need internet") && kt.includes("These are US (AHA 2025) numbers.") && (await p.$$("#lessonBody details.knd a")).length >= 3, "offline: the CPR key numbers show with their labels and links, and say the links need internet"); }
+    { const kt = await p.textContent("#lessonBody"); check(kt.includes("100 to 120 per minute") && kt.includes("source links need internet") && kt.includes("CPR in Canada") && kt.includes("partly verified, instructor to confirm") && kt.includes("Use Canadian course material") && (await p.$$("#lessonBody details.knd a")).length >= 3, "offline: the CPR key numbers show with their labels and links, and say the links need internet"); }
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    await p.evaluate(t => openTopic(t), "health-promotion--developmental-stages-and-transitions"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
+    await p.evaluate(() => document.querySelectorAll("#lessonBody details.knd").forEach(d => d.open = true));
+    { const kt = await p.textContent("#lessonBody"); check(kt.includes("Trust vs mistrust: infancy") && kt.includes("double birth weight between 4 and 6 months") && (await p.$$("#lessonBody details.knd")).length === 3 && await noSideScroll(p), "offline: the Erikson ages and the infant weight pattern show"); }
     check(await p.$eval("#offlinePill", e => !e.hidden) && await noSideScroll(p) && clean(p.errs).length === 0, "offline: the 'You're offline' pill shows, nothing scrolls sideways and there are no console errors" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.setOffline(false); await ctx.close();
   }

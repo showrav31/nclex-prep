@@ -224,18 +224,37 @@
      "trap": "Giving teaching only in words and not asking parents to show you."
     }
    ],
-   "refTable": {
-    "title": "Apgar score, length of pregnancy and due date rule",
-    "source": "keyNumbers",
-    "ids": [
-     "apgar-structure",
-     "apgar-interpretation",
-     "apgar-heart-rate-resp",
-     "apgar-expanded",
-     "pregnancy-length",
-     "naegele"
-    ]
-   },
+   "refTable": [
+    {
+     "title": "Apgar score, length of pregnancy and due date rule",
+     "source": "keyNumbers",
+     "ids": [
+      "apgar-structure",
+      "apgar-interpretation",
+      "apgar-heart-rate-resp",
+      "apgar-expanded",
+      "pregnancy-length",
+      "naegele"
+     ]
+    },
+    {
+     "title": "Trimesters and term pregnancy",
+     "source": "keyNumbers",
+     "ids": [
+      "trimesters",
+      "term-definitions"
+     ],
+     "layout": "list"
+    },
+    {
+     "title": "Infant weight pattern",
+     "source": "keyNumbers",
+     "ids": [
+      "infant-birth-weight"
+     ],
+     "layout": "list"
+    }
+   ],
    "canadaNote": {
     "text": "Newborn screening tests, routine newborn medicines and follow-up care differ by province and territory. Use your province's current guidance.",
     "regional": true
@@ -448,13 +467,31 @@
      "trap": "Using baby talk with older children or adolescents, or adult words with young children."
     }
    ],
-   "refTable": {
-    "title": "Piaget stages and ages",
-    "source": "keyNumbers",
-    "ids": [
-     "piaget-ages"
-    ]
-   },
+   "refTable": [
+    {
+     "title": "Piaget stages and ages",
+     "source": "keyNumbers",
+     "ids": [
+      "piaget-ages"
+     ]
+    },
+    {
+     "title": "Erikson stages and ages",
+     "source": "keyNumbers",
+     "ids": [
+      "erikson-ages"
+     ],
+     "layout": "list"
+    },
+    {
+     "title": "Infant weight pattern",
+     "source": "keyNumbers",
+     "ids": [
+      "infant-birth-weight"
+     ],
+     "layout": "list"
+    }
+   ],
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."

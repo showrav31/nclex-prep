@@ -1,38 +1,31 @@
 # Numbers still waiting to be verified
 
-These come from `source/key-numbers-set1.json` (the `pendingVerification` and `teachInWordsOnly_followPolicy` lists). **None of them is in the app as a number.** The lessons still teach these points in words. When a number is verified, send it as a new set (same format as set 1) and it can be added under `keyNumbers` and shown in the lesson.
+These come from the `pendingVerification` and `teachInWordsOnly_followPolicy` lists in `source/key-numbers-set1.json` (revision 2) and `source/key-numbers-set2.json`, with repeated entries joined. **None of them is in the app as a number.** The lessons teach these points in words. When a number is verified, send it as a new set (same format) and it can be added under `keyNumbers` and shown in the lesson.
 
-Set 1 (22 verified items) is already in `data/reference.json` under `keyNumbers`. See `review/numbers-wanted.md` for the longer wish list by lesson.
+The 28 verified items of sets 1 and 2 are already in `data/reference.json` under `keyNumbers`. See `review/numbers-wanted.md` for the longer wish list by lesson.
 
 ## Waiting for your verification (`pendingVerification`)
 
-### Developmental Stages and Transitions (`developmental-stages-and-transitions`)
-- Erikson stage ages (the lesson names the stages in words, with no ages)
-- Developmental milestones by age (CDC checklists)
-- When birth weight doubles and triples
-- Plan from the source file: verify from CDC, AAP and the Canadian Paediatric Society.
-
-### Pregnancy, Birth and Newborn Care (`ante-intra-postpartum-and-newborn-care`)
-- Trimester week ranges
-- Apgar rows for muscle tone, reflex response and colour (only heart rate and breathing are verified)
-- Labour stages
-- Fundal height and postpartum bleeding limits
-- Plan from the source file: verify from ACOG and SOGC.
-
-### Laboratory Values, Hemodynamics, Changes in Vital Signs (`laboratory-values`, `hemodynamics`, `changes-abnormalities-in-vital-signs`)
-- aPTT target (one source says at least twice normal; usual teaching is 1.5 to 2.5 times control)
-- Bradycardia and tachycardia cut-offs by age
+### Changes in Vital Signs, Physical Assessment, Hemodynamics, Laboratory Values (`changes-abnormalities-in-vital-signs`, `techniques-of-physical-assessment`, `hemodynamics`, `laboratory-values`)
+- Bradycardia and tachycardia limits by age
 - Fever cut-off
 - Oxygen saturation action level
 - Digoxin and beta-blocker hold parameters
-- Plan from the source file: many are lab- or protocol-specific, so teach "use your lab's range and your facility's parameters", with any example number marked as an example only.
+- Plan from the source files: vital signs by age are already in `reference.json`; verify the rest next. Many are protocol-specific, so teach "use your lab's range and your facility's parameters".
+
+### Pregnancy, Birth and Newborn Care (`ante-intra-postpartum-and-newborn-care`)
+- Labour stages
+- Fetal heart rate range
+- Postpartum fundus and bleeding limits
+- Apgar colour, muscle tone and reflex rows
+- Plan from set 2: verify from SOGC and ACOG.
 
 ### Restraints (`use-of-restraints-safety-devices`)
 - Order duration and check intervals
-- US (CMS) and Canadian rules differ. Verify Alberta/Canada; otherwise keep "follow your facility's policy".
+- Verify Alberta and Canadian rules (US CMS rules differ); otherwise keep "follow your facility's policy".
 
 ### Accident Prevention and Home Safety (`accident-error-injury-prevention`, `home-safety`)
-- Car seat rules
+- Car seat rules (Alberta)
 - Water heater setting
 - Smoke alarm testing
 - Alberta law and Canadian guidance; regional.
@@ -59,7 +52,10 @@ Set 1 (22 verified items) is already in `data/reference.json` under `keyNumbers`
 - Facility deadlines of the "ATT-like" kind (as written in the source file)
 - Water heater and smoke alarm schedules (teach the idea)
 
-## Other points to check when you verify (from the data review)
-- Apgar heart rate: set 1 says "under 100 = 1, over 100 = 2", which does not say what 100 itself scores. Many sources put exactly 100 with the higher score.
-- Piaget: set 1 says formal operations begin at about 12 years; `tests/reference-ranges.js` (used to check questions) allows 11. Both are approximate.
-- Several set 1 notes are written for the developer (for example "Colour, muscle tone and reflex scoring rows were NOT checked yet; do not teach them until verified"). The app shows notes under the number as written, so reword them in the source if you want a student-friendly line.
+## Other points to check (from the source files' developer notes and the data review)
+- aPTT target: set 2 now gives it (in the app). Revision 2 of set 1 still lists it as pending, so remove it there next time.
+- Developmental milestones by age (CDC checklists): on the first version of the list, not on either list now.
+- Preterm ("before 37 weeks"): not in the set 2 source text; confirm before it is added as a key number.
+- Postterm: set 2 says "after 42 weeks" and late term ends at 41 weeks 6 days, so 42 weeks 0 days has no name. ACOG counts 42 weeks 0 days and beyond as postterm.
+- CPR in Canada: the Canadian (asterisked) changes in the 2025 edition were not read, and the children's centimetre values come from older pages.
+- Apgar 5-minute cut-off and the Glasgow Coma Scale severity bands: shown as "instructor to confirm".
