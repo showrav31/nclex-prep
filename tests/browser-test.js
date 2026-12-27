@@ -1913,6 +1913,25 @@ const V5 = {
         await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       }
       check(bad.length === 0, "key numbers in 12 lessons: each value, studentNote, label, confidence, region and https source links are shown, tables start closed, no sideways scroll at 360px" + (bad.length ? ": " + bad.join(" | ") : ""));
+      // the infant weight and term definitions items, as written in the set 2 source file, show in their lessons with their studentNote
+      {
+        const S2 = JSON.parse(fs.readFileSync(path.join(root, "source/key-numbers-set2.json"), "utf8")), miss = [];
+        const want = { "ante-intra-postpartum-and-newborn-care": ["term-definitions", "infant-birth-weight"], "developmental-stages-and-transitions": ["infant-birth-weight"] };
+        for (const [t, ids] of Object.entries(want)) {
+          await p.evaluate(x => openTopic(x), "health-promotion--" + t); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
+          await p.evaluate(() => document.querySelectorAll("#lessonBody details.knd").forEach(d => d.open = true));
+          const blocks = await p.$$eval("#lessonBody .knb", bs => bs.map(b => ({ label: b.querySelector(".knh").textContent, text: b.textContent, note: (b.querySelector(".knn") || {}).textContent || "", links: [...b.querySelectorAll("a")].map(a => a.href) })));
+          for (const id of ids) {
+            const it = S2.items.find(x => x.id === id), k = blocks.find(b => b.label === it.label);
+            if (!k || !k.text.includes(it.value) || k.note !== it.studentNote || k.links.length !== it.sourceIds.length || !k.links.every(h => h.startsWith("https://"))) miss.push(t + ": " + id);
+          }
+          if (!(await noSideScroll(p))) miss.push(t + ": sideways scroll");
+          await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+        }
+        const term = S2.items.find(x => x.id === "term-definitions"), wt = S2.items.find(x => x.id === "infant-birth-weight");
+        check(miss.length === 0 && term.value.includes("Postterm: 42 weeks 0 days or later.") && term.studentNote === "Preterm means born before 37 weeks." && wt.value.includes("more than 10 percent") && wt.sourceIds.includes("weight-toronto") && wt.sourceIds.includes("weight-stanford"),
+          "the term definitions and infant weight items show their updated values, studentNote and https sources in their lessons at 360px" + (miss.length ? ": " + miss.join(" | ") : ""));
+      }
       // devNote is for developers: not in any rendered lesson (all of them, every table), any flashcard or the reference tables
       const { devPhrases, plainText } = require("./check-lessons.js");
       const seen = await p.evaluate(ls => {
@@ -1954,6 +1973,10 @@ const V5 = {
     await p.evaluate(t => openTopic(t), "health-promotion--developmental-stages-and-transitions"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
     await p.evaluate(() => document.querySelectorAll("#lessonBody details.knd").forEach(d => d.open = true));
     { const kt = await p.textContent("#lessonBody"); check(kt.includes("Trust vs mistrust: infancy") && kt.includes("double birth weight between 4 and 6 months") && (await p.$$("#lessonBody details.knd")).length === 3 && await noSideScroll(p), "offline: the Erikson ages and the infant weight pattern show"); }
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    await p.evaluate(t => openTopic(t), "health-promotion--ante-intra-postpartum-and-newborn-care"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
+    await p.evaluate(() => document.querySelectorAll("#lessonBody details.knd").forEach(d => d.open = true));
+    { const kt = await p.textContent("#lessonBody"); check(kt.includes("Postterm: 42 weeks 0 days or later.") && kt.includes("Preterm means born before 37 weeks.") && kt.includes("more than 10 percent") && kt.includes("up to 7 percent, others up to 10") && await noSideScroll(p), "offline: the updated term definitions and infant weight pattern show with their notes"); }
     check(await p.$eval("#offlinePill", e => !e.hidden) && await noSideScroll(p) && clean(p.errs).length === 0, "offline: the 'You're offline' pill shows, nothing scrolls sideways and there are no console errors" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.setOffline(false); await ctx.close();
   }

@@ -7036,7 +7036,7 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 **Why each choice**
 
-> Box 1: The five parts are scored 0 to 2: appearance (colour) 1 for a pink body with blue extremities, pulse 2 for a rate above 100, grimace 1, activity 1 for some flexion, and respiration 1 for slow, irregular breathing. 1 + 2 + 1 + 1 + 1 = 6.
+> Box 1: The five parts are scored 0 to 2: appearance (colour) 1 for a pink body with blue extremities, pulse 2 for a rate of 100 or more, grimace 1, activity 1 for some flexion, and respiration 1 for slow, irregular breathing. 1 + 2 + 1 + 1 + 1 = 6.
 > Box 2: A score of 7 to 10 is reassuring, 4 to 6 is moderately abnormal and 0 to 3 is low. A score of 6 means that the baby needs some help.
 > Box 3: Drying, warming and stimulating help a baby to breathe. The nurse supports the breathing as the neonatal resuscitation protocol says and scores again at 5 minutes. Compressions are for a heart rate below 60 despite good ventilation, and this baby's heart rate is well above that.
 
