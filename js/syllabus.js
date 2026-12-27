@@ -106,7 +106,7 @@ function openTopic(tid, focusNote, openLesson) {
   openSheet(sheetHead(esc(t.name)) +
     `<p class="note" style="margin-top:0">${esc(c.name)} · ${esc(c.weightRange)} of the exam</p>
      <div class="lvl" id="tpLvl"></div>
-     ${lessonCard(tid)}
+     ${lessonCard(tid)}${seeItSlot("topic", tid)}
      <h4 class="sub-h">Learning points <span class="note" id="tpCount"></span></h4>
      <div id="tpPoints">${t.learningPoints.map(p => `<label class="check ${S.points[p.id] ? "done" : ""}"><input type="checkbox" ${S.points[p.id] ? "checked" : ""} onchange="togglePoint('${p.id}',this)"><span><b style="font-weight:500">${esc(p.text)}</b>${p.isActivityStatement ? `<small>★ Test plan activity</small>` : ""}</span></label>`).join("")}</div>
      ${acts.length ? `<h4 class="sub-h">Test plan activity statements for this topic</h4><ul class="acts">${acts.map(a => `<li>${esc(a.text)}</li>`).join("")}</ul>` : ""}

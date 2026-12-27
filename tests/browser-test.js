@@ -2105,6 +2105,193 @@ const V5 = {
     await ctx.setOffline(false); await ctx.close();
   }
 
+  // V. Visuals (Learn > Visuals): every picture in data/visuals.json opens, draws, turns, names its parts, steps, quizzes and works offline
+  {
+    const VD = JSON.parse(fs.readFileSync(path.join(root, "data/visuals.json"), "utf8"));
+    const SWSRC = fs.readFileSync(path.join(root, "sw.js"), "utf8");
+    const swArr = name => JSON.parse(SWSRC.match(new RegExp("const " + name + " = (\\[[\\s\\S]*?\\]);"))[1].replace(/,\s*\]/, "]"));
+    check(!swArr("SHELL").some(f => f.startsWith("js/viz/") || f === "css/visuals.css") && swArr("DATA").includes("data/visuals.json"), "visuals: the pictures are not part of the install; only the word file is with the data");
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    const seed = { v: LATEST, setup: true, name: "Viz", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } };
+    const fresh = async (opts, init) => {
+      const ctx = await b.newContext(Object.assign({ viewport: { width: 360, height: 740 } }, opts || {})), p = await ctx.newPage();
+      p.errs = []; p.reqs = [];
+      p.on("pageerror", e => p.errs.push(e.message));
+      p.on("console", m => m.type() === "error" && p.errs.push(m.text()));
+      p.on("request", r => p.reqs.push(r.url()));
+      await ctx.addInitScript(s => { if (!localStorage.getItem("nclexDash2")) localStorage.setItem("nclexDash2", s); }, JSON.stringify(seed));
+      if (init) await ctx.addInitScript(init);
+      await p.goto(U); await p.waitForSelector("#home.on");
+      return { ctx, p };
+    };
+    const open = async (p, id, view) => {
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      await p.evaluate(([id, view]) => loadViz().then(() => openVisual(id, view ? { view } : {})), [id, view || ""]);
+      await p.waitForFunction(id => window.VIZ && VIZ.current && VIZ.current() && VIZ.current().v.id === id && VIZ.current().ready, id, { timeout: 15000 });
+      await p.waitForTimeout(80);
+    };
+    const picture = p => p.evaluate(() => { const c = document.querySelector("#vzStage canvas"); if (c) return c.toDataURL(); const s = document.querySelector("#vzStage"); return s ? s.innerHTML : ""; });
+    const colours = p => p.evaluate(() => { const c = document.querySelector("#vzStage canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data, set = new Set(); for (let i = 0; i < d.length; i += 4 * 97) if (d[i + 3] > 100) set.add((d[i] >> 4) + "," + (d[i + 1] >> 4) + "," + (d[i + 2] >> 4)); return set.size; });
+    /* labels never cover each other and stay inside the picture */
+    const badLabels = p => p.evaluate(() => {
+      const c = VIZ.current(); if (!c.engine) return "";
+      const bx = c.engine.boxes(), r = document.querySelector("#vzStage canvas").getBoundingClientRect();
+      for (let i = 0; i < bx.length; i++) {
+        const a = bx[i];
+        if (a.x < -1 || a.y < -1 || a.x + a.w > r.width + 1 || a.y + a.h > r.height + 1) return "outside: " + a.p;
+        for (let j = i + 1; j < bx.length; j++) { const q = bx[j]; if (a.x < q.x + q.w && q.x < a.x + a.w && a.y < q.y + q.h && q.y < a.y + a.h) return "overlap: " + a.p + " / " + q.p; }
+      }
+      return "";
+    });
+    /* tap a part on the picture like a finger would; turns a 3D model to find a part that is behind */
+    const tapPart = async (p, id) => {
+      for (let turn = 0; turn < 10; turn++) {
+        const pt = await p.evaluate(id => {
+          const c = VIZ.current(), cv = document.querySelector("#vzStage canvas");
+          if (cv && c.engine) { cv.scrollIntoView({ block: "center" }); const q = c.engine.pointOf(id); if (!q) return null; const r = cv.getBoundingClientRect(); return [q[0] + r.left, q[1] + r.top]; }
+          for (const el of document.querySelectorAll(`#vzStage [data-part="${id}"]`)) {
+            el.scrollIntoView({ block: "center" });
+            const r = el.getBoundingClientRect();
+            for (const fy of [0.5, 0.25, 0.75, 0.1, 0.9]) for (const fx of [0.5, 0.25, 0.75, 0.1, 0.9]) {
+              const x = r.left + r.width * fx, y = r.top + r.height * fy, hit = document.elementFromPoint(x, y), g = hit && hit.closest("[data-part]");
+              if (g && g.dataset.part === id) return [x, y];
+            }
+          }
+          return null;
+        }, id);
+        if (pt) { await p.waitForTimeout(340); await p.mouse.click(pt[0], pt[1]); return true; } // waits so that two taps are not read as a double tap
+        const box = await (await p.$("#vzStage")).boundingBox();
+        await p.mouse.move(box.x + 60, box.y + box.height / 2); await p.mouse.down(); await p.mouse.move(box.x + 118, box.y + box.height / 2, { steps: 4 }); await p.mouse.up();
+        await p.waitForTimeout(80);
+      }
+      return false;
+    };
+
+    // 1. the list, and nothing is loaded before she opens it
+    const { ctx, p } = await fresh();
+    check(await p.evaluate(() => typeof window.VIZ === "undefined") && !p.reqs.slice(0, 40).some(u => /js\/viz\/|visuals\.css/.test(u)), "visuals: nothing of them is loaded for the first screen");
+    await p.goto(U + "#learn"); await p.click('#learnTabs button[data-sub="visuals"]'); await p.waitForSelector("#vizList .vzrow");
+    check((await p.$$("#vizList .vzrow")).length === VD.visuals.length && await noSideScroll(p), `Learn > Visuals lists all ${VD.visuals.length} visuals and fits 360px`);
+    await p.click("#vizList .vzrow >> nth=0"); await p.waitForFunction(() => VIZ.current() && VIZ.current().ready);
+    check(!(await p.$eval("#sheet", e => e.hidden)), "tapping a row opens the visual");
+
+    // 2. every visual, every view
+    const problems = { open: [], blank: [], labels: [], side: [], drag: [], tap: [], steps: [], quiz: [], text: [] };
+    for (const v of VD.visuals) {
+      await open(p, v.id);
+      const views = (v.views || []).map(x => x.id); if (!views.length) views.push("");
+      for (const view of views) {
+        if (view) { await p.click(`#vzViews [data-view="${view}"]`); await p.waitForTimeout(80); }
+        const is3d = !!(await p.$("#vzStage canvas"));
+        if (v.kind === "3d" && !is3d) problems.open.push(v.id + " has no canvas");
+        if (is3d) { if (await colours(p) < 4) problems.blank.push(`${v.id}:${view}`); }
+        else if (!(await p.$("#vzStage svg [data-part]"))) problems.blank.push(`${v.id}:${view}`);
+        let bad = await badLabels(p); if (bad) problems.labels.push(`${v.id}:${view} ${bad}`);
+        const steps = (v.steps || []).filter(x => !x.view || x.view === view);
+        for (let i = 0; i < steps.length; i++) {
+          await p.click("#vzNext"); await p.waitForTimeout(40);
+          const t = await p.textContent("#vzStep");
+          if (!t.includes(steps[i].title) || !t.includes(`Step ${i + 1} of ${steps.length}`)) problems.steps.push(`${v.id}:${view} step ${i + 1}`);
+          bad = await badLabels(p); if (bad) problems.labels.push(`${v.id}:${view} step ${i + 1} ${bad}`);
+        }
+        if (steps.length) { if (!(await p.$eval("#vzNext", e => e.disabled))) problems.steps.push(v.id + " Next stays on after the last step"); await p.click("#vzPrev"); await p.evaluate(() => { while (VIZ.current().n >= 0) document.getElementById("vzPrev").click(); }); }
+        const w = await p.evaluate(() => Math.max(document.documentElement.scrollWidth, document.getElementById("sheetBody").scrollWidth));
+        if (w > 360) problems.side.push(`${v.id}:${view} ${w}`);
+        if (is3d) {
+          const before = await picture(p);
+          await p.$eval("#vzStage", e => e.scrollIntoView({ block: "center" }));
+          const box = await (await p.$("#vzStage")).boundingBox();
+          await p.mouse.move(box.x + 100, box.y + 100); await p.mouse.down(); await p.mouse.move(box.x + 180, box.y + 130, { steps: 5 }); await p.mouse.up(); await p.waitForTimeout(120);
+          if (await picture(p) === before) problems.drag.push(`${v.id}:${view}`);
+          await p.click("#vzReset"); await p.waitForTimeout(80);
+        }
+      }
+      // tap a part: its label and why it matters show
+      const part = v.parts.find(x => !x.views || x.views.includes(views[0]));
+      await open(p, v.id);
+      if (!(await tapPart(p, part.id))) problems.tap.push(`${v.id}: cannot tap ${part.id}`);
+      else { const info = await p.textContent("#vzInfo"); if (!info.includes(part.label) || !info.includes(part.why)) problems.tap.push(`${v.id}: ${part.id} -> ${info.slice(0, 60)}`); }
+      // the parts list names everything for a screen reader
+      const listed = await p.textContent("#vzParts");
+      if (v.parts.filter(x => !x.views || x.views.includes(views[0])).some(x => !listed.includes(x.label) || !listed.includes(x.why))) problems.text.push(v.id);
+      // quiz me: every prompt answered on the picture
+      await p.click("#vzStart");
+      for (let i = 0; i < v.quiz.length; i++) {
+        const want = await p.evaluate(() => { const q = VIZ.current().quiz; return q.list[q.i].partId; });
+        if ((await p.$$("#vzParts .vzpart")).length) problems.quiz.push(v.id + " shows the answers during the quiz");
+        if (!(await tapPart(p, want))) { problems.quiz.push(`${v.id}: cannot tap ${want}`); break; }
+        if (!(await p.textContent("#vzQuiz")).includes("Correct")) { problems.quiz.push(`${v.id}: tapping ${want} was not counted`); break; }
+        await p.click("#vzNextQ"); await p.waitForTimeout(60);
+      }
+      const end = await p.textContent("#vzQuiz");
+      if (!end.includes(`You found ${v.quiz.length} of ${v.quiz.length}`)) problems.quiz.push(`${v.id}: ${end.slice(0, 60)}`);
+    }
+    const say = (k, msg) => check(!problems[k].length, msg + (problems[k].length ? ": " + problems[k].slice(0, 6).join(" | ") : ""));
+    say("open", "visuals: every 3D model opens on a canvas");
+    say("blank", "visuals: no picture is blank, in any view");
+    say("labels", "visuals: labels never overlap or leave the picture, in any view or step");
+    say("side", "visuals: no sideways scroll in any view");
+    say("drag", "visuals: dragging turns every 3D model");
+    say("tap", "visuals: tapping a part shows its label and why it matters");
+    say("text", "visuals: every visual lists its parts and reasons in words");
+    say("steps", "visuals: Previous and Next walk through the steps in order");
+    say("quiz", "visuals: 'Quiz me' hides the answers, counts right taps and shows the score");
+
+    // 3. a wrong tap says so; the quiz score is not saved
+    const before3 = await p.evaluate(() => localStorage.getItem("nclexDash2"));
+    await open(p, VD.visuals[0].id); await p.click("#vzStart");
+    const wrong = await p.evaluate(() => { const c = VIZ.current(), want = c.quiz.list[c.quiz.i].partId; return c.v.parts.find(x => x.id !== want && c.engine.pointOf(x.id)).id; });
+    await tapPart(p, wrong);
+    check((await p.textContent("#vzQuiz")).includes("Not that one") && (await p.textContent("#vzQuiz")).includes("score 0"), "a wrong tap is marked and the right part is named");
+    check(await p.evaluate(() => localStorage.getItem("nclexDash2")) === before3, "a visual quiz saves nothing");
+
+    // 4. report a problem, and the link from a topic page
+    await open(p, "vz-heart");
+    await p.click("#vz .repbar button"); await p.click('#repReasons [data-r="wrong"]'); await p.fill("#repNote", "viz note"); await p.click('#sheetBody button:has-text("Save my report")');
+    await p.waitForSelector("#sheet", { state: "hidden" });
+    const rep = (await state(p)).reports["vz-heart"];
+    check(rep && rep.kind === "visual" && rep.items[0].stem.startsWith("The heart") && rep.items[0].note === "viz note" && (await state(p)).v === LATEST, "a problem report on a visual is saved with kind 'visual'");
+    check((await p.evaluate(() => reportsCsv())).includes("vz-heart"), "the report is in the CSV export");
+    await p.evaluate(t => openTopic(t), "pharmacological-parenteral--central-venous-access-devices"); await p.waitForSelector("#sheetBody .seeit button");
+    await p.click("#sheetBody .seeit button"); await p.waitForFunction(() => VIZ.current() && VIZ.current().ready);
+    check((await p.evaluate(() => VIZ.current().v.id)) === "vz-lines", "a topic page offers 'See it', which opens the matching visual");
+    await p.click("#vz .vzlink >> nth=0"); await p.waitForSelector("#lessonBody .lsum");
+    check(!!(await p.$("#tpLesson")), "a visual links back to its lesson");
+    await p.waitForSelector("#lessonBody .seeit button");
+    check((await p.textContent("#lessonBody .seeit")).includes("See it"), "the lesson has a 'See it' link");
+    check(clean(p.errs).length === 0, "no console errors (visuals)" + (clean(p.errs).length ? ": " + clean(p.errs).slice(0, 5).join(" | ") : ""));
+
+    // 5. offline: every visual opens from the saved copy
+    await p.evaluate(() => closeSheet()); await p.goto(U + "#learn/visuals"); await p.reload();
+    await p.waitForFunction(() => typeof OFF !== "undefined" && OFF.dl.state === "ready" && OFF.viz.total && OFF.viz.done === OFF.viz.total, null, { timeout: 60000 });
+    await ctx.setOffline(true); await p.reload(); await p.waitForSelector("#vizList .vzrow", { timeout: 15000 });
+    const offBad = [];
+    for (const v of VD.visuals) { try { await open(p, v.id); } catch (e) { offBad.push(v.id); } }
+    check(!offBad.length && clean(p.errs).length === 0, "offline: every visual opens from the saved copy" + (offBad.length ? ": not " + offBad.join(", ") : ""));
+    await ctx.setOffline(false); await ctx.close();
+
+    // 6. motion: animates normally, stays still when the phone asks for reduced motion
+    const moves = async opts => {
+      const { ctx, p } = await fresh(opts);
+      await open(p, "vz-heart", "flow"); await p.click("#vzNext"); await p.waitForTimeout(300);
+      const a = await picture(p); await p.waitForTimeout(400); const bb = await picture(p);
+      await ctx.close(); return a !== bb;
+    };
+    check(await moves({}), "the blood flow dots move");
+    check(!(await moves({ reducedMotion: "reduce" })), "with reduced motion nothing moves by itself (the step buttons still work)");
+
+    // 7. no canvas: a still SVG picture with the same parts
+    {
+      const { ctx, p } = await fresh({}, () => { HTMLCanvasElement.prototype.getContext = () => null; });
+      await open(p, "vz-heart");
+      check(!!(await p.$("#vzStage svg polygon[data-part]")) && !(await p.$("#vzStage canvas")), "without canvas a still SVG picture is shown instead");
+      await tapPart(p, "rv");
+      check((await p.textContent("#vzInfo")).includes("Right ventricle"), "tapping a part works on the still picture too");
+      check(clean(p.errs).length === 0, "no console errors (no canvas)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+      await ctx.close();
+    }
+  }
+
   await b.close(); server.close();
   console.log(failed ? `\n${failed} check(s) FAILED` : "\nAll checks passed");
   process.exit(failed ? 1 : 0);

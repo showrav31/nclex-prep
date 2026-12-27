@@ -11,10 +11,10 @@ const root = path.join(__dirname, "..");
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json", ".png": "image/png" };
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
 const arr = n => JSON.parse(sw.match(new RegExp("const " + n + " = (\\[[\\s\\S]*?\\]);"))[1].replace(/,\s*\]/, "]"));
-const SHELL = arr("SHELL"), DATA = arr("DATA");
+const SHELL = arr("SHELL"), DATA = arr("DATA"), VIZ = sw.includes("const VIZ =") ? arr("VIZ") : [];
 
 const sizes = {}; // raw and gzip size of every cached file
-[...SHELL.filter(f => f !== "./"), ...DATA].forEach(f => { const b = fs.readFileSync(path.join(root, f)); sizes[f] = { raw: b.length, gz: /\.png$/.test(f) ? b.length : zlib.gzipSync(b, { level: 6 }).length }; });
+[...SHELL.filter(f => f !== "./"), ...DATA, ...VIZ].forEach(f => { const b = fs.readFileSync(path.join(root, f)); sizes[f] = { raw: b.length, gz: /\.png$/.test(f) ? b.length : zlib.gzipSync(b, { level: 6 }).length }; });
 const sum = (files, k) => files.reduce((a, f) => a + (sizes[f] ? sizes[f][k] : 0), 0);
 
 // The slow connection is simulated by the server itself (so the service worker's requests are slowed down too, which the browser's own network
@@ -79,6 +79,7 @@ const server = http.createServer((req, res) => {
   console.log(`  app shell: ${shellF.length} files (index.html, manifest, ${css.length} stylesheet, ${js.length} scripts, 4 icons): ${kb(sum(shellF, "raw"))} raw, ${kb(sum(shellF, "gz"))} compressed`);
   console.log(`  data:      ${DATA.length} files (syllabus, plan, canada, reference, exam guide, 34 older questions, 8 question banks, case studies): ${kb(sum(DATA, "raw"))} raw, ${kb(sum(DATA, "gz"))} compressed`);
   console.log(`  total:     ${shellF.length + DATA.length} files, ${kb(sum(shellF, "raw") + sum(DATA, "raw"))} raw, ${kb(sum(shellF, "gz") + sum(DATA, "gz"))} compressed`);
+  if (VIZ.length) console.log(`  visuals (saved after everything else, not part of the install or the first screen): ${VIZ.length} files, ${kb(sum(VIZ, "raw"))} raw, ${kb(sum(VIZ, "gz"))} compressed`);
   console.log("\nCold first visit, Slow 3G (400 kbit/s, 400 ms) and 4x slower CPU");
   console.log(`  first screen (setup or Home) after ${(tHome / 1000).toFixed(1)} s, ${kb(wireHome)} over the wire`);
   console.log(`  all questions loaded in the app after ${(tQ / 1000).toFixed(1)} s, ${kb(wireQ)} over the wire`);

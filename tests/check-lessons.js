@@ -248,7 +248,7 @@ function checkLessons(root) {
       .concat(fs.readdirSync(path.join(root, "data/lessons")).map(f => [`data/lessons/${f}`, fs.readFileSync(path.join(root, "data/lessons", f), "utf8")]))
       .concat(fs.readdirSync(path.join(root, "review")).map(f => [`review/${f}`, fs.readFileSync(path.join(root, "review", f), "utf8")]));
     devPhrases(kn.items).forEach(ph => texts.forEach(([where, t]) => { if (plainText(t).includes(ph)) errors.push(`${where}: contains devNote text ("${ph.slice(0, 60)}…"), which must never be shown`); }));
-    fs.readdirSync(path.join(root, "js")).forEach(f => { if (fs.readFileSync(path.join(root, "js", f), "utf8").includes("devNote")) errors.push(`js/${f}: app code must not read devNote`); });
+    fs.readdirSync(path.join(root, "js"), { recursive: true }).filter(f => f.endsWith(".js")).forEach(f => { if (fs.readFileSync(path.join(root, "js", f), "utf8").includes("devNote")) errors.push(`js/${f}: app code must not read devNote`); });
     // the Piaget ages in tests/reference-ranges.js agree with the key numbers
     const pg = kn.items.find(x => x.id === "piaget-ages"), R = require("./reference-ranges.js"), P = R.PIAGET, v = pg ? pg.value : "";
     [`Sensorimotor: birth to about ${P.sensorimotor[1]} years`, `Preoperational: about ${P.preoperational[0]} to ${P.preoperational[1]} years`, `Concrete operations: about ${P["concrete operational"][0]} to ${P["concrete operational"][1]} years`, `Formal operations: ${R.PIAGET_FORMAL_FROM}`]

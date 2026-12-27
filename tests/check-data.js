@@ -413,18 +413,20 @@ files.filter(f => f !== "./").forEach(f => { if (!fs.existsSync(path.join(root, 
   if (!lessonFiles.length) errors.push("js/lessons.js must define LESSON_FILES = {categoryId: \"lessons/<categoryId>\"}");
   lessonFiles.forEach(m => { if (m[2] !== "lessons/" + m[1]) errors.push(`LESSON_FILES: ${m[1]} must map to lessons/${m[1]}`); if (!fs.existsSync(path.join(root, "data", m[2] + ".json"))) errors.push(`LESSON_FILES lists a missing file data/${m[2]}.json`); });
   fs.readdirSync(path.join(root, "data/lessons")).forEach(f => { if (!lessonFiles.some(m => m[2] === "lessons/" + f.replace(/\.json$/, ""))) errors.push(`data/lessons/${f} is not listed in LESSON_FILES (js/lessons.js)`); });
-  const appFiles = [...app.match(/const DATA_CRIT = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json").concat([...app.match(/const QUESTION_FILES = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json"), ["data/casestudies.json"], lessonFiles.map(m => "data/" + m[2] + ".json"), ["data/drug-classes.json"]);
+  const appFiles = [...app.match(/const DATA_CRIT = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json").concat([...app.match(/const QUESTION_FILES = (\[[^\]]*\])/)[1].matchAll(/"([^"]+)"/g)].map(m => "data/" + m[1] + ".json"), ["data/casestudies.json"], lessonFiles.map(m => "data/" + m[2] + ".json"), ["data/drug-classes.json", "data/visuals.json"]);
   if (appFiles.slice().sort().join() !== SW_DATA.slice().sort().join()) errors.push("the data files loaded by js/app.js (DATA_CRIT, QUESTION_FILES, casestudies) are not the same list as DATA in sw.js");
   if (SW_SHELL.some(f => f.startsWith("/") || /^https?:/.test(f)) || SW_DATA.some(f => f.startsWith("/") || /^https?:/.test(f))) errors.push("sw.js paths must be relative");
   if (/register\('\/|register\("\/|href="\/|src="\/|fetch\("\/|fetch\('\//.test(html + app + fs.readFileSync(path.join(root, "js/offline.js"), "utf8"))) errors.push("root-absolute URL found: the site lives under /nclex-prep/, use relative paths");
   if (!/serviceWorker\.register\("\.\/sw\.js", \{ scope: "\.\/" \}\)/.test(fs.readFileSync(path.join(root, "js/offline.js"), "utf8"))) errors.push('js/offline.js must register "./sw.js" with scope "./"');
   // every script must at least parse (a syntax error in sw.js silently turns the offline support off)
-  ["sw.js", ...fs.readdirSync(path.join(root, "js")).map(f => "js/" + f)].forEach(f => { try { new (require("vm").Script)(fs.readFileSync(path.join(root, f), "utf8"), { filename: f }); } catch (e) { errors.push(`${f} has a syntax error: ${e.message}`); } });
+  ["sw.js", ...["js", "js/viz"].flatMap(d => fs.readdirSync(path.join(root, d)).filter(f => f.endsWith(".js")).map(f => d + "/" + f))].forEach(f => { try { new (require("vm").Script)(fs.readFileSync(path.join(root, f), "utf8"), { filename: f }); } catch (e) { errors.push(`${f} has a syntax error: ${e.message}`); } });
   // the hashes: a changed app or data file needs a new version (run node tests/stamp-sw.js)
   const stamp = require("./stamp-sw.js").current(), shellHash = (sw.match(/const SHELL_HASH = "([^"]*)"/) || [])[1], dataHash = (sw.match(/const DATA_HASH = "([^"]*)"/) || [])[1];
   if (shellHash !== stamp.shell) errors.push("an app file changed since sw.js VERSION was last bumped: run node tests/stamp-sw.js (phones keep the old copy otherwise)");
   if (dataHash !== stamp.data) errors.push("a data file changed since sw.js DATA_VERSION was last bumped: run node tests/stamp-sw.js");
-  if (!/const VERSION = "v\d+"/.test(sw) || !/const DATA_VERSION = "d\d+"/.test(sw)) errors.push("sw.js needs VERSION = \"vN\" and DATA_VERSION = \"dN\"");
+  const vizHash = (sw.match(/const VIZ_HASH = "([^"]*)"/) || [])[1];
+  if (vizHash !== stamp.viz) errors.push("a visuals file changed since sw.js VIZ_VERSION was last bumped: run node tests/stamp-sw.js");
+  if (!/const VERSION = "v\d+"/.test(sw) || !/const DATA_VERSION = "d\d+"/.test(sw) || !/const VIZ_VERSION = "z\d+"/.test(sw)) errors.push("sw.js needs VERSION = \"vN\", DATA_VERSION = \"dN\" and VIZ_VERSION = \"zN\"");
   const installBlock = (sw.match(/addEventListener\("install"[\s\S]*?\n\}\);/) || [""])[0];
   if (!/cache: "no-cache"/.test(sw) || /skipWaiting\(/.test(installBlock) || !/type === "skip"/.test(sw)) errors.push("sw.js must revalidate data files and may only skip waiting when the page asks (an update must never take over a quiz)");
   // manifest
@@ -586,12 +588,21 @@ else {
   console.log(`drug cards: ${r.count} cards`);
 }
 
+// ---- visuals (data/visuals.json and js/viz/*.js): rules are in tests/check-visuals.js
+if (fs.existsSync(path.join(root, "data/visuals.json"))) {
+  const r = require("./check-visuals").checkVisuals(root);
+  r.errors.forEach(e => errors.push("visuals: " + e));
+  console.log(`visuals: ${r.count} visuals`);
+} else errors.push("data/visuals.json is missing");
+
 // ---- the review sheet for the clinical reviewer (review/) must match the banks: run "node tests/export-review-sheet.js" after changing any question
 {
   const sheet = require("./export-review-sheet").build();
   const same = (f, text) => { const p = path.join(root, "review", f); return fs.existsSync(p) && fs.readFileSync(p, "utf8") === text; };
   const les = require("./export-review-sheet").buildLessons();
   const dc = require("./export-review-sheet").buildDrugCards();
+  const vz = require("./export-review-sheet").buildVisuals();
+  if (!same("visual-review.md", vz.md) || !same("visual-review.csv", vz.csv)) errors.push("review/visual-review.md and review/visual-review.csv are missing or out of date: run node tests/export-review-sheet.js");
   if (!same("drugcard-review.md", dc.md) || !same("drugcard-review.csv", dc.csv)) errors.push("review/drugcard-review.md and review/drugcard-review.csv are missing or out of date: run node tests/export-review-sheet.js");
   if (!same("lesson-review.md", les.md) || !same("lesson-review.csv", les.csv)) errors.push("review/lesson-review.md and review/lesson-review.csv are missing or out of date: run node tests/export-review-sheet.js");
   if (!same("question-review.md", sheet.md) || !same("question-review.csv", sheet.csv)) errors.push("review/question-review.md and review/question-review.csv are missing or out of date: run node tests/export-review-sheet.js");

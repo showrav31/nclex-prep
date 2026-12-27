@@ -1,19 +1,24 @@
 /* Offline support (PWA). Paths are relative: the site lives under /nclex-prep/.
 
-   TWO caches, so that a small code update never makes her download the question banks again:
+   THREE caches, so that a small code update never makes her download the question banks again:
      nclex-shell-<VERSION>  the app: index.html, manifest, icons, css, js. Downloaded with the install of this worker (all-or-nothing, a
                             half-downloaded update never replaces a working copy). BUMP VERSION whenever any app file changes.
      nclex-data-<DATA_VERSION>  every data/*.json file. Filled by the page in the background after the first screen is shown (js/offline.js),
                             so the first visit stays fast on slow internet. BUMP DATA_VERSION whenever any data file changes
-                            (tests/check-data.js checks the two hashes below; `node tests/stamp-sw.js` bumps the versions and updates the hashes).
+                            (tests/check-data.js checks the hashes below; `node tests/stamp-sw.js` bumps the versions and updates the hashes).
+     nclex-viz-<VIZ_VERSION>  the pictures of Learn > Visuals (js/viz/*.js and css/visuals.css). Not part of the install and not needed for the
+                            first screen: the page saves them after every data file, and a picture she opens before that is kept as it arrives.
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
-const VERSION = "v35";
-const DATA_VERSION = "d26";
-const SHELL_HASH = "9b6e90d480edf697"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
-const DATA_HASH = "04cc67f4160a3847";  // hash of the data files in DATA (the same for DATA_VERSION)
+const VERSION = "v36";
+const DATA_VERSION = "d27";
+const VIZ_VERSION = "z3";
+const SHELL_HASH = "dab145d2207f4fd6"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
+const DATA_HASH = "9423129d2d8a5686";  // hash of the data files in DATA (the same for DATA_VERSION)
+const VIZ_HASH = "9d9b00da1961af61";  // hash of the files in VIZ (the same for VIZ_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
+const VIZ_CACHE = "nclex-viz-" + VIZ_VERSION;
 const SHELL = [
   "./",
   "index.html",
@@ -68,11 +73,24 @@ const DATA = [
   "data/lessons/safety-infection-control.json",
   "data/lessons/reduction-risk-potential.json",
   "data/lessons/basic-care-comfort.json", "data/lessons/psychosocial-integrity.json", "data/lessons/health-promotion.json",
-  "data/drug-classes.json"
+  "data/drug-classes.json",
+  "data/visuals.json"
+];
+const VIZ = [
+  "css/visuals.css",
+  "js/viz/screen.js",
+  "js/viz/engine.js",
+  "js/viz/heart.js",
+  "js/viz/lungs.js",
+  "js/viz/listen.js",
+  "js/viz/injections.js",
+  "js/viz/lines.js",
+  "js/viz/birth.js"
 ];
 const BASE = new URL("./", self.location).pathname; // e.g. /nclex-prep/
 const rel = url => url.pathname.startsWith(BASE) ? url.pathname.slice(BASE.length) : null;
 const isData = r => r !== null && r.startsWith("data/");
+const isViz = r => r !== null && VIZ.includes(r);
 
 self.addEventListener("install", e => {
   // "no-cache" = revalidate with the server: a file the page has just downloaded is not downloaded twice, and an update still gets the new file
@@ -92,7 +110,7 @@ self.addEventListener("fetch", e => {
   const url = new URL(req.url), r = url.origin === location.origin ? rel(url) : null;
 
   if (r !== null) {
-    e.respondWith(isData(r) ? dataResponse(req) : shellResponse(req));
+    e.respondWith(isData(r) ? keptResponse(DATA_CACHE, req) : isViz(r) ? keptResponse(VIZ_CACHE, req) : shellResponse(req));
     return;
   }
   if (url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com") {
@@ -107,18 +125,19 @@ function shellResponse(req) {
   return caches.open(SHELL_CACHE).then(c => c.match(req, { ignoreSearch: true })).then(hit => hit ||
     fetch(req).catch(() => req.mode === "navigate" ? caches.open(SHELL_CACHE).then(c => c.match("index.html")) : Response.error()));
 }
-/* data files: this version's cache first; otherwise the network (and keep it); with no network, any older copy still works */
-function dataResponse(req) {
-  return caches.open(DATA_CACHE).then(c => c.match(req, { ignoreSearch: true }).then(hit => hit ||
+/* data files and visuals: this version's cache first; otherwise the network (and keep it); with no network, any older copy still works */
+function keptResponse(name, req) {
+  return caches.open(name).then(c => c.match(req, { ignoreSearch: true }).then(hit => hit ||
     fetch(req, { cache: "no-cache" }).then(res => { if (res.ok) c.put(req.url, res.clone()); return res; })
       .catch(() => caches.match(req, { ignoreSearch: true }).then(old => old || Response.error()))));
 }
 
 /* the page's messages */
-async function dataHave() {
-  const c = await caches.open(DATA_CACHE), keys = await c.keys(), have = new Set(keys.map(k => rel(new URL(k.url))));
-  return DATA.filter(f => have.has(f));
+async function keptHave(name, list) {
+  const c = await caches.open(name), keys = await c.keys(), have = new Set(keys.map(k => rel(new URL(k.url))));
+  return list.filter(f => have.has(f));
 }
+const dataHave = () => keptHave(DATA_CACHE, DATA);
 async function shellHave() {
   const c = await caches.open(SHELL_CACHE), keys = await c.keys(), have = new Set(keys.map(k => rel(new URL(k.url))));
   return SHELL.filter(f => f === "./" ? have.has("") : have.has(f));
@@ -127,7 +146,7 @@ self.addEventListener("message", e => {
   const d = e.data || {}, port = e.ports && e.ports[0], reply = m => port ? port.postMessage(m) : e.source && e.source.postMessage(m);
   if (d.type === "skip") { self.skipWaiting(); return; }
   if (d.type === "status") {
-    e.waitUntil(Promise.all([dataHave(), shellHave()]).then(([dh, sh]) => reply({ version: VERSION, dataVersion: DATA_VERSION, shellHave: sh.length, shellTotal: SHELL.length, dataHave: dh.length, dataTotal: DATA.length, dataFiles: DATA })));
+    e.waitUntil(Promise.all([dataHave(), shellHave(), keptHave(VIZ_CACHE, VIZ)]).then(([dh, sh, vh]) => reply({ version: VERSION, dataVersion: DATA_VERSION, shellHave: sh.length, shellTotal: SHELL.length, dataHave: dh.length, dataTotal: DATA.length, dataFiles: DATA, vizHave: vh.length, vizTotal: VIZ.length, vizFiles: VIZ })));
   }
   if (d.type === "cleanup") { // once the current data is complete, drop the older data caches (and the single cache of the very first version)
     e.waitUntil(dataHave().then(async dh => {
@@ -135,6 +154,10 @@ self.addEventListener("message", e => {
       if (dh.length === DATA.length) {
         const keys = await caches.keys();
         await Promise.all(keys.filter(k => (k.startsWith("nclex-data-") && k !== DATA_CACHE) || /^nclex-v\d+$/.test(k)).map(k => { removed++; return caches.delete(k); }));
+      }
+      if ((await keptHave(VIZ_CACHE, VIZ)).length === VIZ.length) {
+        const keys = await caches.keys();
+        await Promise.all(keys.filter(k => k.startsWith("nclex-viz-") && k !== VIZ_CACHE).map(k => { removed++; return caches.delete(k); }));
       }
       reply({ type: "cleaned", complete: dh.length === DATA.length, removed });
     }));
