@@ -1839,8 +1839,8 @@ const V5 = {
       check((await p.$$("#lessonBody .ltab:not(.kn) tr")).length === want.length + 1 && want.every(x => lt.includes(x.range)) && (await p.textContent("#lessonBody")).includes("Read from the reference data") && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the lab table shows exactly the ranges of data/reference.json (read live, none typed in the lesson) and fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       await p.evaluate(t => openTopic(t), "reduction-risk-potential--changes-abnormalities-in-vital-signs"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
-      await p.click("#lessonBody details:last-of-type summary");
-      check((await p.$$("#lessonBody .ltab tr")).length === REFD.vitals.length + 1 && (await p.textContent("#lessonBody .ltab")).includes(REFD.vitals[0].hr) && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the vital signs table lists every age group of the reference data and fits 360px");
+      await p.click("#lessonBody details.ldet:not(.knd) summary"); // the table read from the reference data (the key-number table follows it)
+      check((await p.$$("#lessonBody .ltab:not(.kn) tr")).length === REFD.vitals.length + 1 && (await p.textContent("#lessonBody .ltab:not(.kn)")).includes(REFD.vitals[0].hr) && await p.$eval("#lessonBody .ltabwrap", w => w.scrollWidth <= w.clientWidth + 1) && await noSideScroll(p), "the vital signs table lists every age group of the reference data and fits 360px");
       await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       const cid = "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures", cl = RRP.find(l => l.topicId === cid);
       await p.evaluate(t => openTopic(t), cid); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
@@ -1892,9 +1892,10 @@ const V5 = {
     // key numbers in lessons (data/reference.json "keyNumbers"): value, confidence label, region and https source links, read from the data
     {
       const REFK = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8")).keyNumbers, byT = {}, bad = [];
-      REFK.items.forEach(it => it.lessonIds.forEach(t => (byT[t] = byT[t] || []).push(it)));
-      const LAB = { "verified": "verified", "verified-with-variation": "verified, ranges vary", "verified-with-discrepancy": "instructor to confirm", "secondary": "instructor to confirm", "partly-verified": "partly verified, instructor to confirm" };
-      check(REFK.items.length === 28 && Object.keys(byT).length === 12 && !REFK.items.some(i => "note" in i), "key numbers: 28 items for 12 lessons are in the data, none with the old note field");
+      const NOT_USED = { "transfusion-timing": ["medication-administration"] }; // a suggested lesson that was deliberately not used
+      REFK.items.forEach(it => it.lessonIds.filter(t => !(NOT_USED[it.id] || []).includes(t)).forEach(t => (byT[t] = byT[t] || []).push(it)));
+      const LAB = { "verified": "verified", "verified-with-variation": "verified, ranges vary, instructor to confirm", "verified-with-discrepancy": "instructor to confirm", "secondary": "instructor to confirm", "partly-verified": "partly verified, instructor to confirm" };
+      check(REFK.items.length === 33 && Object.keys(byT).length === 18 && !REFK.items.some(i => "note" in i), "key numbers: 33 items for 18 lessons are in the data, none with the old note field");
       for (const t of Object.keys(byT)) {
         const l = LES_ALL.find(x => x.topicId.endsWith("--" + t)), items = byT[t];
         await p.evaluate(x => openTopic(x), l.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
@@ -1904,14 +1905,14 @@ const V5 = {
         const sched = items.some(i => i.id === "ab-immunization-schedule");
         const miss = [];
         for (const it of items) {
-          if (!sched && !txt.includes(it.value)) miss.push(it.id + " value");
+          if (!sched && it.id !== "peds-vitals" && !txt.includes(it.value)) miss.push(it.id + " value");
           if (!txt.includes(it.label) || !txt.includes(LAB[it.confidence]) || !txt.includes(it.region)) miss.push(it.id + " label/confidence/region");
           if (it.studentNote && !txt.includes(it.studentNote)) miss.push(it.id + " studentNote");
           it.sourceIds.forEach(sid => { const src = REFK.sources.find(x => x.id === sid); if (!links.some(k => k.href === new URL(src.url).href)) miss.push(it.id + " link " + sid); });
         }
         if (sched) { const rows = await p.$$eval("#lessonBody details.knd tbody tr", trs => trs.map(tr => [...tr.children].map(c => c.textContent).join(": "))); if (rows.join(". ") + "." !== items.find(i => i.id === "ab-immunization-schedule").value) miss.push("schedule rows do not rebuild the value"); if (!(await p.$eval("#lessonBody details.knd summary", e => e.textContent.includes("regional: Alberta")))) miss.push("Alberta badge"); if (!links.some(k => /^https:\/\/www\.alberta\.ca\//.test(k.href)) || !txt.includes("alberta.ca")) miss.push("alberta.ca link"); if (!txt.includes("effective June 18, 2025")) miss.push("effective date"); }
         const nAsk = items.filter(i => LAB[i.confidence].endsWith("instructor to confirm")).length;
-        if ((await p.$$("#lessonBody details.knd .pill.kn-ask")).length !== nAsk) miss.push("instructor-to-confirm label count");
+        if ((await p.$$eval("#lessonBody details.knd .pill.kn", e => e.filter(x => x.textContent.endsWith("instructor to confirm")).length)) !== nAsk) miss.push("instructor-to-confirm label count");
         if (!links.length || !links.every(k => /^https:/.test(k.href) && k.target === "_blank" && /noopener/.test(k.rel) && /noreferrer/.test(k.rel))) miss.push("links not https / new tab / noopener noreferrer");
         if (!txt.includes("source links need internet")) miss.push("internet sentence");
         if (!(await p.$$eval("#lessonBody .ltabwrap", w => w.every(x => x.scrollWidth <= x.clientWidth + 1))) || !(await noSideScroll(p))) miss.push("sideways scroll");
@@ -1920,7 +1921,7 @@ const V5 = {
         if (miss.length) bad.push(t + ": " + miss.join(", "));
         await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       }
-      check(bad.length === 0, "key numbers in 12 lessons: each value, studentNote, label, confidence, region and https source links are shown, tables start closed, no sideways scroll at 360px" + (bad.length ? ": " + bad.join(" | ") : ""));
+      check(bad.length === 0, "key numbers in 18 lessons: each value, studentNote, label, confidence, region and https source links are shown, tables start closed, no sideways scroll at 360px" + (bad.length ? ": " + bad.join(" | ") : ""));
       // the infant weight and term definitions items, as written in the set 2 source file, show in their lessons with their studentNote
       {
         const S2 = JSON.parse(fs.readFileSync(path.join(root, "source/key-numbers-set2.json"), "utf8")), miss = [];
@@ -1939,6 +1940,37 @@ const V5 = {
         const term = S2.items.find(x => x.id === "term-definitions"), wt = S2.items.find(x => x.id === "infant-birth-weight");
         check(miss.length === 0 && term.value.includes("Postterm: 42 weeks 0 days or later.") && term.studentNote === "Preterm means born before 37 weeks." && wt.value.includes("more than 10 percent") && wt.sourceIds.includes("weight-toronto") && wt.sourceIds.includes("weight-stanford"),
           "the term definitions and infant weight items show their updated values, studentNote and https sources in their lessons at 360px" + (miss.length ? ": " + miss.join(" | ") : ""));
+      }
+      // set 3: where each item is shown; every number inside its block comes from the item or its source titles
+      {
+        const S3 = JSON.parse(fs.readFileSync(path.join(root, "source/key-numbers-set3.json"), "utf8")), miss = [];
+        const nums = s => String(s).match(/\d+(?:[.,]\d+)?/g) || [];
+        const where = { "labour-stages": ["health-promotion--ante-intra-postpartum-and-newborn-care"], "ab-car-seat-law": ["safety-infection-control--accident-error-injury-prevention", "safety-infection-control--home-safety"], "transfusion-timing": ["pharmacological-parenteral--blood-and-blood-products"], "peds-vitals": ["reduction-risk-potential--changes-abnormalities-in-vital-signs", "health-promotion--techniques-of-physical-assessment"], "restraint-alberta": ["safety-infection-control--use-of-restraints-safety-devices"] };
+        for (const [id, topics] of Object.entries(where)) {
+          const it = S3.items.find(x => x.id === id);
+          const allowed = new Set([it.label, it.value, it.region, it.studentNote, ...it.sourceIds.map(s => S3.sources.find(x => x.id === s).title)].flatMap(nums));
+          for (const t of topics) {
+            await p.evaluate(x => openTopic(x), t); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsum");
+            const d = p.locator("#lessonBody details.knd").filter({ has: p.locator(".knh", { hasText: it.label }) });
+            if (await d.count() !== 1) { miss.push(id + " block in " + t); await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" }); continue; }
+            if (await d.evaluate(e => e.open)) miss.push(id + " should start closed");
+            await d.locator(":scope > summary").click();
+            const info = await d.evaluate(e => { const c = e.cloneNode(true); c.querySelector("summary").remove(); c.querySelectorAll("td, th, p, div").forEach(x => x.append(" "));
+              return { text: c.textContent, pill: e.querySelector(".pill.kn").textContent, badge: e.querySelector("summary").textContent.includes("regional: Alberta"), rows: [...e.querySelectorAll("table.knr2 tbody tr")].map(tr => [...tr.children].map(x => x.textContent).join(" ")), heads: [...e.querySelectorAll("table.knr2 th:nth-child(2)")].map(x => x.textContent), x: (e.querySelector(".knx") || {}).textContent || "", fits: [...e.querySelectorAll(".ltabwrap")].every(w => w.scrollWidth <= w.clientWidth + 1), links: [...e.querySelectorAll("a")].map(a => a.href) }; });
+            const extra = nums(info.text).filter(n => !allowed.has(n));
+            if (extra.length) miss.push(id + " shows numbers not in keyNumbers: " + extra.join(" "));
+            if (!info.pill.endsWith("instructor to confirm") && it.confidence === "verified-with-variation") miss.push(id + " label");
+            if (info.badge !== /^Alberta/.test(it.region)) miss.push(id + " Alberta badge");
+            if ((info.x === "NCLEX exam rules may differ from these Alberta rules.") !== (id === "restraint-alberta")) miss.push(id + " exam-rules line");
+            if (id === "peds-vitals") { // the table rebuilds the value word for word
+              const back = info.heads.map((h, i) => h + ": " + (i ? info.rows.slice(6) : info.rows.slice(0, 6)).join("; ")).join(". ") + ".";
+              if (back !== it.value || info.rows.length !== 11) miss.push("peds table does not rebuild the value");
+            }
+            if (!info.fits || !(await noSideScroll(p)) || info.links.length !== it.sourceIds.length || !info.links.every(h => h.startsWith("https://"))) miss.push(id + " width or links");
+            await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+          }
+        }
+        check(miss.length === 0, "set 3 items show in their 7 lesson places, closed at first, with only numbers from the data, https sources and the labels, at 360px" + (miss.length ? ": " + miss.join(" | ") : ""));
       }
       // devNote is for developers: not in any rendered lesson (all of them, every table), any flashcard or the reference tables
       const { devPhrases, plainText } = require("./check-lessons.js");
@@ -1985,6 +2017,16 @@ const V5 = {
     await p.evaluate(t => openTopic(t), "health-promotion--ante-intra-postpartum-and-newborn-care"); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
     await p.evaluate(() => document.querySelectorAll("#lessonBody details.knd").forEach(d => d.open = true));
     { const kt = await p.textContent("#lessonBody"); check(kt.includes("Postterm: 42 weeks 0 days or later.") && kt.includes("Preterm means born before 37 weeks.") && kt.includes("more than 10 percent") && kt.includes("up to 7 percent, others up to 10") && await noSideScroll(p), "offline: the updated term definitions and infant weight pattern show with their notes"); }
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    { const miss = [];
+      for (const [t, want] of [["health-promotion--ante-intra-postpartum-and-newborn-care", "Stages of labour"], ["safety-infection-control--home-safety", "Child car seats in Alberta"], ["pharmacological-parenteral--blood-and-blood-products", "Blood transfusion timing rules"], ["reduction-risk-potential--changes-abnormalities-in-vital-signs", "Normal heart and breathing rates in children"], ["safety-infection-control--use-of-restraints-safety-devices", "Restraints in Alberta Health Services"]]) {
+        await p.evaluate(x => openTopic(x), t); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody details.knd");
+        await p.evaluate(() => document.querySelectorAll("#lessonBody details.knd").forEach(d => d.open = true));
+        const kt = await p.textContent("#lessonBody"); if (!kt.includes(want) || !kt.includes("instructor to confirm") && want !== "Child car seats in Alberta" || !(await noSideScroll(p))) miss.push(want);
+        await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+      }
+      check(miss.length === 0, "offline: the five set 3 items show in their lessons with their labels" + (miss.length ? ": " + miss.join(", ") : ""));
+      await p.evaluate(t => openTopic(t), "health-promotion--ante-intra-postpartum-and-newborn-care"); await p.waitForSelector("#tpLesson"); }
     check(await p.$eval("#offlinePill", e => !e.hidden) && await noSideScroll(p) && clean(p.errs).length === 0, "offline: the 'You're offline' pill shows, nothing scrolls sideways and there are no console errors" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
     await ctx.setOffline(false); await ctx.close();
   }

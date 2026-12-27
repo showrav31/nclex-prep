@@ -1,45 +1,59 @@
 # Numbers still waiting to be verified
 
-Made from the `pendingVerification` lists in `source/key-numbers-set1.json` (revision 3) and `source/key-numbers-set2.json` (revision 2), with items that appear in both joined. **None of them is in the app as a number.** The lessons teach these points in words. When a number is verified, send it as a new set (same format) and it can be added under `keyNumbers` and shown in the lesson.
+Made from the `pendingVerification` lists in `source/key-numbers-set1.json` (revision 3), `set2.json` (revision 3) and `set3.json` (revision 1), with repeats joined, plus the "numbers wanted" list from `review/overnight-report.md`. **None of the waiting items is in the app as a number.** The lessons teach these points in words. When a number is verified, send it as a new set (same format).
 
-The 28 verified items of sets 1 and 2 are already in `data/reference.json` under `keyNumbers`. See `review/numbers-wanted.md` for the longer wish list by lesson.
+The 33 verified items of sets 1, 2 and 3 are in `data/reference.json` under `keyNumbers`. See `review/numbers-wanted.md` for the longer wish list by lesson.
 
-## Waiting for your verification (`pendingVerification`)
+## Waiting for your verification
 
-### Changes in Vital Signs, Physical Assessment, Hemodynamics (`changes-abnormalities-in-vital-signs`, `techniques-of-physical-assessment`, `hemodynamics`)
-- Pulse limits for bradycardia and tachycardia by age
+### Vital signs, physical assessment, hemodynamics
 - Fever cut-off
 - Oxygen saturation action level
+- Bradycardia and tachycardia limits (adults, and by age)
+- Children's blood pressure
+- Verify from Canadian and PALS sources.
+
+### Medicines
 - Digoxin and beta-blocker hold parameters
-- Plan: vital signs by age are already in `reference.json`; verify the rest next.
+- IV potassium rate and concentration limits
+- Mostly set by protocol: teach "follow your facility's policy" unless an official source is found.
 
-### Pregnancy, Birth and Newborn Care (`ante-intra-postpartum-and-newborn-care`)
-- Labour stages
-- Fetal heart rate range
-- Postpartum fundus and bleeding limits
+### Pregnancy, birth and newborn care
+- Fetal heart rate baseline range
+- Postpartum fundus position and bleeding limits
+- How long each stage of labour may last
 - Apgar colour, tone and reflex rows
-- Plan: verify from SOGC and ACOG.
+- Verify from SOGC and ACOG.
 
-### Restraints (`use-of-restraints-safety-devices`)
-- Order duration and check intervals
-- Plan: US (CMS) and Canadian rules differ. Verify Alberta and Canada; otherwise keep "follow your facility's policy".
+### Restraints
+- How long an order lasts and how often to check (set 3 covers only the 72-hour order rule in Alberta continuing care)
+- US NCLEX restraint rules (order duration, face-to-face evaluation): verify from CMS and the Joint Commission.
 
-### Accident Prevention and Home Safety (`accident-error-injury-prevention`, `home-safety`)
-- Car seat rules (Alberta)
+### Home safety
 - Water heater setting
 - Smoke alarm testing
-- Plan: Alberta law and Canadian guidance; regional.
+- Alberta law and Canadian guidance; regional.
 
-### Blood, TPN, IV therapy and central lines (`blood-and-blood-products`, `total-parenteral-nutrition`, `parenteral-intravenous-therapies`, `central-venous-access-devices`)
-- Transfusion timing
+### Blood, TPN, IV therapy and central lines
+- Platelet timing
+- Vital-sign check times during a transfusion, and how long to stay with the client at the start
 - TPN hang time and glucose checks
 - IV tubing and dressing change intervals
 - Line flushes
-- Plan: mostly set by facility policy. Verify Canadian Blood Services and Alberta guidance for transfusion; teach the rest as "follow policy".
+- Verify Canadian Blood Services for transfusion; teach the rest as "follow policy".
 
-### Fluid and Electrolyte Imbalances (`fluid-and-electrolyte-imbalances`)
-- IV potassium rate and concentration limits
-- Plan: facility policy. Teach the safety rule (never IV push, use a pump, dilute) without typing rates.
+### From the overnight report, not listed above
+- Head-of-bed angle for tube feeding and for raised pressure in the skull
+- When to reassess pain after a dose, by route
+- Urine output that should be reported
+- Longest time for one suction pass
+- How often to do neurological checks after a head injury
+- How often to check circulation under a new cast
+
+## Listed as waiting in an older set, now covered by set 3
+- Stages of labour (but not how long each stage may last)
+- Child car seat rules in Alberta
+- Red cell transfusion start and finish times (also answers "longest time a unit may hang" in the overnight report)
 
 ## Teach in words only, "follow your facility's policy" (`teachInWordsOnly_followPolicy`, set 1)
 - Tubing, dressing and line change intervals
@@ -51,9 +65,3 @@ The 28 verified items of sets 1 and 2 are already in `data/reference.json` under
 - Postmortem care timing
 - Facility deadlines of the "ATT-like" kind (as written in the source file)
 - Water heater and smoke alarm schedules (teach the idea)
-
-## Already in the app, but still to confirm (from the developer notes in the source files)
-- Preterm ("born before 37 weeks"): standard teaching, but not in the fetched source.
-- Postterm ("42 weeks 0 days or later"): follows ACOG, while the linked Cedars-Sinai page says "after 42 weeks".
-- CPR in Canada: the Canadian (asterisked) changes in the 2025 edition were not read, and the children's centimetre values come from older pages.
-- Apgar 5-minute cut-off and the Glasgow Coma Scale severity bands: shown as "instructor to confirm".

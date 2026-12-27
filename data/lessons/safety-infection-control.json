@@ -185,6 +185,14 @@
     "text": "Car seat laws differ by province and territory. Follow your province's law and the seat maker's instructions.",
     "regional": true
    },
+   "refTable": {
+    "title": "Child car seats: Alberta law and advice",
+    "source": "keyNumbers",
+    "ids": [
+     "ab-car-seat-law"
+    ],
+    "layout": "list"
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New sectioned lesson (5 short sections): please check the facts and the wording, especially fall prevention and car seat advice."
@@ -456,6 +464,14 @@
    "canadaNote": {
     "text": "Smoke alarm rules, building codes and the emergency phone number can differ by province, territory and country. Check the local rules.",
     "regional": true
+   },
+   "refTable": {
+    "title": "Child car seats: Alberta law and advice",
+    "source": "keyNumbers",
+    "ids": [
+     "ab-car-seat-law"
+    ],
+    "layout": "list"
    },
    "needsReview": true,
    "reviewKind": "regional",
@@ -792,6 +808,15 @@
    "canadaNote": {
     "text": "Restraint laws and rules differ by province, territory and country. Many Canadian settings aim for least or no restraint and require specific orders, consent and checks. Follow your facility's policy.",
     "regional": true
+   },
+   "refTable": {
+    "title": "Restraints: Alberta Health Services",
+    "source": "keyNumbers",
+    "ids": [
+     "restraint-alberta"
+    ],
+    "layout": "list",
+    "note": "NCLEX exam rules may differ from these Alberta rules."
    },
    "needsReview": true,
    "reviewKind": "regional",

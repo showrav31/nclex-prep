@@ -709,6 +709,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > What comes first: Teach the biggest danger first: a correct car seat for the very first ride home.
 > Trap: Telling parents what to do without letting them show you.
 
+**Reference table**
+
+> Child car seats: Alberta law and advice: read from data/reference.json (keyNumbers: ab-car-seat-law)
+> - Child car seats in Alberta: By law in Alberta, a driver must make sure every passenger under 16 is properly buckled up. Children under 6 years who weigh 18 kg (40 lb) or less must be in a child safety seat. The law does not say which type. Booster seats are not required by law, but they are recommended until the seat belt fits. Alberta recommends keeping a child rear-facing until at least 2 years, or until the seat's height or weight limit. [verified; Alberta] Note shown: Recommendations are safer practice, not always the law. Check alberta.ca for changes.
+
 **Canada note**
 
 > Car seat laws differ by province and territory. Follow your province's law and the seat maker's instructions. [regional]
@@ -878,6 +883,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 1. Giving a long list of changes. Start with the few that matter most.
 > 2. Assuming a tidy home is a safe home.
 > 3. Overloading sockets or using damaged cords and heaters.
+
+**Reference table**
+
+> Child car seats: Alberta law and advice: read from data/reference.json (keyNumbers: ab-car-seat-law)
+> - Child car seats in Alberta: By law in Alberta, a driver must make sure every passenger under 16 is properly buckled up. Children under 6 years who weigh 18 kg (40 lb) or less must be in a child safety seat. The law does not say which type. Booster seats are not required by law, but they are recommended until the seat belt fits. Alberta recommends keeping a child rear-facing until at least 2 years, or until the seat's height or weight limit. [verified; Alberta] Note shown: Recommendations are safer practice, not always the law. Check alberta.ca for changes.
 
 **Canada note**
 
@@ -1090,6 +1100,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 2. Using a restraint because the unit is short of staff.
 > 3. Forgetting to check circulation and skin often.
 
+**Reference table**
+
+> Restraints: Alberta Health Services [line shown: NCLEX exam rules may differ from these Alberta rules.]: read from data/reference.json (keyNumbers: restraint-alberta)
+> - Restraints in Alberta Health Services: Restraint is a last resort, used at the lowest level for the shortest time. AHS describes four types: pharmacological, mechanical, physical and environmental. A physician or nurse practitioner order is needed before any non-emergency restraint, and before pharmacological restraint even in an emergency. Orders are time limited, with no standing 'just in case' orders. In continuing care settings the order must be obtained within 72 hours of starting a restraint. Tell the client and family and get informed consent whenever possible. [verified-with-variation; Alberta] Note shown: Rules and time limits differ between provinces, hospitals and the United States. Follow your facility's policy.
+
 **Canada note**
 
 > Restraint laws and rules differ by province, territory and country. Many Canadian settings aim for least or no restraint and require specific orders, consent and checks. Follow your facility's policy. [regional]
@@ -1207,9 +1222,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > - Naegele's rule: First day of last menstrual period; count back 3 calendar months; add 7 days (and 1 year). Assumes a 28-day cycle; adjust for longer or shorter cycles. Estimates can be off by up to about 3 weeks; ultrasound is used when dates are unknown or cycles are irregular. [verified; General]
 > Trimesters and term pregnancy: read from data/reference.json (keyNumbers: trimesters, term-definitions)
 > - Trimesters by weeks of pregnancy: First trimester: from the first day of the last period to 13 weeks 6 days. Second trimester: 14 weeks 0 days to 27 weeks 6 days. Third trimester: 28 weeks 0 days until birth. [verified-with-variation; General (ACOG-style definition)] Note shown: Some books start the second trimester at week 13. Your instructor's book may differ by a few days.
-> - Term definitions by gestational age: Early term: 37 weeks to 38 weeks 6 days. Full term: 39 weeks to 40 weeks 6 days. Late term: 41 weeks to 41 weeks 6 days. Postterm: 42 weeks 0 days or later. [verified-with-variation; General] Note shown: Preterm means born before 37 weeks.
+> - Term definitions by gestational age: Early term: 37 weeks to 38 weeks 6 days. Full term: 39 weeks to 40 weeks 6 days. Late term: 41 weeks to 41 weeks 6 days. Postterm: 42 weeks 0 days or later. [verified; General] Note shown: Preterm means born before 37 weeks.
 > Infant weight pattern: read from data/reference.json (keyNumbers: infant-birth-weight)
-> - Infant weight pattern: Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight, and most regain it by about 10 to 14 days. Weight loss of more than 10 percent, or birth weight not regained by day 10, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months. [verified-with-variation; General; Canadian sources agree] Note shown: Sources give slightly different normal ranges for early weight loss (some say up to 7 percent, others up to 10). Babies grow at their own pace.
+> - Infant weight pattern: Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight. Most healthy babies are back to birth weight by about 10 to 14 days. A loss of more than 10 percent, or not being back to birth weight by about 2 weeks, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months. [verified-with-variation; General; Canadian sources agree] Note shown: Sources give slightly different normal ranges for early weight loss (some say up to 7 percent, others up to 10). Babies grow at their own pace.
+> Stages of labour: read from data/reference.json (keyNumbers: labour-stages)
+> - Stages of labour: First stage: from the start of regular contractions with cervical change until full dilation (10 cm). It has a latent phase (under 6 cm) and an active phase (from 6 cm to full dilation). Second stage: from full dilation until the baby is born. Third stage: from the birth of the baby until the placenta is delivered, usually about 5 to 30 minutes. [verified-with-variation; General (ACOG)] Note shown: Older books call 4 cm the start of active labour. Current ACOG guidance uses 6 cm.
 
 **Canada note**
 
@@ -1279,7 +1296,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > Erikson stages and ages: read from data/reference.json (keyNumbers: erikson-ages)
 > - Erikson's eight stages, typical ages: Trust vs mistrust: infancy, birth to about 1 year (some books to 18 months). Autonomy vs shame and doubt: toddler, about 1 to 3 years. Initiative vs guilt: preschool, about 3 to 6 years. Industry vs inferiority: school age, about 6 to 12 years. Identity vs role confusion: adolescence, about 12 to 18 years. Intimacy vs isolation: young adult, about 18 to 40 years. Generativity vs stagnation: middle adult, about 40 to 65 years. Integrity vs despair: older adult, about 65 years and older. [verified-with-variation; General (ages are approximate)] Note shown: Ages are approximate. Books differ by a year or two, and Erikson himself did not fix exact ages. Learn the order and the task of each stage.
 > Infant weight pattern: read from data/reference.json (keyNumbers: infant-birth-weight)
-> - Infant weight pattern: Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight, and most regain it by about 10 to 14 days. Weight loss of more than 10 percent, or birth weight not regained by day 10, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months. [verified-with-variation; General; Canadian sources agree] Note shown: Sources give slightly different normal ranges for early weight loss (some say up to 7 percent, others up to 10). Babies grow at their own pace.
+> - Infant weight pattern: Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight. Most healthy babies are back to birth weight by about 10 to 14 days. A loss of more than 10 percent, or not being back to birth weight by about 2 weeks, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months. [verified-with-variation; General; Canadian sources agree] Note shown: Sources give slightly different normal ranges for early weight loss (some say up to 7 percent, others up to 10). Babies grow at their own pace.
 
 **Reviewer verdict:** 
 
@@ -1500,6 +1517,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > 1. Palpating the abdomen before listening to it.
 > 2. Using one size of equipment for every client.
+
+**Reference table**
+
+> Children: normal heart and breathing rates: read from data/reference.json (keyNumbers: peds-vitals)
+> - Normal heart and breathing rates in children: Heart rate awake / asleep (beats per minute): newborn under 28 days 100-205 / 90-160; infant 1 month to 1 year 100-190 / 90-160; toddler 1-2 years 98-140 / 80-120; preschool 3-5 years 80-120 / 65-100; school age 6-11 years 75-118 / 58-90; adolescent 12-15 years 60-100 / 50-90. Breathing rate (breaths per minute): infant under 1 year 30-53; toddler 1-2 years 22-37; preschool 3-5 years 20-28; school age 6-11 years 18-25; adolescent 12-15 years 12-20. [verified-with-variation; General (PALS 2015, Fleming 2011)] Note shown: Charts differ. Older charts give wider ranges, for example 30 to 60 breaths per minute for infants. Use your instructor's chart and look at how the child is doing, not only the number.
 
 **Reviewer verdict:** 
 
@@ -2531,6 +2553,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 2. Running the blood with a drug or a fluid other than normal saline.
 > 3. Slowing the blood and watching, when signs of a reaction appear, instead of stopping it.
 
+**Reference table**
+
+> Blood transfusion timing: read from data/reference.json (keyNumbers: transfusion-timing)
+> - Blood transfusion timing rules: Start a red cell unit within 30 minutes of taking it out of controlled storage. Finish the transfusion within 4 hours of the unit leaving controlled storage. If the transfusion cannot be started within 30 minutes, return the unit to the blood bank instead of keeping it on the unit. [verified-with-variation; Canada (Canadian Blood Services guidance); similar elsewhere] Note shown: Your hospital's policy sets the exact rule, including how vital signs are checked.
+
 **Canada note**
 
 > In Canada, the exact steps (who checks the blood, which forms, how long blood may wait) come from your hospital's transfusion policy and provincial guidance. Follow them. [regional]
@@ -2909,6 +2936,8 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 **Reference table**
 
 > Normal heart rate and breathing rate by age (from the reference data): read from data/reference.json (vitals)
+> Children: awake and asleep rates (another chart): read from data/reference.json (keyNumbers: peds-vitals)
+> - Normal heart and breathing rates in children: Heart rate awake / asleep (beats per minute): newborn under 28 days 100-205 / 90-160; infant 1 month to 1 year 100-190 / 90-160; toddler 1-2 years 98-140 / 80-120; preschool 3-5 years 80-120 / 65-100; school age 6-11 years 75-118 / 58-90; adolescent 12-15 years 60-100 / 50-90. Breathing rate (breaths per minute): infant under 1 year 30-53; toddler 1-2 years 22-37; preschool 3-5 years 20-28; school age 6-11 years 18-25; adolescent 12-15 years 12-20. [verified-with-variation; General (PALS 2015, Fleming 2011)] Note shown: Charts differ. Older charts give wider ranges, for example 30 to 60 breaths per minute for infants. Use your instructor's chart and look at how the child is doing, not only the number.
 
 **Reviewer verdict:** 
 
