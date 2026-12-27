@@ -1,0 +1,160 @@
+﻿"id","title","group","kind","parts","steps","quiz","description","needs review","reason","reviewed","reviewer verdict","comments"
+"vz-heart","The heart","Heart and breathing","3d","1. Right atrium: Receives blood low in oxygen from the body.
+2. Right ventricle: Pumps blood to the lungs. When it fails, blood backs up into the body.
+3. Left atrium: Receives oxygen-rich blood from the lungs.
+4. Left ventricle: Pumps to the whole body. When it fails, fluid backs up into the lungs.
+5. Tricuspid valve: Stops blood going back into the right atrium.
+6. Mitral valve: Stops blood going back into the left atrium. Heard best at the apex.
+7. Pulmonary valve: Stops blood going back from the lung arteries.
+8. Aortic valve: Stops blood going back from the aorta.
+9. Superior vena cava: Brings blood from the head and arms. Central line tips sit low here.
+10. Inferior vena cava: Brings blood back from the legs and belly.
+11. Pulmonary arteries: Carry blood low in oxygen to the lungs. A clot here is dangerous.
+12. Pulmonary veins: Bring oxygen-rich blood back from the lungs.
+13. Aorta: The main artery that carries blood to the body.
+14. Septum: The wall that keeps the right and left sides apart.
+15. Heart muscle: The muscle that squeezes. The coronary arteries feed it.
+16. SA node: The natural pacemaker that starts each beat.
+17. AV node: Holds the signal briefly so the ventricles can fill first.
+18. Bundle of His: Carries the signal from the AV node into the septum.
+19. Bundle branches: Carry the signal to each ventricle. A block here widens the QRS.
+20. Purkinje fibres: Spread the signal fast so both ventricles squeeze together.","1. [Blood flow] Back from the body: Blood low in oxygen returns through the two large veins into the right atrium.
+2. [Blood flow] Into the right ventricle: It passes through the tricuspid valve into the right ventricle.
+3. [Blood flow] Out to the lungs: The right ventricle pushes it through the pulmonary valve into the pulmonary arteries.
+4. [Blood flow] In the lungs: In the lungs the blood picks up oxygen and gives off carbon dioxide.
+5. [Blood flow] Back to the heart: Oxygen-rich blood returns through the pulmonary veins to the left atrium.
+6. [Blood flow] Into the left ventricle: It passes through the mitral valve into the left ventricle.
+7. [Blood flow] Out to the body: The left ventricle, the strongest chamber, pushes it through the aortic valve.
+8. [Electrical system] The SA node fires: Each normal beat starts in the SA node, high in the right atrium.
+9. [Electrical system] The atria squeeze: The signal spreads across both atria. On the ECG this is the P wave.
+10. [Electrical system] A short pause: The AV node holds the signal, so the ventricles can fill. The line stays flat.
+11. [Electrical system] Down the septum: The signal runs down the bundle of His and both bundle branches.
+12. [Electrical system] The ventricles squeeze: Purkinje fibres spread the signal and both ventricles contract. This is the QRS.
+13. [Electrical system] Reset: The ventricles recover, ready for the next beat. This is the T wave.","1. Which chamber pumps blood to the lungs? -> Right ventricle
+2. Which chamber pumps blood to the body? -> Left ventricle
+3. Which valve is heard best at the apex? -> Mitral valve
+4. Which vein brings blood from the legs? -> Inferior vena cava
+5. Where does each normal beat start? -> SA node
+6. What holds the signal before the ventricles? -> AV node","See the four chambers, valves and large vessels, follow the blood, then watch the electrical signal beside its ECG wave.","Clinical check (real doubt about the clinical answer)","Simplified shapes and positions drawn by code; check the layout of chambers, vessels, the conduction path and the ECG matching.","","",""
+"vz-lungs","Lungs, airway and chest drain","Heart and breathing","3d","1. Trachea: The windpipe. A shift to one side is an emergency sign.
+2. Right main bronchus: Wider and straighter, so inhaled food or a deep tube often goes here.
+3. Left main bronchus: Narrower and more angled than the right.
+4. Right upper lobe: Heard mostly at the front of the chest.
+5. Right middle lobe: Only the right lung has a middle lobe.
+6. Right lower lobe: Heard best at the back. Secretions often collect here.
+7. Left upper lobe: The left lung has two lobes, leaving room for the heart.
+8. Left lower lobe: Heard best at the back.
+9. Pleura: Two thin layers around each lung that slide as you breathe.
+10. Diaphragm: The main breathing muscle. It moves down as you breathe in.
+11. Air in pleura: Air here (pneumothorax) lets the lung collapse. Tension pneumothorax is an emergency.
+12. Fluid in pleura: Fluid here (pleural effusion) sinks to the base and squashes the lung.
+13. Chest tube site: Keep the dressing sealed and dry. Feel around it for air under skin.
+14. Tube from patient: Brings air and fluid from the chest. Keep it free of kinks.
+15. Collection chamber: Holds the drainage so you can see and measure it.
+16. Water seal: Works as a one-way valve: air can leave, but cannot return.
+17. Suction control: Sets how strong the pull of suction is.
+18. Tube to suction: Connects to wall suction when suction is ordered.","1. [Chest drain] Keep it low: Keep the unit upright and below the chest, so drainage cannot flow back.
+2. [Chest drain] Check the drainage: Note amount and colour. Report a sudden rise or bright red blood.
+3. [Chest drain] The water seal: The water lets air out of the chest and stops it going back in.
+4. [Chest drain] Rise and fall is normal: The level moves with breathing. If it stops, check for kinks; the lung may have re-expanded.
+5. [Chest drain] Bubbles now and then: Bubbles on coughing or breathing out can mean air is still leaving the chest.
+6. [Chest drain] Bubbles all the time: Nonstop bubbling in the water seal suggests an air leak. Check connections and report.
+7. [Chest drain] Suction bubbling: With wet suction, gentle steady bubbling here is expected while suction is on.
+8. [Chest drain] If the tubing comes apart: Put the tube end in sterile water to remake the seal. Do not clamp without an order.
+9. [Chest drain] If the tube pulls out: Cover the site with sterile gauze, taped on all but one side, and call for help.","1. Which lobe does only the right lung have? -> Right middle lobe
+2. Where does inhaled food often go? -> Right main bronchus
+3. Tap the main breathing muscle. -> Diaphragm
+4. Which part lets air out but not back? -> Water seal
+5. Where do you measure the drainage? -> Collection chamber","Look at the airway, lobes and pleura, see air or fluid squash a lung, and learn what a chest drainage unit shows.","Clinical check (real doubt about the clinical answer)","Simplified lobes and fissures. Chest drainage units differ between makers (some use dry suction); check the chamber layout, the meaning of each bubbling sign and the emergency actions.","","",""
+"vz-listen","Where to listen","Heart and breathing","3d","1. Aortic area: Upper chest, right of the breastbone. Listen here for the aortic valve.
+2. Pulmonic area: Upper chest, left of the breastbone. Listen here for the pulmonary valve.
+3. Erb's point: Just below the pulmonic area. A good place to hear murmurs.
+4. Tricuspid area: Lower left edge of the breastbone. Listen here for the tricuspid valve.
+5. Mitral area (apex): Tip of the heart, left of the breastbone and lower. Count the apical pulse here.
+6. Over the trachea: Loud hollow sounds are normal. A harsh high sound (stridor) is an emergency.
+7. Right upper lung: Soft breath sounds are normal. Wheeze means narrowed airways.
+8. Left upper lung: Compare with the same spot on the right side.
+9. Right middle lobe: Only on the right. Listen low at the front and side.
+10. Upper back: Compare one side with the other as you move down.
+11. Between shoulder blades: Medium breath sounds are normal here, near the large airways.
+12. Right lung base: Crackles here often mean fluid or secretions.
+13. Left lung base: Quiet or missing sounds can mean fluid or collapse.","1. [Lungs: back] Sit the client up: Sit the client upright if possible and ask for slow breaths through an open mouth.
+2. [Lungs: back] Start at the top: Begin high on the back, avoiding the shoulder blades and spine.
+3. [Lungs: back] Compare both sides: Move side to side, comparing each level, as you work down.
+4. [Lungs: back] Finish at the bases: Listen carefully at both bases, where fluid often shows first.","1. Where do you count the apical pulse? -> Mitral area (apex)
+2. Where do you listen for the aortic valve? -> Aortic area
+3. Where do you listen for the tricuspid valve? -> Tricuspid area
+4. Where do you listen for the pulmonary valve? -> Pulmonic area
+5. Where would you hear stridor best? -> Over the trachea
+6. Which lobe is only on the right? -> Right middle lobe
+7. Where might right-sided crackles start? -> Right lung base","Turn the body and tap each spot to learn where to place the stethoscope for heart and lung sounds, and why.","Clinical check (real doubt about the clinical answer)","Teaching positions on a simplified body; check each valve area and lung field, and the breath sound wording.","","",""
+"vz-injections","Injection sites and angles","Nursing skills","3d","1. Deltoid: Upper outer arm. For small amounts, such as many vaccines.
+2. Ventrogluteal: Side of the hip. Often preferred in adults: away from large nerves and vessels.
+3. Vastus lateralis: Outer middle thigh. Preferred for infants.
+4. Dorsogluteal: Upper outer buttock. Usually avoided: risk of injuring the sciatic nerve.
+5. Abdomen: Takes up insulin fastest. Stay away from the navel.
+6. Back of upper arm: A fatty area that is hard to reach on yourself.
+7. Front of thigh: Easy to reach. Takes up medicine more slowly than the abdomen.
+8. Upper buttock area: Has a good layer of fat. Rotate sites to protect the skin.
+9. Epidermis: The outer layer of skin.
+10. Dermis: Target of intradermal injections, such as a tuberculosis skin test.
+11. Fat layer: Target of subcutaneous injections, such as insulin and heparin.
+12. Muscle: Target of intramuscular injections. Takes up medicine faster than fat.
+13. Intramuscular needle: Goes straight in, through the fat, into muscle.
+14. Subcutaneous needle: Goes in at a slant, or straight in, into fat.
+15. Intradermal needle: Very shallow, bevel up, just under the surface.","1. [Needle paths] Into muscle: Straight in. Pulling the skin aside first (Z-track) helps keep medicine in.
+2. [Needle paths] Into fat: At a slant, or straight in when there is more fat. Pinch up skin if needed.
+3. [Needle paths] Into the skin: Very shallow, bevel up, until a small bump forms. Do not massage it.","1. Which muscle site is preferred for infants? -> Vastus lateralis
+2. Which hip site is preferred for adults? -> Ventrogluteal
+3. Which site is usually avoided? -> Dorsogluteal
+4. Which area takes up insulin fastest? -> Abdomen
+5. Tap the layer that insulin goes into. -> Fat layer
+6. Tap the very shallow needle. -> Intradermal needle","Find the muscle and under-the-skin sites on a body, then compare the needle path for each injection route.","Clinical check (real doubt about the clinical answer)","Site positions and needle paths are simplified drawings; check the landmarks, the preferred and avoided sites and the technique wording.","","",""
+"vz-lines","Central lines","Nursing skills","3d","1. PICC line: Goes in through an upper arm vein and ends near the heart.
+2. Central venous catheter: Goes into a large neck or chest vein. Common in intensive care.
+3. Implanted port: Sits fully under the skin. For long-term treatment.
+4. Catheter tip: Sits low in the large vein, just above the heart. Position must be confirmed.
+5. Superior vena cava: The large vein above the heart where the tip belongs.
+6. Subclavian vein: Putting a line in here risks puncturing the lung.
+7. Internal jugular vein: A common neck site. Watch for bleeding and swelling.
+8. Arm veins: A PICC enters here, so protect this arm.
+9. Heart: A tip pushed too far can cause abnormal heart rhythms.","1. Confirm the tip first: Before first use, the tip position is confirmed, usually by X-ray.
+2. Look at the site: Check for redness, warmth, swelling, drainage or pain.
+3. Check the dressing: Keep it clean, dry and stuck down. Change it using sterile technique.
+4. Clean the hub: Scrub the cap and let it dry every time before connecting.
+5. Flush gently: Flush as ordered to keep it open. Never push against resistance.
+6. Protect the PICC arm: No blood pressures or blood draws on that arm. Report swelling or pain.
+7. Port needle: Use only a non-coring needle, with sterile technique, to enter a port.
+8. Sudden breathing trouble: Clamp the line, turn onto the left side, head down, give oxygen, call for help.","1. Which line goes in through the arm? -> PICC line
+2. Which device is fully under the skin? -> Implanted port
+3. Where should the catheter tip sit? -> Catheter tip
+4. Tap the neck vein. -> Internal jugular vein","See where a PICC, a central venous catheter and a port run through the veins, where the tip sits, and what to check.","Clinical check (real doubt about the clinical answer)","Vein anatomy is simplified; check catheter routes, tip position wording and the checks and emergency steps against local policy.","","",""
+"vz-birth","Pelvis, birth and fundus","Pregnancy and birth","3d","1. Baby's head: Usually leads the way. The nose shows which way the face points.
+2. Back of head: Its direction names the position. Facing the mother's front is usually easiest.
+3. Baby's body: Follows the head, turning as the shoulders come down.
+4. Pelvis: The baby passes through the ring of these bones.
+5. Ischial spines: The landmark for station: above, level with, or below them.
+6. Sacrum: The back wall of the pelvis.
+7. Pubic bone: The front of the pelvis. The head comes out under it.
+8. Fundus: Top of the uterus. Feel it to check the risk of heavy bleeding.
+9. Belly button: The landmark for the height of the fundus.
+10. Bladder: A full bladder pushes the uterus up and to one side.","1. [Station and position] Above the spines: The head is still high. The station is described as minus.
+2. [Station and position] Level with the spines: Station zero. The head is engaged in the pelvis.
+3. [Station and position] Below the spines: The head is moving down towards birth. The station is described as plus.
+4. [Station and position] Back of head behind: Occiput posterior: often causes back pain and a slower labour.
+5. [Station and position] Back of head in front: Occiput anterior: usually the easiest position for birth.
+6. [Birth movements] Engagement: The widest part of the head enters the pelvis.
+7. [Birth movements] Descent: The baby moves down with contractions and pushing.
+8. [Birth movements] Flexion: The chin tucks to the chest, so a smaller part of the head leads.
+9. [Birth movements] Internal rotation: The head turns so the back of the head faces the front.
+10. [Birth movements] Extension: The head comes out under the pubic bone as the neck bends back.
+11. [Birth movements] External rotation: The head turns back into line with the shoulders.
+12. [Birth movements] Expulsion: The shoulders and the rest of the body are born.
+13. [After birth] Firm and central: Right after birth it is firm, in the middle, near the belly button.
+14. [After birth] Lower each day: It goes down a little each day until it cannot be felt.
+15. [After birth] Soft or boggy: A soft uterus can bleed heavily. Massage it, check bleeding and call for help.
+16. [After birth] High and off-centre: Often a full bladder. Help the mother empty it, then check again.
+17. [After birth] Firm but bleeding: Think of a tear. Report it straight away.","1. Tap the landmark used for station. -> Ischial spines
+2. Tap the back of the baby's head. -> Back of head
+3. What do you feel to check firmness? -> Fundus
+4. What can push the uterus sideways? -> Bladder","See how far down the baby is, watch the birth movements in order, and feel where the uterus should be after birth.","Clinical check (real doubt about the clinical answer)","The pelvis and baby are very simplified shapes; check station, position, the order of the birth movements and the fundus findings.","","",""

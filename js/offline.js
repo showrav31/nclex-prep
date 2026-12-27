@@ -6,8 +6,8 @@
    Updates: a new worker waits; a bar says "Update available, tap to refresh" and only shows when no quiz or mock exam is in progress.
    Nothing here ever blocks the app: if anything fails, the app simply works online. */
 
-const OFF = { reg: null, dl: { done: 0, total: DATA_CRIT.length + DATA_LATER.length + Object.keys(LESSON_FILES).length + 1, state: "idle" }, prompt: null, updateReady: false, updating: false, persisted: null, quota: null, ver: "", lastCheck: 0 };
-const DATA_PATHS = () => DATA_CRIT.concat(DATA_LATER, Object.values(LESSON_FILES), DRUG_FILE).map(f => "data/" + f + ".json");
+const OFF = { reg: null, dl: { done: 0, total: DATA_CRIT.length + DATA_LATER.length + Object.keys(LESSON_FILES).length + 2, state: "idle" }, viz: { done: 0, total: 0 }, prompt: null, updateReady: false, updating: false, persisted: null, quota: null, ver: "", lastCheck: 0 };
+const DATA_PATHS = () => DATA_CRIT.concat(DATA_LATER, Object.values(LESSON_FILES), DRUG_FILE, "visuals").map(f => "data/" + f + ".json");
 const isStandalone = () => (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
 
 /* ---------- talking to the service worker ---------- */
@@ -77,10 +77,22 @@ async function offlineCache() {
     }
     OFF.dl.done = st.dataHave; OFF.dl.total = st.dataTotal;
     OFF.dl.state = st.dataHave === st.dataTotal && st.shellHave === st.shellTotal ? "ready" : "error";
-    if (OFF.dl.state === "ready") swAsk({ type: "cleanup" }, 8000); // older copies are no longer needed
     renderOffline();
+    if (OFF.dl.state === "ready") { await keepViz(); swAsk({ type: "cleanup" }, 8000); } // older copies are no longer needed
   } finally { OFF.running = false; if (OFF.again) { OFF.again = false; if (OFF.dl.state !== "ready") setTimeout(offlineCache, 800); } }
 }
+/* last of all, the pictures of Learn > Visuals, one at a time so that they never get in the way; one that fails is fetched when she opens it */
+async function keepViz() {
+  let st = await swAsk({ type: "status" });
+  if (!st || !st.vizFiles) return;
+  OFF.viz = { done: st.vizHave, total: st.vizTotal }; renderOffline();
+  if (st.vizHave < st.vizTotal) {
+    for (const f of st.vizFiles) { try { const r = await fetch(f); if (r.ok) await r.arrayBuffer(); } catch (e) {} }
+    st = await swAsk({ type: "status" }) || st;
+    OFF.viz = { done: st.vizHave, total: st.vizTotal }; renderOffline();
+  }
+}
+const vizLine = () => !OFF.viz.total ? "" : OFF.viz.done === OFF.viz.total ? "Visuals saved ✓" : `Saving the visuals: ${OFF.viz.done} of ${OFF.viz.total}`;
 window.addEventListener("online", () => { updateOnline(); if (OFF.dl.state === "error" || OFF.running) { OFF.again = true; if (!OFF.running) { OFF.again = false; offlineCache(); } } });
 window.addEventListener("offline", updateOnline);
 function updateOnline() { const el = $("offlinePill"); if (el) el.hidden = navigator.onLine !== false; }
@@ -99,6 +111,7 @@ function renderOffline() {
   const c = $("offlineCard");
   if (c) c.innerHTML = `<h3>📶 Offline and protection</h3>
     <p style="margin:0 0 6px">${offlineLine()}</p>
+    ${vizLine() ? `<p class="note" style="margin:0 0 6px" id="vizSaved">${vizLine()}</p>` : ""}
     ${OFF.dl.state === "downloading" ? `<div class="bar" style="margin:4px 0 8px"><i style="width:${OFF.dl.total ? OFF.dl.done / OFF.dl.total * 100 : 0}%"></i></div>` : ""}
     <p style="margin:0 0 6px">${storageLine()}</p>
     <p class="note lastbk" style="margin:0"></p>${OFF.ver ? `<p class="note" style="margin:6px 0 0">App version ${esc(OFF.ver)}</p>` : ""}`;

@@ -149,7 +149,7 @@ function toggleLesson(tid, forceOpen) {
   });
 }
 function showLesson(tid, l) {
-  $("lessonBody").innerHTML = lessonHtml(l);
+  $("lessonBody").innerHTML = lessonHtml(l) + seeItSlot("lesson", l.id);
   fillLessonDrugs(l.id); // js/drugs.js
   if (!lessonRead(tid)) { S.lessons.read[tid] = dayKey(); markActive(); save(); }
   paintLessonHead(tid, true);

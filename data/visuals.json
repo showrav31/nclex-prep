@@ -1,0 +1,1655 @@
+{
+ "groups": [
+  {
+   "id": "heart-lungs",
+   "name": "Heart and breathing"
+  },
+  {
+   "id": "skills",
+   "name": "Nursing skills"
+  },
+  {
+   "id": "birth",
+   "name": "Pregnancy and birth"
+  }
+ ],
+ "visuals": [
+  {
+   "id": "vz-heart",
+   "title": "The heart",
+   "group": "heart-lungs",
+   "kind": "3d",
+   "topicIds": [
+    "physiological-adaptation--hemodynamics",
+    "physiological-adaptation--alterations-in-body-systems"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--hemodynamics",
+    "les-physiological-adaptation--alterations-in-body-systems"
+   ],
+   "summary": "See the four chambers, valves and large vessels, follow the blood, then watch the electrical signal beside its ECG wave.",
+   "views": [
+    {
+     "id": "parts",
+     "label": "Parts"
+    },
+    {
+     "id": "flow",
+     "label": "Blood flow"
+    },
+    {
+     "id": "beat",
+     "label": "Electrical system"
+    }
+   ],
+   "parts": [
+    {
+     "id": "ra",
+     "label": "Right atrium",
+     "why": "Receives blood low in oxygen from the body.",
+     "color": "blue"
+    },
+    {
+     "id": "rv",
+     "label": "Right ventricle",
+     "why": "Pumps blood to the lungs. When it fails, blood backs up into the body.",
+     "color": "blue"
+    },
+    {
+     "id": "la",
+     "label": "Left atrium",
+     "why": "Receives oxygen-rich blood from the lungs.",
+     "color": "red"
+    },
+    {
+     "id": "lv",
+     "label": "Left ventricle",
+     "why": "Pumps to the whole body. When it fails, fluid backs up into the lungs.",
+     "color": "red"
+    },
+    {
+     "id": "tricuspid",
+     "label": "Tricuspid valve",
+     "why": "Stops blood going back into the right atrium.",
+     "color": "valve",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "mitral",
+     "label": "Mitral valve",
+     "why": "Stops blood going back into the left atrium. Heard best at the apex.",
+     "color": "valve",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "pulm-valve",
+     "label": "Pulmonary valve",
+     "why": "Stops blood going back from the lung arteries.",
+     "color": "valve",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "aortic-valve",
+     "label": "Aortic valve",
+     "why": "Stops blood going back from the aorta.",
+     "color": "valve",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "svc",
+     "label": "Superior vena cava",
+     "why": "Brings blood from the head and arms. Central line tips sit low here.",
+     "color": "blue",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "ivc",
+     "label": "Inferior vena cava",
+     "why": "Brings blood back from the legs and belly.",
+     "color": "blue",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "pulm-artery",
+     "label": "Pulmonary arteries",
+     "why": "Carry blood low in oxygen to the lungs. A clot here is dangerous.",
+     "color": "blue",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "pulm-veins",
+     "label": "Pulmonary veins",
+     "why": "Bring oxygen-rich blood back from the lungs.",
+     "color": "red",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "aorta",
+     "label": "Aorta",
+     "why": "The main artery that carries blood to the body.",
+     "color": "red",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "septum",
+     "label": "Septum",
+     "why": "The wall that keeps the right and left sides apart.",
+     "color": "muscle"
+    },
+    {
+     "id": "wall",
+     "label": "Heart muscle",
+     "why": "The muscle that squeezes. The coronary arteries feed it.",
+     "color": "wall",
+     "views": [
+      "parts",
+      "flow"
+     ]
+    },
+    {
+     "id": "sa-node",
+     "label": "SA node",
+     "why": "The natural pacemaker that starts each beat.",
+     "color": "signal",
+     "views": [
+      "beat"
+     ]
+    },
+    {
+     "id": "av-node",
+     "label": "AV node",
+     "why": "Holds the signal briefly so the ventricles can fill first.",
+     "color": "signal",
+     "views": [
+      "beat"
+     ]
+    },
+    {
+     "id": "bundle",
+     "label": "Bundle of His",
+     "why": "Carries the signal from the AV node into the septum.",
+     "color": "signal",
+     "views": [
+      "beat"
+     ]
+    },
+    {
+     "id": "branches",
+     "label": "Bundle branches",
+     "why": "Carry the signal to each ventricle. A block here widens the QRS.",
+     "color": "signal",
+     "views": [
+      "beat"
+     ]
+    },
+    {
+     "id": "purkinje",
+     "label": "Purkinje fibres",
+     "why": "Spread the signal fast so both ventricles squeeze together.",
+     "color": "signal",
+     "views": [
+      "beat"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Back from the body",
+     "text": "Blood low in oxygen returns through the two large veins into the right atrium.",
+     "highlight": [
+      "svc",
+      "ivc",
+      "ra"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "Into the right ventricle",
+     "text": "It passes through the tricuspid valve into the right ventricle.",
+     "highlight": [
+      "ra",
+      "tricuspid",
+      "rv"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "Out to the lungs",
+     "text": "The right ventricle pushes it through the pulmonary valve into the pulmonary arteries.",
+     "highlight": [
+      "rv",
+      "pulm-valve",
+      "pulm-artery"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "In the lungs",
+     "text": "In the lungs the blood picks up oxygen and gives off carbon dioxide.",
+     "highlight": [
+      "pulm-artery",
+      "pulm-veins"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "Back to the heart",
+     "text": "Oxygen-rich blood returns through the pulmonary veins to the left atrium.",
+     "highlight": [
+      "pulm-veins",
+      "la"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "Into the left ventricle",
+     "text": "It passes through the mitral valve into the left ventricle.",
+     "highlight": [
+      "la",
+      "mitral",
+      "lv"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "Out to the body",
+     "text": "The left ventricle, the strongest chamber, pushes it through the aortic valve.",
+     "highlight": [
+      "lv",
+      "aortic-valve",
+      "aorta"
+     ],
+     "view": "flow"
+    },
+    {
+     "title": "The SA node fires",
+     "text": "Each normal beat starts in the SA node, high in the right atrium.",
+     "highlight": [
+      "sa-node"
+     ],
+     "view": "beat"
+    },
+    {
+     "title": "The atria squeeze",
+     "text": "The signal spreads across both atria. On the ECG this is the P wave.",
+     "highlight": [
+      "sa-node",
+      "ra",
+      "la"
+     ],
+     "view": "beat"
+    },
+    {
+     "title": "A short pause",
+     "text": "The AV node holds the signal, so the ventricles can fill. The line stays flat.",
+     "highlight": [
+      "av-node"
+     ],
+     "view": "beat"
+    },
+    {
+     "title": "Down the septum",
+     "text": "The signal runs down the bundle of His and both bundle branches.",
+     "highlight": [
+      "bundle",
+      "branches"
+     ],
+     "view": "beat"
+    },
+    {
+     "title": "The ventricles squeeze",
+     "text": "Purkinje fibres spread the signal and both ventricles contract. This is the QRS.",
+     "highlight": [
+      "purkinje",
+      "rv",
+      "lv"
+     ],
+     "view": "beat"
+    },
+    {
+     "title": "Reset",
+     "text": "The ventricles recover, ready for the next beat. This is the T wave.",
+     "highlight": [
+      "rv",
+      "lv"
+     ],
+     "view": "beat"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Which chamber pumps blood to the lungs?",
+     "partId": "rv",
+     "view": "parts"
+    },
+    {
+     "prompt": "Which chamber pumps blood to the body?",
+     "partId": "lv",
+     "view": "parts"
+    },
+    {
+     "prompt": "Which valve is heard best at the apex?",
+     "partId": "mitral",
+     "view": "parts"
+    },
+    {
+     "prompt": "Which vein brings blood from the legs?",
+     "partId": "ivc",
+     "view": "parts"
+    },
+    {
+     "prompt": "Where does each normal beat start?",
+     "partId": "sa-node",
+     "view": "beat"
+    },
+    {
+     "prompt": "What holds the signal before the ventricles?",
+     "partId": "av-node",
+     "view": "beat"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Simplified shapes and positions drawn by code; check the layout of chambers, vessels, the conduction path and the ECG matching."
+  },
+  {
+   "id": "vz-lungs",
+   "title": "Lungs, airway and chest drain",
+   "group": "heart-lungs",
+   "kind": "3d",
+   "topicIds": [
+    "reduction-risk-potential--system-specific-assessments",
+    "physiological-adaptation--alterations-in-body-systems",
+    "reduction-risk-potential--therapeutic-procedures"
+   ],
+   "lessonIds": [
+    "les-reduction-risk-potential--system-specific-assessments",
+    "les-physiological-adaptation--alterations-in-body-systems",
+    "les-reduction-risk-potential--therapeutic-procedures"
+   ],
+   "summary": "Look at the airway, lobes and pleura, see air or fluid squash a lung, and learn what a chest drainage unit shows.",
+   "views": [
+    {
+     "id": "parts",
+     "label": "Airway and lobes"
+    },
+    {
+     "id": "air",
+     "label": "Air in pleura"
+    },
+    {
+     "id": "fluid",
+     "label": "Fluid in pleura"
+    },
+    {
+     "id": "drain",
+     "label": "Chest drain"
+    }
+   ],
+   "parts": [
+    {
+     "id": "trachea",
+     "label": "Trachea",
+     "why": "The windpipe. A shift to one side is an emergency sign.",
+     "color": "cartilage",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "right-bronchus",
+     "label": "Right main bronchus",
+     "why": "Wider and straighter, so inhaled food or a deep tube often goes here.",
+     "color": "cartilage",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "left-bronchus",
+     "label": "Left main bronchus",
+     "why": "Narrower and more angled than the right.",
+     "color": "cartilage",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "r-upper",
+     "label": "Right upper lobe",
+     "why": "Heard mostly at the front of the chest.",
+     "color": "pink",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "r-middle",
+     "label": "Right middle lobe",
+     "why": "Only the right lung has a middle lobe.",
+     "color": "peach",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "r-lower",
+     "label": "Right lower lobe",
+     "why": "Heard best at the back. Secretions often collect here.",
+     "color": "rose",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "l-upper",
+     "label": "Left upper lobe",
+     "why": "The left lung has two lobes, leaving room for the heart.",
+     "color": "pink",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "l-lower",
+     "label": "Left lower lobe",
+     "why": "Heard best at the back.",
+     "color": "rose",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "pleura",
+     "label": "Pleura",
+     "why": "Two thin layers around each lung that slide as you breathe.",
+     "color": "pleura",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "diaphragm",
+     "label": "Diaphragm",
+     "why": "The main breathing muscle. It moves down as you breathe in.",
+     "color": "muscle",
+     "views": [
+      "parts",
+      "air",
+      "fluid"
+     ]
+    },
+    {
+     "id": "air",
+     "label": "Air in pleura",
+     "why": "Air here (pneumothorax) lets the lung collapse. Tension pneumothorax is an emergency.",
+     "color": "air",
+     "views": [
+      "air"
+     ]
+    },
+    {
+     "id": "fluid",
+     "label": "Fluid in pleura",
+     "why": "Fluid here (pleural effusion) sinks to the base and squashes the lung.",
+     "color": "fluid",
+     "views": [
+      "fluid"
+     ]
+    },
+    {
+     "id": "chest-site",
+     "label": "Chest tube site",
+     "why": "Keep the dressing sealed and dry. Feel around it for air under skin.",
+     "color": "caution",
+     "views": [
+      "drain"
+     ]
+    },
+    {
+     "id": "patient-tube",
+     "label": "Tube from patient",
+     "why": "Brings air and fluid from the chest. Keep it free of kinks.",
+     "color": "steel",
+     "views": [
+      "drain"
+     ]
+    },
+    {
+     "id": "collection",
+     "label": "Collection chamber",
+     "why": "Holds the drainage so you can see and measure it.",
+     "color": "drainage",
+     "views": [
+      "drain"
+     ]
+    },
+    {
+     "id": "seal",
+     "label": "Water seal",
+     "why": "Works as a one-way valve: air can leave, but cannot return.",
+     "color": "water",
+     "views": [
+      "drain"
+     ]
+    },
+    {
+     "id": "suction",
+     "label": "Suction control",
+     "why": "Sets how strong the pull of suction is.",
+     "color": "water",
+     "views": [
+      "drain"
+     ]
+    },
+    {
+     "id": "suction-tube",
+     "label": "Tube to suction",
+     "why": "Connects to wall suction when suction is ordered.",
+     "color": "steel",
+     "views": [
+      "drain"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Keep it low",
+     "text": "Keep the unit upright and below the chest, so drainage cannot flow back.",
+     "highlight": [
+      "collection",
+      "patient-tube"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "Check the drainage",
+     "text": "Note amount and colour. Report a sudden rise or bright red blood.",
+     "highlight": [
+      "collection"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "The water seal",
+     "text": "The water lets air out of the chest and stops it going back in.",
+     "highlight": [
+      "seal"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "Rise and fall is normal",
+     "text": "The level moves with breathing. If it stops, check for kinks; the lung may have re-expanded.",
+     "highlight": [
+      "seal"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "Bubbles now and then",
+     "text": "Bubbles on coughing or breathing out can mean air is still leaving the chest.",
+     "highlight": [
+      "seal"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "Bubbles all the time",
+     "text": "Nonstop bubbling in the water seal suggests an air leak. Check connections and report.",
+     "highlight": [
+      "seal"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "Suction bubbling",
+     "text": "With wet suction, gentle steady bubbling here is expected while suction is on.",
+     "highlight": [
+      "suction",
+      "suction-tube"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "If the tubing comes apart",
+     "text": "Put the tube end in sterile water to remake the seal. Do not clamp without an order.",
+     "highlight": [
+      "patient-tube",
+      "seal"
+     ],
+     "view": "drain"
+    },
+    {
+     "title": "If the tube pulls out",
+     "text": "Cover the site with sterile gauze, taped on all but one side, and call for help.",
+     "highlight": [
+      "chest-site"
+     ],
+     "view": "drain"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Which lobe does only the right lung have?",
+     "partId": "r-middle",
+     "view": "parts"
+    },
+    {
+     "prompt": "Where does inhaled food often go?",
+     "partId": "right-bronchus",
+     "view": "parts"
+    },
+    {
+     "prompt": "Tap the main breathing muscle.",
+     "partId": "diaphragm",
+     "view": "parts"
+    },
+    {
+     "prompt": "Which part lets air out but not back?",
+     "partId": "seal",
+     "view": "drain"
+    },
+    {
+     "prompt": "Where do you measure the drainage?",
+     "partId": "collection",
+     "view": "drain"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Simplified lobes and fissures. Chest drainage units differ between makers (some use dry suction); check the chamber layout, the meaning of each bubbling sign and the emergency actions."
+  },
+  {
+   "id": "vz-listen",
+   "title": "Where to listen",
+   "group": "heart-lungs",
+   "kind": "3d",
+   "topicIds": [
+    "reduction-risk-potential--system-specific-assessments",
+    "health-promotion--techniques-of-physical-assessment"
+   ],
+   "lessonIds": [
+    "les-reduction-risk-potential--system-specific-assessments",
+    "les-health-promotion--techniques-of-physical-assessment"
+   ],
+   "summary": "Turn the body and tap each spot to learn where to place the stethoscope for heart and lung sounds, and why.",
+   "views": [
+    {
+     "id": "heart",
+     "label": "Heart sounds"
+    },
+    {
+     "id": "front",
+     "label": "Lungs: front"
+    },
+    {
+     "id": "back",
+     "label": "Lungs: back"
+    }
+   ],
+   "parts": [
+    {
+     "id": "aortic",
+     "label": "Aortic area",
+     "why": "Upper chest, right of the breastbone. Listen here for the aortic valve.",
+     "color": "red",
+     "views": [
+      "heart"
+     ]
+    },
+    {
+     "id": "pulmonic",
+     "label": "Pulmonic area",
+     "why": "Upper chest, left of the breastbone. Listen here for the pulmonary valve.",
+     "color": "blue",
+     "views": [
+      "heart"
+     ]
+    },
+    {
+     "id": "erb",
+     "label": "Erb's point",
+     "why": "Just below the pulmonic area. A good place to hear murmurs.",
+     "color": "violet",
+     "views": [
+      "heart"
+     ]
+    },
+    {
+     "id": "tricuspid",
+     "label": "Tricuspid area",
+     "why": "Lower left edge of the breastbone. Listen here for the tricuspid valve.",
+     "color": "green",
+     "views": [
+      "heart"
+     ]
+    },
+    {
+     "id": "mitral",
+     "label": "Mitral area (apex)",
+     "why": "Tip of the heart, left of the breastbone and lower. Count the apical pulse here.",
+     "color": "site",
+     "views": [
+      "heart"
+     ]
+    },
+    {
+     "id": "trachea",
+     "label": "Over the trachea",
+     "why": "Loud hollow sounds are normal. A harsh high sound (stridor) is an emergency.",
+     "color": "violet",
+     "views": [
+      "front"
+     ]
+    },
+    {
+     "id": "right-upper",
+     "label": "Right upper lung",
+     "why": "Soft breath sounds are normal. Wheeze means narrowed airways.",
+     "color": "site",
+     "views": [
+      "front"
+     ]
+    },
+    {
+     "id": "left-upper",
+     "label": "Left upper lung",
+     "why": "Compare with the same spot on the right side.",
+     "color": "site",
+     "views": [
+      "front"
+     ]
+    },
+    {
+     "id": "right-middle",
+     "label": "Right middle lobe",
+     "why": "Only on the right. Listen low at the front and side.",
+     "color": "green",
+     "views": [
+      "front"
+     ]
+    },
+    {
+     "id": "upper-back",
+     "label": "Upper back",
+     "why": "Compare one side with the other as you move down.",
+     "color": "site",
+     "views": [
+      "back"
+     ]
+    },
+    {
+     "id": "between-blades",
+     "label": "Between shoulder blades",
+     "why": "Medium breath sounds are normal here, near the large airways.",
+     "color": "violet",
+     "views": [
+      "back"
+     ]
+    },
+    {
+     "id": "right-base",
+     "label": "Right lung base",
+     "why": "Crackles here often mean fluid or secretions.",
+     "color": "green",
+     "views": [
+      "back"
+     ]
+    },
+    {
+     "id": "left-base",
+     "label": "Left lung base",
+     "why": "Quiet or missing sounds can mean fluid or collapse.",
+     "color": "green",
+     "views": [
+      "back"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Sit the client up",
+     "text": "Sit the client upright if possible and ask for slow breaths through an open mouth.",
+     "highlight": [
+      "upper-back"
+     ],
+     "view": "back"
+    },
+    {
+     "title": "Start at the top",
+     "text": "Begin high on the back, avoiding the shoulder blades and spine.",
+     "highlight": [
+      "upper-back"
+     ],
+     "view": "back"
+    },
+    {
+     "title": "Compare both sides",
+     "text": "Move side to side, comparing each level, as you work down.",
+     "highlight": [
+      "upper-back",
+      "between-blades"
+     ],
+     "view": "back"
+    },
+    {
+     "title": "Finish at the bases",
+     "text": "Listen carefully at both bases, where fluid often shows first.",
+     "highlight": [
+      "right-base",
+      "left-base"
+     ],
+     "view": "back"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Where do you count the apical pulse?",
+     "partId": "mitral",
+     "view": "heart"
+    },
+    {
+     "prompt": "Where do you listen for the aortic valve?",
+     "partId": "aortic",
+     "view": "heart"
+    },
+    {
+     "prompt": "Where do you listen for the tricuspid valve?",
+     "partId": "tricuspid",
+     "view": "heart"
+    },
+    {
+     "prompt": "Where do you listen for the pulmonary valve?",
+     "partId": "pulmonic",
+     "view": "heart"
+    },
+    {
+     "prompt": "Where would you hear stridor best?",
+     "partId": "trachea",
+     "view": "front"
+    },
+    {
+     "prompt": "Which lobe is only on the right?",
+     "partId": "right-middle",
+     "view": "front"
+    },
+    {
+     "prompt": "Where might right-sided crackles start?",
+     "partId": "right-base",
+     "view": "back"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Teaching positions on a simplified body; check each valve area and lung field, and the breath sound wording."
+  },
+  {
+   "id": "vz-injections",
+   "title": "Injection sites and angles",
+   "group": "skills",
+   "kind": "3d",
+   "topicIds": [
+    "pharmacological-parenteral--medication-administration"
+   ],
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "summary": "Find the muscle and under-the-skin sites on a body, then compare the needle path for each injection route.",
+   "views": [
+    {
+     "id": "sites",
+     "label": "Into muscle"
+    },
+    {
+     "id": "subq",
+     "label": "Under the skin"
+    },
+    {
+     "id": "angles",
+     "label": "Needle paths"
+    }
+   ],
+   "parts": [
+    {
+     "id": "deltoid",
+     "label": "Deltoid",
+     "why": "Upper outer arm. For small amounts, such as many vaccines.",
+     "color": "site",
+     "views": [
+      "sites"
+     ]
+    },
+    {
+     "id": "ventrogluteal",
+     "label": "Ventrogluteal",
+     "why": "Side of the hip. Often preferred in adults: away from large nerves and vessels.",
+     "color": "site",
+     "views": [
+      "sites"
+     ]
+    },
+    {
+     "id": "vastus",
+     "label": "Vastus lateralis",
+     "why": "Outer middle thigh. Preferred for infants.",
+     "color": "site",
+     "views": [
+      "sites"
+     ]
+    },
+    {
+     "id": "dorsogluteal",
+     "label": "Dorsogluteal",
+     "why": "Upper outer buttock. Usually avoided: risk of injuring the sciatic nerve.",
+     "color": "caution",
+     "views": [
+      "sites"
+     ]
+    },
+    {
+     "id": "sq-abdomen",
+     "label": "Abdomen",
+     "why": "Takes up insulin fastest. Stay away from the navel.",
+     "color": "site",
+     "views": [
+      "subq"
+     ]
+    },
+    {
+     "id": "sq-arm",
+     "label": "Back of upper arm",
+     "why": "A fatty area that is hard to reach on yourself.",
+     "color": "site",
+     "views": [
+      "subq"
+     ]
+    },
+    {
+     "id": "sq-thigh",
+     "label": "Front of thigh",
+     "why": "Easy to reach. Takes up medicine more slowly than the abdomen.",
+     "color": "site",
+     "views": [
+      "subq"
+     ]
+    },
+    {
+     "id": "sq-back",
+     "label": "Upper buttock area",
+     "why": "Has a good layer of fat. Rotate sites to protect the skin.",
+     "color": "site",
+     "views": [
+      "subq"
+     ]
+    },
+    {
+     "id": "epidermis",
+     "label": "Epidermis",
+     "why": "The outer layer of skin.",
+     "color": "epidermis",
+     "views": [
+      "angles"
+     ]
+    },
+    {
+     "id": "dermis",
+     "label": "Dermis",
+     "why": "Target of intradermal injections, such as a tuberculosis skin test.",
+     "color": "dermis",
+     "views": [
+      "angles"
+     ]
+    },
+    {
+     "id": "fat",
+     "label": "Fat layer",
+     "why": "Target of subcutaneous injections, such as insulin and heparin.",
+     "color": "fat",
+     "views": [
+      "angles"
+     ]
+    },
+    {
+     "id": "muscle",
+     "label": "Muscle",
+     "why": "Target of intramuscular injections. Takes up medicine faster than fat.",
+     "color": "muscle",
+     "views": [
+      "angles"
+     ]
+    },
+    {
+     "id": "needle-im",
+     "label": "Intramuscular needle",
+     "why": "Goes straight in, through the fat, into muscle.",
+     "color": "violet",
+     "views": [
+      "angles"
+     ]
+    },
+    {
+     "id": "needle-sq",
+     "label": "Subcutaneous needle",
+     "why": "Goes in at a slant, or straight in, into fat.",
+     "color": "green",
+     "views": [
+      "angles"
+     ]
+    },
+    {
+     "id": "needle-id",
+     "label": "Intradermal needle",
+     "why": "Very shallow, bevel up, just under the surface.",
+     "color": "rose",
+     "views": [
+      "angles"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Into muscle",
+     "text": "Straight in. Pulling the skin aside first (Z-track) helps keep medicine in.",
+     "highlight": [
+      "needle-im",
+      "muscle"
+     ],
+     "view": "angles"
+    },
+    {
+     "title": "Into fat",
+     "text": "At a slant, or straight in when there is more fat. Pinch up skin if needed.",
+     "highlight": [
+      "needle-sq",
+      "fat"
+     ],
+     "view": "angles"
+    },
+    {
+     "title": "Into the skin",
+     "text": "Very shallow, bevel up, until a small bump forms. Do not massage it.",
+     "highlight": [
+      "needle-id",
+      "dermis"
+     ],
+     "view": "angles"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Which muscle site is preferred for infants?",
+     "partId": "vastus",
+     "view": "sites"
+    },
+    {
+     "prompt": "Which hip site is preferred for adults?",
+     "partId": "ventrogluteal",
+     "view": "sites"
+    },
+    {
+     "prompt": "Which site is usually avoided?",
+     "partId": "dorsogluteal",
+     "view": "sites"
+    },
+    {
+     "prompt": "Which area takes up insulin fastest?",
+     "partId": "sq-abdomen",
+     "view": "subq"
+    },
+    {
+     "prompt": "Tap the layer that insulin goes into.",
+     "partId": "fat",
+     "view": "angles"
+    },
+    {
+     "prompt": "Tap the very shallow needle.",
+     "partId": "needle-id",
+     "view": "angles"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Site positions and needle paths are simplified drawings; check the landmarks, the preferred and avoided sites and the technique wording."
+  },
+  {
+   "id": "vz-lines",
+   "title": "Central lines",
+   "group": "skills",
+   "kind": "3d",
+   "topicIds": [
+    "pharmacological-parenteral--central-venous-access-devices",
+    "pharmacological-parenteral--parenteral-intravenous-therapies"
+   ],
+   "lessonIds": [
+    "les-pharmacological-parenteral--central-venous-access-devices",
+    "les-pharmacological-parenteral--parenteral-intravenous-therapies"
+   ],
+   "summary": "See where a PICC, a central venous catheter and a port run through the veins, where the tip sits, and what to check.",
+   "views": [
+    {
+     "id": "all",
+     "label": "All three"
+    },
+    {
+     "id": "picc",
+     "label": "PICC"
+    },
+    {
+     "id": "cvc",
+     "label": "Central catheter"
+    },
+    {
+     "id": "port",
+     "label": "Port"
+    }
+   ],
+   "parts": [
+    {
+     "id": "picc",
+     "label": "PICC line",
+     "why": "Goes in through an upper arm vein and ends near the heart.",
+     "color": "violet",
+     "views": [
+      "all",
+      "picc"
+     ]
+    },
+    {
+     "id": "cvc",
+     "label": "Central venous catheter",
+     "why": "Goes into a large neck or chest vein. Common in intensive care.",
+     "color": "green",
+     "views": [
+      "all",
+      "cvc"
+     ]
+    },
+    {
+     "id": "port",
+     "label": "Implanted port",
+     "why": "Sits fully under the skin. For long-term treatment.",
+     "color": "caution",
+     "views": [
+      "all",
+      "port"
+     ]
+    },
+    {
+     "id": "tip",
+     "label": "Catheter tip",
+     "why": "Sits low in the large vein, just above the heart. Position must be confirmed.",
+     "color": "signal"
+    },
+    {
+     "id": "svc",
+     "label": "Superior vena cava",
+     "why": "The large vein above the heart where the tip belongs.",
+     "color": "blue"
+    },
+    {
+     "id": "subclavian",
+     "label": "Subclavian vein",
+     "why": "Putting a line in here risks puncturing the lung.",
+     "color": "blue"
+    },
+    {
+     "id": "jugular",
+     "label": "Internal jugular vein",
+     "why": "A common neck site. Watch for bleeding and swelling.",
+     "color": "blue"
+    },
+    {
+     "id": "arm-veins",
+     "label": "Arm veins",
+     "why": "A PICC enters here, so protect this arm.",
+     "color": "blue"
+    },
+    {
+     "id": "heart",
+     "label": "Heart",
+     "why": "A tip pushed too far can cause abnormal heart rhythms.",
+     "color": "muscle"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Confirm the tip first",
+     "text": "Before first use, the tip position is confirmed, usually by X-ray.",
+     "highlight": [
+      "tip",
+      "svc"
+     ]
+    },
+    {
+     "title": "Look at the site",
+     "text": "Check for redness, warmth, swelling, drainage or pain.",
+     "highlight": [
+      "picc",
+      "cvc",
+      "port"
+     ]
+    },
+    {
+     "title": "Check the dressing",
+     "text": "Keep it clean, dry and stuck down. Change it using sterile technique.",
+     "highlight": [
+      "picc",
+      "cvc"
+     ]
+    },
+    {
+     "title": "Clean the hub",
+     "text": "Scrub the cap and let it dry every time before connecting.",
+     "highlight": [
+      "picc",
+      "cvc"
+     ]
+    },
+    {
+     "title": "Flush gently",
+     "text": "Flush as ordered to keep it open. Never push against resistance.",
+     "highlight": [
+      "picc",
+      "cvc",
+      "port"
+     ]
+    },
+    {
+     "title": "Protect the PICC arm",
+     "text": "No blood pressures or blood draws on that arm. Report swelling or pain.",
+     "highlight": [
+      "picc",
+      "arm-veins"
+     ]
+    },
+    {
+     "title": "Port needle",
+     "text": "Use only a non-coring needle, with sterile technique, to enter a port.",
+     "highlight": [
+      "port"
+     ]
+    },
+    {
+     "title": "Sudden breathing trouble",
+     "text": "Clamp the line, turn onto the left side, head down, give oxygen, call for help.",
+     "highlight": [
+      "cvc",
+      "heart"
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Which line goes in through the arm?",
+     "partId": "picc",
+     "view": "all"
+    },
+    {
+     "prompt": "Which device is fully under the skin?",
+     "partId": "port",
+     "view": "all"
+    },
+    {
+     "prompt": "Where should the catheter tip sit?",
+     "partId": "tip",
+     "view": "all"
+    },
+    {
+     "prompt": "Tap the neck vein.",
+     "partId": "jugular",
+     "view": "all"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Vein anatomy is simplified; check catheter routes, tip position wording and the checks and emergency steps against local policy."
+  },
+  {
+   "id": "vz-birth",
+   "title": "Pelvis, birth and fundus",
+   "group": "birth",
+   "kind": "3d",
+   "topicIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care"
+   ],
+   "lessonIds": [
+    "les-health-promotion--ante-intra-postpartum-and-newborn-care"
+   ],
+   "summary": "See how far down the baby is, watch the birth movements in order, and feel where the uterus should be after birth.",
+   "views": [
+    {
+     "id": "station",
+     "label": "Station and position"
+    },
+    {
+     "id": "birth",
+     "label": "Birth movements"
+    },
+    {
+     "id": "fundus",
+     "label": "After birth"
+    }
+   ],
+   "parts": [
+    {
+     "id": "head",
+     "label": "Baby's head",
+     "why": "Usually leads the way. The nose shows which way the face points.",
+     "color": "baby",
+     "views": [
+      "station",
+      "birth"
+     ]
+    },
+    {
+     "id": "occiput",
+     "label": "Back of head",
+     "why": "Its direction names the position. Facing the mother's front is usually easiest.",
+     "color": "site",
+     "views": [
+      "station",
+      "birth"
+     ]
+    },
+    {
+     "id": "body",
+     "label": "Baby's body",
+     "why": "Follows the head, turning as the shoulders come down.",
+     "color": "baby",
+     "views": [
+      "station",
+      "birth"
+     ]
+    },
+    {
+     "id": "pelvis",
+     "label": "Pelvis",
+     "why": "The baby passes through the ring of these bones.",
+     "color": "bone",
+     "views": [
+      "station",
+      "birth"
+     ]
+    },
+    {
+     "id": "spines",
+     "label": "Ischial spines",
+     "why": "The landmark for station: above, level with, or below them.",
+     "color": "site",
+     "views": [
+      "station"
+     ]
+    },
+    {
+     "id": "sacrum",
+     "label": "Sacrum",
+     "why": "The back wall of the pelvis.",
+     "color": "bone",
+     "views": [
+      "station",
+      "birth"
+     ]
+    },
+    {
+     "id": "pubic",
+     "label": "Pubic bone",
+     "why": "The front of the pelvis. The head comes out under it.",
+     "color": "bone",
+     "views": [
+      "station",
+      "birth",
+      "fundus"
+     ]
+    },
+    {
+     "id": "fundus",
+     "label": "Fundus",
+     "why": "Top of the uterus. Feel it to check the risk of heavy bleeding.",
+     "color": "muscle",
+     "views": [
+      "fundus"
+     ]
+    },
+    {
+     "id": "navel",
+     "label": "Belly button",
+     "why": "The landmark for the height of the fundus.",
+     "color": "navel",
+     "views": [
+      "fundus"
+     ]
+    },
+    {
+     "id": "bladder",
+     "label": "Bladder",
+     "why": "A full bladder pushes the uterus up and to one side.",
+     "color": "fluid",
+     "views": [
+      "fundus"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Above the spines",
+     "text": "The head is still high. The station is described as minus.",
+     "highlight": [
+      "head",
+      "spines"
+     ],
+     "view": "station"
+    },
+    {
+     "title": "Level with the spines",
+     "text": "Station zero. The head is engaged in the pelvis.",
+     "highlight": [
+      "head",
+      "spines"
+     ],
+     "view": "station"
+    },
+    {
+     "title": "Below the spines",
+     "text": "The head is moving down towards birth. The station is described as plus.",
+     "highlight": [
+      "head",
+      "spines"
+     ],
+     "view": "station"
+    },
+    {
+     "title": "Back of head behind",
+     "text": "Occiput posterior: often causes back pain and a slower labour.",
+     "highlight": [
+      "occiput",
+      "sacrum"
+     ],
+     "view": "station"
+    },
+    {
+     "title": "Back of head in front",
+     "text": "Occiput anterior: usually the easiest position for birth.",
+     "highlight": [
+      "occiput",
+      "pubic"
+     ],
+     "view": "station"
+    },
+    {
+     "title": "Engagement",
+     "text": "The widest part of the head enters the pelvis.",
+     "highlight": [
+      "head",
+      "pelvis"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "Descent",
+     "text": "The baby moves down with contractions and pushing.",
+     "highlight": [
+      "head",
+      "body"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "Flexion",
+     "text": "The chin tucks to the chest, so a smaller part of the head leads.",
+     "highlight": [
+      "head"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "Internal rotation",
+     "text": "The head turns so the back of the head faces the front.",
+     "highlight": [
+      "occiput"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "Extension",
+     "text": "The head comes out under the pubic bone as the neck bends back.",
+     "highlight": [
+      "head",
+      "pubic"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "External rotation",
+     "text": "The head turns back into line with the shoulders.",
+     "highlight": [
+      "head",
+      "body"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "Expulsion",
+     "text": "The shoulders and the rest of the body are born.",
+     "highlight": [
+      "body"
+     ],
+     "view": "birth"
+    },
+    {
+     "title": "Firm and central",
+     "text": "Right after birth it is firm, in the middle, near the belly button.",
+     "highlight": [
+      "fundus",
+      "navel"
+     ],
+     "view": "fundus"
+    },
+    {
+     "title": "Lower each day",
+     "text": "It goes down a little each day until it cannot be felt.",
+     "highlight": [
+      "fundus",
+      "pubic"
+     ],
+     "view": "fundus"
+    },
+    {
+     "title": "Soft or boggy",
+     "text": "A soft uterus can bleed heavily. Massage it, check bleeding and call for help.",
+     "highlight": [
+      "fundus"
+     ],
+     "view": "fundus"
+    },
+    {
+     "title": "High and off-centre",
+     "text": "Often a full bladder. Help the mother empty it, then check again.",
+     "highlight": [
+      "fundus",
+      "bladder"
+     ],
+     "view": "fundus"
+    },
+    {
+     "title": "Firm but bleeding",
+     "text": "Think of a tear. Report it straight away.",
+     "highlight": [
+      "fundus"
+     ],
+     "view": "fundus"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap the landmark used for station.",
+     "partId": "spines",
+     "view": "station"
+    },
+    {
+     "prompt": "Tap the back of the baby's head.",
+     "partId": "occiput",
+     "view": "station"
+    },
+    {
+     "prompt": "What do you feel to check firmness?",
+     "partId": "fundus",
+     "view": "fundus"
+    },
+    {
+     "prompt": "What can push the uterus sideways?",
+     "partId": "bladder",
+     "view": "fundus"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "The pelvis and baby are very simplified shapes; check station, position, the order of the birth movements and the fundus findings."
+  }
+ ]
+}

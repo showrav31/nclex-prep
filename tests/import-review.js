@@ -1,7 +1,7 @@
 // Developer script (not part of the app): read an instructor's filled-in review sheet and record the result.
-//   node tests/import-review.js <filled-in question-review.csv, lesson-review.csv or drugcard-review.csv> [--date YYYY-MM-DD] [--root <folder>] [--dry-run]
+//   node tests/import-review.js <filled-in question-review.csv, lesson-review.csv, drugcard-review.csv or visual-review.csv> [--date YYYY-MM-DD] [--root <folder>] [--dry-run]
 //
-// The CSV is review/question-review.csv (or review/lesson-review.csv or review/drugcard-review.csv: quick lessons in data/lessons/ and drug cards in data/drug-classes.json work exactly the same way, by id) with the "reviewer verdict" column filled in (OK, FIX or REMOVE) and, if wanted, the "comments" column.
+// The CSV is review/question-review.csv (or review/lesson-review.csv or review/drugcard-review.csv: quick lessons in data/lessons/ and drug cards in data/drug-classes.json and visuals in data/visuals.json work exactly the same way, by id) with the "reviewer verdict" column filled in (OK, FIX or REMOVE) and, if wanted, the "comments" column.
 //   OK      -> the question gets  reviewed: {verdict: "OK", date}  (the app then shows "Reviewed ✓")
 //   FIX     -> nothing is changed in the question; it is listed in the report with the comment, so that you can act on it
 //   REMOVE  -> the same
@@ -27,6 +27,8 @@ function loadQuestions(root) {
   if (fs.existsSync(ld)) fs.readdirSync(ld).filter(f => f.endsWith(".json")).sort().forEach(f => { const rel = "data/lessons/" + f, raw = JSON.parse(fs.readFileSync(path.join(root, rel), "utf8")); files.push({ rel, raw }); add(rel, raw.lessons); });
   // the drug cards (data/drug-classes.json): same verdict columns, ids start with "dc-"
   if (fs.existsSync(path.join(root, "data/drug-classes.json"))) { const rel = "data/drug-classes.json", raw = JSON.parse(fs.readFileSync(path.join(root, rel), "utf8")); files.push({ rel, raw }); add(rel, raw.cards); }
+  // the visuals (data/visuals.json): same verdict columns, ids start with "vz-"
+  if (fs.existsSync(path.join(root, "data/visuals.json"))) { const rel = "data/visuals.json", raw = JSON.parse(fs.readFileSync(path.join(root, rel), "utf8")); files.push({ rel, raw }); add(rel, raw.visuals); }
   return { files, map };
 }
 function names(root) {
@@ -47,7 +49,7 @@ function importReview(opts) {
   if (cId === undefined || cVerdict === undefined) { res.fatal = 'the first row must contain the columns "id" and "reviewer verdict" (and "comments")'; return res; }
   const { files, map } = loadQuestions(root), nm = names(root);
   const before = JSON.stringify(Object.fromEntries(Object.entries(map).map(([id, o]) => [id, withoutReviewed(o.q)])));
-  const describe = q => { if (/^dc-/.test(q.id)) return `Drug cards › ${q.name}`; const cat = q.categoryId || (q.topic || "").split("--")[0], topic = q.topicId || q.topic; return `${nm.cat[cat] || cat} › ${nm.topic[topic] || topic}`; };
+  const describe = q => { if (/^dc-/.test(q.id)) return `Drug cards › ${q.name}`; if (/^vz-/.test(q.id)) return `Visuals › ${q.title}`; const cat = q.categoryId || (q.topic || "").split("--")[0], topic = q.topicId || q.topic; return `${nm.cat[cat] || cat} › ${nm.topic[topic] || topic}`; };
   const seen = {}; // id -> {verdict, comment, row}
   rows.slice(1).forEach((r, n) => {
     const rowNo = n + 2;

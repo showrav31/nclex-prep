@@ -1,0 +1,53 @@
+/* Visuals (Learn > Visuals). Loaded only when a visual or a "See it" link is shown (js/viz/screen.js).
+   The --vz-… tokens are the drawing colours; the 3D engine and the flat drawings read them, so dark mode follows the app. */
+:root{--vz-red:#c94a55;--vz-blue:#4a76c0;--vz-muscle:#bd6a6c;--vz-valve:#e6b53c;--vz-signal:#f2a900;--vz-wall:#c98a86;
+  --vz-skin:#e4b99b;--vz-bone:#c9bb98;--vz-baby:#eaa6a0;--vz-site:#0f8f84;--vz-caution:#d9822b;--vz-steel:#6f7b82;--vz-glass:#a9c3cc;--vz-medicine:#7b55c7;
+  --vz-water:#56a8d8;--vz-drainage:#b5524a;--vz-bubble:#eef8fd;--vz-flow:#ffffff;--vz-hl:#ffd23f;--vz-cartilage:#e9e2d0;--vz-pleura:#8fc1d6;--vz-fluid:#d9a53a;
+  --vz-air:#8fd0e8;--vz-soft:#c0577e;--vz-blood:#b32432;--vz-navel:#7a5642;--vz-grey:#98a2a6;--vz-pink:#e79aa0;--vz-rose:#c9677a;--vz-peach:#eab08a;
+  --vz-violet:#8a6bc0;--vz-green:#3f9b6b;--vz-fat:#efd07a;--vz-epidermis:#c98d6f;--vz-dermis:#e3a7a0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--vz-red:#d85a65;--vz-blue:#5a89d6;--vz-muscle:#b36466;--vz-wall:#8f5f5e;--vz-skin:#a97f66;--vz-bone:#a39778;--vz-baby:#c98680;--vz-site:#35c2b2;--vz-cartilage:#b9b3a3;--vz-glass:#6f8f9a;--vz-steel:#aab4ba;--vz-flow:#ffffff;--vz-pink:#c97f86;--vz-peach:#c08e6c;--vz-rose:#a85566;--vz-epidermis:#9c6c55;--vz-dermis:#b57f79;--vz-fat:#b99d55}}
+:root[data-theme=dark]{--vz-red:#d85a65;--vz-blue:#5a89d6;--vz-muscle:#b36466;--vz-wall:#8f5f5e;--vz-skin:#a97f66;--vz-bone:#a39778;--vz-baby:#c98680;--vz-site:#35c2b2;--vz-cartilage:#b9b3a3;--vz-glass:#6f8f9a;--vz-steel:#aab4ba;--vz-flow:#ffffff;--vz-pink:#c97f86;--vz-peach:#c08e6c;--vz-rose:#a85566;--vz-epidermis:#9c6c55;--vz-dermis:#b57f79;--vz-fat:#b99d55}
+
+.vzrow{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:0;border-top:1px dashed var(--line);padding:11px 0;cursor:pointer;min-height:44px}
+.vzrow:first-of-type{border-top:0}
+.vzrow b{display:inline-block}
+.vzrow small{display:block;color:var(--muted);font-size:.8rem;line-height:1.4}
+.vz{overflow-wrap:anywhere}
+.vzsum{margin:0 0 8px}
+.vzviews{margin:8px 0}
+.vzstage{position:relative;background:var(--subtle);border:1px solid var(--line);border-radius:14px;min-height:120px;overflow:hidden}
+.vzcanvas{display:block;width:100%;height:min(350px,48vh);min-height:280px;touch-action:none;cursor:grab}
+.vzsvg,.vzflat{display:block;width:100%;height:auto}
+.vzwait{padding:24px 12px;text-align:center;margin:0}
+.vzbar{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
+.vzbar .chip{min-height:44px;min-width:44px;padding:8px 12px}
+.vzbar .chip:disabled{opacity:.4}
+.vzsteptext{background:var(--soft);border-radius:12px;padding:10px 12px}
+.vzsteptext b{display:block}
+.vzsteptext p{margin:4px 0 0}
+.vzstepnav{display:flex;gap:8px;margin:8px 0}
+.vzstepnav .btn{flex:1}
+.vzstep:empty,.vzinfo:empty{display:none}
+.vzinfo{min-height:2.6em;margin:8px 0}
+.vzinfo p{margin:2px 0}
+.vzquiz{border:1px solid var(--okline);border-radius:12px;padding:10px 12px;margin:8px 0}
+.vzres{font-weight:700;margin:6px 0}
+.vzquiz p{margin:4px 0}
+.vzstop{min-height:36px}
+.quizzing .vzsum,.quizzing .vzviews{display:none}
+.vzres.right{color:var(--teal)}
+.vzres.wrong{color:var(--rose)}
+.vzparts ul,.vzparts ol{list-style:none;margin:8px 0 0;padding:0}
+.vzparts ol{list-style:decimal;padding-left:20px}
+.vzparts ol li{margin:8px 0;font-size:.9rem}
+.vzpart{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0;min-height:44px;cursor:pointer}
+.vzpart span{display:block;font-size:.82rem;color:var(--muted)}
+.vzpart.on{border-color:var(--teal);background:var(--soft)}
+.vzlink{margin:0 6px 6px 0}
+.vzwave{display:block;width:100%;height:auto;margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.vzwave path{fill:none}
+.vzwave .vzecg{stroke:var(--muted);stroke-width:2}
+.vzwave .vzecg.on{stroke:var(--vz-signal);stroke-width:5;stroke-linecap:round}
+.vzwave text{font-size:11px;fill:var(--ink)}
+.seeit{display:flex;flex-wrap:wrap;gap:6px}
+.seeit:not(:empty){margin:8px 0}

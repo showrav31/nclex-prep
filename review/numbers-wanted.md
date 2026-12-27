@@ -77,3 +77,11 @@ Each entry: lesson id · the number · why it helps. "Regional" means it differs
 - `health-screening` · ages and intervals for breast, cervical, colorectal and prostate screening and for blood pressure, cholesterol, diabetes and vision checks; blood pressure and lipid cut-offs · Regional (provincial programs differ).
 - `lifestyle-choices` · how well each contraceptive method works; how long after a missed dose to use backup; how long emergency contraception can be used; menopause timing · Regional.
 - `high-risk-behaviors`, `self-care`, `techniques-of-physical-assessment` · techniques-of-physical-assessment: normal ranges for children's vital signs by age and cuff size rule; the others none.
+
+## Visuals (Learn > Visuals)
+The pictures teach these in words only. Each entry: visual id · the number · why it helps.
+- `vz-listen` · which intercostal space each heart valve area is in · the usual way the spots are named in exams.
+- `vz-injections` · the needle angle for each route; the usual amounts and needle lengths for each muscle site · commonly tested. Regional (policy).
+- `vz-lungs` · the usual wet suction level for a chest drain; the amount of drainage per hour that should be reported · exact report limits. Regional (policy).
+- `vz-lines` · flush volumes and how often; dressing change interval · Regional (policy).
+- `vz-birth` · the station scale (distance above or below the spines); how much the fundus drops each day; when it can no longer be felt · commonly tested.

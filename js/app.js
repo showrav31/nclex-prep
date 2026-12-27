@@ -41,6 +41,15 @@ $("sheet").addEventListener("click", e => { if (e.target.id === "sheet") closeSh
 function onPop() { if (sheetOpen) return sheetGone(); show(); }
 const sheetHead = title => `<div class="sheet-head"><h3>${title}</h3><button class="btn ghost small" onclick="closeSheet()">Done</button></div>`;
 
+/* ---------- VISUALS (Learn > Visuals) ---------- */
+/* Nothing of them is loaded until she opens the screen or a page with a "See it" link: js/viz/screen.js, then the 3D engine and one file per picture. */
+const loadScript = src => new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = () => res(); s.onerror = () => { s.remove(); rej(new Error(src)); }; document.head.appendChild(s); });
+let vizLoad = null;
+const loadViz = () => vizLoad || (vizLoad = loadScript("js/viz/screen.js").catch(e => { vizLoad = null; throw e; }));
+const renderVisuals = () => loadViz().then(() => VIZ.renderList(), () => { $("vizList").innerHTML = `<p class="note">Couldn't load the visuals. Check your internet connection and tap Visuals again.</p>`; });
+/* a place for "See it" buttons (data-topic or data-lesson); it fills itself once it is on the page, and stays empty if no visual matches */
+function seeItSlot(kind, id) { setTimeout(() => loadViz().then(() => VIZ.fillSlots(), () => {}), 0); return `<div class="seeit" data-${kind}="${id}"></div>`; }
+
 /* ---------- START-UP ---------- */
 /* Two steps, so the first screen appears fast on slow internet:
    1. the small files she needs at once (syllabus, plan, tables, the 34 older questions) -> start();
@@ -128,7 +137,7 @@ function openApp() {
 
 /* ---------- NAVIGATION (hash-based, so Android's Back button works) ---------- */
 const SCREENS = ["home", "learn", "practice", "progress", "more"];
-const SUBS = { learn: ["syllabus", "notes", "ngn", "quick", "drugcards"], practice: ["drill", "drillhub", "cases", "mock", "cards", "mistakes"] };
+const SUBS = { learn: ["syllabus", "notes", "ngn", "quick", "drugcards", "visuals"], practice: ["drill", "drillhub", "cases", "mock", "cards", "mistakes"] };
 const curSub = { learn: "syllabus", practice: "drill" };
 let pendingScroll = null;
 
@@ -150,6 +159,7 @@ function show() {
     document.querySelectorAll(`#${screen} .seg button`).forEach(b => b.classList.toggle("on", b.dataset.sub === cur));
     if (cur === "notes") renderNotes();
     if (cur === "drugcards") renderDrugCards();
+    if (cur === "visuals") renderVisuals();
     if (cur === "cards") renderCards();
     if (cur === "cases") renderCases();
     if (cur === "drillhub") renderDrills();

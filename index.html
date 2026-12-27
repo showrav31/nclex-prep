@@ -95,6 +95,7 @@
     <button data-sub="ngn">Exam</button>
     <button data-sub="quick">Quick ref</button>
     <button data-sub="drugcards">Drugs</button>
+    <button data-sub="visuals">Visuals</button>
   </div>
 
   <div class="sub" id="syllabus">
@@ -160,6 +161,14 @@
       <input class="search" id="drugSearch" type="search" placeholder="🔍 Search a drug, class or use" aria-label="Search drug cards" oninput="drugSearch(this.value)">
       <div class="chips scroll-x" id="drugGroups" aria-label="Filter by group"></div>
       <div id="drugList"></div>
+    </div>
+  </div>
+
+  <div class="sub" id="visuals">
+    <div class="card">
+      <h3>👁 Visuals</h3>
+      <p class="note" style="margin-top:0">Pictures you can turn, tap and step through.</p>
+      <div id="vizList"></div>
     </div>
   </div>
 </section>
