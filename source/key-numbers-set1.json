@@ -10,7 +10,7 @@
    "secondary": "only a secondary source found; confirm with the instructor"
   },
   "disclaimer": "US (AHA, ACOG, NPIAP) values are not automatically the Canadian rule. Where Canadian or Alberta guidance was checked it is marked. Instructor must still review.",
-  "revision": 2,
+  "revision": 3,
   "fields": "studentNote is shown to students under the value. devNote is for developers and must never be shown in the app."
  },
  "items": [
@@ -343,21 +343,6 @@
  "pendingVerification": [
   {
    "lessonIds": [
-    "laboratory-values",
-    "hemodynamics",
-    "changes-abnormalities-in-vital-signs"
-   ],
-   "items": [
-    "aPTT target (one source says at least twice normal; usual teaching is 1.5 to 2.5 times control)",
-    "bradycardia and tachycardia cut-offs by age",
-    "fever cut-off",
-    "oxygen saturation action level",
-    "digoxin and beta-blocker hold parameters"
-   ],
-   "plan": "Verify; many are lab- or protocol-specific, so teach 'use your lab's range and your facility's parameters' with the example number shown as an example only."
-  },
-  {
-   "lessonIds": [
     "use-of-restraints-safety-devices"
    ],
    "items": [
@@ -400,20 +385,6 @@
     "IV potassium rate and concentration limits"
    ],
    "plan": "Facility policy; teach the safety rule (never IV push, use a pump, dilute) without typing rates."
-  },
-  {
-   "lessonIds": [
-    "laboratory-values",
-    "hemodynamics",
-    "changes-abnormalities-in-vital-signs"
-   ],
-   "items": [
-    "bradycardia and tachycardia cut-offs by age",
-    "fever cut-off",
-    "oxygen saturation action level",
-    "digoxin and beta-blocker hold parameters"
-   ],
-   "plan": "Verify next; many are protocol-specific."
   }
  ],
  "teachInWordsOnly_followPolicy": [
