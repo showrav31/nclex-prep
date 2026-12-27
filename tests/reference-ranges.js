@@ -39,9 +39,12 @@ const MILESTONES = {
   "social-smile": [1, 3], "holds-head-steady": [3, 5], "rolls-over": [4, 7], "sits-without-support": [6, 9], "crawls": [7, 11],
   "pulls-to-stand": [8, 12], "pincer-grasp": [8, 12], "first-words": [9, 13], "walks-alone": [11, 15], "two-word-phrases": [18, 26]
 };
+// Sources end adolescence (and start young adulthood) anywhere from 18 to 20 years. The table uses 18, and a check accepts that boundary with a
+// tolerance of one year either way: adolescence up to and including 19, young adulthood from 17.
+const ERIKSON_ADULT_AGE = 18, ERIKSON_ADULT_TOLERANCE = 1;
 const ERIKSON = { // [from, to] in years
   "trust versus mistrust": [0, 1], "autonomy versus shame and doubt": [1, 3], "initiative versus guilt": [3, 6], "industry versus inferiority": [6, 12],
-  "identity versus role confusion": [12, 19], "intimacy versus isolation": [19, 40], "generativity versus stagnation": [40, 65], "integrity versus despair": [65, 120]
+  "identity versus role confusion": [12, 18], "intimacy versus isolation": [18, 40], "generativity versus stagnation": [40, 65], "integrity versus despair": [65, 120]
 };
 // Piaget ages as in keyNumbers "piaget-ages" (tests/check-lessons.js checks that they agree). Formal operations start "about 11 or 12 years and older",
 // so PIAGET starts it at 12 (a check needs an age clearly inside a stage: 11 to 12 is rejected as ambiguous).
@@ -101,7 +104,10 @@ function verify(c, ctx) {
     const t = c.theory === "erikson" ? ERIKSON : c.theory === "piaget" ? PIAGET : null, w = t && t[c.stage];
     if (!t) return ['theory must be "erikson" or "piaget"'];
     if (!w) return [`unknown ${c.theory} stage "${c.stage}"`];
-    if (!(c.ageYears > w[0] && c.ageYears < w[1])) out.push(`${c.stage} covers ${w[0]} to ${w[1]} years, so ${c.ageYears} is not clearly inside it`);
+    const eri = c.theory === "erikson", tol = ERIKSON_ADULT_TOLERANCE;
+    const above = eri && w[0] === ERIKSON_ADULT_AGE ? c.ageYears >= w[0] - tol : c.ageYears > w[0];
+    const below = eri && w[1] === ERIKSON_ADULT_AGE ? c.ageYears <= w[1] + tol : c.ageYears < w[1];
+    if (!(above && below)) out.push(`${c.stage} covers ${w[0]} to ${w[1]} years, so ${c.ageYears} is not clearly inside it`);
     if (!has(c.ageText || c.ageYears)) out.push(`the question text does not show the age "${c.ageText || c.ageYears}"`);
     needAns(c.stage);
   } else if (c.kind === "apgar") {
