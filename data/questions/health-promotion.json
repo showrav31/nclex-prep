@@ -1,18 +1,22 @@
 {
  "categoryId": "health-promotion",
  "quotas": {
-  "health-promotion--aging-process": 4,
+  "health-promotion--aging-process": 9,
+  "health-promotion--ante-intra-postpartum-and-newborn-care": 17,
+  "health-promotion--developmental-stages-and-transitions": 11,
+  "health-promotion--health-promotion-disease-prevention": 11,
+  "health-promotion--health-screening": 8,
+  "health-promotion--high-risk-behaviors": 6,
+  "health-promotion--lifestyle-choices": 9,
+  "health-promotion--self-care": 6,
+  "health-promotion--techniques-of-physical-assessment": 8
+ },
+ "minFirstPoints": {
+  "health-promotion--aging-process": 2,
   "health-promotion--ante-intra-postpartum-and-newborn-care": 8,
   "health-promotion--developmental-stages-and-transitions": 6,
   "health-promotion--health-promotion-disease-prevention": 6,
-  "health-promotion--health-screening": 4,
-  "health-promotion--high-risk-behaviors": 3,
-  "health-promotion--lifestyle-choices": 5,
-  "health-promotion--self-care": 3,
-  "health-promotion--techniques-of-physical-assessment": 4
- },
- "minFirstPoints": {
-  "health-promotion--aging-process": 2
+  "health-promotion--lifestyle-choices": 5
  },
  "questions": [
   {
@@ -2212,6 +2216,1447 @@
    ],
    "rationale": "Percussion produces sounds that vary with the density of the tissue under the hand: tympany over air-filled organs, resonance over normal lungs, dullness over solid organs, and flatness over muscle and bone. A change from the expected sound, such as dullness over a lung, may mean fluid or consolidation.",
    "needsReview": false
+  },
+  {
+   "id": "q2-hp-mat-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p02"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client soaks a perineal pad very quickly an hour after giving birth. What should the nurse do first?",
+   "options": [
+    "Offer a warm drink and check again later",
+    "Feel the uterus and massage it if it is soft",
+    "Encourage the client to walk to the toilet alone",
+    "Record the number of pads at the end of the shift"
+   ],
+   "optionRationales": [
+    "Incorrect. Heavy bleeding cannot wait.",
+    "Correct. A soft uterus is a common cause of heavy bleeding and massage helps it contract.",
+    "Incorrect. They may faint and bleeding is not controlled.",
+    "Incorrect. Action is needed now."
+   ],
+   "key": 1,
+   "rationale": "Check tone first, call for help and watch for signs of shock.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p02",
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p09"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which signs should a new parent report urgently after going home? Select all that apply.",
+   "options": [
+    "A severe headache with changes in vision",
+    "A painful, warm, swollen calf",
+    "Feeling tired after a night of feeding",
+    "Thoughts of harming themself or the baby",
+    "Fever with foul-smelling discharge",
+    "Mild cramping while breastfeeding"
+   ],
+   "optionRationales": [
+    "Correct. This may signal raised blood pressure.",
+    "Correct. This may be a clot.",
+    "Incorrect. This is expected, though support helps.",
+    "Correct. This is an emergency needing immediate help.",
+    "Correct. These suggest infection.",
+    "Incorrect. This is common as the uterus shrinks."
+   ],
+   "key": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Teach warning signs before discharge and how to get help.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "The nurse listens to the fetal heart at a prenatal visit. What should the nurse do to be sure it is not the parent's heartbeat?",
+   "options": [
+    "Press harder with the device until the sound is louder",
+    "Ask the parent to hold their breath for a long time",
+    "Record the first sound heard without any check",
+    "Check the parent's pulse at the same time and compare"
+   ],
+   "optionRationales": [
+    "Incorrect. This is uncomfortable and does not identify it.",
+    "Incorrect. This does not separate the two.",
+    "Incorrect. This can miss a problem.",
+    "Correct. Matching rates suggest the wrong heartbeat is being heard."
+   ],
+   "key": 3,
+   "rationale": "Compare with the parent's pulse and follow facility practice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A parent asks how to care for the baby's umbilical cord stump. What should the nurse teach?",
+   "options": [
+    "Keep it clean and dry and report redness, smell or discharge",
+    "Pull it off gently when it starts to loosen",
+    "Cover it tightly with a plastic dressing so that it stays moist until it falls off",
+    "Put powder on it after every bath"
+   ],
+   "optionRationales": [
+    "Correct. Dryness helps it separate and these signs suggest infection.",
+    "Incorrect. It should fall off on its own.",
+    "Incorrect. Moisture invites infection.",
+    "Incorrect. Powder can trap germs and be inhaled."
+   ],
+   "key": 0,
+   "rationale": "Follow current facility advice for cord care.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-05",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p08"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A breastfeeding parent has sore nipples. Which advice helps most?",
+   "options": [
+    "Stop breastfeeding until the soreness is gone",
+    "Scrub the nipples with soap before each feed",
+    "Watch a feed and help the baby take a deep latch",
+    "Feed for a very short time on one side only"
+   ],
+   "optionRationales": [
+    "Incorrect. This lowers milk supply.",
+    "Incorrect. Soap dries the skin.",
+    "Correct. A shallow latch is the usual cause.",
+    "Incorrect. This does not fix the latch."
+   ],
+   "key": 2,
+   "rationale": "Assess the latch and position before giving other advice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-06",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A new parent says, 'I feel nothing for my baby and cry all day.' What is the nurse's best response?",
+   "options": [
+    "Ask more about their mood and safety and arrange prompt follow-up",
+    "Say all parents feel this and it will pass",
+    "Suggest they smile more so the baby bonds",
+    "Take the baby away to the nursery for the rest of the stay so the parent can sleep properly"
+   ],
+   "optionRationales": [
+    "Correct. This may be more than passing sadness.",
+    "Incorrect. This dismisses a possible depression.",
+    "Incorrect. This adds guilt.",
+    "Incorrect. This harms bonding and ignores the cause."
+   ],
+   "key": 0,
+   "rationale": "Screen for postpartum depression and act on any risk.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-07",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p07"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each finding in labour.",
+   "mode": "sort",
+   "bins": [
+    "Expected",
+    "Needs prompt action"
+   ],
+   "items": [
+    {
+     "text": "The umbilical cord seen at the vaginal opening",
+     "key": 1,
+     "why": "A prolapsed cord cuts off the baby's oxygen."
+    },
+    {
+     "text": "Clear fluid when the waters break",
+     "key": 0,
+     "why": "Clear fluid is usual, though the heart rate is checked."
+    },
+    {
+     "text": "Heavy bright red bleeding",
+     "key": 1,
+     "why": "This may mean a placenta problem."
+    },
+    {
+     "text": "Contractions that grow stronger and closer",
+     "key": 0,
+     "why": "This shows labour progressing."
+    }
+   ],
+   "rationale": "Act at once for cord, bleeding or a worrying fetal heart pattern.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-08",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p10"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which best shows that parents are ready to care for their newborn at home?",
+   "options": [
+    "They say they have seen videos about babies",
+    "A grandparent says they will do everything",
+    "They feed, change and settle the baby safely while the nurse watches",
+    "They signed the discharge form"
+   ],
+   "optionRationales": [
+    "Incorrect. Seeing is not doing.",
+    "Incorrect. The parents still need the skills.",
+    "Correct. Demonstrated skill shows readiness.",
+    "Incorrect. A signature does not show ability."
+   ],
+   "key": 2,
+   "rationale": "Evaluate by watching and asking them to explain warning signs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-dev-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--developmental-stages-and-transitions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--developmental-stages-and-transitions--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A toddler is afraid of having their temperature taken. Which approach fits their stage?",
+   "options": [
+    "Explain in detail how body heat is made and measured before going anywhere near them",
+    "Hold them down quickly without a word",
+    "Tell them big children never cry",
+    "Let them touch the thermometer and keep the parent close"
+   ],
+   "optionRationales": [
+    "Incorrect. This is too abstract.",
+    "Incorrect. This increases fear.",
+    "Incorrect. Shame does not help.",
+    "Correct. Familiarity and a trusted person lower fear."
+   ],
+   "key": 3,
+   "rationale": "Match words and methods to development.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-dev-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--developmental-stages-and-transitions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--developmental-stages-and-transitions--p06"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An older child is jealous after a new baby comes home. What advice should the nurse give the parents?",
+   "options": [
+    "Ignore the older child until the jealousy stops",
+    "Give the older child some one-to-one time and small helping jobs",
+    "Punish the child for asking for attention",
+    "Keep the child away from the baby all the time"
+   ],
+   "optionRationales": [
+    "Incorrect. Ignoring increases distress.",
+    "Correct. This keeps them feeling included.",
+    "Incorrect. The behaviour is a sign of worry.",
+    "Incorrect. This blocks bonding."
+   ],
+   "key": 1,
+   "rationale": "Expect some regression and support the child.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-dev-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--developmental-stages-and-transitions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--developmental-stages-and-transitions--p10"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "A client has had a limb amputated. Which responses support adjustment to the new body image? Select all that apply.",
+   "options": [
+    "Listen to feelings of loss",
+    "Say they should be grateful to be alive",
+    "Cover the limb and never mention it",
+    "Let the client look and ask questions when ready",
+    "Offer a peer support group"
+   ],
+   "optionRationales": [
+    "Correct. Grief is a normal reaction.",
+    "Incorrect. This dismisses the loss.",
+    "Incorrect. Avoidance delays adjustment.",
+    "Correct. Their pace matters.",
+    "Correct. Others who have been through it help."
+   ],
+   "key": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Accept feelings and support each step.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-dev-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--developmental-stages-and-transitions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--developmental-stages-and-transitions--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A parent says their child has stopped using words they used to say. What should the nurse do?",
+   "options": [
+    "Report it for further assessment",
+    "Reassure them that children often go backwards for good",
+    "Advise waiting until the child starts school",
+    "Suggest talking louder to the child"
+   ],
+   "optionRationales": [
+    "Correct. Loss of skills is never expected.",
+    "Incorrect. Lasting loss needs review.",
+    "Incorrect. Early help matters.",
+    "Incorrect. This does not address the cause."
+   ],
+   "key": 0,
+   "rationale": "A loss of skills, at any age, needs assessment.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-scr-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-screening",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-screening--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which question helps the nurse get an accurate health history?",
+   "options": [
+    "'You do not smoke, do you?'",
+    "'You feel fine today, right?'",
+    "'Why would you let your health get into a state like this?'",
+    "'Can you tell me what has been bothering you?'"
+   ],
+   "optionRationales": [
+    "Incorrect. A leading question invites a 'no'.",
+    "Incorrect. This discourages reporting problems.",
+    "Incorrect. Blame stops people talking.",
+    "Correct. An open question lets the client describe it in their words."
+   ],
+   "key": 3,
+   "rationale": "Start open, then ask focused questions in private.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-scr-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-screening",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-screening--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which items belong in a risk assessment during a health history? Select all that apply.",
+   "options": [
+    "The colour of the client's house",
+    "Tobacco and alcohol use",
+    "Illnesses that run in the family",
+    "The client's work and exposures",
+    "The client's favourite television show"
+   ],
+   "optionRationales": [
+    "Incorrect. This is irrelevant.",
+    "Correct. Lifestyle affects risk.",
+    "Correct. Family history raises some risks.",
+    "Correct. Some jobs carry hazards.",
+    "Incorrect. This is not a health risk."
+   ],
+   "key": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "Risk comes from family, habits and environment.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-scr-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-screening",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-screening--p03"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A screening result is outside the expected range. What should the nurse tell the client?",
+   "options": [
+    "It means that they definitely have the disease and should begin treatment for it today",
+    "It needs further testing and does not by itself prove a disease",
+    "It can be ignored if they feel well",
+    "Repeating it next year is always enough"
+   ],
+   "optionRationales": [
+    "Incorrect. Screening tests can be wrong.",
+    "Correct. Screening finds who needs a closer look.",
+    "Incorrect. Many conditions have no early signs.",
+    "Incorrect. Follow-up depends on the finding."
+   ],
+   "key": 1,
+   "rationale": "Explain clearly and arrange follow-up.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-scr-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-screening",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-screening--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client has high blood pressure and diabetes. Why is kidney screening important?",
+   "options": [
+    "Diabetes slowly stops the body from making any urine, so the kidneys must be checked",
+    "Blood pressure has no effect on the kidneys",
+    "Both conditions can damage the small blood vessels of the kidneys",
+    "Screening is needed only after pain starts"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not the usual effect.",
+    "Incorrect. It is a major cause of kidney disease.",
+    "Correct. Early damage is often silent.",
+    "Incorrect. Kidney damage is often painless."
+   ],
+   "key": 2,
+   "rationale": "Link the condition to the organs it can harm.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-prv-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-promotion-disease-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-promotion-disease-prevention--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Before teaching a client about diet, what should the nurse assess first?",
+   "options": [
+    "How many leaflets the unit has",
+    "What the nurse had for lunch",
+    "Whether the client is ready and able to learn right now",
+    "Whether every member of the family agrees with what is going to be taught about food"
+   ],
+   "optionRationales": [
+    "Incorrect. This does not show readiness.",
+    "Incorrect. Irrelevant.",
+    "Correct. Pain, fear or fatigue block learning.",
+    "Incorrect. The client's own readiness comes first."
+   ],
+   "key": 2,
+   "rationale": "Assess readiness, preferred way of learning and barriers.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-prv-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-promotion-disease-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-promotion-disease-prevention--p08"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client with hearing loss is to receive teaching. What is the best approach?",
+   "options": [
+    "Shout into one ear from behind",
+    "Face the client, reduce noise and use written or visual aids",
+    "Teach a relative instead and skip the client, since the relative can pass it on later at home",
+    "Speak very fast to finish sooner"
+   ],
+   "optionRationales": [
+    "Incorrect. Shouting distorts speech.",
+    "Correct. This lets them lip-read and review.",
+    "Incorrect. The client has the right to learn.",
+    "Incorrect. This makes it harder to follow."
+   ],
+   "key": 1,
+   "rationale": "Remove communication barriers before teaching.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-prv-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-promotion-disease-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-promotion-disease-prevention--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the steps for planning a community health class in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Plan content and materials that suit the group",
+     "why": "This follows the goals."
+    },
+    {
+     "text": "Find out what the community needs",
+     "why": "Teaching should answer a real need."
+    },
+    {
+     "text": "Set clear goals for the class",
+     "why": "Goals guide content."
+    },
+    {
+     "text": "Run the class and check what people learned",
+     "why": "Evaluation improves the next class."
+    }
+   ],
+   "key": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "rationale": "Assess, plan, carry out, evaluate.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-prv-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-promotion-disease-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-promotion-disease-prevention--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which actions help prevent disease? Select all that apply.",
+   "options": [
+    "Wash hands before eating",
+    "Keep physically active",
+    "Share personal razors with family",
+    "Stop smoking",
+    "Skip all check-ups while feeling well"
+   ],
+   "optionRationales": [
+    "Correct. This stops many infections.",
+    "Correct. Activity protects the heart and mood.",
+    "Incorrect. This can spread blood infections.",
+    "Correct. It lowers the risk of heart and lung disease.",
+    "Incorrect. Some problems are silent."
+   ],
+   "key": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Teach simple habits that lower risk.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-prv-05",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--health-promotion-disease-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--health-promotion-disease-prevention--p10"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "How can the nurse best check that a client understood advice on stopping smoking?",
+   "options": [
+    "Ask 'Do you understand?' and accept a nod",
+    "Count the leaflets given",
+    "Assume that they understood everything because they listened quietly and did not interrupt",
+    "Ask the client to explain their own plan and triggers"
+   ],
+   "optionRationales": [
+    "Incorrect. A nod proves little.",
+    "Incorrect. Handing out leaflets is not learning.",
+    "Incorrect. Silence may mean confusion.",
+    "Correct. Teach-back shows understanding."
+   ],
+   "key": 3,
+   "rationale": "Evaluate with teach-back and follow-up.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-hrb-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--high-risk-behaviors",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--high-risk-behaviors--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which client statement shows a high-risk behaviour that needs teaching?",
+   "options": [
+    "'I drive home after drinking because it is only a short way.'",
+    "'I always put on sunscreen and a wide hat before I go out for long walks.'",
+    "'I wear a helmet when I cycle.'",
+    "'I stretch before I exercise.'"
+   ],
+   "optionRationales": [
+    "Correct. Drinking and driving risks lives.",
+    "Incorrect. This lowers risk.",
+    "Incorrect. This is protective.",
+    "Incorrect. This is a healthy habit."
+   ],
+   "key": 0,
+   "rationale": "Identify the risk without judging, then offer help.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-hrb-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--high-risk-behaviors",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--high-risk-behaviors--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client says, 'I know vaping is bad, but I am not ready to stop.' What is the best response?",
+   "options": [
+    "Tell them they will be sorry one day",
+    "Ask what they like about it and what worries them",
+    "Say there is nothing to discuss until they are ready",
+    "Insist they stop today or leave the clinic"
+   ],
+   "optionRationales": [
+    "Incorrect. Fear and blame shut the talk down.",
+    "Correct. This explores their own reasons for change.",
+    "Incorrect. The nurse can still help them think.",
+    "Incorrect. Force does not build change."
+   ],
+   "key": 1,
+   "rationale": "Meet the client where they are and keep the door open.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-hrb-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--high-risk-behaviors",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--high-risk-behaviors--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which advice lowers the risk of harm from sun exposure? Select all that apply.",
+   "options": [
+    "Seek shade when the sun is strongest",
+    "Check the skin for new or changing marks",
+    "Skip protection on cloudy days",
+    "Wear covering clothes and a wide hat",
+    "Use a tanning bed to build a safe base"
+   ],
+   "optionRationales": [
+    "Correct. Less direct light means less damage.",
+    "Correct. Early changes can be treated.",
+    "Incorrect. Rays pass through cloud.",
+    "Correct. Physical barriers protect skin.",
+    "Incorrect. Tanning beds damage skin."
+   ],
+   "key": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Protect skin and report changing marks.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-age-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--aging-process",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--aging-process--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which change is expected with normal ageing?",
+   "options": [
+    "Sudden confusion over one day",
+    "Losing control of the bladder for good",
+    "Fainting when standing",
+    "Needing more light to read"
+   ],
+   "optionRationales": [
+    "Incorrect. This is never normal and needs urgent checks.",
+    "Incorrect. This is a problem to assess, not an expected change.",
+    "Incorrect. This needs investigation.",
+    "Correct. Eyes change with age."
+   ],
+   "key": 3,
+   "rationale": "Separate slow expected changes from sudden or disabling ones.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-age-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--aging-process",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--aging-process--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Parents ask about safe sleep for their young baby. What should the nurse advise?",
+   "options": [
+    "Lay the baby on their stomach with a pillow",
+    "Let the baby sleep beside a parent on a soft sofa so that any change is noticed at once",
+    "Put the baby on their back on a firm flat surface with no soft items",
+    "Cover the baby's head to keep warm"
+   ],
+   "optionRationales": [
+    "Incorrect. This raises the risk.",
+    "Incorrect. Sofas can trap a baby.",
+    "Correct. This lowers the risk of sudden infant death.",
+    "Incorrect. This can block breathing."
+   ],
+   "key": 2,
+   "rationale": "Follow current Canadian safe sleep advice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-age-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--aging-process",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--aging-process--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An older client says, 'I am useless now that I cannot garden.' What is the best response?",
+   "options": [
+    "Ask what gardening meant to them and explore other ways to enjoy it",
+    "Say that everyone slows down eventually",
+    "Change the subject to lunch",
+    "Tell them to stop thinking about the past and find something completely different to do"
+   ],
+   "optionRationales": [
+    "Correct. This respects the loss and supports purpose.",
+    "Incorrect. This dismisses their feelings.",
+    "Incorrect. Avoidance ignores distress.",
+    "Incorrect. This shuts the conversation."
+   ],
+   "key": 0,
+   "rationale": "Listen, then adapt activities to keep meaning.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-age-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--aging-process",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--aging-process--p03",
+    "health-promotion--aging-process--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each health topic, select the group it fits best.",
+   "cols": [
+    "Children and adolescents",
+    "Adults"
+   ],
+   "rows": [
+    {
+     "text": "Using a car seat or booster correctly",
+     "key": 0,
+     "why": "This is a child safety topic."
+    },
+    {
+     "text": "Managing work stress and long sitting",
+     "key": 1,
+     "why": "This is a common adult concern."
+    },
+    {
+     "text": "Safe use of screens alongside homework and sleep",
+     "key": 0,
+     "why": "This concerns growing children."
+    },
+    {
+     "text": "Planning care for ageing parents while working",
+     "key": 1,
+     "why": "This is an adult role."
+    }
+   ],
+   "rationale": "Teach what matches the stage of life.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-lif-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--lifestyle-choices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--lifestyle-choices--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "How should the nurse begin a conversation about sexual health?",
+   "options": [
+    "Ask in the waiting room so it is quick",
+    "Ask in private, in neutral words, and say these questions are routine",
+    "Guess the client's partner and habits from how they look, then ask only about what seems to fit",
+    "Avoid the topic unless the client looks young"
+   ],
+   "optionRationales": [
+    "Incorrect. This breaks privacy.",
+    "Correct. This helps the client feel safe.",
+    "Incorrect. Assumptions block honesty.",
+    "Incorrect. Sexual health matters at any age."
+   ],
+   "key": 1,
+   "rationale": "Privacy and neutral language open the talk.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-lif-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--lifestyle-choices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--lifestyle-choices--p06"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which client is most at risk of social isolation and needs follow-up?",
+   "options": [
+    "An older widow who lives alone, cannot drive and has stopped going out",
+    "A student who studies alone on some evenings",
+    "A parent with a busy family and regular friends",
+    "A retired adult who volunteers each week"
+   ],
+   "optionRationales": [
+    "Correct. Several factors cut off contact.",
+    "Incorrect. Chosen quiet time is not isolation.",
+    "Incorrect. Support is present.",
+    "Incorrect. They have regular contact."
+   ],
+   "key": 0,
+   "rationale": "Look for loss of contact and barriers, then link to resources.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-lif-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--lifestyle-choices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--lifestyle-choices--p08"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client uses an herbal product and a prescribed blood thinner. What should the nurse do?",
+   "options": [
+    "Tell the client that natural products are always safe",
+    "Throw the product away without asking",
+    "Ignore it because it is not a prescription",
+    "Record the product and ask the pharmacist or prescriber to check it"
+   ],
+   "optionRationales": [
+    "Incorrect. This is false.",
+    "Incorrect. This breaks trust and rights.",
+    "Incorrect. It can still interact.",
+    "Correct. Some herbs change bleeding risk."
+   ],
+   "key": 3,
+   "rationale": "Ask about all products in a respectful way.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-lif-05",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--lifestyle-choices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--lifestyle-choices--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which statement about condoms shows correct understanding?",
+   "options": [
+    "'Two together give double protection.'",
+    "'Any oil works well as a lubricant with latex.'",
+    "'A new one is needed every time, and it helps lower infection risk.'",
+    "'They are not needed at all if the other partner is already using another method.'"
+   ],
+   "optionRationales": [
+    "Incorrect. Friction can tear them.",
+    "Incorrect. Oil weakens latex.",
+    "Correct. This is correct use.",
+    "Incorrect. Other methods do not stop infections."
+   ],
+   "key": 2,
+   "rationale": "Teach correct use and infection protection.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-slf-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--self-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--self-care--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Before planning home care, what should the nurse find out?",
+   "options": [
+    "Only the client's diagnosis",
+    "What the client can do for themself and what help is at home",
+    "What the nurse personally would want and be able to do in the same situation at home",
+    "The cost of the client's furniture"
+   ],
+   "optionRationales": [
+    "Incorrect. Diagnosis alone does not show ability.",
+    "Correct. The plan must fit real abilities and support.",
+    "Incorrect. The client's needs differ.",
+    "Incorrect. Not relevant."
+   ],
+   "key": 1,
+   "rationale": "Assess ability, environment and helpers.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-slf-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--self-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--self-care--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with painful hands struggles to dress. Which plan supports self-care?",
+   "options": [
+    "Dress the client every time to save minutes",
+    "Tell the client to stay in pyjamas",
+    "Suggest aids such as a button hook and allow extra time",
+    "Wait until the pain has gone for good"
+   ],
+   "optionRationales": [
+    "Incorrect. This removes independence.",
+    "Incorrect. This lowers dignity.",
+    "Correct. Tools keep the client independent.",
+    "Incorrect. It may not."
+   ],
+   "key": 2,
+   "rationale": "Adapt the task, do not take it over.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-slf-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--self-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--self-care--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which actions help a family caregiver meet care goals? Select all that apply.",
+   "options": [
+    "Ask how they are coping",
+    "Assume they need no help because they are family",
+    "Give all instructions once, very fast, at the door",
+    "Give contacts for respite and support",
+    "Show the skill and watch them practise"
+   ],
+   "optionRationales": [
+    "Correct. Caregiver strain affects care.",
+    "Incorrect. Family can struggle too.",
+    "Incorrect. They will not retain it.",
+    "Correct. Help prevents burnout.",
+    "Correct. Practice builds confidence."
+   ],
+   "key": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Support the caregiver as well as the client.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-pha-01",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--techniques-of-physical-assessment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--techniques-of-physical-assessment--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 2,
+   "stem": "Put the usual order of techniques for examining the abdomen.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Look at the abdomen",
+     "why": "Inspection comes first and disturbs nothing."
+    },
+    {
+     "text": "Feel the abdomen, leaving tender areas to last",
+     "why": "Pain could stop further examination."
+    },
+    {
+     "text": "Tap gently over the areas",
+     "why": "Percussion follows listening."
+    },
+    {
+     "text": "Listen for bowel sounds",
+     "why": "Listening before touching avoids changing the sounds."
+    }
+   ],
+   "key": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "rationale": "For the abdomen, listen before you touch.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-pha-02",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--techniques-of-physical-assessment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--techniques-of-physical-assessment--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which part of the stethoscope is usually best for low-pitched sounds?",
+   "options": [
+    "The bell, placed lightly",
+    "The diaphragm, pressed very hard",
+    "The earpieces held away from the ears",
+    "The tubing laid on the skin"
+   ],
+   "optionRationales": [
+    "Correct. Light contact with the bell picks up low sounds.",
+    "Incorrect. This is for higher sounds.",
+    "Incorrect. Nothing would be heard.",
+    "Incorrect. Tubing does not collect sound."
+   ],
+   "key": 0,
+   "rationale": "Choose the tool and pressure to suit the sound.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-pha-03",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--techniques-of-physical-assessment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--techniques-of-physical-assessment--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "While listening to the lungs, what helps the nurse spot a difference?",
+   "options": [
+    "Listen to one whole side, then the other side much later",
+    "Listen through thick clothing",
+    "Ask the client to talk throughout",
+    "Compare the same spot on the left and right before moving down"
+   ],
+   "optionRationales": [
+    "Incorrect. Differences are easy to miss.",
+    "Incorrect. Cloth adds noise.",
+    "Incorrect. Speech covers breath sounds.",
+    "Correct. Each side is the other's reference."
+   ],
+   "key": 3,
+   "rationale": "Compare side to side, moving in order.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-pha-04",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--techniques-of-physical-assessment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--techniques-of-physical-assessment--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "The nurse is about to examine a client with pain in one knee. Which approach is best?",
+   "options": [
+    "Examine the comfortable knee first, then the painful one gently",
+    "Move the painful joint through its full range first and only then ask whether it hurt",
+    "Skip the knee because it hurts",
+    "Move the joint fully before asking about pain"
+   ],
+   "optionRationales": [
+    "Correct. This gives a baseline and builds trust.",
+    "Incorrect. Pain will limit the rest of the exam.",
+    "Incorrect. Assessment is needed.",
+    "Incorrect. This could cause harm."
+   ],
+   "key": 0,
+   "rationale": "Do painful parts last and compare with the other side.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-mat-09",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p02",
+    "health-promotion--ante-intra-postpartum-and-newborn-care--p09"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each finding after birth, select whether it is expected or needs prompt care.",
+   "cols": [
+    "Expected",
+    "Needs prompt care"
+   ],
+   "rows": [
+    {
+     "text": "Cramping that increases during breastfeeding",
+     "key": 0,
+     "why": "Feeding helps the uterus contract."
+    },
+    {
+     "text": "A hot, red, painful area on one breast with fever",
+     "key": 1,
+     "why": "This suggests infection."
+    },
+    {
+     "text": "Heavy bleeding with large clots",
+     "key": 1,
+     "why": "This may be a haemorrhage."
+    },
+    {
+     "text": "Sweating more than usual at night",
+     "key": 0,
+     "why": "The body is shedding extra fluid."
+    }
+   ],
+   "rationale": "Know normal recovery so that warning signs stand out.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-dev-05",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--developmental-stages-and-transitions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--developmental-stages-and-transitions--p01",
+    "health-promotion--developmental-stages-and-transitions--p07"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each approach by the child it suits best.",
+   "mode": "sort",
+   "bins": [
+    "Toddler",
+    "School-age child",
+    "Adolescent"
+   ],
+   "items": [
+    {
+     "text": "Ask to speak with them alone about private concerns",
+     "key": 2,
+     "why": "Privacy and independence matter to teens."
+    },
+    {
+     "text": "Offer a simple choice between two cups",
+     "key": 0,
+     "why": "Toddlers want control through small choices."
+    },
+    {
+     "text": "Explain with a picture how the lungs work",
+     "key": 1,
+     "why": "School-age children like facts and pictures."
+    }
+   ],
+   "rationale": "Fit the approach to the stage of development.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-hp-age-05",
+   "categoryId": "health-promotion",
+   "topicId": "health-promotion--aging-process",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "health-promotion--aging-process--p01",
+    "health-promotion--aging-process--p05"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "The nurse hears from the family of an older client. Select the changes that are not part of normal ageing.",
+   "segments": [
+    {
+     "text": "The client now wears reading glasses. "
+    },
+    {
+     "text": "Yesterday the client suddenly did not know where they were.",
+     "key": true,
+     "why": "Sudden confusion is never expected."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client takes longer to recall a name.",
+     "key": false,
+     "why": "Mild slowing can be normal."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client has fallen twice this week.",
+     "key": true,
+     "why": "Repeated falls need assessment."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client prefers an earlier bedtime.",
+     "key": false,
+     "why": "Sleep patterns often shift."
+    }
+   ],
+   "rationale": "Sudden or repeated problems need a cause to be found.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
  ]
 }

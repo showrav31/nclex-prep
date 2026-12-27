@@ -2760,6 +2760,2157 @@
    ],
    "rationale": "The nurse assesses the client's needs and refers to the discipline that specializes in them.",
    "needsReview": false
+  },
+  {
+   "id": "q2-moc-pri-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--establishing-priorities--p02"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After receiving handover on a surgical unit, the nurse has four clients. Who needs to be assessed first?",
+   "options": [
+    "A client after abdominal surgery who has become restless and whose pulse is rising",
+    "A client with long-standing arthritis who says the joints ache and asks for the next dose of pain relief",
+    "A client due for discharge who wants the teaching leaflet explained again",
+    "A client with diabetes whose breakfast tray has not yet arrived"
+   ],
+   "optionRationales": [
+    "Correct. Restlessness with a rising pulse can be an early sign of bleeding or low oxygen.",
+    "Incorrect. Chronic pain matters but is expected and stable.",
+    "Incorrect. Teaching can wait until unstable clients are seen.",
+    "Incorrect. Arrange the meal, but nothing shows the client is unwell now."
+   ],
+   "key": 0,
+   "rationale": "Unstable or changing clients come before stable ones. New restlessness with a rising pulse after surgery may be the first sign of shock.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-pri-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--establishing-priorities--p02"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each client report, select whether the nurse should see the client now or can see the client later.",
+   "cols": [
+    "See now",
+    "Can see later"
+   ],
+   "rows": [
+    {
+     "text": "A request for help to choose meals for tomorrow",
+     "key": 1,
+     "why": "This is a comfort and planning need."
+    },
+    {
+     "text": "A healing leg ulcer dressing that is due to be changed",
+     "key": 1,
+     "why": "A planned dressing change is stable work."
+    },
+    {
+     "text": "New noisy breathing and drooling in a client who had neck surgery",
+     "key": 0,
+     "why": "A threatened airway comes before everything else."
+    },
+    {
+     "text": "Chest pain with sweating in a client admitted for observation",
+     "key": 0,
+     "why": "Possible heart damage needs assessment at once."
+    },
+    {
+     "text": "Sudden weakness of one arm and slurred speech",
+     "key": 0,
+     "why": "These are signs of stroke and time matters."
+    }
+   ],
+   "rationale": "Sort by airway, breathing and circulation and by sudden change. New, unstable problems are seen before planned or comfort tasks.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-pri-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--establishing-priorities--p03"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Halfway through the shift, a client who was stable becomes short of breath and anxious. What should the nurse do with the plan for the shift?",
+   "options": [
+    "Finish the planned medication round for the other clients first, then come back to assess this one",
+    "Reorder the work so this client is assessed now and hand over routine tasks",
+    "Keep the original plan because changing it may confuse the team",
+    "Ask the client to rest and check again at the next planned observation"
+   ],
+   "optionRationales": [
+    "Incorrect. A new breathing problem cannot wait for routine work.",
+    "Correct. Priorities must change when a client's condition changes.",
+    "Incorrect. A plan that no longer fits the clients is unsafe.",
+    "Incorrect. Waiting can allow the client to deteriorate."
+   ],
+   "key": 1,
+   "rationale": "A care plan for several clients is not fixed. The nurse reassesses and moves the unstable client to the top.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-pri-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--establishing-priorities--p02",
+    "management-of-care--establishing-priorities--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each client finding by how urgent it is.",
+   "mode": "sort",
+   "bins": [
+    "Urgent: act now",
+    "Routine: plan for later"
+   ],
+   "items": [
+    {
+     "text": "A large, fresh patch of blood under a client after birth",
+     "key": 0,
+     "why": "Heavy bleeding threatens circulation."
+    },
+    {
+     "text": "Sudden confusion in a client with diabetes",
+     "key": 0,
+     "why": "It may be low glucose, which harms the brain quickly."
+    },
+    {
+     "text": "Blue lips and struggling to breathe",
+     "key": 0,
+     "why": "Poor oxygenation is an immediate threat."
+    },
+    {
+     "text": "A new rash that is not spreading, with no breathing trouble",
+     "key": 1,
+     "why": "It should be assessed but is not an emergency now."
+    },
+    {
+     "text": "Dry skin on the heels",
+     "key": 1,
+     "why": "This is a comfort and prevention task."
+    }
+   ],
+   "rationale": "Threats to airway, breathing, circulation and the brain are urgent. Other needs are planned.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-pri-05",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--establishing-priorities--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client with heart failure says they cannot lie flat and have a new wet cough.",
+   "template": "The nurse recognises that fluid may be collecting in the {1}, so the first action is to {2}.",
+   "blanks": [
+    {
+     "options": [
+      "lungs",
+      "bladder",
+      "joints"
+     ],
+     "key": 0,
+     "why": "Orthopnoea and a wet cough point to fluid in the lungs."
+    },
+    {
+     "options": [
+      "offer a salty snack to help the client feel stronger",
+      "sit the client upright and check breathing and oxygen level",
+      "lay the client flat so that the legs can rest"
+     ],
+     "key": 1,
+     "why": "Sitting up eases breathing and the check shows how serious it is."
+    }
+   ],
+   "rationale": "Knowing how heart failure works helps the nurse see that this is a breathing priority.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-del-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p02",
+    "management-of-care--assignment-delegation-and-supervision--p06"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which task is most appropriate for the registered nurse to give to an unregulated care provider?",
+   "options": [
+    "Deciding whether a new pressure area is getting worse",
+    "Explaining to a client how to use a new inhaler",
+    "Helping a stable client wash and get dressed for the day",
+    "Checking how a client feels after the first dose of a new medicine"
+   ],
+   "optionRationales": [
+    "Incorrect. Judging a change is assessment and stays with the nurse.",
+    "Incorrect. First-time teaching stays with the nurse.",
+    "Correct. Basic care for a stable client is within this worker's role.",
+    "Incorrect. Evaluating a response is nursing judgement."
+   ],
+   "key": 2,
+   "rationale": "Delegate routine tasks with predictable results. Keep assessment, teaching and evaluation.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-del-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p06"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which points are among the rights of delegation that the nurse checks before giving away a task? For each one, select Yes or No.",
+   "rationale": "Right task, circumstance, person, direction and supervision keep delegation safe.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "The person has the training to do the task",
+     "key": 0,
+     "why": "This is the right person."
+    },
+    {
+     "text": "The task is one that can safely be delegated",
+     "key": 0,
+     "why": "This is the right task."
+    },
+    {
+     "text": "The client is stable and the result is predictable",
+     "key": 0,
+     "why": "This is the right circumstance."
+    },
+    {
+     "text": "The nurse no longer needs to check the result",
+     "key": 1,
+     "why": "The nurse stays responsible and follows up."
+    },
+    {
+     "text": "The worker is the one who has the fewest tasks today",
+     "key": 1,
+     "why": "Workload alone does not make someone suitable."
+    },
+    {
+     "text": "Clear instructions and what to report are given",
+     "key": 0,
+     "why": "This is the right direction."
+    }
+   ]
+  },
+  {
+   "id": "q2-moc-del-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "The nurse asks a care provider to take a client for a short walk. Which instruction is the clearest?",
+   "options": [
+    "Take the client for a little walk when you have a spare moment, see how it goes and use your own judgement",
+    "Get the client moving today, you know what to do with older clients",
+    "Help them walk, and let me know at the end of the shift if anything happened",
+    "Walk with them to the door and back using the frame, and tell me at once if they feel dizzy"
+   ],
+   "optionRationales": [
+    "Incorrect. The distance, timing and warning signs are missing.",
+    "Incorrect. This assumes knowledge and gives no limits.",
+    "Incorrect. Problems must be reported at once, not at the end.",
+    "Correct. It states the task, the equipment, the limit and what to report."
+   ],
+   "key": 3,
+   "rationale": "Good direction is specific: what, how, when and what to report immediately.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-del-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p07"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A care provider reports that they have finished recording the fluid intake and output for a client. What should the nurse do next?",
+   "options": [
+    "Accept it, because the care provider is responsible for the result now",
+    "Ask another care provider to repeat all of the measurements",
+    "File the record for the next shift to review",
+    "Look at the record and compare it with the client's condition"
+   ],
+   "optionRationales": [
+    "Incorrect. Accountability stays with the nurse.",
+    "Incorrect. Routine duplication wastes time without a reason.",
+    "Incorrect. A problem could be missed for hours.",
+    "Correct. The nurse checks the task was done correctly and acts on the results."
+   ],
+   "key": 3,
+   "rationale": "Delegation ends with evaluation: was the task done, done well, and what does it show?",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-del-05",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p01",
+    "management-of-care--assignment-delegation-and-supervision--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each task, select who should normally do it.",
+   "cols": [
+    "Registered nurse",
+    "Care provider may do it"
+   ],
+   "rows": [
+    {
+     "text": "Assessing a client newly arrived from surgery",
+     "key": 0,
+     "why": "A new and unstable client needs nursing assessment."
+    },
+    {
+     "text": "Deciding if a client's pain plan is working",
+     "key": 0,
+     "why": "Evaluation stays with the nurse."
+    },
+    {
+     "text": "Planning discharge teaching",
+     "key": 0,
+     "why": "Planning and teaching are nursing work."
+    },
+    {
+     "text": "Making an empty bed",
+     "key": 1,
+     "why": "This is routine support work."
+    },
+    {
+     "text": "Restocking supplies at the bedside",
+     "key": 1,
+     "why": "No clinical judgement is needed."
+    }
+   ],
+   "rationale": "Judgement, planning, teaching and evaluation stay with the registered nurse.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-del-06",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p05"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse has several tasks waiting. Which approach helps manage time well?",
+   "options": [
+    "List the tasks, do urgent ones first and group care for the same client",
+    "Do all of the quickest tasks first so that the list of jobs becomes short as early as possible",
+    "Work through rooms in number order so nothing is forgotten",
+    "Wait until each task is requested before starting anything"
+   ],
+   "optionRationales": [
+    "Correct. Ordering by urgency and grouping visits saves time safely.",
+    "Incorrect. Quick is not the same as important.",
+    "Incorrect. Room order ignores urgency.",
+    "Incorrect. Reacting only leads to delays and missed care."
+   ],
+   "key": 0,
+   "rationale": "Plan the shift by urgency, then cluster tasks, and leave room for the unexpected.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-con-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--informed-consent",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--informed-consent--p04",
+    "management-of-care--informed-consent--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client signing a surgery consent form says, 'I still do not understand what the surgeon will remove.' What should the nurse do?",
+   "options": [
+    "Explain the whole operation in detail and then witness the signature",
+    "Ask the client to sign now and write their questions down for later",
+    "Stop the signing and ask the surgeon to explain the procedure again",
+    "Reassure the client that the surgeon does this often and it will be fine"
+   ],
+   "optionRationales": [
+    "Incorrect. Giving the surgical explanation is not the nurse's role.",
+    "Incorrect. A signature without understanding is not informed consent.",
+    "Correct. Consent needs understanding, and explaining the procedure is the surgeon's duty.",
+    "Incorrect. Reassurance does not answer the question."
+   ],
+   "key": 2,
+   "rationale": "The provider who does the procedure explains it. The nurse checks understanding, witnesses and speaks up.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-con-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--informed-consent",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--informed-consent--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which parts are needed for consent to be informed? For each one, select Yes or No.",
+   "rationale": "Informed consent means knowledge, capacity and free choice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Permission from a friend who prefers the treatment",
+     "key": 1,
+     "why": "A capable adult decides for themself."
+    },
+    {
+     "text": "Other choices, including having no treatment",
+     "key": 0,
+     "why": "A real choice needs alternatives."
+    },
+    {
+     "text": "An explanation of what will be done and why",
+     "key": 0,
+     "why": "The person must know the treatment proposed."
+    },
+    {
+     "text": "Agreement given freely, without pressure",
+     "key": 0,
+     "why": "Pressure makes consent invalid."
+    },
+    {
+     "text": "The main risks and benefits",
+     "key": 0,
+     "why": "The person weighs these before deciding."
+    },
+    {
+     "text": "A promise that the treatment will work",
+     "key": 1,
+     "why": "No one can promise an outcome."
+    }
+   ]
+  },
+  {
+   "id": "q2-moc-con-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--informed-consent",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--informed-consent--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An adult client who is alert and able to understand needs a procedure. A relative asks to sign the form instead. What should the nurse say?",
+   "options": [
+    "The closest relative may sign to spare the client the worry",
+    "The client makes this decision because they are able to understand it",
+    "Either of them may sign as long as both agree with the plan",
+    "The relative should sign the form now and the client can be told about it afterwards"
+   ],
+   "optionRationales": [
+    "Incorrect. Relatives do not decide for a capable adult.",
+    "Correct. A capable adult gives their own consent.",
+    "Incorrect. Only the client can consent here.",
+    "Incorrect. This takes away the client's right to choose."
+   ],
+   "key": 1,
+   "rationale": "A substitute decision-maker is only used when the client cannot decide. Local law sets who that is.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-con-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--informed-consent",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--informed-consent--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client speaks little English and needs to consent to a test. What is the best plan?",
+   "options": [
+    "Ask the client's young child to translate the explanation",
+    "Use gestures and ask the client to nod when they agree",
+    "Give the client the English form and let them take it home to think about and sign when ready",
+    "Arrange a trained interpreter and provide written material in the client's language"
+   ],
+   "optionRationales": [
+    "Incorrect. Children should not carry medical information or decisions.",
+    "Incorrect. A nod does not show understanding.",
+    "Incorrect. The client may not understand it.",
+    "Correct. This protects understanding and privacy."
+   ],
+   "key": 3,
+   "rationale": "Use trained interpreters and translated material so consent is real.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-adv-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advance-directives-self-determination-life-planning",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--advance-directives-self-determination-life-planning--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client says, 'I have a living will.' What should the nurse do first?",
+   "options": [
+    "Tell the client it applies only after they leave hospital",
+    "Ask the family whether they support what it says",
+    "Ask for a copy, place it in the record and check the client still agrees with it",
+    "Note in the chart that the client mentioned it and wait until the document is actually needed"
+   ],
+   "optionRationales": [
+    "Incorrect. Advance directives apply to care decisions, including in hospital.",
+    "Incorrect. The document records the client's wishes, not the family's.",
+    "Correct. The team needs the current document and the client's current wishes.",
+    "Incorrect. In an emergency there may be no time to find it."
+   ],
+   "key": 2,
+   "rationale": "Find, record and confirm the directive early, while the client can still explain it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-adv-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advance-directives-self-determination-life-planning",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--advance-directives-self-determination-life-planning--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client asks, 'If I name someone to decide for me, do I lose the right to decide now?' Which answer is correct?",
+   "options": [
+    "No, that person speaks for you only when you cannot decide for yourself",
+    "Yes, from today they must agree to every treatment you are offered",
+    "Yes, but only for treatments that carry a serious risk",
+    "No, but the doctor can overrule both of you whenever it seems more convenient for the team"
+   ],
+   "optionRationales": [
+    "Correct. A substitute acts only when the client lacks capacity.",
+    "Incorrect. Naming someone does not remove the client's own rights.",
+    "Incorrect. Capable clients keep all their choices.",
+    "Incorrect. Convenience never overrides a client's choice."
+   ],
+   "key": 0,
+   "rationale": "Self-determination stays with a capable client. Rules about substitute decision-makers differ by province.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-adv-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advance-directives-self-determination-life-planning",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--advance-directives-self-determination-life-planning--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client's record shows a wish for no attempt at resuscitation, with a matching order. Which actions fit the plan of care? For each one, select Yes or No.",
+   "rationale": "A do-not-resuscitate order is not a do-not-care order.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Visit the client less often because little can be done",
+     "key": 1,
+     "why": "Comfort and company remain important."
+    },
+    {
+     "text": "Stop offering food, fluids and mouth care",
+     "key": 1,
+     "why": "Basic care continues."
+    },
+    {
+     "text": "Keep giving comfort measures and ordered treatments",
+     "key": 0,
+     "why": "The order covers resuscitation, not all care."
+    },
+    {
+     "text": "Make sure the wish is clear in handover and the record",
+     "key": 0,
+     "why": "Everyone must know it in an emergency."
+    },
+    {
+     "text": "Allow the client to change their mind and report it",
+     "key": 0,
+     "why": "A capable client can change the decision at any time."
+    }
+   ]
+  },
+  {
+   "id": "q2-moc-voc-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advocacy",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--advocacy--p03",
+    "management-of-care--advocacy--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client tells the nurse they are afraid to say no to a planned treatment. What is the best response?",
+   "options": [
+    "Tell the client that the provider knows what is best",
+    "Offer to be with them while they tell the provider their concern",
+    "Decide for the client that they should not have it and cancel the treatment in the record",
+    "Suggest they agree now and complain later if unhappy"
+   ],
+   "optionRationales": [
+    "Incorrect. This discourages the client's choice.",
+    "Correct. This supports the client's own voice.",
+    "Incorrect. The nurse does not decide for the client.",
+    "Incorrect. Consent should reflect what they want now."
+   ],
+   "key": 1,
+   "rationale": "Advocacy means helping the client be heard and respected.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-voc-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advocacy",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--advocacy--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse has raised a serious concern about a client's care with the provider, but nothing has changed and the client is at risk. What next?",
+   "options": [
+    "Document the first conversation and take no further action",
+    "Take the concern up the chain of command, such as the charge nurse",
+    "Tell the family to argue with the provider on the nurse's behalf until something changes",
+    "Post about the problem on social media to get attention"
+   ],
+   "optionRationales": [
+    "Incorrect. The risk to the client remains.",
+    "Correct. The nurse keeps going until the client is safe.",
+    "Incorrect. Advocacy is the nurse's own duty.",
+    "Incorrect. This breaks confidentiality."
+   ],
+   "key": 1,
+   "rationale": "Use the chain of command when a safety concern is not resolved.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-voc-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--advocacy",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--advocacy--p05"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which actions help clients get fair and equal care? For each one, select Yes or No.",
+   "rationale": "Equal access means meeting each client's needs without bias.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Use an interpreter for clients who need one",
+     "key": 0,
+     "why": "Language should not limit care."
+    },
+    {
+     "text": "Give less explanation to clients who rarely ask questions",
+     "key": 1,
+     "why": "Quiet clients need information too."
+    },
+    {
+     "text": "Notice if one group's pain reports are taken less seriously and raise it",
+     "key": 0,
+     "why": "Challenging bias protects clients."
+    },
+    {
+     "text": "Ask each client how they would like to be addressed",
+     "key": 0,
+     "why": "Respect starts with the person's own preference."
+    },
+    {
+     "text": "Assume beliefs from a client's surname",
+     "key": 1,
+     "why": "Assumptions lead to unfair care."
+    }
+   ]
+  },
+  {
+   "id": "q2-moc-cas-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--case-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--case-management--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client will go home needing oxygen. What should the nurse check before discharge?",
+   "options": [
+    "That the client has bought the equipment after arriving home",
+    "That a relative can return the client to hospital each evening",
+    "That the equipment and supplies are arranged and the client can use them",
+    "That the client will wait for the first clinic visit to ask about it"
+   ],
+   "optionRationales": [
+    "Incorrect. A gap without oxygen is unsafe.",
+    "Incorrect. This is not a discharge plan.",
+    "Correct. Care must be possible at home from the first day.",
+    "Incorrect. Questions and supplies cannot wait."
+   ],
+   "key": 2,
+   "rationale": "Assess needs for equipment early and confirm delivery and teaching before discharge.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-cas-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--case-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--case-management--p01",
+    "management-of-care--case-management--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An older client who lives alone wants to stay independent after a hip operation. Which plan best supports this?",
+   "options": [
+    "Recommend a move to long-term care to prevent any falls",
+    "Ask a neighbour to make all the client's daily decisions",
+    "Advise the client to stay in bed until fully healed",
+    "Assess daily tasks and arrange aids and home support to match"
+   ],
+   "optionRationales": [
+    "Incorrect. This removes independence without assessment.",
+    "Incorrect. The client decides for themself.",
+    "Incorrect. Bed rest causes complications and loss of strength.",
+    "Correct. Support matched to needs keeps independence."
+   ],
+   "key": 3,
+   "rationale": "Case management builds an individual plan around the client's goals and abilities.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-cas-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--case-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--case-management--p03"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which practice gives care that is both good quality and careful with cost?",
+   "options": [
+    "Following an agreed care pathway and reviewing if the client is not progressing",
+    "Choosing the cheapest dressing for every wound",
+    "Ordering every available test on admission",
+    "Keeping each client in hospital for as long as possible so that nothing at all is missed after discharge"
+   ],
+   "optionRationales": [
+    "Correct. Pathways reduce waste while review keeps care individual.",
+    "Incorrect. A poor match can delay healing and cost more.",
+    "Incorrect. Unneeded tests add cost and risk.",
+    "Incorrect. Longer stays add cost and infection risk."
+   ],
+   "key": 0,
+   "rationale": "Cost-effective care uses what the client needs, and checks that it works.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-rig-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--client-rights",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--client-rights--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A capable client refuses a morning injection. What should the nurse do first?",
+   "options": [
+    "Give the injection quickly while the client is looking away, then explain what it was for",
+    "Ask two colleagues to hold the client still",
+    "Ask about the reason and explain the purpose and risks of refusing",
+    "Record that the client is difficult and skip any discussion"
+   ],
+   "optionRationales": [
+    "Incorrect. This is treatment without consent.",
+    "Incorrect. Forcing treatment violates rights.",
+    "Correct. The client can then make an informed choice.",
+    "Incorrect. The reason may reveal a fixable problem."
+   ],
+   "key": 2,
+   "rationale": "A capable client may refuse. Listen, inform, document and tell the provider.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-rig-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--client-rights",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--client-rights--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which are rights a client normally has during care? For each one, select Yes or No.",
+   "rationale": "Rights come with responsibilities, such as giving accurate information and respecting others.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "To ask for another opinion",
+     "key": 0,
+     "why": "Clients may seek further advice."
+    },
+    {
+     "text": "To read other clients' records",
+     "key": 1,
+     "why": "Others have a right to privacy."
+    },
+    {
+     "text": "To have their privacy respected",
+     "key": 0,
+     "why": "Privacy is a basic right."
+    },
+    {
+     "text": "To have any treatment they demand, even if it is unsafe",
+     "key": 1,
+     "why": "Staff need not give unsafe treatment."
+    },
+    {
+     "text": "To be told about their condition in a way they can understand",
+     "key": 0,
+     "why": "Information supports choice."
+    }
+   ]
+  },
+  {
+   "id": "q2-moc-rig-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--client-rights",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--client-rights--p04",
+    "management-of-care--client-rights--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After explaining a client's right to choose between two treatments, how can the nurse best check understanding?",
+   "options": [
+    "Ask if they have understood and accept a yes",
+    "Give them a leaflet and record that teaching is complete",
+    "Watch whether the client smiles while the nurse talks",
+    "Ask the client to describe the choices in their own words"
+   ],
+   "optionRationales": [
+    "Incorrect. People often say yes when unsure.",
+    "Incorrect. A leaflet alone does not show understanding.",
+    "Incorrect. Facial expression is not evidence of understanding.",
+    "Correct. Teaching back shows real understanding."
+   ],
+   "key": 3,
+   "rationale": "Teach-back shows what needs to be explained again.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-col-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--collaboration-with-multidisciplinary-team",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--collaboration-with-multidisciplinary-team--p04",
+    "management-of-care--collaboration-with-multidisciplinary-team--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client is coughing while drinking after a stroke. Which team member should the nurse involve for a swallowing assessment?",
+   "options": [
+    "A social worker",
+    "A speech-language pathologist",
+    "A pharmacy technician",
+    "A recreation and leisure activities therapist"
+   ],
+   "optionRationales": [
+    "Incorrect. They help with home, money and support needs.",
+    "Correct. They assess swallowing and advise on safe textures.",
+    "Incorrect. They prepare and supply medicines.",
+    "Incorrect. They plan activities."
+   ],
+   "key": 1,
+   "rationale": "Match the problem to the discipline. Keep the client safe from aspiration while waiting.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-col-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--collaboration-with-multidisciplinary-team",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--collaboration-with-multidisciplinary-team--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Before calling a provider about a client who is worse, what helps the nurse report clearly?",
+   "options": [
+    "Gather the situation, background, assessment and recommendation",
+    "Read the whole admission note aloud from the start",
+    "Say the client looks unwell and wait for the provider to ask",
+    "Ask a care provider to make the call instead"
+   ],
+   "optionRationales": [
+    "Correct. This structure gives the key facts in order.",
+    "Incorrect. Important changes get lost.",
+    "Incorrect. The provider needs facts to decide.",
+    "Incorrect. The nurse has assessed the client and should report."
+   ],
+   "key": 0,
+   "rationale": "A short structured report (SBAR) improves safety.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-col-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--collaboration-with-multidisciplinary-team",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--collaboration-with-multidisciplinary-team--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which situations suggest a team conference would help? For each one, select Yes or No.",
+   "rationale": "Hold conferences when problems cross several disciplines.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Several disciplines are giving the client conflicting advice",
+     "key": 0,
+     "why": "A meeting aligns the plan."
+    },
+    {
+     "text": "Discharge is difficult because of complex home needs",
+     "key": 0,
+     "why": "Many skills are needed."
+    },
+    {
+     "text": "The unit is short of clean linen",
+     "key": 1,
+     "why": "This is a supply problem."
+    },
+    {
+     "text": "The client is not reaching goals despite care",
+     "key": 0,
+     "why": "The team can review the plan together."
+    },
+    {
+     "text": "A stable client needs one routine vaccine",
+     "key": 1,
+     "why": "This needs no conference."
+    }
+   ]
+  },
+  {
+   "id": "q2-moc-mgt-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--concepts-of-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--concepts-of-management--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A family says they have heard different things from different staff. What is the nurse's best role?",
+   "options": [
+    "Ask the family to speak only to whoever is nearest",
+    "Tell the family that opinions always differ in hospital",
+    "Stop giving the family any information",
+    "Coordinate the information and arrange one clear update with the team"
+   ],
+   "optionRationales": [
+    "Incorrect. This keeps the confusion.",
+    "Incorrect. This does not solve the problem.",
+    "Incorrect. With the client's consent, they should be informed.",
+    "Correct. The nurse acts as liaison."
+   ],
+   "key": 3,
+   "rationale": "Nurses link the client, family and team so messages are consistent.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-mgt-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--concepts-of-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--concepts-of-management--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each activity by the team member who most often leads it.",
+   "mode": "sort",
+   "bins": [
+    "Registered nurse",
+    "Social worker",
+    "Physiotherapist"
+   ],
+   "items": [
+    {
+     "text": "Assessing a new client and writing the nursing plan",
+     "key": 0,
+     "why": "This is nursing practice."
+    },
+    {
+     "text": "Planning a graded exercise programme",
+     "key": 2,
+     "why": "This is a physiotherapy skill."
+    },
+    {
+     "text": "Checking the response to a pain medicine",
+     "key": 0,
+     "why": "Monitoring medicines is nursing work."
+    },
+    {
+     "text": "Arranging financial help and housing support",
+     "key": 1,
+     "why": "Social work covers these needs."
+    },
+    {
+     "text": "Teaching safe walking and strength exercises",
+     "key": 2,
+     "why": "Physiotherapy covers movement."
+    }
+   ],
+   "rationale": "Knowing roles helps the nurse refer correctly.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-cnf-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--confidentiality-information-security",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--confidentiality-information-security--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A person on the phone says they are a client's cousin and asks for the latest test results. What should the nurse do?",
+   "options": [
+    "Give no information and check what the client allows to be shared",
+    "Share only the results that are good news",
+    "Confirm the diagnosis if the caller sounds worried",
+    "Read out the results if the caller can give the client's full name and date of birth correctly"
+   ],
+   "optionRationales": [
+    "Correct. The client controls who is told.",
+    "Incorrect. Any result is private.",
+    "Incorrect. Concern does not prove identity or permission.",
+    "Incorrect. Such facts are easy to learn."
+   ],
+   "key": 0,
+   "rationale": "Share health information only with those the client agrees to, or as law allows.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-cnf-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--confidentiality-information-security",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--confidentiality-information-security--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse sees a colleague reading the record of a neighbour who is not their client. What is the right action?",
+   "options": [
+    "Say nothing because the colleague is also a nurse",
+    "Ask to see the same record too, so that you can check nothing serious was read or copied",
+    "Stop the access by speaking up and report it according to policy",
+    "Tell the neighbour privately at the weekend"
+   ],
+   "optionRationales": [
+    "Incorrect. Being a nurse does not give a right to read any record.",
+    "Incorrect. This adds a second breach.",
+    "Correct. This is a breach that must be addressed.",
+    "Incorrect. Reporting goes through policy."
+   ],
+   "key": 2,
+   "rationale": "Records are read only for care or an approved purpose.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-cnf-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--confidentiality-information-security",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--confidentiality-information-security--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which actions protect client information? Select all that apply.",
+   "options": [
+    "Lock or log off the computer when stepping away",
+    "Photograph a wound on a personal phone",
+    "Put papers with names into confidential waste",
+    "Lend a password to a student for one shift",
+    "Discuss clients where visitors cannot hear"
+   ],
+   "optionRationales": [
+    "Correct. Others cannot see or change records.",
+    "Incorrect. Use only approved devices and consent.",
+    "Correct. Secure disposal prevents access.",
+    "Incorrect. Passwords are never shared.",
+    "Correct. Speech can breach privacy too."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "Protect screens, speech, paper and devices.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-coc-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--continuity-of-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--continuity-of-care--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which handover item is most important to pass to the next nurse?",
+   "options": [
+    "The television programmes the client likes to watch and the time of day they usually watch them",
+    "A recent change in the client's condition and what still needs follow-up",
+    "The visitor's opinion about hospital food",
+    "The number of times the call bell rang"
+   ],
+   "optionRationales": [
+    "Incorrect. Pleasant, but not safety information.",
+    "Correct. The next nurse must know what is changing and pending.",
+    "Incorrect. This does not affect immediate care.",
+    "Incorrect. The reason matters more than the count."
+   ],
+   "key": 1,
+   "rationale": "Good handover covers condition, changes, risks and unfinished tasks.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-coc-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--continuity-of-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--continuity-of-care--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Why should the nurse use only approved abbreviations and terms when documenting?",
+   "options": [
+    "Long notes are not allowed in any health record",
+    "Only approved terms can be read by computers",
+    "It lets staff finish documenting without thinking",
+    "Unclear short forms can be misread and cause errors"
+   ],
+   "optionRationales": [
+    "Incorrect. Notes may be long when needed.",
+    "Incorrect. The reason is safety between people.",
+    "Incorrect. Accurate thinking is still required.",
+    "Correct. Standard terms reduce mistakes."
+   ],
+   "key": 3,
+   "rationale": "Approved terminology keeps the meaning the same for every reader.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-coc-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--continuity-of-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--continuity-of-care--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A blood test ordered in the morning has no result by late afternoon. What should the nurse do?",
+   "options": [
+    "Assume no news means the result is normal",
+    "Order a new test without checking what happened",
+    "Follow up with the laboratory and include it in handover if still pending",
+    "Leave a sticky note and wait for the provider to notice the missing result on their next visit"
+   ],
+   "optionRationales": [
+    "Incorrect. A missing result is not a normal result.",
+    "Incorrect. This repeats a needle without reason.",
+    "Correct. Unresolved items must not be lost.",
+    "Incorrect. A dangerous value could be missed."
+   ],
+   "key": 2,
+   "rationale": "Nurses track pending items until someone responsible has them.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-eth-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--ethical-practice",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--ethical-practice--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A family asks the nurse not to tell an alert client the diagnosis. The client then asks, 'What is wrong with me?' What is the nurse facing?",
+   "options": [
+    "An ethical dilemma between honesty to the client and the family's wish",
+    "A simple task, because families always decide what is told",
+    "A legal matter that only the security team can handle",
+    "No issue at all, as long as the nurse politely changes the subject each time it comes up"
+   ],
+   "optionRationales": [
+    "Correct. Two duties appear to conflict, so seek support.",
+    "Incorrect. A capable client has a right to know.",
+    "Incorrect. This is a care and ethics issue.",
+    "Incorrect. Avoiding the question fails the client."
+   ],
+   "key": 0,
+   "rationale": "Raise it with the provider and ethics resources. Find out what the client wants to know.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-eth-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--ethical-practice",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--ethical-practice--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which action best shows respect for the nurses' code of ethics?",
+   "options": [
+    "Hiding a mistake that caused no harm",
+    "Admitting a mistake and acting to keep the client safe",
+    "Giving better care to clients who say thank you",
+    "Sharing a client's unusual story at a party while leaving out their name"
+   ],
+   "optionRationales": [
+    "Incorrect. Near misses and errors must be reported.",
+    "Correct. Honesty and accountability protect clients.",
+    "Incorrect. Care should not depend on gratitude.",
+    "Incorrect. Details can still identify someone."
+   ],
+   "key": 1,
+   "rationale": "Ethical practice includes honesty, fairness, respect and accountability.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-eth-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--ethical-practice",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--ethical-practice--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each action, select the ethical principle it best shows.",
+   "cols": [
+    "Autonomy",
+    "Beneficence",
+    "Justice"
+   ],
+   "rows": [
+    {
+     "text": "Repositioning a client to keep them comfortable",
+     "key": 1,
+     "why": "This actively does good."
+    },
+    {
+     "text": "Letting a capable client choose between two treatments",
+     "key": 0,
+     "why": "The client's own choice is respected."
+    },
+    {
+     "text": "Sharing nursing time according to need, not popularity",
+     "key": 2,
+     "why": "Fair distribution is justice."
+    }
+   ],
+   "rationale": "Naming the principle helps explain an ethical choice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-it-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--information-technology",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--information-technology--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A provider's telephone order sounds unclear to the nurse. What should the nurse do?",
+   "options": [
+    "Write down the most likely meaning of the order, give it and check again at the next round",
+    "Read the order back and ask the provider to confirm each part",
+    "Ask another nurse to guess and compare answers",
+    "Wait for the next round and ask then"
+   ],
+   "optionRationales": [
+    "Incorrect. Guessing can harm.",
+    "Correct. Read-back catches mistakes before they reach the client.",
+    "Incorrect. Only the prescriber can confirm.",
+    "Incorrect. Delay and memory add risk."
+   ],
+   "key": 1,
+   "rationale": "Verify before implementing any unclear or unusual order.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-it-02",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--information-technology",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--information-technology--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "When is the best time to document care?",
+   "options": [
+    "As soon as possible after giving the care",
+    "Before the care, so that it is not forgotten",
+    "At the end of the week when the unit is quiet",
+    "Only when something goes wrong"
+   ],
+   "optionRationales": [
+    "Correct. Fresh notes are accurate and useful to others.",
+    "Incorrect. Charting in advance records things that may not happen.",
+    "Incorrect. Details are lost.",
+    "Incorrect. Routine care must also be recorded."
+   ],
+   "key": 0,
+   "rationale": "Document after the action, completely and in time.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-it-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--information-technology",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--information-technology--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A nurse is curious about a well-known person admitted to another unit. Opening that record would be what?",
+   "options": [
+    "Acceptable, because the nurse works in the same hospital",
+    "Acceptable if the nurse does not tell anyone what was read",
+    "A breach, because the nurse has no care reason to read it",
+    "Acceptable if the computer allows the file to open"
+   ],
+   "optionRationales": [
+    "Incorrect. Employment does not give open access.",
+    "Incorrect. Reading is already a breach.",
+    "Correct. Access is only for those who need it.",
+    "Incorrect. Technical access is not permission."
+   ],
+   "key": 2,
+   "rationale": "Follow facility rules: need to know is the test.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-leg-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--legal-rights-and-responsibilities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--legal-rights-and-responsibilities--p03",
+    "management-of-care--legal-rights-and-responsibilities--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse is asked to do a procedure they have never been trained to do. What should they do?",
+   "options": [
+    "Try the procedure very carefully after first watching a short video about it on the internet",
+    "Ask a care provider to do it instead",
+    "Record it as done and leave it for the next shift",
+    "Say they are not trained and arrange help from someone who is"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not enough to practise safely.",
+    "Incorrect. It may be outside that person's role too.",
+    "Incorrect. False records are illegal.",
+    "Correct. Recognising limits protects the client."
+   ],
+   "key": 3,
+   "rationale": "Nurses work within their legal scope and competence, and ask for help.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-leg-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--legal-rights-and-responsibilities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--legal-rights-and-responsibilities--p06"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which of these is a nurse commonly required by law to report? Select all that apply.",
+   "options": [
+    "Certain communicable diseases",
+    "Suspected abuse or neglect in a care home",
+    "A disagreement between a client and a visitor about food",
+    "Suspected abuse of a child",
+    "A client's choice to stop smoking"
+   ],
+   "optionRationales": [
+    "Correct. Public health laws require reporting.",
+    "Correct. Vulnerable people are protected by law.",
+    "Incorrect. This is not a reportable condition.",
+    "Correct. Protection laws require reporting.",
+    "Incorrect. This is private health behaviour."
+   ],
+   "key": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Reporting duties differ by province and territory, so follow local law and policy.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-qi-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--performance-improvement-quality-improvement",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--performance-improvement-quality-improvement--p03",
+    "management-of-care--performance-improvement-quality-improvement--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Nurses notice that several falls happen at night near the same toilet. What is the best first step?",
+   "options": [
+    "Report the pattern and join a review of what is causing the falls",
+    "Blame the night staff and ask them to try harder",
+    "Tell every client on the unit not to use that toilet at night and make no other change",
+    "Wait for a serious injury before raising it"
+   ],
+   "optionRationales": [
+    "Correct. Data and reporting start improvement.",
+    "Incorrect. Blame hides system problems.",
+    "Incorrect. The cause remains unknown.",
+    "Incorrect. Prevention should come before harm."
+   ],
+   "key": 0,
+   "rationale": "Quality improvement looks for system causes and tests changes.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-qi-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--performance-improvement-quality-improvement",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--performance-improvement-quality-improvement--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A unit introduces a new skin care routine. How can the team best judge its effect?",
+   "options": [
+    "Ask whether staff like the new cream",
+    "Compare pressure injury records before and after the change",
+    "Count how many tubes of the new cream were used on the unit and compare the cost with before",
+    "Assume it works because it is new"
+   ],
+   "optionRationales": [
+    "Incorrect. Liking it does not show clients benefit.",
+    "Correct. Measured outcomes show whether it helped.",
+    "Incorrect. Use is not the outcome.",
+    "Incorrect. Changes need evidence."
+   ],
+   "key": 1,
+   "rationale": "Evaluate with the outcome the change was meant to improve.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-ref-01",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--referrals",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--referrals--p01",
+    "management-of-care--referrals--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A caregiver for a person with dementia says, 'I am exhausted and have no break.' Which referral is most helpful?",
+   "options": [
+    "A dietitian",
+    "A wound care nurse",
+    "A hearing clinic",
+    "Respite care"
+   ],
+   "optionRationales": [
+    "Incorrect. Nothing suggests a nutrition problem.",
+    "Incorrect. No wound is described.",
+    "Incorrect. This does not address the caregiver's need.",
+    "Correct. It gives the caregiver planned time off."
+   ],
+   "key": 3,
+   "rationale": "Listen for the problem, then match it to a community resource.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-ref-03",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--referrals",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--referrals--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A nurse thinks a client would benefit from physiotherapy, but the facility requires an order. What should the nurse do?",
+   "options": [
+    "Book the service and write the order in the provider's name",
+    "Tell the client to find a physiotherapist alone",
+    "Describe the need to the provider and request the order",
+    "Skip the referral because orders take time"
+   ],
+   "optionRationales": [
+    "Incorrect. This is outside the nurse's authority.",
+    "Incorrect. This leaves the client without support.",
+    "Correct. The nurse identifies the need and follows the process.",
+    "Incorrect. The need remains."
+   ],
+   "key": 2,
+   "rationale": "Assess, communicate, get any required order, then follow up.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-pri-06",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--establishing-priorities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--establishing-priorities--p01",
+    "management-of-care--establishing-priorities--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "The nurse reads a report on a client after surgery. Select the findings that need action now.",
+   "segments": [
+    {
+     "text": "The client is resting in bed. "
+    },
+    {
+     "text": "The dressing is soaked with fresh blood.",
+     "key": true,
+     "why": "Fresh bleeding needs action."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client asked about visiting hours.",
+     "key": false,
+     "why": "A routine question."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client is now confused and very restless.",
+     "key": true,
+     "why": "A sudden change may mean low oxygen or blood loss."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The drinking water was refilled.",
+     "key": false,
+     "why": "A routine comfort task."
+    }
+   ],
+   "rationale": "New bleeding and new confusion point to a client who is getting worse.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-del-07",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--assignment-delegation-and-supervision",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--assignment-delegation-and-supervision--p01",
+    "management-of-care--assignment-delegation-and-supervision--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each task by who it should go to on a busy shift.",
+   "mode": "sort",
+   "bins": [
+    "Keep as the registered nurse",
+    "Give to a care provider"
+   ],
+   "items": [
+    {
+     "text": "Helping a stable client to eat",
+     "key": 1,
+     "why": "Routine help with daily living can be delegated."
+    },
+    {
+     "text": "First assessment of a client who has just arrived",
+     "key": 0,
+     "why": "Assessment is nursing work."
+    },
+    {
+     "text": "Teaching a client about a new medicine",
+     "key": 0,
+     "why": "Teaching stays with the nurse."
+    },
+    {
+     "text": "Emptying and recording a urine bag for a stable client",
+     "key": 1,
+     "why": "A routine task with clear reporting."
+    },
+    {
+     "text": "Deciding what a change in breathing means",
+     "key": 0,
+     "why": "Judgement stays with the nurse."
+    }
+   ],
+   "rationale": "Keep assessment, teaching and judgement. Delegate routine, predictable work.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-con-05",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--informed-consent",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--informed-consent--p03",
+    "management-of-care--informed-consent--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each situation, select whether consent can go ahead as it is.",
+   "cols": [
+    "Can go ahead",
+    "Stop and get help first"
+   ],
+   "rows": [
+    {
+     "text": "A client says they are signing only because a relative insists",
+     "key": 1,
+     "why": "Consent must be free of pressure."
+    },
+    {
+     "text": "A client has asked all their questions, had answers and wishes to proceed",
+     "key": 0,
+     "why": "Informed and voluntary."
+    },
+    {
+     "text": "A client who has just had a sedating medicine is asked to sign",
+     "key": 1,
+     "why": "Judgement may be impaired."
+    },
+    {
+     "text": "An alert client explains the procedure in their own words and agrees",
+     "key": 0,
+     "why": "Understanding and free agreement are shown."
+    }
+   ],
+   "rationale": "Consent needs capacity, information and free choice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-leg-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--legal-rights-and-responsibilities",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--legal-rights-and-responsibilities--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A capable client wants to leave hospital against medical advice.",
+   "template": "The nurse should {1} and then {2}.",
+   "blanks": [
+    {
+     "options": [
+      "lock the unit doors to keep the client inside",
+      "hide the client's clothes until they agree to stay",
+      "inform the provider and explain the risks of leaving"
+     ],
+     "key": 2,
+     "why": "The client needs information. Holding a capable client is unlawful."
+    },
+    {
+     "options": [
+      "record the discussion and follow facility policy",
+      "delete the admission record",
+      "tell the client they can never come back"
+     ],
+     "key": 0,
+     "why": "Documentation shows what was explained and decided."
+    }
+   ],
+   "rationale": "A capable client may leave. Inform, document and keep the door to care open.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-coc-05",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--continuity-of-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--continuity-of-care--p02",
+    "management-of-care--continuity-of-care--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each documentation habit.",
+   "mode": "sort",
+   "bins": [
+    "Good practice",
+    "Poor practice"
+   ],
+   "items": [
+    {
+     "text": "Write 'client is difficult' without details",
+     "key": 1,
+     "why": "A judgement with no facts helps no one."
+    },
+    {
+     "text": "Record facts that you saw or measured",
+     "key": 0,
+     "why": "Objective facts are reliable."
+    },
+    {
+     "text": "Note the time and your response to a change",
+     "key": 0,
+     "why": "This shows the sequence of care."
+    },
+    {
+     "text": "Chart care for a colleague that you did not see",
+     "key": 1,
+     "why": "Only record what you did or observed."
+    }
+   ],
+   "rationale": "Good records are factual, timely and your own.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-rig-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--client-rights",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--client-rights--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each action, select whether it respects the client's rights.",
+   "cols": [
+    "Respects rights",
+    "Does not respect rights"
+   ],
+   "rows": [
+    {
+     "text": "Explaining options before asking for a decision",
+     "key": 0,
+     "why": "Information supports choice."
+    },
+    {
+     "text": "Discussing results loudly in a shared room",
+     "key": 1,
+     "why": "Privacy is breached."
+    },
+    {
+     "text": "Giving a medicine hidden in food to a capable client who refused",
+     "key": 1,
+     "why": "This overrides refusal."
+    },
+    {
+     "text": "Knocking and asking before entering behind the curtain",
+     "key": 0,
+     "why": "Privacy is respected."
+    }
+   ],
+   "rationale": "Rights include information, choice and privacy.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-qi-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--performance-improvement-quality-improvement",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--performance-improvement-quality-improvement--p01",
+    "management-of-care--performance-improvement-quality-improvement--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A unit wants to improve care. Sort each activity.",
+   "mode": "sort",
+   "bins": [
+    "Quality improvement",
+    "Not quality improvement"
+   ],
+   "items": [
+    {
+     "text": "Reading current evidence before changing a unit routine",
+     "key": 0,
+     "why": "Evidence guides improvement."
+    },
+    {
+     "text": "Keeping an old routine because it has always been done",
+     "key": 1,
+     "why": "Habit is not improvement."
+    },
+    {
+     "text": "Auditing how often hand hygiene is done, then testing a change",
+     "key": 0,
+     "why": "It measures and improves care."
+    },
+    {
+     "text": "Blaming one nurse privately for a system problem",
+     "key": 1,
+     "why": "This does not improve the system."
+    }
+   ],
+   "rationale": "Improvement uses data, evidence and testing.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-moc-mgt-04",
+   "categoryId": "management-of-care",
+   "topicId": "management-of-care--concepts-of-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "management-of-care--concepts-of-management--p02",
+    "management-of-care--concepts-of-management--p05"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the steps for solving a repeated unit problem in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Choose a plan with the team",
+     "why": "Planning follows understanding."
+    },
+    {
+     "text": "Describe the problem with facts",
+     "why": "A clear problem comes first."
+    },
+    {
+     "text": "Check whether the problem improved",
+     "why": "Evaluation closes the loop."
+    },
+    {
+     "text": "Carry out the plan",
+     "why": "Action follows the plan."
+    }
+   ],
+   "key": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "rationale": "Manage problems step by step and check the result.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
  ]
 }

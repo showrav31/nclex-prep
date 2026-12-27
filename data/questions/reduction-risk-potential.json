@@ -1,14 +1,14 @@
 {
  "categoryId": "reduction-risk-potential",
  "quotas": {
-  "reduction-risk-potential--changes-abnormalities-in-vital-signs": 4,
-  "reduction-risk-potential--diagnostic-tests": 4,
-  "reduction-risk-potential--laboratory-values": 6,
-  "reduction-risk-potential--potential-for-alterations-in-body-systems": 4,
-  "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures": 6,
-  "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations": 4,
-  "reduction-risk-potential--system-specific-assessments": 6,
-  "reduction-risk-potential--therapeutic-procedures": 6
+  "reduction-risk-potential--changes-abnormalities-in-vital-signs": 6,
+  "reduction-risk-potential--diagnostic-tests": 7,
+  "reduction-risk-potential--laboratory-values": 11,
+  "reduction-risk-potential--potential-for-alterations-in-body-systems": 9,
+  "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures": 11,
+  "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations": 7,
+  "reduction-risk-potential--system-specific-assessments": 11,
+  "reduction-risk-potential--therapeutic-procedures": 11
  },
  "questions": [
   {
@@ -2231,6 +2231,1144 @@
    ],
    "rationale": "A client who understands the IV line helps to keep it safe. The nurse teaches the client to report pain, redness, swelling, leaking, a wet dressing and alarms, not to adjust the equipment, and to take care when moving around.",
    "needsReview": false
+  },
+  {
+   "id": "q2-rrp-vit-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--changes-abnormalities-in-vital-signs",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--changes-abnormalities-in-vital-signs--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client's pulse has risen and blood pressure has fallen over the last few checks. What should the nurse do?",
+   "options": [
+    "Wait for the next routine check",
+    "Record the numbers and do nothing else",
+    "Assume that the machine is faulty and ignore the trend",
+    "Assess the client now and report the trend"
+   ],
+   "optionRationales": [
+    "Incorrect. Delay allows deterioration.",
+    "Incorrect. Recording is not responding.",
+    "Incorrect. Check the client first.",
+    "Correct. A worsening trend may mean shock."
+   ],
+   "key": 3,
+   "rationale": "Trends matter more than a single reading.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-vit-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--changes-abnormalities-in-vital-signs",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--changes-abnormalities-in-vital-signs--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which can raise a client's heart rate? For each one, select Yes or No.",
+   "rationale": "Look for the cause before treating a number.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Anxiety",
+     "key": 0,
+     "why": "Stress hormones speed the heart."
+    },
+    {
+     "text": "Blood loss",
+     "key": 0,
+     "why": "The heart tries to keep up."
+    },
+    {
+     "text": "Pain",
+     "key": 0,
+     "why": "It activates the stress response."
+    },
+    {
+     "text": "Deep restful sleep",
+     "key": 1,
+     "why": "The rate usually slows."
+    },
+    {
+     "text": "Fever",
+     "key": 0,
+     "why": "The body's demand rises."
+    },
+    {
+     "text": "A medicine that slows the heart",
+     "key": 1,
+     "why": "This lowers the rate."
+    }
+   ]
+  },
+  {
+   "id": "q2-rrp-lab-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--laboratory-values",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--laboratory-values--p06"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "The laboratory phones a critical result for a client. What should the nurse do first?",
+   "options": [
+    "Read it back, assess the client and tell the provider promptly",
+    "Write it on a scrap of paper for later",
+    "Wait for the full printed report to reach the ward before doing anything about it",
+    "Tell the client and leave it there"
+   ],
+   "optionRationales": [
+    "Correct. Critical results need quick action.",
+    "Incorrect. It may be lost.",
+    "Incorrect. Delay can harm.",
+    "Incorrect. The provider must be informed."
+   ],
+   "key": 0,
+   "rationale": "Verify, assess, report and document.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-lab-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--laboratory-values",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--laboratory-values--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which step is essential when taking a blood sample?",
+   "options": [
+    "Label the tubes later at the desk",
+    "Pre-label tubes for several clients together",
+    "Label the tube at the bedside after checking identity",
+    "Ask a visitor to hold the labelled tube"
+   ],
+   "optionRationales": [
+    "Incorrect. Samples can be confused.",
+    "Incorrect. This invites error.",
+    "Correct. This prevents mix-ups.",
+    "Incorrect. Visitors should not handle samples."
+   ],
+   "key": 2,
+   "rationale": "Correct identity and labelling come first.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-lab-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--laboratory-values",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--laboratory-values--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client has a drip running in the left arm. Where should the nurse avoid taking blood?",
+   "options": [
+    "From the other arm",
+    "Above the drip site on the same arm",
+    "From a suitable site below the other elbow",
+    "From the opposite hand if allowed"
+   ],
+   "optionRationales": [
+    "Incorrect. This is usually a good choice.",
+    "Correct. Infusion fluid can change the result.",
+    "Incorrect. This avoids the drip.",
+    "Incorrect. This also avoids the drip."
+   ],
+   "key": 1,
+   "rationale": "Avoid sampling near an infusion.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-lab-04",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--laboratory-values",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--laboratory-values--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "How should a client collect a clean midstream urine sample?",
+   "options": [
+    "Collect the very first drops",
+    "Scoop it from a used bedpan",
+    "Keep it at room temperature overnight",
+    "Clean the area, start passing urine, then catch the middle part"
+   ],
+   "optionRationales": [
+    "Incorrect. These wash germs from the skin.",
+    "Incorrect. It is contaminated.",
+    "Incorrect. Germs would multiply.",
+    "Correct. This lowers contamination."
+   ],
+   "key": 3,
+   "rationale": "A clean midstream sample, sent promptly, gives reliable results.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-lab-05",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--laboratory-values",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--laboratory-values--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client asks why they must not eat before some blood tests. What should the nurse explain?",
+   "options": [
+    "Eating makes the needle hurt more",
+    "Food can change some results, so follow the instructions given",
+    "The laboratory cannot take any samples in the hour or two after a meal has been served",
+    "Fasting always improves health"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not the reason.",
+    "Correct. This keeps results accurate.",
+    "Incorrect. This is untrue.",
+    "Incorrect. This is not the purpose."
+   ],
+   "key": 1,
+   "rationale": "Explain the purpose and the preparation.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-alt-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-alterations-in-body-systems--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which client has the highest risk of aspiration?",
+   "options": [
+    "A drowsy client after sedation who has trouble swallowing",
+    "An alert client eating a sandwich upright",
+    "A client walking to the bathroom",
+    "A client with a healed ankle sprain"
+   ],
+   "optionRationales": [
+    "Correct. Reduced alertness and swallowing raise the risk.",
+    "Incorrect. This is low risk.",
+    "Incorrect. This is unrelated.",
+    "Incorrect. This is unrelated."
+   ],
+   "key": 0,
+   "rationale": "Keep at-risk clients upright, alert and checked before eating.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-alt-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-alterations-in-body-systems--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which raise the risk of poor blood flow to the legs? For each one, select Yes or No.",
+   "rationale": "Screen for risk and teach movement.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Smoking",
+     "key": 0,
+     "why": "It narrows vessels."
+    },
+    {
+     "text": "Regular walking",
+     "key": 1,
+     "why": "This helps circulation."
+    },
+    {
+     "text": "Diabetes",
+     "key": 0,
+     "why": "It damages vessels."
+    },
+    {
+     "text": "Ankle exercises while resting",
+     "key": 1,
+     "why": "These help blood return."
+    },
+    {
+     "text": "Long periods of not moving",
+     "key": 0,
+     "why": "Blood pools in still legs."
+    }
+   ]
+  },
+  {
+   "id": "q2-rrp-alt-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-alterations-in-body-systems--p06"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client's urine output has dropped sharply compared with earlier in the day. What should the nurse do?",
+   "options": [
+    "Wait until tomorrow to see if it returns",
+    "Record it and give no further thought",
+    "Check the client and catheter, then report the change",
+    "Restrict all fluids at once without an order or a check"
+   ],
+   "optionRationales": [
+    "Incorrect. Kidney injury can progress.",
+    "Incorrect. A change from baseline needs action.",
+    "Correct. A fall in output can signal a serious problem.",
+    "Incorrect. This may worsen it."
+   ],
+   "key": 2,
+   "rationale": "Compare with baseline and act.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-alt-04",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-alterations-in-body-systems--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which client is most likely to develop a pressure injury?",
+   "options": [
+    "A thin, immobile client who is incontinent and eats little",
+    "An active client with good appetite",
+    "A client reading in a chair who shifts often",
+    "A visitor waiting in the lounge"
+   ],
+   "optionRationales": [
+    "Correct. Several risks combine.",
+    "Incorrect. Low risk.",
+    "Incorrect. Low risk.",
+    "Incorrect. Not a client at risk."
+   ],
+   "key": 0,
+   "rationale": "Assess risk early and protect the skin.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-cpx-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p03"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After a procedure through the groin artery, the nurse sees a growing swelling at the site. What should the nurse do first?",
+   "options": [
+    "Get the client up to walk",
+    "Apply firm pressure and call for help",
+    "Put a warm pack over it",
+    "Recheck it at the time of the next routine visit"
+   ],
+   "optionRationales": [
+    "Incorrect. Movement can increase bleeding.",
+    "Correct. This may be bleeding into the tissue.",
+    "Incorrect. Heat can increase bleeding.",
+    "Incorrect. Bleeding cannot wait."
+   ],
+   "key": 1,
+   "rationale": "Watch the site, pulses and vital signs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-cpx-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p06"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Where should a urinary drainage bag be kept?",
+   "options": [
+    "On the bed beside the client, level with the chest, so it can be seen",
+    "On the floor for gravity",
+    "Above the client on a pole",
+    "Below the level of the bladder and off the floor"
+   ],
+   "optionRationales": [
+    "Incorrect. Urine can flow back.",
+    "Incorrect. The floor carries germs.",
+    "Incorrect. This pushes urine back.",
+    "Correct. This stops backflow and contamination."
+   ],
+   "key": 3,
+   "rationale": "Keep a closed, free-flowing system.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-cpx-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p12"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client wakes after electroconvulsive therapy. What is the priority?",
+   "options": [
+    "Give a full meal straight away",
+    "Let them get up and walk back to their room alone so that they wake up fully",
+    "Keep the airway clear and check breathing and responses",
+    "Ask them to sign new documents"
+   ],
+   "optionRationales": [
+    "Incorrect. Swallowing may not be safe yet.",
+    "Incorrect. Falls are likely.",
+    "Correct. Safety after anaesthesia and seizure comes first.",
+    "Incorrect. They may be confused."
+   ],
+   "key": 2,
+   "rationale": "Recovery care is airway, vital signs, orientation and safety.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-cpx-04",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "While inserting a nasogastric tube, the client starts coughing violently and cannot speak. What should the nurse do?",
+   "options": [
+    "Push it in quickly to finish",
+    "Pull the tube back at once",
+    "Give a drink of water to help it down",
+    "Tape it in place and check later"
+   ],
+   "optionRationales": [
+    "Incorrect. This could injure the lungs.",
+    "Correct. It may have entered the airway.",
+    "Incorrect. This risks aspiration.",
+    "Incorrect. This leaves it in the airway."
+   ],
+   "key": 1,
+   "rationale": "Stop, withdraw and let the client recover before retrying.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-sur-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Some days after abdominal surgery, a client has fever and a red wound with thick discharge. What should the nurse suspect?",
+   "options": [
+    "Wound infection",
+    "Normal healing",
+    "A reaction to the dressing colour",
+    "Too much fluid intake"
+   ],
+   "optionRationales": [
+    "Correct. These are typical signs.",
+    "Incorrect. Fever and pus are not expected.",
+    "Incorrect. This does not explain it.",
+    "Incorrect. This is unrelated."
+   ],
+   "key": 0,
+   "rationale": "Report, obtain a culture if ordered, and support healing.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-sur-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations--p02"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which shows that breathing exercises after surgery are working?",
+   "options": [
+    "New crackles and fever appear",
+    "The client breathes shallowly to avoid pain",
+    "Lungs sound clearer and the client breathes deeply with less effort",
+    "The device sits unused on the table"
+   ],
+   "optionRationales": [
+    "Incorrect. This suggests a problem.",
+    "Incorrect. This raises risk.",
+    "Correct. Air is moving well.",
+    "Incorrect. It cannot help unused."
+   ],
+   "key": 2,
+   "rationale": "Manage pain so deep breathing is possible.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-sur-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-from-surgical-procedures-and-health-alterations--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which signs may mean a clot in the leg after surgery? Select all that apply.",
+   "options": [
+    "Warmth and redness",
+    "Cool dry skin on the arm",
+    "Both ankles equal and soft",
+    "Calf pain or tenderness",
+    "Swelling of one calf"
+   ],
+   "optionRationales": [
+    "Correct. Local inflammation.",
+    "Incorrect. Unrelated.",
+    "Incorrect. This is not a sign.",
+    "Correct. A common sign.",
+    "Correct. Blocked flow causes swelling."
+   ],
+   "key": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Do not massage. Report and follow orders.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-ass-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--system-specific-assessments",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--system-specific-assessments--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After surgery on a limb, the foot becomes pale and cool and the pulse cannot be felt. What should the nurse do?",
+   "options": [
+    "Cover with a blanket and check later",
+    "Raise the leg high above the heart and wait",
+    "Record that the foot is sleeping",
+    "Report it urgently"
+   ],
+   "optionRationales": [
+    "Incorrect. Delay can cost the limb.",
+    "Incorrect. This may reduce flow further.",
+    "Incorrect. This misses an emergency.",
+    "Correct. Blood supply may be blocked."
+   ],
+   "key": 3,
+   "rationale": "Compare with the other limb and act fast.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-ass-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--system-specific-assessments",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--system-specific-assessments--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which is an early and important sign of a change in neurological status?",
+   "options": [
+    "A change in hair texture",
+    "A dry elbow",
+    "A change in level of consciousness",
+    "A new wish for a different meal from the menu"
+   ],
+   "optionRationales": [
+    "Incorrect. Unrelated.",
+    "Incorrect. Unrelated.",
+    "Correct. It often appears first.",
+    "Incorrect. Unrelated."
+   ],
+   "key": 2,
+   "rationale": "Compare alertness with the baseline each time.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-ass-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--system-specific-assessments",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--system-specific-assessments--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which can be signs of low blood glucose? Select all that apply.",
+   "options": [
+    "Sweating",
+    "Very large urine output and thirst",
+    "Confusion",
+    "Shakiness",
+    "Slow deep breathing with fruity breath"
+   ],
+   "optionRationales": [
+    "Correct. Part of the same response.",
+    "Incorrect. These suggest high glucose.",
+    "Correct. The brain lacks fuel.",
+    "Correct. The body releases stress hormones.",
+    "Incorrect. This suggests high glucose with ketones."
+   ],
+   "key": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Check glucose and treat at once if low.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-ass-04",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--system-specific-assessments",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--system-specific-assessments--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which factor is likely to delay wound healing?",
+   "options": [
+    "Eating enough protein",
+    "Poorly controlled diabetes",
+    "Good hydration",
+    "Keeping the wound clean and covered"
+   ],
+   "optionRationales": [
+    "Incorrect. This helps healing.",
+    "Correct. It affects blood flow and immunity.",
+    "Incorrect. This helps healing.",
+    "Incorrect. This helps healing."
+   ],
+   "key": 1,
+   "rationale": "Look at nutrition, circulation, infection and medicines.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-thr-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--therapeutic-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--therapeutic-procedures--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client arrives from surgery under general anaesthesia and is snoring loudly. What should the nurse do first?",
+   "options": [
+    "Let them sleep because snoring is normal",
+    "Give a drink to wake them",
+    "Start discharge teaching",
+    "Open the airway by lifting the jaw and check breathing"
+   ],
+   "optionRationales": [
+    "Incorrect. It can mean obstruction.",
+    "Incorrect. They could choke.",
+    "Incorrect. They cannot take it in.",
+    "Correct. The tongue may be blocking it."
+   ],
+   "key": 3,
+   "rationale": "Airway first after anaesthesia.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-thr-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--therapeutic-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--therapeutic-procedures--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A chest drainage system shows no rise and fall and the client is more breathless. What should the nurse check first?",
+   "options": [
+    "The tubing for kinks, clots or a blockage, while assessing the client",
+    "Whether the client wants a different pillow",
+    "Whether to clamp the tube and leave it",
+    "The television volume"
+   ],
+   "optionRationales": [
+    "Correct. A blocked tube can stop drainage.",
+    "Incorrect. This misses the problem.",
+    "Incorrect. Clamping can cause a dangerous build-up.",
+    "Incorrect. Irrelevant."
+   ],
+   "key": 0,
+   "rationale": "Assess the client and the whole system, then call.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-thr-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--therapeutic-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--therapeutic-procedures--p08"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "When is the best time to teach a client deep breathing and coughing for surgery?",
+   "options": [
+    "Only after they develop a chest infection",
+    "While they are still under anaesthetic",
+    "Before surgery, with practice",
+    "On the day they go home"
+   ],
+   "optionRationales": [
+    "Incorrect. Too late.",
+    "Incorrect. They cannot learn.",
+    "Correct. Learning is easier without pain or drowsiness.",
+    "Incorrect. The period of risk has passed."
+   ],
+   "key": 2,
+   "rationale": "Teach and practise in advance.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-thr-04",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--therapeutic-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--therapeutic-procedures--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "A client with a suspected hip fracture must be moved. Which actions help prevent more injury? Select all that apply.",
+   "options": [
+    "Keep the leg supported and still",
+    "Get enough helpers and a transfer aid",
+    "Pull the leg to line it up yourself",
+    "Ask the client to stand and walk to the bed",
+    "Check pulses and feeling before and after"
+   ],
+   "optionRationales": [
+    "Correct. Movement can damage tissue.",
+    "Correct. A smooth move is safer.",
+    "Incorrect. This can cause injury.",
+    "Incorrect. This could displace the fracture.",
+    "Correct. This detects harm."
+   ],
+   "key": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Support, move little and reassess.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-dgn-01",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--diagnostic-tests",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--diagnostic-tests--p05"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client's heart tracing shows a new irregular pattern and they feel faint. What should the nurse do first?",
+   "options": [
+    "Assess the client and call for help",
+    "Wait to see if the pattern fixes itself",
+    "Turn the monitor volume down",
+    "Finish other work and return"
+   ],
+   "optionRationales": [
+    "Correct. The client, not the screen, guides action.",
+    "Incorrect. Symptoms mean urgent action.",
+    "Incorrect. This hides a warning.",
+    "Incorrect. Delay is unsafe."
+   ],
+   "key": 0,
+   "rationale": "Symptoms plus a new rhythm need urgent review.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-dgn-02",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--diagnostic-tests",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--diagnostic-tests--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Before a scan using contrast dye, what should the nurse check?",
+   "options": [
+    "Shoe size",
+    "The client's preferred name for the scanner",
+    "Whether the client likes the colour of the gown",
+    "Allergy history and kidney function"
+   ],
+   "optionRationales": [
+    "Incorrect. Irrelevant.",
+    "Incorrect. Irrelevant.",
+    "Incorrect. Irrelevant.",
+    "Correct. Dye can cause reactions and stress the kidneys."
+   ],
+   "key": 3,
+   "rationale": "Screen before contrast and watch after.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-dgn-03",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--diagnostic-tests",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--diagnostic-tests--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "During a test of the baby's heart rate in pregnancy, which finding is usually reassuring?",
+   "options": [
+    "The heart rate never changes at all",
+    "The heart rate rises when the baby moves",
+    "The heart rate falls after each contraction",
+    "No heartbeat can be found"
+   ],
+   "optionRationales": [
+    "Incorrect. Lack of variation is worrying.",
+    "Correct. Accelerations suggest a well baby.",
+    "Incorrect. This may signal a problem.",
+    "Incorrect. This needs urgent action."
+   ],
+   "key": 1,
+   "rationale": "Report anything that is not reassuring.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-thr-05",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--therapeutic-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--therapeutic-procedures--p06",
+    "reduction-risk-potential--therapeutic-procedures--p09"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the steps before a client leaves for surgery in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Give any ordered pre-operative medicine, then keep the client in bed with the bell",
+     "why": "Sedation raises fall risk."
+    },
+    {
+     "text": "Record vital signs and allergies",
+     "why": "The team needs a baseline."
+    },
+    {
+     "text": "Remove items as policy requires and help the client pass urine",
+     "why": "This prepares the body."
+    },
+    {
+     "text": "Confirm identity and that consent is signed",
+     "why": "Safety checks come first."
+    }
+   ],
+   "key": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "rationale": "Finish checks before sedation.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-ass-05",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--system-specific-assessments",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--system-specific-assessments--p06"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each change in a client.",
+   "mode": "sort",
+   "bins": [
+    "Report now",
+    "Keep watching"
+   ],
+   "items": [
+    {
+     "text": "New weakness on one side",
+     "key": 0,
+     "why": "This may be a stroke."
+    },
+    {
+     "text": "A sudden fall in alertness",
+     "key": 0,
+     "why": "A serious change."
+    },
+    {
+     "text": "Mild dryness of the lips",
+     "key": 1,
+     "why": "Give mouth care and watch."
+    },
+    {
+     "text": "Small stable bruise at an injection site",
+     "key": 1,
+     "why": "Expected and can be watched."
+    }
+   ],
+   "rationale": "Sudden or spreading changes are reported.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-cpx-05",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each finding after a procedure, select the likely problem.",
+   "cols": [
+    "Bleeding",
+    "Infection",
+    "Allergic reaction"
+   ],
+   "rows": [
+    {
+     "text": "Fast pulse and a soaked dressing",
+     "key": 0,
+     "why": "Blood is being lost."
+    },
+    {
+     "text": "Sudden rash and wheeze after a dye",
+     "key": 2,
+     "why": "Signs of allergy."
+    },
+    {
+     "text": "Fever days later with a hot red site",
+     "key": 1,
+     "why": "Signs of infection."
+    }
+   ],
+   "rationale": "Match the pattern and timing to the complication.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-rrp-alt-05",
+   "categoryId": "reduction-risk-potential",
+   "topicId": "reduction-risk-potential--potential-for-alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "reduction-risk-potential--potential-for-alterations-in-body-systems--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each action by whether it helps prevent complications for a resting client.",
+   "mode": "sort",
+   "bins": [
+    "Helps",
+    "Does not help"
+   ],
+   "items": [
+    {
+     "text": "Deep breathing each hour while awake",
+     "key": 0,
+     "why": "This opens the lungs."
+    },
+    {
+     "text": "Drinking very little to avoid the toilet",
+     "key": 1,
+     "why": "This can cause constipation and clots."
+    },
+    {
+     "text": "Staying still to save energy",
+     "key": 1,
+     "why": "Stillness raises risk."
+    },
+    {
+     "text": "Changing position regularly",
+     "key": 0,
+     "why": "This protects skin and lungs."
+    }
+   ],
+   "rationale": "Movement, breathing and fluids prevent many problems.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
- ]
+ ],
+ "minFirstPoints": {
+  "reduction-risk-potential--potential-for-alterations-in-body-systems": 4,
+  "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures": 6,
+  "reduction-risk-potential--system-specific-assessments": 6,
+  "reduction-risk-potential--therapeutic-procedures": 6
+ }
 }

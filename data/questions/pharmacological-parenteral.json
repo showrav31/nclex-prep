@@ -1803,6 +1803,1383 @@
    ],
    "rationale": "Hanging PN follows a sequence that protects the client from infection, wrong solutions and wrong rates.",
    "needsReview": false
+  },
+  {
+   "id": "q2-pp-adm-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Before giving a new medicine, which information is most important for the nurse to review?",
+   "options": [
+    "The client's favourite drink for swallowing pills",
+    "How long the client has been on the ward",
+    "Which visitor brought the client to hospital",
+    "Allergies, other medicines and results that affect this drug"
+   ],
+   "optionRationales": [
+    "Incorrect. Helpful for comfort but not for safety.",
+    "Incorrect. This does not guide the decision.",
+    "Incorrect. This is not relevant to the drug.",
+    "Correct. These can show the drug is unsafe today."
+   ],
+   "key": 3,
+   "rationale": "Review the data that could make the medicine harmful before preparing it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adm-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "The nurse is mixing regular insulin and NPH insulin in one syringe. Put the steps in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Draw up the cloudy NPH insulin",
+     "why": "The longer-acting insulin goes in last."
+    },
+    {
+     "text": "Add air to the cloudy NPH vial without touching the insulin",
+     "why": "This sets the pressure and keeps the needle clean."
+    },
+    {
+     "text": "Draw up the clear regular insulin",
+     "why": "Clear is drawn first so it is not contaminated."
+    },
+    {
+     "text": "Add air to the clear regular insulin vial",
+     "why": "Both vials now have the right pressure."
+    }
+   ],
+   "key": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "rationale": "Clear before cloudy. Check the order and follow facility policy for a second check.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adm-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "The nurse is giving an intramuscular injection to an adult. Which site is preferred for safety?",
+   "options": [
+    "The ventrogluteal site on the side of the hip",
+    "The upper inner quadrant of the buttock, near the centre",
+    "The fold of skin on the abdomen",
+    "The inner side of the forearm"
+   ],
+   "optionRationales": [
+    "Correct. It is away from large nerves and vessels.",
+    "Incorrect. This risks injury to the sciatic nerve.",
+    "Incorrect. This is a subcutaneous site.",
+    "Incorrect. This is used for skin tests."
+   ],
+   "key": 0,
+   "rationale": "Choose a site that gives muscle depth and avoids nerves.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adm-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p08"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which actions are part of medicine reconciliation at admission? For each one, select Yes or No.",
+   "rationale": "Reconciliation is repeated at each transfer and at discharge.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Copy last year's list without checking it",
+     "key": 1,
+     "why": "Old lists may be wrong."
+    },
+    {
+     "text": "Throw away the client's home medicines without asking",
+     "key": 1,
+     "why": "Disposal needs consent and policy."
+    },
+    {
+     "text": "Compare the list with the new hospital orders",
+     "key": 0,
+     "why": "Gaps and duplicates are found."
+    },
+    {
+     "text": "Ask about over-the-counter and herbal products",
+     "key": 0,
+     "why": "These can interact."
+    },
+    {
+     "text": "List all prescribed medicines the client takes at home",
+     "key": 0,
+     "why": "This is the starting point."
+    }
+   ]
+  },
+  {
+   "id": "q2-pp-adm-05",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p10"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A dose of a controlled medicine is partly unused. What should the nurse do with the rest?",
+   "options": [
+    "Save it in a pocket for the next dose",
+    "Put the rest down the sink on your own straight away and sign the record later in the shift",
+    "Waste it with a witness and record it as policy requires",
+    "Give it to the client to take home"
+   ],
+   "optionRationales": [
+    "Incorrect. This is unsafe and against the law.",
+    "Incorrect. Wasting needs a witness.",
+    "Correct. This prevents diversion and keeps counts correct.",
+    "Incorrect. Only dispensed prescriptions go home."
+   ],
+   "key": 2,
+   "rationale": "Controlled substances are counted, witnessed and documented.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adm-06",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p12"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An order reads a medicine by mouth, but the client now cannot swallow. What should the nurse do?",
+   "options": [
+    "Crush the tablet, mix it with water and give it through a new route so no dose is missed",
+    "Contact the prescriber for a different route or form",
+    "Place the tablet under the tongue and wait",
+    "Skip it and record that it was taken"
+   ],
+   "optionRationales": [
+    "Incorrect. Changing route needs an order, and some tablets must not be crushed.",
+    "Correct. The route is part of the order.",
+    "Incorrect. This is not the ordered route.",
+    "Incorrect. This is a false record."
+   ],
+   "key": 1,
+   "rationale": "Check that each order still suits the client.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adm-07",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p09"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A dose is to be adjusted within ordered limits. For each step, select whether it happens before or after changing the dose.",
+   "cols": [
+    "Before the change",
+    "After the change"
+   ],
+   "rows": [
+    {
+     "text": "Assess the client and the value the order depends on",
+     "key": 0,
+     "why": "The decision needs current data."
+    },
+    {
+     "text": "Read the order's limits",
+     "key": 0,
+     "why": "The nurse must stay within them."
+    },
+    {
+     "text": "Check the response and any side effects",
+     "key": 1,
+     "why": "This shows the effect of the change."
+    }
+   ],
+   "rationale": "Titration is assess, adjust within limits, then reassess.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adm-08",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--medication-administration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--medication-administration--p02"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is learning to give their own subcutaneous injections. What best shows they are ready?",
+   "options": [
+    "They say the video was easy to follow",
+    "A relative says the client is good with their hands",
+    "They have read the leaflet twice",
+    "They give an injection correctly while the nurse watches"
+   ],
+   "optionRationales": [
+    "Incorrect. Watching is not doing.",
+    "Incorrect. This is not evidence of this skill.",
+    "Incorrect. Reading does not show technique.",
+    "Correct. Return demonstration shows the skill."
+   ],
+   "key": 3,
+   "rationale": "Teach, demonstrate, then ask the client to show it back.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adv-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client taking warfarin asks to use an anti-inflammatory tablet for knee pain. What should the nurse say?",
+   "options": [
+    "Ask the prescriber first, because it can raise the bleeding risk",
+    "It is safe as long as the tablet is bought from a pharmacy without any prescription",
+    "Take it at night so it does not meet the warfarin",
+    "Stop warfarin on the days you take it"
+   ],
+   "optionRationales": [
+    "Correct. The two together increase bleeding.",
+    "Incorrect. Shop medicines can still interact.",
+    "Incorrect. Timing does not remove the risk.",
+    "Incorrect. Stopping can cause a clot."
+   ],
+   "key": 0,
+   "rationale": "Check interactions, including over-the-counter drugs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adv-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client starts a medicine that causes drowsiness. What should the nurse include in teaching? For each one, select Yes or No.",
+   "rationale": "Teach common effects and what needs a call.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Take an extra dose if you feel wakeful",
+     "key": 1,
+     "why": "Never change the dose alone."
+    },
+    {
+     "text": "Tell your prescriber about other sleep or pain medicines",
+     "key": 0,
+     "why": "Sedatives add up."
+    },
+    {
+     "text": "Climb ladders as usual on the first day",
+     "key": 1,
+     "why": "Falls are a risk."
+    },
+    {
+     "text": "Avoid alcohol",
+     "key": 0,
+     "why": "It adds to sleepiness."
+    },
+    {
+     "text": "Avoid driving until you know how it affects you",
+     "key": 0,
+     "why": "Sleepiness causes accidents."
+    }
+   ]
+  },
+  {
+   "id": "q2-pp-adv-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each finding after a new medicine.",
+   "mode": "sort",
+   "bins": [
+    "Common side effect: monitor",
+    "Serious: report now"
+   ],
+   "items": [
+    {
+     "text": "Mild dry mouth",
+     "key": 0,
+     "why": "This is uncomfortable but not dangerous."
+    },
+    {
+     "text": "Black, tarry stool",
+     "key": 1,
+     "why": "This may mean bleeding in the gut."
+    },
+    {
+     "text": "Yellow skin and dark urine",
+     "key": 1,
+     "why": "This may mean liver injury."
+    },
+    {
+     "text": "Mild nausea that settles with food",
+     "key": 0,
+     "why": "This is often expected."
+    }
+   ],
+   "rationale": "Report signs of organ damage, bleeding or allergy at once.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adv-05",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Two IV medicines are ordered at the same time through one line. What should the nurse check first?",
+   "options": [
+    "Which bag is larger",
+    "Which of the two medicines the client says they prefer to have first",
+    "Whether the two are compatible in the same line",
+    "Whether the bags are the same colour"
+   ],
+   "optionRationales": [
+    "Incorrect. Size does not decide compatibility.",
+    "Incorrect. This has no bearing on safety.",
+    "Correct. Incompatible drugs can form particles and block or harm.",
+    "Incorrect. Colour does not show compatibility."
+   ],
+   "key": 2,
+   "rationale": "Check a compatibility reference or ask the pharmacist, and flush between drugs if needed.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-adv-06",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p06",
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client has a new adverse effect from a medicine. After assessing the client, what should the nurse do?",
+   "options": [
+    "Keep giving the drug and hope the effect fades",
+    "Notify the provider and record the effect and the response",
+    "Reassure the client that this is normal and carry on without looking into it any further",
+    "Remove the drug from the record"
+   ],
+   "optionRationales": [
+    "Incorrect. Harm may continue.",
+    "Correct. Others need to know to change treatment.",
+    "Incorrect. The effect needs evaluation.",
+    "Incorrect. Records must stay accurate."
+   ],
+   "key": 1,
+   "rationale": "Report, document and follow up.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-exp-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--expected-actions-outcomes",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--expected-actions-outcomes--p04"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client received a medicine for nausea. Which finding shows it has worked?",
+   "options": [
+    "The client is asleep and cannot be woken easily",
+    "The client has a new headache",
+    "The bag of fluid has finished",
+    "The client says the nausea has eased and is sipping fluids"
+   ],
+   "optionRationales": [
+    "Incorrect. This suggests too much sedation.",
+    "Incorrect. This may be a side effect.",
+    "Incorrect. This says nothing about nausea.",
+    "Correct. This is the intended effect."
+   ],
+   "key": 3,
+   "rationale": "Evaluate the symptom the medicine was given for.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-exp-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--expected-actions-outcomes",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--expected-actions-outcomes--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "The nurse does not know what a prescribed medicine does. What should the nurse do before giving it?",
+   "options": [
+    "Check a drug reference or ask the pharmacist",
+    "Give it because a prescriber ordered it",
+    "Ask the client to guess what it is for",
+    "Give it first and then wait to see what happens before looking it up"
+   ],
+   "optionRationales": [
+    "Correct. The nurse must know the purpose and main risks.",
+    "Incorrect. The nurse is also responsible.",
+    "Incorrect. This is not a reliable source.",
+    "Incorrect. This puts the client at risk."
+   ],
+   "key": 0,
+   "rationale": "Know the drug before you give it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-exp-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--expected-actions-outcomes",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--expected-actions-outcomes--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client's blood pressure is high despite a long-standing medicine. What should the nurse ask first?",
+   "options": [
+    "Which colour the tablet packet is",
+    "How and when the client has really been taking it",
+    "Whether the client has tried to stop eating entirely",
+    "If the client can explain how the drug was invented"
+   ],
+   "optionRationales": [
+    "Incorrect. This gives little useful information.",
+    "Correct. Missed doses are a common cause.",
+    "Incorrect. This is not the usual cause.",
+    "Incorrect. This is irrelevant."
+   ],
+   "key": 1,
+   "rationale": "Ask about actual use, without blame.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-exp-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--expected-actions-outcomes",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--expected-actions-outcomes--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each drug by the effect the nurse would expect.",
+   "mode": "sort",
+   "bins": [
+    "Lower blood pressure",
+    "Lower blood glucose",
+    "Reduce fluid overload"
+   ],
+   "items": [
+    {
+     "text": "Furosemide",
+     "key": 2,
+     "why": "It makes the kidneys pass fluid."
+    },
+    {
+     "text": "Metformin",
+     "key": 1,
+     "why": "It is used for type two diabetes."
+    },
+    {
+     "text": "Amlodipine",
+     "key": 0,
+     "why": "It relaxes blood vessels."
+    },
+    {
+     "text": "Ramipril",
+     "key": 0,
+     "why": "It is an ACE inhibitor."
+    }
+   ],
+   "rationale": "Know the expected action so you can judge the response.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-exp-05",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--expected-actions-outcomes",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--expected-actions-outcomes--p04"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client takes a reliever inhaler for wheeze.",
+   "template": "The nurse judges it effective if breathing is {1} and the wheeze is {2}.",
+   "blanks": [
+    {
+     "options": [
+      "easier and the client can speak in full sentences",
+      "harder and the client can say only single words",
+      "unchanged but the client feels more anxious"
+     ],
+     "key": 0,
+     "why": "Easier breathing and speech show relief."
+    },
+    {
+     "options": [
+      "louder than before",
+      "gone because no air is moving",
+      "less than before"
+     ],
+     "key": 2,
+     "why": "A silent chest with distress is a danger sign, not improvement."
+    }
+   ],
+   "rationale": "Evaluate with breathing effort, speech and air entry.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-iv-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--parenteral-intravenous-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--parenteral-intravenous-therapies--p06"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client's IV site is cool, swollen and pale, and the infusion has slowed. What is happening?",
+   "options": [
+    "The vein is inflamed from the fluid",
+    "The client has developed an infection that is spreading through the blood",
+    "Fluid is leaking into the tissue around the vein",
+    "The bag is hung too high"
+   ],
+   "optionRationales": [
+    "Incorrect. Phlebitis is usually warm and red.",
+    "Incorrect. This would show whole-body signs.",
+    "Correct. Coolness and pale swelling suggest infiltration.",
+    "Incorrect. This would speed the flow."
+   ],
+   "key": 2,
+   "rationale": "Stop the infusion, remove the device and restart elsewhere.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-iv-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--parenteral-intravenous-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--parenteral-intravenous-therapies--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which arm should the nurse avoid when starting an IV?",
+   "options": [
+    "The arm on the side that the client does not normally write with",
+    "The arm with a working dialysis fistula",
+    "Either arm with visible straight veins",
+    "The arm furthest from the door"
+   ],
+   "optionRationales": [
+    "Incorrect. This arm is often preferred.",
+    "Correct. Damage to the fistula would stop dialysis access.",
+    "Incorrect. These are good choices.",
+    "Incorrect. Room layout does not matter."
+   ],
+   "key": 1,
+   "rationale": "Protect fistulas and limbs with lymph node removal.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-iv-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--parenteral-intravenous-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--parenteral-intravenous-therapies--p07"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client receiving IV fluids becomes breathless with new crackles. What should the nurse suspect?",
+   "options": [
+    "Dehydration that is getting worse",
+    "An infiltrated IV site",
+    "A normal response to fluids",
+    "Fluid overload"
+   ],
+   "optionRationales": [
+    "Incorrect. This does not cause crackles.",
+    "Incorrect. This causes local swelling only.",
+    "Incorrect. New breathlessness is never ignored.",
+    "Correct. Extra fluid collects in the lungs."
+   ],
+   "key": 3,
+   "rationale": "Slow the infusion as protocol allows, sit the client up and call the provider.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-iv-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--parenteral-intravenous-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--parenteral-intravenous-therapies--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client has a patient-controlled analgesia pump. Which teaching is correct? For each one, select Yes or No.",
+   "rationale": "Check pump settings against the order with a second nurse.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Tell the nurse if pain stays strong",
+     "key": 0,
+     "why": "The plan may need changing."
+    },
+    {
+     "text": "Only you should press the button",
+     "key": 0,
+     "why": "A sleepy client will not press, which protects them."
+    },
+    {
+     "text": "Ask a relative to press while you sleep",
+     "key": 1,
+     "why": "This can cause overdose."
+    },
+    {
+     "text": "The pump gives a dose every time you press without limit",
+     "key": 1,
+     "why": "It has a lockout set by the order."
+    },
+    {
+     "text": "Press when you feel pain, before it gets severe",
+     "key": 0,
+     "why": "Small doses work better early."
+    }
+   ]
+  },
+  {
+   "id": "q2-pp-iv-05",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--parenteral-intravenous-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--parenteral-intravenous-therapies--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which should the nurse ask before putting in a peripheral IV?",
+   "options": [
+    "Which side the client sleeps on at home",
+    "The name of the client's last doctor",
+    "About allergies to latex and skin cleaning products",
+    "Whether the client would prefer a red, blue or clear dressing over the site"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not essential.",
+    "Incorrect. This does not affect the insertion.",
+    "Correct. These affect the supplies chosen.",
+    "Incorrect. Colour is not a safety matter."
+   ],
+   "key": 2,
+   "rationale": "Explain the procedure and check allergies first.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-pain-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--pharmacological-pain-management--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client asks for pain relief. What should the nurse do first?",
+   "options": [
+    "Ask about the pain's site, strength and nature",
+    "Give the strongest drug ordered to act quickly",
+    "Tell the client to wait for the medicine round",
+    "Check whether the client looks as though it hurts"
+   ],
+   "optionRationales": [
+    "Correct. Assessment guides the choice of relief.",
+    "Incorrect. This may be more than needed.",
+    "Incorrect. Pain should be assessed now.",
+    "Incorrect. Looks can mislead; self-report matters."
+   ],
+   "key": 0,
+   "rationale": "Believe and measure the client's report, then act.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-pain-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--pharmacological-pain-management--p03"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client on an opioid is hard to wake and breathing slowly. What should the nurse do first?",
+   "options": [
+    "Give the next dose on time because the client's pain score was high earlier in the day",
+    "Stop the opioid, try to rouse the client and support breathing",
+    "Let the client sleep and check again next shift",
+    "Offer a warm drink and a blanket"
+   ],
+   "optionRationales": [
+    "Incorrect. This could stop breathing.",
+    "Correct. Breathing is the priority.",
+    "Incorrect. Sedation can progress to death.",
+    "Incorrect. This does not treat the danger."
+   ],
+   "key": 1,
+   "rationale": "Call for help, give oxygen and naloxone as ordered.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-pain-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--pharmacological-pain-management--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which actions help prevent opioid constipation? For each one, select Yes or No.",
+   "rationale": "Plan bowel care from the first dose.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Offer fluids if allowed",
+     "key": 0,
+     "why": "Fluid keeps stool soft."
+    },
+    {
+     "text": "Stop all food until the pain settles",
+     "key": 1,
+     "why": "Less food slows the bowel further."
+    },
+    {
+     "text": "Ask about a laxative order early",
+     "key": 0,
+     "why": "Prevention is easier than treatment."
+    },
+    {
+     "text": "Wait until the client has had no stool for a long time",
+     "key": 1,
+     "why": "Impaction may follow."
+    },
+    {
+     "text": "Encourage movement as able",
+     "key": 0,
+     "why": "Activity helps the bowel."
+    }
+   ]
+  },
+  {
+   "id": "q2-pp-pain-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--pharmacological-pain-management--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After a pain medicine, when should the nurse reassess the client?",
+   "options": [
+    "Only if the client presses the call bell again",
+    "At the end of the shift",
+    "At the time the medicine is expected to be working",
+    "Immediately, before the medicine can act"
+   ],
+   "optionRationales": [
+    "Incorrect. Many clients do not complain.",
+    "Incorrect. This is too late to change the plan.",
+    "Correct. This shows whether it helped.",
+    "Incorrect. No effect can be seen yet."
+   ],
+   "key": 2,
+   "rationale": "Reassess, record the score and side effects.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-pain-05",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--pharmacological-pain-management--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "An older adult with dementia cannot describe pain but grimaces when moved. What should the nurse do?",
+   "options": [
+    "Assume there is no pain because none is reported",
+    "Give a sedative to stop the grimacing",
+    "Ask only the family about pain and avoid examining the client so as not to upset them",
+    "Use a behaviour-based pain scale and treat as needed"
+   ],
+   "optionRationales": [
+    "Incorrect. This leaves pain untreated.",
+    "Incorrect. This hides the sign without treating pain.",
+    "Incorrect. The nurse must also assess.",
+    "Correct. Behaviour is how this client reports pain."
+   ],
+   "key": 3,
+   "rationale": "Choose a pain tool that fits the client's age and understanding.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-bld-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--blood-and-blood-products",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--blood-and-blood-products--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Who should check a unit of blood at the bedside before it is hung?",
+   "options": [
+    "Two qualified staff, against the client's identity band",
+    "One nurse from memory",
+    "One visitor who knows the client well and can confirm their face and name",
+    "The porter who delivered it"
+   ],
+   "optionRationales": [
+    "Correct. Two checks reduce wrong-blood errors.",
+    "Incorrect. Memory is unsafe.",
+    "Incorrect. Visitors cannot verify blood.",
+    "Incorrect. This is not a clinical check."
+   ],
+   "key": 0,
+   "rationale": "Follow the transfusion policy exactly.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-bld-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--blood-and-blood-products",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--blood-and-blood-products--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which IV fluid is used to prime the tubing for red blood cells?",
+   "options": [
+    "Dextrose in water",
+    "Normal saline",
+    "Lactated Ringer's solution",
+    "Parenteral nutrition"
+   ],
+   "optionRationales": [
+    "Incorrect. It can damage red cells.",
+    "Correct. It does not harm red cells.",
+    "Incorrect. Its calcium can cause clotting.",
+    "Incorrect. Nothing is mixed with this line."
+   ],
+   "key": 1,
+   "rationale": "Only normal saline runs with blood.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-cvc-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--central-venous-access-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--central-venous-access-devices--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Before attaching a syringe to a central line connector, what should the nurse do?",
+   "options": [
+    "Scrub the connector with antiseptic and let it dry",
+    "Blow on the connector to clear dust",
+    "Wipe it with a dry paper towel",
+    "Touch the end of the connector with a clean gloved finger to check that it is dry"
+   ],
+   "optionRationales": [
+    "Correct. This removes germs from the entry point.",
+    "Incorrect. This adds germs.",
+    "Incorrect. This does not disinfect.",
+    "Incorrect. This contaminates it."
+   ],
+   "key": 0,
+   "rationale": "Friction and drying time matter. Follow policy.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-cvc-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--central-venous-access-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--central-venous-access-devices--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "What should the client be taught to report about a central line? For each one, select Yes or No.",
+   "rationale": "Teach infection and clot signs before discharge.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Feeling hungry before meals",
+     "key": 1,
+     "why": "This is unrelated."
+    },
+    {
+     "text": "Fever or chills",
+     "key": 0,
+     "why": "These may mean infection."
+    },
+    {
+     "text": "Redness, pain or discharge at the site",
+     "key": 0,
+     "why": "Local signs of infection."
+    },
+    {
+     "text": "Swelling of the arm or neck on that side",
+     "key": 0,
+     "why": "A clot may be forming."
+    },
+    {
+     "text": "A dry and intact dressing",
+     "key": 1,
+     "why": "This is expected."
+    }
+   ]
+  },
+  {
+   "id": "q2-pp-tpn-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--total-parenteral-nutrition",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--total-parenteral-nutrition--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client on parenteral nutrition is very thirsty, passing a lot of urine and confused. What should the nurse check first?",
+   "options": [
+    "Hearing in both ears",
+    "The colour of the dressing tape",
+    "The length of the client's hair",
+    "Blood glucose"
+   ],
+   "optionRationales": [
+    "Incorrect. This does not explain the signs.",
+    "Incorrect. This is unrelated.",
+    "Incorrect. This has no bearing.",
+    "Correct. High glucose is a common problem with this feed."
+   ],
+   "key": 3,
+   "rationale": "Monitor glucose as ordered and report high results.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-tpn-03",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--total-parenteral-nutrition",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--total-parenteral-nutrition--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each action for a client on parenteral nutrition.",
+   "mode": "sort",
+   "bins": [
+    "Safe",
+    "Unsafe"
+   ],
+   "items": [
+    {
+     "text": "Add a medicine to the bag on the ward",
+     "key": 1,
+     "why": "Additives belong to the pharmacy."
+    },
+    {
+     "text": "Change the tubing as policy sets",
+     "key": 0,
+     "why": "This lowers infection risk."
+    },
+    {
+     "text": "Weigh the client regularly",
+     "key": 0,
+     "why": "Weight shows fluid and nutrition trends."
+    },
+    {
+     "text": "Speed up the rate to catch up on a late bag",
+     "key": 1,
+     "why": "This can cause high glucose and fluid overload."
+    }
+   ],
+   "rationale": "Keep the line clean, the rate as ordered and the bag unaltered.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-calc-01",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--dosage-calculations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--dosage-calculations--p02"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A calculation gives an answer needing many tablets for one dose. What should the nurse do?",
+   "options": [
+    "Give the tablets because the arithmetic is finished",
+    "Give half now and half later",
+    "Stop, recheck the calculation and verify the order",
+    "Ask the client if that sounds right"
+   ],
+   "optionRationales": [
+    "Incorrect. Arithmetic can be wrong.",
+    "Incorrect. This does not fix a possible error.",
+    "Correct. An unusual amount suggests an error.",
+    "Incorrect. The nurse is responsible for checking."
+   ],
+   "key": 2,
+   "rationale": "Ask whether the answer makes sense before giving anything.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-calc-02",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--dosage-calculations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--dosage-calculations--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 2,
+   "stem": "Put the steps of a safe dose calculation in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Convert so that both amounts use the same unit",
+     "why": "Mixed units cause large errors."
+    },
+    {
+     "text": "Judge whether the answer is reasonable and have it checked if required",
+     "why": "This catches mistakes."
+    },
+    {
+     "text": "Read the order and the medicine label with their units",
+     "why": "Start with accurate information."
+    },
+    {
+     "text": "Calculate, showing each step",
+     "why": "Written steps can be checked."
+    }
+   ],
+   "key": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "rationale": "A consistent method reduces errors.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-tpn-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--total-parenteral-nutrition",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--total-parenteral-nutrition--p01",
+    "pharmacological-parenteral--total-parenteral-nutrition--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each finding in a client on parenteral nutrition, select the problem it most suggests.",
+   "cols": [
+    "Infection",
+    "High glucose",
+    "Fluid overload"
+   ],
+   "rows": [
+    {
+     "text": "Crackles and quick weight gain",
+     "key": 2,
+     "why": "Extra fluid is collecting."
+    },
+    {
+     "text": "Strong thirst and passing a lot of urine",
+     "key": 1,
+     "why": "These are signs of high glucose."
+    },
+    {
+     "text": "Fever with redness at the line site",
+     "key": 0,
+     "why": "Lines can become infected."
+    }
+   ],
+   "rationale": "Watch temperature, glucose, weight and lungs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pp-cvc-04",
+   "categoryId": "pharmacological-parenteral",
+   "topicId": "pharmacological-parenteral--central-venous-access-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "pharmacological-parenteral--central-venous-access-devices--p02",
+    "pharmacological-parenteral--central-venous-access-devices--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each action for central line care.",
+   "mode": "sort",
+   "bins": [
+    "Correct",
+    "Incorrect"
+   ],
+   "items": [
+    {
+     "text": "Force a flush against resistance",
+     "key": 1,
+     "why": "This can damage the line or push a clot."
+    },
+    {
+     "text": "Flush as ordered before and after use",
+     "key": 0,
+     "why": "This keeps the line open."
+    },
+    {
+     "text": "Leave a loose dressing until the next change day",
+     "key": 1,
+     "why": "A loose dressing lets germs in."
+    },
+    {
+     "text": "Clean hands before touching the line",
+     "key": 0,
+     "why": "This prevents infection."
+    }
+   ],
+   "rationale": "Keep it clean, sealed and never forced.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
  ]
 }

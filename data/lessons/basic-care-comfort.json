@@ -88,12 +88,6 @@
      ]
     },
     {
-     "text": "Eye: wash from the inner corner outward, away from the other eye. Ear: use warm solution, straighten the canal, never force it.",
-     "points": [
-      "basic-care-comfort--elimination--p02"
-     ]
-    },
-    {
      "text": "For incontinence, wash the skin often with a gentle cleanser, dry it well, and use a barrier cream. Change soiled items quickly.",
      "points": [
       "basic-care-comfort--elimination--p03"
@@ -103,6 +97,20 @@
      "text": "Check if normal function is back: passing urine and stool as usual, skin intact, and the client comfortable. Change the plan if not.",
      "points": [
       "basic-care-comfort--elimination--p05"
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "id": "sec-eye-ear-irrigation",
+     "title": "Eye and ear irrigation",
+     "keyPoints": [
+      {
+       "text": "Eye: wash from the inner corner outward, away from the other eye. Ear: use warm solution, straighten the canal, never force it.",
+       "points": [
+        "basic-care-comfort--elimination--p02"
+       ]
+      }
      ]
     }
    ],

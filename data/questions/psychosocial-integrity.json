@@ -1,22 +1,22 @@
 {
  "categoryId": "psychosocial-integrity",
  "quotas": {
-  "psychosocial-integrity--abuse-or-neglect": 4,
-  "psychosocial-integrity--behavioral-interventions": 4,
-  "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder": 5,
-  "psychosocial-integrity--coping-mechanisms": 4,
-  "psychosocial-integrity--crisis-intervention": 3,
-  "psychosocial-integrity--cultural-awareness-cultural-influences-on-health": 3,
-  "psychosocial-integrity--end-of-life-care": 3,
-  "psychosocial-integrity--family-dynamics": 3,
-  "psychosocial-integrity--grief-and-loss": 4,
-  "psychosocial-integrity--mental-health-concepts": 8,
-  "psychosocial-integrity--religious-and-spiritual-influences-on-health": 3,
-  "psychosocial-integrity--sensory-perceptual-alterations": 3,
-  "psychosocial-integrity--stress-management": 3,
-  "psychosocial-integrity--support-systems": 2,
-  "psychosocial-integrity--therapeutic-communication": 5,
-  "psychosocial-integrity--therapeutic-environment": 3
+  "psychosocial-integrity--abuse-or-neglect": 7,
+  "psychosocial-integrity--behavioral-interventions": 8,
+  "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder": 9,
+  "psychosocial-integrity--coping-mechanisms": 7,
+  "psychosocial-integrity--crisis-intervention": 8,
+  "psychosocial-integrity--cultural-awareness-cultural-influences-on-health": 6,
+  "psychosocial-integrity--end-of-life-care": 7,
+  "psychosocial-integrity--family-dynamics": 5,
+  "psychosocial-integrity--grief-and-loss": 7,
+  "psychosocial-integrity--mental-health-concepts": 12,
+  "psychosocial-integrity--religious-and-spiritual-influences-on-health": 5,
+  "psychosocial-integrity--sensory-perceptual-alterations": 5,
+  "psychosocial-integrity--stress-management": 5,
+  "psychosocial-integrity--support-systems": 5,
+  "psychosocial-integrity--therapeutic-communication": 8,
+  "psychosocial-integrity--therapeutic-environment": 6
  },
  "questions": [
   {
@@ -2705,6 +2705,1733 @@
    "needsReview": true,
    "reviewKind": "regional",
    "reviewNote": "Involuntary admission is governed by each province's or territory's mental health act (for example, the criteria, the forms, the time limits, and the rights of review are different). US rules are set by each state. Check the act where she will work."
+  },
+  {
+   "id": "q2-psy-tc-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which are therapeutic communication techniques? For each one, select Yes or No.",
+   "rationale": "Therapeutic communication means listening more than speaking.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Telling the client what you would do in their place",
+     "key": 1,
+     "why": "Advice takes over their choice."
+    },
+    {
+     "text": "Using silence to give the client time",
+     "key": 0,
+     "why": "Silence lets thoughts form."
+    },
+    {
+     "text": "Restating what was heard to check meaning",
+     "key": 0,
+     "why": "This shows listening."
+    },
+    {
+     "text": "Giving false reassurance that all will be well",
+     "key": 1,
+     "why": "This dismisses real worry."
+    },
+    {
+     "text": "Asking open questions",
+     "key": 0,
+     "why": "These invite fuller answers."
+    }
+   ]
+  },
+  {
+   "id": "q2-psy-tc-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with aphasia after a stroke is trying to ask for something. What should the nurse do?",
+   "options": [
+    "Finish every sentence quickly for them so that they do not have to struggle",
+    "Allow time and offer pictures or a board to point to",
+    "Speak loudly as if they cannot hear",
+    "Come back only when they speak clearly"
+   ],
+   "optionRationales": [
+    "Incorrect. This may guess wrongly and frustrate.",
+    "Correct. Time and aids help them express the need.",
+    "Incorrect. Aphasia is not hearing loss.",
+    "Incorrect. This leaves the need unmet."
+   ],
+   "key": 1,
+   "rationale": "Be patient and use other ways to communicate.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cri-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is pacing, clenching their fists and shouting. What should the nurse do first?",
+   "options": [
+    "Stand very close and hold their arm firmly so that the pacing stops quickly",
+    "Argue until they agree to sit down",
+    "Close the door and stay alone with them",
+    "Keep a safe distance, speak calmly and get help if needed"
+   ],
+   "optionRationales": [
+    "Incorrect. Touch can trigger violence.",
+    "Incorrect. Arguing raises tension.",
+    "Incorrect. Keep a way out.",
+    "Correct. Safety comes first while you try to calm."
+   ],
+   "key": 3,
+   "rationale": "Watch for early signs and de-escalate before it worsens.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cri-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client whose house burned down says, 'I cannot think at all.' What is the best first help?",
+   "options": [
+    "Help them focus on the most urgent need, one step at a time",
+    "Give a long list of every service available",
+    "Tell them others have had worse",
+    "Wait until they calm down before speaking"
+   ],
+   "optionRationales": [
+    "Correct. People in crisis need structure.",
+    "Incorrect. Too much at once overwhelms.",
+    "Incorrect. This dismisses their loss.",
+    "Incorrect. Support is needed now."
+   ],
+   "key": 0,
+   "rationale": "Crisis care is short, focused and safety first.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cri-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which shows that a client is beginning to recover from a crisis?",
+   "options": [
+    "They refuse all contact with anyone",
+    "They say nothing matters now",
+    "They name one person to call and a next step to take",
+    "They sleep all day and skip meals"
+   ],
+   "optionRationales": [
+    "Incorrect. Isolation raises risk.",
+    "Incorrect. Hopelessness needs urgent follow-up.",
+    "Correct. They are using support and planning.",
+    "Incorrect. This suggests ongoing distress."
+   ],
+   "key": 2,
+   "rationale": "Recovery shows as using resources and making plans.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cri-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which statement most suggests a client is in crisis and needs immediate assessment?",
+   "options": [
+    "'I am worried about my test next week.'",
+    "'I wish visiting hours were longer.'",
+    "'I cannot go on and I see no way out.'",
+    "'I did not sleep well last night.'"
+   ],
+   "optionRationales": [
+    "Incorrect. This is ordinary worry.",
+    "Incorrect. This is a routine comment.",
+    "Correct. This may signal a risk to life.",
+    "Incorrect. One poor night is not a crisis."
+   ],
+   "key": 2,
+   "rationale": "Ask directly about safety and do not leave a client at risk alone.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-mhc-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each behaviour by the defence mechanism it shows.",
+   "mode": "sort",
+   "bins": [
+    "Denial",
+    "Projection",
+    "Displacement"
+   ],
+   "items": [
+    {
+     "text": "After a hard appointment, a client snaps at a relative",
+     "key": 2,
+     "why": "Moving anger to a safer target is displacement."
+    },
+    {
+     "text": "A client who is angry says that the nurse is the angry one",
+     "key": 1,
+     "why": "Putting one's feeling on another is projection."
+    },
+    {
+     "text": "A client with a new diagnosis says the results must belong to someone else",
+     "key": 0,
+     "why": "Refusing to accept reality is denial."
+    }
+   ],
+   "rationale": "Defences protect from stress but can block care.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-mhc-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client has stopped taking a mood medicine. What should the nurse ask first?",
+   "options": [
+    "What made it hard to keep taking it",
+    "Why they want to be unwell again",
+    "Whether they know they are being difficult",
+    "If a relative can give it secretly"
+   ],
+   "optionRationales": [
+    "Correct. Side effects, cost or beliefs may be the reason.",
+    "Incorrect. This blames the client.",
+    "Incorrect. Judgement ends honesty.",
+    "Incorrect. Hidden medicine breaks consent and trust."
+   ],
+   "key": 0,
+   "rationale": "Explore barriers without blame and tell the prescriber.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-mhc-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which change in an older client most needs prompt assessment for a medical cause?",
+   "options": [
+    "Forgetting a name now and then for years",
+    "Confusion that came on over a few hours",
+    "Preferring the same chair each day",
+    "Telling old stories often"
+   ],
+   "optionRationales": [
+    "Incorrect. Mild slow change is less urgent.",
+    "Correct. Sudden confusion suggests delirium.",
+    "Incorrect. This is a habit.",
+    "Incorrect. This alone is not alarming."
+   ],
+   "key": 1,
+   "rationale": "Delirium is sudden and reversible if the cause is found.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-beh-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client feels panic rising before a procedure. Which action helps most right now?",
+   "options": [
+    "Explain the whole procedure in great detail",
+    "Leave them alone to calm down",
+    "Tell them to stop being silly",
+    "Stay with them and guide slow breathing in short, calm phrases"
+   ],
+   "optionRationales": [
+    "Incorrect. A panicking person cannot take it in.",
+    "Incorrect. Being alone increases fear.",
+    "Incorrect. Shame worsens anxiety.",
+    "Correct. Presence and breathing lower arousal."
+   ],
+   "key": 3,
+   "rationale": "Short, calm guidance works best during panic.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-beh-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with dementia insists on going to a job they left long ago. What is the best response?",
+   "options": [
+    "Argue firmly until they admit they are retired",
+    "Tell them the workplace has closed down for good and then walk away to other work",
+    "Acknowledge the wish, ask about the job and gently redirect",
+    "Lock them in their room until they forget"
+   ],
+   "optionRationales": [
+    "Incorrect. Arguing causes distress.",
+    "Incorrect. This may upset and leaves them unsupervised.",
+    "Correct. This avoids distress and keeps them safe.",
+    "Incorrect. This is unsafe and unlawful."
+   ],
+   "key": 2,
+   "rationale": "Validate and redirect. Orient gently when it helps.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-beh-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which actions help a client gain self-control of behaviour? For each one, select Yes or No.",
+   "rationale": "Be consistent, calm and positive.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Change the rules with each staff member",
+     "key": 1,
+     "why": "Inconsistency invites testing."
+    },
+    {
+     "text": "Offer acceptable choices",
+     "key": 0,
+     "why": "Choice gives a sense of control."
+    },
+    {
+     "text": "Use threats when limits are pushed",
+     "key": 1,
+     "why": "Threats harm trust."
+    },
+    {
+     "text": "Agree clear, simple limits together",
+     "key": 0,
+     "why": "Known limits feel safe."
+    },
+    {
+     "text": "Praise the behaviour you want to see",
+     "key": 0,
+     "why": "This reinforces it."
+    }
+   ]
+  },
+  {
+   "id": "q2-psy-sub-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p02",
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p03"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client who drinks heavily every day is admitted. A day later they are shaky, sweating and confused. What should the nurse do?",
+   "options": [
+    "Offer strong coffee and a quiet chair and wait several hours to see whether it passes",
+    "Report it promptly and start the withdrawal protocol as ordered",
+    "Assume the client is being difficult",
+    "Encourage a long walk alone"
+   ],
+   "optionRationales": [
+    "Incorrect. Stimulants can worsen symptoms.",
+    "Correct. Alcohol withdrawal can be life-threatening.",
+    "Incorrect. This misses an emergency.",
+    "Incorrect. Falls and seizures are risks."
+   ],
+   "key": 1,
+   "rationale": "Watch for withdrawal, keep the client safe and treat early.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sub-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client says, 'I am not like those people who have a drinking problem.' What is the best reply?",
+   "options": [
+    "'You clearly are, so stop pretending.'",
+    "'You are right, there is nothing to worry about.'",
+    "'Let us not talk about it.'",
+    "'What has drinking been like for you lately?'"
+   ],
+   "optionRationales": [
+    "Incorrect. Confrontation raises defences.",
+    "Incorrect. This supports denial.",
+    "Incorrect. Avoidance loses a chance to help.",
+    "Correct. This invites honest talk without a label."
+   ],
+   "key": 3,
+   "rationale": "Stay non-judging and help them look at effects.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sub-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p07"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "What is useful to tell a client about mutual support groups? For each one, select Yes or No.",
+   "rationale": "Offer options and respect choice.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Trying more than one group is fine",
+     "key": 0,
+     "why": "Different groups suit different people."
+    },
+    {
+     "text": "Others share experience of recovery",
+     "key": 0,
+     "why": "Peer support reduces isolation."
+    },
+    {
+     "text": "Groups can be used alongside treatment",
+     "key": 0,
+     "why": "They add to other care."
+    },
+    {
+     "text": "Attending once cures the problem",
+     "key": 1,
+     "why": "Recovery is ongoing."
+    },
+    {
+     "text": "A relapse means they can never return",
+     "key": 1,
+     "why": "They are welcome back."
+    }
+   ]
+  },
+  {
+   "id": "q2-psy-eol-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client near death has noisy, wet breathing that upsets the family. What can the nurse do first?",
+   "options": [
+    "Turn the client on their side and explain what the sound means",
+    "Suction deeply and often",
+    "Tell the family the client is choking",
+    "Ask the whole family to step outside and wait in the corridor until the sound has stopped"
+   ],
+   "optionRationales": [
+    "Correct. Position eases it and information lowers fear.",
+    "Incorrect. This causes distress and helps little.",
+    "Incorrect. This adds fear and is usually untrue.",
+    "Incorrect. They may miss precious time."
+   ],
+   "key": 0,
+   "rationale": "Comfort care includes position, mouth care, ordered medicines and support.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-eol-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A dying client says, 'I am worried about who will look after my dog.' What should the nurse do?",
+   "options": [
+    "Say not to worry about small things",
+    "Talk about pain medicine instead",
+    "Promise to take the dog home yourself so that the client stops worrying about it",
+    "Take the worry seriously and help make a plan"
+   ],
+   "optionRationales": [
+    "Incorrect. It is not small to them.",
+    "Incorrect. This avoids the need expressed.",
+    "Incorrect. False promises harm trust.",
+    "Correct. Unfinished concerns matter at the end of life."
+   ],
+   "key": 3,
+   "rationale": "Listen for practical as well as physical needs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-eol-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A relative at the bedside says, 'I do not know what to do.' What is most helpful?",
+   "options": [
+    "Show simple ways to help, like holding a hand or moistening lips",
+    "Say there is nothing anyone can do",
+    "Suggest that they go home now to rest and wait there for the staff to telephone them",
+    "Give them a textbook about dying"
+   ],
+   "optionRationales": [
+    "Correct. This gives a role and comfort.",
+    "Incorrect. This increases helplessness.",
+    "Incorrect. They may wish to stay.",
+    "Incorrect. This is not support."
+   ],
+   "key": 0,
+   "rationale": "Support the family as part of care.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-eol-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--end-of-life-care",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--end-of-life-care--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which needs might a client have near the end of life? For each one, select Yes or No.",
+   "rationale": "Ask what the client needs rather than assuming it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Relief from pain and breathlessness",
+     "key": 0,
+     "why": "Comfort is central."
+    },
+    {
+     "text": "To be left without any information",
+     "key": 1,
+     "why": "Most clients want honest information at their pace."
+    },
+    {
+     "text": "Spiritual or cultural practices",
+     "key": 0,
+     "why": "These can bring peace."
+    },
+    {
+     "text": "To stop all mouth care",
+     "key": 1,
+     "why": "Mouth care adds comfort."
+    },
+    {
+     "text": "A sense of some control over decisions",
+     "key": 0,
+     "why": "Choice preserves dignity."
+    }
+   ]
+  },
+  {
+   "id": "q2-psy-gri-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A recently widowed client says, 'I keep hearing my partner's voice. Am I going mad?' What should the nurse say first?",
+   "options": [
+    "'Yes, that is not usual at all, so you need to see a psychiatrist today.'",
+    "'Many grieving people notice this. Tell me what it is like for you.'",
+    "'Try not to think about your partner.'",
+    "'That is impossible, so ignore it.'"
+   ],
+   "optionRationales": [
+    "Incorrect. This alarms without assessment.",
+    "Correct. This normalises and keeps assessing.",
+    "Incorrect. Suppressing grief does not help.",
+    "Incorrect. This dismisses the experience."
+   ],
+   "key": 1,
+   "rationale": "Explain common grief reactions and watch for signs of risk.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-gri-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A family grieves while their relative is still alive but very ill. What is this called?",
+   "options": [
+    "Delirium",
+    "Projection of feelings",
+    "Anticipatory grieving",
+    "Phobia"
+   ],
+   "optionRationales": [
+    "Incorrect. This is sudden confusion.",
+    "Incorrect. This is putting one's feelings on others.",
+    "Correct. Grief can begin before a loss.",
+    "Incorrect. This is an intense specific fear."
+   ],
+   "key": 2,
+   "rationale": "Support the family and let them talk.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-gri-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--grief-and-loss",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--grief-and-loss--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which finding suggests that grief needs extra help?",
+   "options": [
+    "The client cries when looking at photographs",
+    "The client talks about happy memories",
+    "The client still has some hard days around birthdays and anniversaries but manages daily life afterwards",
+    "The client cannot manage daily care long after the loss and feels life is pointless"
+   ],
+   "optionRationales": [
+    "Incorrect. This is normal grief.",
+    "Incorrect. This is healthy.",
+    "Incorrect. This is expected.",
+    "Correct. This suggests complicated grief and risk."
+   ],
+   "key": 3,
+   "rationale": "Refer for counselling and check safety.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sup-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--support-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--support-systems--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A family will care for a parent with Alzheimer disease at home. Which plan helps most?",
+   "options": [
+    "Have one person do everything without breaks",
+    "Set a steady daily routine and agree who helps and when",
+    "Change the daily routine often so that the parent has to stay alert and keeps learning",
+    "Remove all familiar objects from the home"
+   ],
+   "optionRationales": [
+    "Incorrect. This leads to burnout.",
+    "Correct. Routine and shared care reduce stress.",
+    "Incorrect. Change increases confusion.",
+    "Incorrect. Familiar things help orientation."
+   ],
+   "key": 1,
+   "rationale": "Plan routine, safety and respite together.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sup-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--support-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--support-systems--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A relative answers every question for an alert client. What should the nurse do?",
+   "options": [
+    "Accept the relative's answers for the client, since that is quicker for everyone",
+    "Order the relative to leave at once",
+    "Politely ask the client directly and give them time",
+    "Stop asking questions altogether"
+   ],
+   "optionRationales": [
+    "Incorrect. The client's views may be lost.",
+    "Incorrect. This damages trust unnecessarily.",
+    "Correct. The client should take part in decisions.",
+    "Incorrect. Care needs the client's input."
+   ],
+   "key": 2,
+   "rationale": "Keep the client at the centre and include family as the client wishes.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sup-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--support-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--support-systems--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which question best explores how a client feels about a new diagnosis?",
+   "options": [
+    "'What has been on your mind since you heard?'",
+    "'You are coping fine, yes?'",
+    "'It could be much worse than this, so try to look on the bright side, could you not?'",
+    "'Do you want the leaflet?'"
+   ],
+   "optionRationales": [
+    "Correct. Open and gentle.",
+    "Incorrect. This invites a yes.",
+    "Incorrect. This minimises feelings.",
+    "Incorrect. This does not explore feelings."
+   ],
+   "key": 0,
+   "rationale": "Open questions let the client say what matters to them.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-env-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-environment--p02"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which room should the nurse choose for a newly admitted client who is restless and easily overstimulated?",
+   "options": [
+    "A quiet single room close to the nurses' station",
+    "A busy four-bed room by the lift",
+    "A room at the far end with no staff nearby",
+    "A shared room with another client who shouts"
+   ],
+   "optionRationales": [
+    "Correct. Low noise and easy observation help.",
+    "Incorrect. Noise increases agitation.",
+    "Incorrect. Observation is difficult.",
+    "Incorrect. This adds stimulation."
+   ],
+   "key": 0,
+   "rationale": "Match the room to safety and calm needs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-env-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-environment--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which action best supports a therapeutic environment on a mental health unit?",
+   "options": [
+    "Let rules change with each shift",
+    "Keep a predictable daily schedule and clear expectations",
+    "Keep clients isolated from one another all day",
+    "Play loud television at all times"
+   ],
+   "optionRationales": [
+    "Incorrect. This causes confusion.",
+    "Correct. Structure helps people feel safe.",
+    "Incorrect. Social contact is part of recovery.",
+    "Incorrect. Noise raises stress."
+   ],
+   "key": 1,
+   "rationale": "A calm, consistent, respectful setting aids recovery.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-env-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-environment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-environment--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client's recovery seems slowed. Which outside factor should the nurse explore?",
+   "options": [
+    "The brand of the bedside lamp",
+    "The number on the door",
+    "The colour of the meal tray",
+    "Worry about money and family conflict at home"
+   ],
+   "optionRationales": [
+    "Incorrect. This is unlikely to matter.",
+    "Incorrect. This does not affect recovery.",
+    "Incorrect. This is unlikely to matter.",
+    "Correct. Outside stress can block recovery."
+   ],
+   "key": 3,
+   "rationale": "Ask what else is going on in the client's life.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-str-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--stress-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--stress-management--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which nonverbal cue most suggests a client is under stress?",
+   "options": [
+    "Resting with relaxed shoulders",
+    "Smiling and chatting happily with a visitor about a favourite weekend hobby",
+    "Gripping the sheet with a tense jaw and quick breathing",
+    "Sleeping soundly after lunch"
+   ],
+   "optionRationales": [
+    "Incorrect. This suggests comfort.",
+    "Incorrect. This suggests ease.",
+    "Correct. Body tension shows distress.",
+    "Incorrect. This suggests rest."
+   ],
+   "key": 2,
+   "rationale": "Watch the body as well as the words, then ask.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-str-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--stress-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--stress-management--p04"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which relaxation methods can the nurse teach? Select all that apply.",
+   "options": [
+    "Holding in every worry",
+    "Slow deep breathing",
+    "Picturing a calm place",
+    "Drinking alcohol to unwind",
+    "Tensing and relaxing muscle groups in turn"
+   ],
+   "optionRationales": [
+    "Incorrect. Suppression can raise stress.",
+    "Correct. It calms the body.",
+    "Correct. Guided imagery distracts and soothes.",
+    "Incorrect. This creates other harms.",
+    "Correct. It reduces tension."
+   ],
+   "key": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Offer choices and practise together.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cul-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client wants to follow a food tradition that does not clash with their diet order. What should the nurse do?",
+   "options": [
+    "Refuse because hospital food is enough",
+    "Ignore the diet order completely",
+    "Support it and arrange it with the dietitian",
+    "Explain to the client that the tradition has no health value in hospital"
+   ],
+   "optionRationales": [
+    "Incorrect. This ignores the client's values.",
+    "Incorrect. Safety still matters.",
+    "Correct. Care includes safe cultural practices.",
+    "Incorrect. This is disrespectful."
+   ],
+   "key": 2,
+   "rationale": "Ask, respect and fit practices into the plan safely.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cul-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "How should the nurse learn what a client's culture means for their care?",
+   "options": [
+    "Assume it from the client's appearance",
+    "Rely on what another client from the same country wants",
+    "Skip the question to avoid offence",
+    "Ask the client about their own beliefs and preferences"
+   ],
+   "optionRationales": [
+    "Incorrect. This stereotypes.",
+    "Incorrect. People differ.",
+    "Incorrect. Respectful questions are welcome.",
+    "Correct. Each person is different."
+   ],
+   "key": 3,
+   "rationale": "Use self-reported culture, not assumptions.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cul-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--cultural-awareness-cultural-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--cultural-awareness-cultural-influences-on-health--p04"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After using an interpreter, what should the nurse record?",
+   "options": [
+    "Only that the client was quiet",
+    "That an interpreter was used, how, and that needs were understood",
+    "Nothing, because interpreting is not care",
+    "The interpreter's private opinions"
+   ],
+   "optionRationales": [
+    "Incorrect. This says nothing about language.",
+    "Correct. This shows how language needs were met.",
+    "Incorrect. It is part of care.",
+    "Incorrect. These do not belong in the record."
+   ],
+   "key": 1,
+   "rationale": "Document language needs and how they were met.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-abu-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A child has injuries in several stages of healing and the story does not fit them. What should the nurse do?",
+   "options": [
+    "Keep the child safe and report the concern as the law requires",
+    "Accuse the parent loudly at once",
+    "Wait for proof before telling anyone",
+    "Ask the child to tell the whole story again and to promise to keep this talk a secret"
+   ],
+   "optionRationales": [
+    "Correct. Suspected abuse must be reported.",
+    "Incorrect. This may endanger the child.",
+    "Incorrect. Reporting is based on reasonable suspicion.",
+    "Incorrect. Secrecy cannot be promised."
+   ],
+   "key": 0,
+   "rationale": "Report suspicion, document facts and do not investigate alone.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-abu-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client discloses that their partner hurts them and they are afraid to go home. What should the nurse say?",
+   "options": [
+    "'Why do you not simply leave?'",
+    "'You do not deserve this. Let us talk about how to keep you safe.'",
+    "'Are you quite sure that you are not making this sound worse than it really was at home?'",
+    "'I will tell your partner to stop.'"
+   ],
+   "optionRationales": [
+    "Incorrect. This blames and ignores danger.",
+    "Correct. This supports and moves to safety.",
+    "Incorrect. Doubt silences the client.",
+    "Incorrect. This could increase danger."
+   ],
+   "key": 1,
+   "rationale": "Believe, support, plan safety and share resources.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-abu-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--abuse-or-neglect",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--abuse-or-neglect--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which may be risk factors for elder abuse or neglect? Select all that apply.",
+   "options": [
+    "The older person has many regular visitors who check in",
+    "Caregiving is shared with regular breaks",
+    "A caregiver under heavy strain",
+    "The older person is cut off from others",
+    "The older person depends on others for daily care"
+   ],
+   "optionRationales": [
+    "Incorrect. This is protective.",
+    "Incorrect. This lowers strain.",
+    "Correct. Strain raises risk.",
+    "Correct. Isolation hides abuse.",
+    "Correct. Dependence increases vulnerability."
+   ],
+   "key": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "Know the risks and screen in private.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cop-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client faces a long recovery. What should the nurse assess first about coping?",
+   "options": [
+    "Which television channels they prefer",
+    "How tall the client is",
+    "Whether the client tends to agree with what every nurse and doctor tells them",
+    "Who and what the client relies on for support"
+   ],
+   "optionRationales": [
+    "Incorrect. This says little.",
+    "Incorrect. Irrelevant.",
+    "Incorrect. Agreement is not coping.",
+    "Correct. Support shapes coping."
+   ],
+   "key": 3,
+   "rationale": "Identify support and past ways of coping.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cop-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p06"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with hair loss from treatment will not let visitors in. What is the best response?",
+   "options": [
+    "Invite them to talk about it and offer options such as head coverings",
+    "Say that hair usually grows back after treatment, so it really does not matter much for now",
+    "Bring visitors in without asking",
+    "Avoid looking at the client"
+   ],
+   "optionRationales": [
+    "Correct. This accepts feelings and gives choice.",
+    "Incorrect. This dismisses the loss.",
+    "Incorrect. This ignores their wishes.",
+    "Incorrect. Avoidance suggests shame."
+   ],
+   "key": 0,
+   "rationale": "Support adjustment to a changed body image.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cop-03",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--coping-mechanisms",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--coping-mechanisms--p07"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which shows a client is using a coping method in a helpful way?",
+   "options": [
+    "They refuse all talk about the illness for good",
+    "They use alcohol each night to forget",
+    "They use humour and then discuss their plan",
+    "They blame staff for the diagnosis"
+   ],
+   "optionRationales": [
+    "Incorrect. This blocks care.",
+    "Incorrect. This adds harm.",
+    "Correct. This eases tension while facing the issue.",
+    "Incorrect. This strains support."
+   ],
+   "key": 2,
+   "rationale": "Helpful coping lowers distress and still allows action.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-fam-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--family-dynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--family-dynamics--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A family member who is also the main caregiver seems short-tempered and exhausted. What should the nurse explore?",
+   "options": [
+    "Whether the caregiver is simply a rude person",
+    "Only the client's medicine list",
+    "The caregiver's opinion of the hospital car park",
+    "Stressors and what help the caregiver has"
+   ],
+   "optionRationales": [
+    "Incorrect. Labelling stops assessment.",
+    "Incorrect. The family's needs matter too.",
+    "Incorrect. Not relevant.",
+    "Correct. Strain affects the whole family."
+   ],
+   "key": 3,
+   "rationale": "Assess the family's load and offer support.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-fam-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--family-dynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--family-dynamics--p03"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A parent says they shout and hit when their child misbehaves. What is the best response?",
+   "options": [
+    "Agree that hitting teaches respect",
+    "Explore the stress and teach calm, safe ways to set limits, and report if a child is at risk",
+    "Say that discipline is a private family matter and move on to the next part of the assessment without comment",
+    "Tell the parent they are a bad parent"
+   ],
+   "optionRationales": [
+    "Incorrect. Hitting can harm children.",
+    "Correct. Safety and skills both matter.",
+    "Incorrect. A child may be at risk.",
+    "Incorrect. Shame stops them seeking help."
+   ],
+   "key": 1,
+   "rationale": "Assess discipline, teach alternatives and protect the child.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sen-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--sensory-perceptual-alterations--p03",
+    "psychosocial-integrity--sensory-perceptual-alterations--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client says insects are crawling on the walls, but none are there. What is the best reply?",
+   "options": [
+    "'Yes, I will get rid of them for you.'",
+    "'There is nothing there, so stop it.'",
+    "'I do not see them, but I can see you are frightened. I will stay with you.'",
+    "'Point to them so we can count them.'"
+   ],
+   "optionRationales": [
+    "Incorrect. Agreeing strengthens the false perception.",
+    "Incorrect. This argues and frightens.",
+    "Correct. This is honest and supportive.",
+    "Incorrect. This feeds the hallucination."
+   ],
+   "key": 2,
+   "rationale": "State reality gently, respond to the feeling and check for a cause.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sen-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--sensory-perceptual-alterations--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with hallucinations becomes worse in the evening. What information is most useful to record?",
+   "options": [
+    "When and where it happens and what is going on around them",
+    "Only that the client was strange",
+    "The nurse's own guess about what may have happened in the client's past life",
+    "Nothing, if it has passed"
+   ],
+   "optionRationales": [
+    "Correct. Patterns show triggers.",
+    "Incorrect. This is vague.",
+    "Incorrect. Guesses mislead.",
+    "Incorrect. Patterns are lost."
+   ],
+   "key": 0,
+   "rationale": "Record time, place and stimuli.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-rel-01",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client asks to pray before surgery. What should the nurse do?",
+   "options": [
+    "Say there is no time for that",
+    "Offer to say the nurse's own prayers with them as the only choice on the ward",
+    "Tell them medicine matters more than faith",
+    "Give privacy and time, and arrange spiritual support if wanted"
+   ],
+   "optionRationales": [
+    "Incorrect. A brief time can usually be made.",
+    "Incorrect. The client's practice leads.",
+    "Incorrect. This is dismissive.",
+    "Correct. This meets a spiritual need."
+   ],
+   "key": 3,
+   "rationale": "Support the client's own beliefs.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-rel-02",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--religious-and-spiritual-influences-on-health",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--religious-and-spiritual-influences-on-health--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "culture-spirituality",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client says, 'This illness must be a punishment.' What is the best response?",
+   "options": [
+    "'That sounds very heavy. Would you like to talk about it?'",
+    "'Do not be silly, germs do not punish anyone, so there is nothing to think about.'",
+    "'Yes, perhaps you should reflect on that.'",
+    "'Let us focus on your temperature.'"
+   ],
+   "optionRationales": [
+    "Correct. This opens space for the spiritual distress.",
+    "Incorrect. This dismisses a deep belief.",
+    "Incorrect. This adds guilt.",
+    "Incorrect. This avoids the concern."
+   ],
+   "key": 0,
+   "rationale": "Listen for spiritual distress and offer support such as spiritual care staff.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-tc-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--therapeutic-communication",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--therapeutic-communication--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A client shares a worry. Sort each reply the nurse could give.",
+   "mode": "sort",
+   "bins": [
+    "Therapeutic",
+    "Not therapeutic"
+   ],
+   "items": [
+    {
+     "text": "'Everything happens for a reason.'",
+     "key": 1,
+     "why": "A cliché closes the talk."
+    },
+    {
+     "text": "'You should not feel that way.'",
+     "key": 1,
+     "why": "It rejects the feeling."
+    },
+    {
+     "text": "'You seem upset. What is on your mind?'",
+     "key": 0,
+     "why": "It observes and invites."
+    },
+    {
+     "text": "'I am here and I have time to listen.'",
+     "key": 0,
+     "why": "It offers presence."
+    }
+   ],
+   "rationale": "Invite, reflect and stay. Avoid clichés and judgement.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-sub-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder--p02"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "A client took a prescribed opioid and other pills. Select the findings that suggest toxicity.",
+   "segments": [
+    {
+     "text": "The client came in with a relative. "
+    },
+    {
+     "text": "Breathing is slow and shallow.",
+     "key": true,
+     "why": "Opioid toxicity depresses breathing."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Pupils are very small.",
+     "key": true,
+     "why": "A typical opioid sign."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client says they had toast.",
+     "key": false,
+     "why": "Not a sign of toxicity."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "It is very hard to wake them.",
+     "key": true,
+     "why": "Deep sedation is dangerous."
+    }
+   ],
+   "rationale": "Support breathing and give the reversal medicine as ordered.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-cri-05",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--crisis-intervention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--crisis-intervention--p01",
+    "psychosocial-integrity--crisis-intervention--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the steps of helping a person in crisis in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Agree a short plan and who will help next",
+     "why": "This supports recovery."
+    },
+    {
+     "text": "Build contact by listening calmly",
+     "why": "Trust allows work."
+    },
+    {
+     "text": "Find the main problem together",
+     "why": "Focus reduces overwhelm."
+    },
+    {
+     "text": "Make the setting safe",
+     "why": "Safety comes before talking."
+    }
+   ],
+   "key": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "rationale": "Make it safe, make contact, find the focus, then plan.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-beh-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--behavioral-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--behavioral-interventions--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each observation, select the part of the assessment it belongs to.",
+   "cols": [
+    "Appearance",
+    "Mood",
+    "Movement"
+   ],
+   "rows": [
+    {
+     "text": "Clothes are unwashed and hair is matted",
+     "key": 0,
+     "why": "This describes appearance."
+    },
+    {
+     "text": "Paces the corridor and cannot sit still",
+     "key": 2,
+     "why": "This is psychomotor behaviour."
+    },
+    {
+     "text": "Says they feel flat and empty",
+     "key": 1,
+     "why": "This is the client's mood."
+    }
+   ],
+   "rationale": "Describe what you see and hear, without labels.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-psy-mhc-04",
+   "categoryId": "psychosocial-integrity",
+   "topicId": "psychosocial-integrity--mental-health-concepts",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "psychosocial-integrity--mental-health-concepts--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client has had very little sleep, talks very fast and is spending money freely.",
+   "template": "These changes suggest {1}, and the nurse's first concern is {2}.",
+   "blanks": [
+    {
+     "options": [
+      "a hearing problem",
+      "an elevated mood episode",
+      "normal tiredness"
+     ],
+     "key": 1,
+     "why": "Little need for sleep, fast speech and risky spending fit an elevated mood."
+    },
+    {
+     "options": [
+      "safety and basic needs such as rest and food",
+      "teaching a long new skill",
+      "choosing visiting hours"
+     ],
+     "key": 0,
+     "why": "Protect the person from harm and exhaustion first."
+    }
+   ],
+   "rationale": "Recognise the pattern and protect the client.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
- ]
+ ],
+ "minFirstPoints": {
+  "psychosocial-integrity--abuse-or-neglect": 4,
+  "psychosocial-integrity--behavioral-interventions": 4,
+  "psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder": 5,
+  "psychosocial-integrity--coping-mechanisms": 4,
+  "psychosocial-integrity--crisis-intervention": 3,
+  "psychosocial-integrity--cultural-awareness-cultural-influences-on-health": 3,
+  "psychosocial-integrity--end-of-life-care": 3,
+  "psychosocial-integrity--family-dynamics": 3,
+  "psychosocial-integrity--grief-and-loss": 4,
+  "psychosocial-integrity--mental-health-concepts": 8,
+  "psychosocial-integrity--religious-and-spiritual-influences-on-health": 3,
+  "psychosocial-integrity--sensory-perceptual-alterations": 3,
+  "psychosocial-integrity--stress-management": 3,
+  "psychosocial-integrity--therapeutic-communication": 5
+ }
 }

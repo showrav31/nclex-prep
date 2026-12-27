@@ -8666,6 +8666,5507 @@
    "group": "Adult",
    "setting": "Medical unit",
    "summary": "A man on a heparin infusion for a pulmonary embolism has a nosebleed and bruises. The pump rate looks wrong. Follow his care and the safety response."
+  },
+  {
+   "id": "cs2-discharge-stroke",
+   "title": "Planning a safe discharge after a stroke",
+   "client": "Mr. D.",
+   "group": "Older adult",
+   "setting": "Medical unit, preparing for discharge",
+   "summary": "An older man is getting ready to go home after a stroke. He lives with his wife, who is worried about managing.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-discharge-stroke-n1",
+       "from": 1,
+       "title": "Admission to discharge planning",
+       "text": "Weakness of the left arm and leg is slowly improving. He walks with a walker and one person nearby. He coughs sometimes when drinking thin fluids. His wife says, 'I am not sure I can manage him at home.' He wants to go home."
+      },
+      {
+       "id": "cs2-discharge-stroke-n2",
+       "from": 2,
+       "title": "Afternoon",
+       "text": "He could not get on and off the toilet without help. His wife says the bathroom is up a flight of stairs and the hall is narrow."
+      },
+      {
+       "id": "cs2-discharge-stroke-n4",
+       "from": 4,
+       "title": "Team meeting",
+       "text": "The physiotherapist, occupational therapist, speech-language pathologist, social worker and provider met. His wife says she sleeps badly and has no one to take over."
+      },
+      {
+       "id": "cs2-discharge-stroke-n5",
+       "from": 5,
+       "title": "Next morning",
+       "text": "Equipment and a home care visit are being arranged. He asks, 'Will I be able to manage my pills?'"
+      },
+      {
+       "id": "cs2-discharge-stroke-n6",
+       "from": 6,
+       "title": "Day of discharge",
+       "text": "He uses the walker correctly. His wife shows how to thicken his drinks and names the warning signs of another stroke. The home care nurse is booked and respite is arranged."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-discharge-stroke-v1",
+       "from": 1,
+       "cells": [
+        "On the unit",
+        "Regular, normal",
+        "Slightly high for him",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-discharge-stroke-v3",
+       "from": 3,
+       "cells": [
+        "Later that day",
+        "Regular, normal",
+        "Near his usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-discharge-stroke-l1",
+       "from": 1,
+       "title": "Routine blood tests",
+       "text": "The provider has reviewed them. Nothing needs action today."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-discharge-stroke-o1",
+       "from": 1,
+       "title": "Current orders",
+       "text": "Soft diet with thickened fluids. Walking with a walker and help. Blood pressure medicine and a blood thinner as prescribed. Referral to the rehabilitation team."
+      },
+      {
+       "id": "cs2-discharge-stroke-o5",
+       "from": 5,
+       "title": "Discharge orders",
+       "text": "Home care nursing visit. Walker and bathroom equipment. Outpatient rehabilitation. Follow-up with the family provider."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-discharge-stroke-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Stroke on this admission. Long-standing high blood pressure. Lives with his wife in a house with stairs. No known allergies."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-discharge-stroke-01",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--case-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--case-management--p02",
+      "management-of-care--case-management--p01"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "The nurse starts discharge planning. Select the findings that show a need to plan extra support.",
+     "caseStudy": {
+      "id": "cs2-discharge-stroke",
+      "step": 1
+     },
+     "uses": [
+      "cs2-discharge-stroke-n1",
+      "cs2-discharge-stroke-h1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "he wants to go home",
+       "key": false,
+       "why": "This is his goal. It guides the plan but is not itself a need for extra support."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "his wife says she is not sure she can manage",
+       "key": true,
+       "why": "Relevant. Caregiver strain affects whether the plan will work."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he has no known allergies",
+       "key": false,
+       "why": "This is important to record but does not call for extra support."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he walks with a walker and one person nearby",
+       "key": true,
+       "why": "Relevant. He needs help and equipment to move safely at home."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he coughs sometimes when drinking thin fluids",
+       "key": true,
+       "why": "Relevant. This is a swallowing risk that must be managed at home."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Discharge planning begins early by finding what the client cannot yet do and who can help.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-discharge-stroke-02",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--case-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--case-management--p04",
+      "management-of-care--case-management--p02"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each finding, select the main need it points to.",
+     "caseStudy": {
+      "id": "cs2-discharge-stroke",
+      "step": 2
+     },
+     "uses": [
+      "cs2-discharge-stroke-n1",
+      "cs2-discharge-stroke-n2",
+      "cs2-discharge-stroke-h1"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Home equipment",
+      "Swallowing support",
+      "Caregiver support"
+     ],
+     "rows": [
+      {
+       "text": "He needs a walker to move",
+       "key": 0,
+       "why": "A walker and clear paths are needed at home."
+      },
+      {
+       "text": "The bathroom is up a flight of stairs and he cannot use the toilet alone",
+       "key": 0,
+       "why": "A commode or other equipment is needed where he spends the day."
+      },
+      {
+       "text": "He coughs when drinking thin fluids",
+       "key": 1,
+       "why": "He needs swallowing assessment and safe fluid texture."
+      },
+      {
+       "text": "His wife says she cannot manage",
+       "key": 2,
+       "why": "She needs teaching, help and breaks."
+      }
+     ],
+     "rationale": "Match each need to the service or item that meets it.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-discharge-stroke-03",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--establishing-priorities",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--establishing-priorities--p01",
+      "management-of-care--establishing-priorities--p02"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "Which problem should the nurse address first in the discharge plan?",
+     "caseStudy": {
+      "id": "cs2-discharge-stroke",
+      "step": 3
+     },
+     "uses": [
+      "cs2-discharge-stroke-n1",
+      "cs2-discharge-stroke-n2"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "The risk of choking when he drinks",
+      "The colour of the walker he would like",
+      "The date of his next dental visit",
+      "The wish to watch his usual television show"
+     ],
+     "optionRationales": [
+      "Correct. A swallowing problem threatens the airway, so it comes before comfort and convenience.",
+      "Incorrect. His preference matters but does not affect safety.",
+      "Incorrect. This can be planned after the safety problems are solved.",
+      "Incorrect. This is comfort, not a safety priority."
+     ],
+     "key": 0,
+     "rationale": "Airway and safety problems are addressed before other needs.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-discharge-stroke-04",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--collaboration-with-multidisciplinary-team",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--collaboration-with-multidisciplinary-team--p04",
+      "management-of-care--collaboration-with-multidisciplinary-team--p01"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions should be part of the plan? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-discharge-stroke",
+      "step": 4
+     },
+     "uses": [
+      "cs2-discharge-stroke-n1",
+      "cs2-discharge-stroke-n2",
+      "cs2-discharge-stroke-n4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Ask the occupational therapist about bathroom and daily-living aids",
+      "Talk with the social worker about respite for his wife",
+      "Tell his wife that looking after him is simply her job",
+      "Send him home today and arrange services after he arrives",
+      "Ask the speech-language pathologist to review his swallowing"
+     ],
+     "optionRationales": [
+      "Correct. This supports independence at home.",
+      "Correct. Respite gives the caregiver a break.",
+      "Incorrect. This ignores her strain and endangers both of them.",
+      "Incorrect. Services and equipment must be in place first.",
+      "Correct. This team member sets safe food and fluid textures."
+     ],
+     "key": [
+      0,
+      1,
+      4
+     ],
+     "rationale": "A safe discharge uses the whole team and supports the caregiver.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-discharge-stroke-05",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--continuity-of-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--continuity-of-care--p04"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put the steps for the day of discharge in a safe order.",
+     "caseStudy": {
+      "id": "cs2-discharge-stroke",
+      "step": 5
+     },
+     "uses": [
+      "cs2-discharge-stroke-n4",
+      "cs2-discharge-stroke-o1",
+      "cs2-discharge-stroke-o5"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Send the summary to the home care team and record the discharge",
+       "why": "The next team needs the information."
+      },
+      {
+       "text": "Review medicines with the client and his wife",
+       "why": "They need to know what to take and why."
+      },
+      {
+       "text": "Have them teach back the warning signs and the fluid plan",
+       "why": "This shows what still needs teaching."
+      },
+      {
+       "text": "Check the discharge orders and that equipment and home care are confirmed",
+       "why": "Nothing else is safe if services are not in place."
+      }
+     ],
+     "key": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "rationale": "Confirm, teach, check understanding, then hand over.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-discharge-stroke-06",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--continuity-of-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--continuity-of-care--p05"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each finding on the day of discharge, select whether it shows the plan is ready.",
+     "caseStudy": {
+      "id": "cs2-discharge-stroke",
+      "step": 6
+     },
+     "uses": [
+      "cs2-discharge-stroke-n5",
+      "cs2-discharge-stroke-n6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Shows readiness",
+      "Needs more work"
+     ],
+     "rows": [
+      {
+       "text": "A home care visit and respite are booked",
+       "key": 0,
+       "why": "Follow-up support is in place."
+      },
+      {
+       "text": "He is still unsure how to take his pills",
+       "key": 1,
+       "why": "Medicine teaching is not yet complete."
+      },
+      {
+       "text": "His wife shows how to thicken drinks",
+       "key": 0,
+       "why": "She can manage the swallowing plan."
+      },
+      {
+       "text": "He uses the walker correctly",
+       "key": 0,
+       "why": "He can move as safely as planned."
+      }
+     ],
+     "rationale": "Evaluate by watching skills and checking what is still unclear.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-consent-interpreter",
+   "title": "Consent, language and a change of mind",
+   "client": "Mrs. A.",
+   "group": "Adult",
+   "setting": "Surgical unit, the day before an operation",
+   "summary": "A woman who speaks little English is due for surgery. The nurse must protect her right to understand and decide.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-consent-interpreter-n1",
+       "from": 1,
+       "title": "Admission",
+       "text": "Mrs. A. speaks little English. Her adult son answers for her. She nods often and smiles. A consent form is on the chart, not yet signed. She looks worried."
+      },
+      {
+       "id": "cs2-consent-interpreter-n2",
+       "from": 2,
+       "title": "Later",
+       "text": "With a phone interpreter she says she thought the operation was only a small test."
+      },
+      {
+       "id": "cs2-consent-interpreter-n3",
+       "from": 3,
+       "title": "Before the surgeon arrives",
+       "text": "Her son says, 'Do not tell her the risks, she will be frightened. I will sign.'"
+      },
+      {
+       "id": "cs2-consent-interpreter-n5",
+       "from": 5,
+       "title": "After the surgeon's visit",
+       "text": "The surgeon explained the operation with the interpreter. Mrs. A. says she wants one more night to think."
+      },
+      {
+       "id": "cs2-consent-interpreter-n6",
+       "from": 6,
+       "title": "Next morning",
+       "text": "She describes the operation, its main risks and her other choices in her own words, and signs. She asks for her son to stay with her."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-consent-interpreter-v1",
+       "from": 1,
+       "cells": [
+        "On admission",
+        "Regular, normal",
+        "Near her usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-consent-interpreter-v4",
+       "from": 4,
+       "cells": [
+        "Before the visit",
+        "Slightly fast",
+        "Near her usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-consent-interpreter-l1",
+       "from": 1,
+       "title": "Pre-operative tests",
+       "text": "Results are on the chart for the surgical team to review."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-consent-interpreter-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Prepare for surgery tomorrow. Consent to be obtained by the surgeon."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-consent-interpreter-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Gallbladder disease. No previous operations. No known allergies. Prefers to speak her first language."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-consent-interpreter-01",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--informed-consent",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--informed-consent--p02",
+      "management-of-care--informed-consent--p05"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 2,
+     "stem": "Select the findings that mean consent cannot safely go ahead yet.",
+     "caseStudy": {
+      "id": "cs2-consent-interpreter",
+      "step": 1
+     },
+     "uses": [
+      "cs2-consent-interpreter-n1",
+      "cs2-consent-interpreter-h1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "she nods often and smiles",
+       "key": true,
+       "why": "Relevant. Nodding can hide that she does not understand."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she has not had an operation before",
+       "key": false,
+       "why": "This is background and does not block consent by itself."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she has no known allergies",
+       "key": false,
+       "why": "This matters for safety but not for consent."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "her son answers for her",
+       "key": true,
+       "why": "Relevant. Her own understanding and wishes are not being heard."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she speaks little English",
+       "key": true,
+       "why": "Relevant. She may not understand the explanation."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Consent needs understanding through a language the client can follow.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-consent-interpreter-02",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--informed-consent",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--informed-consent--p02",
+      "management-of-care--informed-consent--p03"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each action, select whether it supports informed consent.",
+     "caseStudy": {
+      "id": "cs2-consent-interpreter",
+      "step": 2
+     },
+     "uses": [
+      "cs2-consent-interpreter-n1",
+      "cs2-consent-interpreter-n2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Supports it",
+      "Does not support it"
+     ],
+     "rows": [
+      {
+       "text": "Asking her son to translate the risks",
+       "key": 1,
+       "why": "Family members may filter information and lose privacy."
+      },
+      {
+       "text": "Using a trained interpreter for the surgeon's explanation",
+       "key": 0,
+       "why": "She can ask and understand in her own language."
+      },
+      {
+       "text": "Taking her nod as agreement",
+       "key": 1,
+       "why": "A nod is not proof of understanding."
+      },
+      {
+       "text": "Giving written information in her language when possible",
+       "key": 0,
+       "why": "She can read it again later."
+      }
+     ],
+     "rationale": "Trained interpreters and translated material protect understanding.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-consent-interpreter-03",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--ethical-practice",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--ethical-practice--p01",
+      "management-of-care--ethical-practice--p03"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "Her son asks the nurse not to tell her the risks. Which response is best?",
+     "caseStudy": {
+      "id": "cs2-consent-interpreter",
+      "step": 3
+     },
+     "uses": [
+      "cs2-consent-interpreter-n2",
+      "cs2-consent-interpreter-n3"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Agree with the son, because close family members usually know best what a relative can cope with",
+      "Explain that she has the right to know and ask her how much she wants to hear",
+      "Let the son sign the form so that surgery is not delayed",
+      "Tell the son that he must leave the hospital now"
+     ],
+     "optionRationales": [
+      "Incorrect. A capable adult decides what she hears and signs.",
+      "Correct. This respects her choice and the family's concern.",
+      "Incorrect. He cannot consent for a capable adult.",
+      "Incorrect. This is unnecessary and damages trust."
+     ],
+     "key": 1,
+     "rationale": "Respect the client's own right to information while listening to the family.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-consent-interpreter-04",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--advocacy",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--advocacy--p01",
+      "management-of-care--advocacy--p04"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions show the nurse acting as her advocate? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-consent-interpreter",
+      "step": 4
+     },
+     "uses": [
+      "cs2-consent-interpreter-n2",
+      "cs2-consent-interpreter-n3"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Ask her to sign quickly to keep the operating list on time",
+      "Record that she consented because her son agreed",
+      "Arrange an interpreter before anyone asks her to sign",
+      "Tell the surgeon she believed it was only a small test",
+      "Ask her privately what she wants"
+     ],
+     "optionRationales": [
+      "Incorrect. Schedules never override consent.",
+      "Incorrect. This is false and unlawful.",
+      "Correct. This lets her voice be heard.",
+      "Correct. The surgeon needs to correct the misunderstanding.",
+      "Correct. She may speak more freely without family present."
+     ],
+     "key": [
+      2,
+      3,
+      4
+     ],
+     "rationale": "Advocacy means making sure the client understands and chooses.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-consent-interpreter-05",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--client-rights",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--client-rights--p01",
+      "management-of-care--client-rights--p02"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put these actions in order after she says she wants more time.",
+     "caseStudy": {
+      "id": "cs2-consent-interpreter",
+      "step": 5
+     },
+     "uses": [
+      "cs2-consent-interpreter-n5",
+      "cs2-consent-interpreter-o1"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Record what was said and what happens next",
+       "why": "Clear records keep everyone informed."
+      },
+      {
+       "text": "Accept her wish and reassure her that she may take time",
+       "why": "Her choice comes first."
+      },
+      {
+       "text": "Offer the interpreter again for any new questions",
+       "why": "Understanding is checked before the decision."
+      },
+      {
+       "text": "Tell the surgeon that she has not yet consented",
+       "why": "The team must know before the plan goes on."
+      }
+     ],
+     "key": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "rationale": "Respect the decision, inform the team, support understanding, record.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-consent-interpreter-06",
+     "categoryId": "management-of-care",
+     "topicId": "management-of-care--informed-consent",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "management-of-care--informed-consent--p05",
+      "management-of-care--informed-consent--p03"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each finding the next morning, select whether it shows informed consent.",
+     "caseStudy": {
+      "id": "cs2-consent-interpreter",
+      "step": 6
+     },
+     "uses": [
+      "cs2-consent-interpreter-n6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Shows informed consent",
+      "Does not show it"
+     ],
+     "rows": [
+      {
+       "text": "The form is signed only because the son asked",
+       "key": 1,
+       "why": "Consent must be her own and free."
+      },
+      {
+       "text": "She signs after having her questions answered",
+       "key": 0,
+       "why": "This is voluntary and informed."
+      },
+      {
+       "text": "She names other choices",
+       "key": 0,
+       "why": "She knows she could choose differently."
+      },
+      {
+       "text": "She describes the operation and main risks in her own words",
+       "key": 0,
+       "why": "Teach-back shows understanding."
+      }
+     ],
+     "rationale": "Informed consent is understanding plus a free choice.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-cdiff-isolation",
+   "title": "Diarrhea that spreads",
+   "client": "Mr. T.",
+   "group": "Older adult",
+   "setting": "Medical ward, shared room",
+   "summary": "An older man on antibiotics develops frequent watery stool. The nurse must protect him and others.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-cdiff-isolation-n1",
+       "from": 1,
+       "title": "Morning",
+       "text": "Watery stool several times since last night. Cramping belly pain. He has been taking antibiotics for a chest infection. He shares a room with another client."
+      },
+      {
+       "id": "cs2-cdiff-isolation-n2",
+       "from": 2,
+       "title": "Late morning",
+       "text": "A care provider was seen using alcohol hand rub after helping him and then going to the next bed without changing the gown."
+      },
+      {
+       "id": "cs2-cdiff-isolation-n3",
+       "from": 3,
+       "title": "Midday",
+       "text": "Stool has a strong smell. He feels weak and dizzy when standing. His mouth is dry."
+      },
+      {
+       "id": "cs2-cdiff-isolation-n5",
+       "from": 5,
+       "title": "Evening",
+       "text": "He has been moved to a single room. The test for the germ is positive."
+      },
+      {
+       "id": "cs2-cdiff-isolation-n6",
+       "from": 6,
+       "title": "Two days later",
+       "text": "Stools are fewer and formed. He drinks well and stands without dizziness. No new cases on the ward."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-cdiff-isolation-v1",
+       "from": 1,
+       "cells": [
+        "Morning",
+        "Slightly fast",
+        "A little low for him",
+        "Easy",
+        "Normal on room air",
+        "Low fever"
+       ]
+      },
+      {
+       "id": "cs2-cdiff-isolation-v4",
+       "from": 4,
+       "cells": [
+        "Midday",
+        "Fast",
+        "Lower when standing",
+        "Easy",
+        "Normal on room air",
+        "Low fever"
+       ]
+      },
+      {
+       "id": "cs2-cdiff-isolation-v6",
+       "from": 6,
+       "cells": [
+        "Two days later",
+        "Normal",
+        "Back to his usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-cdiff-isolation-l2",
+       "from": 2,
+       "title": "Stool sample",
+       "text": "Sent to check for a germ that can follow antibiotic use."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-cdiff-isolation-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Antibiotic for chest infection. Fluids by mouth."
+      },
+      {
+       "id": "cs2-cdiff-isolation-o5",
+       "from": 5,
+       "title": "New orders",
+       "text": "Stop the antibiotic if safe, start treatment for the gut infection, give IV fluids and keep him on contact precautions."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-cdiff-isolation-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Chest infection, admitted recently. Lives alone. No known allergies."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-cdiff-isolation-01",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p01",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p02"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that should make the nurse suspect a spreading gut infection.",
+     "caseStudy": {
+      "id": "cs2-cdiff-isolation",
+      "step": 1
+     },
+     "uses": [
+      "cs2-cdiff-isolation-n1",
+      "cs2-cdiff-isolation-h1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "he has no known allergies",
+       "key": false,
+       "why": "This is not related to the diarrhea."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he lives alone",
+       "key": false,
+       "why": "This affects discharge planning, not the cause of diarrhea."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he has been taking antibiotics",
+       "key": true,
+       "why": "Relevant. Antibiotics can allow this germ to grow."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "watery stool several times since last night",
+       "key": true,
+       "why": "Relevant. Sudden frequent watery stool may be infectious."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "cramping belly pain",
+       "key": true,
+       "why": "Relevant. This often goes with the infection."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Diarrhea after antibiotics should raise concern and precautions straight away.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cdiff-isolation-02",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p08",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each thing the nurse sees, select whether it breaks infection control.",
+     "caseStudy": {
+      "id": "cs2-cdiff-isolation",
+      "step": 2
+     },
+     "uses": [
+      "cs2-cdiff-isolation-n2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Breaks precautions",
+      "Correct"
+     ],
+     "rows": [
+      {
+       "text": "Going to the next bed in the same gown",
+       "key": 0,
+       "why": "The gown carries germs to another client."
+      },
+      {
+       "text": "Using only alcohol hand rub after his care",
+       "key": 0,
+       "why": "This germ's spores need washing with soap and water."
+      },
+      {
+       "text": "Cleaning shared equipment before use on another client",
+       "key": 1,
+       "why": "This stops spread."
+      },
+      {
+       "text": "Washing hands with soap and water after removing gloves",
+       "key": 1,
+       "why": "This is correct."
+      }
+     ],
+     "rationale": "Contact precautions plus soap and water hand washing stop spore spread.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cdiff-isolation-03",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p02"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "Watery stool keeps coming and he is weak. What should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-cdiff-isolation",
+      "step": 3
+     },
+     "uses": [
+      "cs2-cdiff-isolation-n1",
+      "cs2-cdiff-isolation-n3",
+      "cs2-cdiff-isolation-v1"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Carry on with standard care and wait for the stool result before doing anything at all differently",
+      "Give a medicine to stop the diarrhea and carry on",
+      "Start contact precautions, ask for a single room and tell the provider",
+      "Ask the roommate to leave the hospital"
+     ],
+     "optionRationales": [
+      "Incorrect. Waiting lets the germ spread.",
+      "Incorrect. Stopping the gut can make this infection worse.",
+      "Correct. Precautions start on suspicion and protect others.",
+      "Incorrect. This is not the right action."
+     ],
+     "key": 2,
+     "rationale": "Protect others early and report.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cdiff-isolation-04",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03",
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p05"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which measures belong in his care? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-cdiff-isolation",
+      "step": 4
+     },
+     "uses": [
+      "cs2-cdiff-isolation-n2",
+      "cs2-cdiff-isolation-n3"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Soap and water hand washing after care",
+      "Sharing his commode with the roommate",
+      "Equipment kept for his use only when possible",
+      "A fitted respirator for every visit",
+      "Gown and gloves for every entry that involves contact"
+     ],
+     "optionRationales": [
+      "Correct. Washing removes spores.",
+      "Incorrect. This spreads the germ.",
+      "Correct. This avoids carrying germs.",
+      "Incorrect. This germ is spread by contact, not through the air.",
+      "Correct. This is contact precautions."
+     ],
+     "key": [
+      0,
+      2,
+      4
+     ],
+     "rationale": "Choose precautions by how the germ spreads.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cdiff-isolation-05",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "After helping him, put the steps for leaving the room in order.",
+     "caseStudy": {
+      "id": "cs2-cdiff-isolation",
+      "step": 5
+     },
+     "uses": [
+      "cs2-cdiff-isolation-n3",
+      "cs2-cdiff-isolation-n5"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Leave the room and close the door",
+       "why": "This keeps the area contained."
+      },
+      {
+       "text": "Remove gloves",
+       "why": "The most contaminated item goes first."
+      },
+      {
+       "text": "Wash hands with soap and water",
+       "why": "Spores are removed by washing."
+      },
+      {
+       "text": "Remove the gown, turning it inward",
+       "why": "This keeps the dirty side inside."
+      }
+     ],
+     "key": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "rationale": "Take off the dirty items first, then wash.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cdiff-isolation-06",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p08"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding two days later, select whether it shows improvement.",
+     "caseStudy": {
+      "id": "cs2-cdiff-isolation",
+      "step": 6
+     },
+     "uses": [
+      "cs2-cdiff-isolation-n6",
+      "cs2-cdiff-isolation-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Shows improvement",
+      "Does not show improvement"
+     ],
+     "rows": [
+      {
+       "text": "Stools are fewer and formed",
+       "key": 0,
+       "why": "The gut is settling."
+      },
+      {
+       "text": "He stands without dizziness",
+       "key": 0,
+       "why": "His fluid balance has improved."
+      },
+      {
+       "text": "He still has a low appetite for one meal",
+       "key": 1,
+       "why": "This does not show recovery by itself."
+      },
+      {
+       "text": "No new cases on the ward",
+       "key": 0,
+       "why": "Spread has been contained."
+      }
+     ],
+     "rationale": "Improvement is seen in the client and in the absence of spread.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-fall-confusion",
+   "title": "New confusion and a pulled line",
+   "client": "Mrs. G.",
+   "group": "Older adult",
+   "setting": "Medical unit at night",
+   "summary": "An older woman becomes confused at night, tries to climb out of bed and pulls at her IV line.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-fall-confusion-n1",
+       "from": 1,
+       "title": "Start of night shift",
+       "text": "Admitted with a urine infection. She was calm and oriented earlier. Now she does not know where she is, tries to climb out of bed and pulls at the IV line. Her glasses are on the windowsill."
+      },
+      {
+       "id": "cs2-fall-confusion-n2",
+       "from": 2,
+       "title": "Soon after",
+       "text": "She says she needs to get to her baby. She has not passed urine for many hours and the lower belly feels full."
+      },
+      {
+       "id": "cs2-fall-confusion-n4",
+       "from": 4,
+       "title": "Later",
+       "text": "After help to the toilet she passed a large amount of urine and settled a little. She still tries to get up."
+      },
+      {
+       "id": "cs2-fall-confusion-n5",
+       "from": 5,
+       "title": "Midnight",
+       "text": "Her daughter has arrived and sits with her."
+      },
+      {
+       "id": "cs2-fall-confusion-n6",
+       "from": 6,
+       "title": "Morning",
+       "text": "She sleeps some, then knows where she is. The IV line is intact. No falls."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-fall-confusion-v1",
+       "from": 1,
+       "cells": [
+        "Start of shift",
+        "Fast",
+        "Normal for her",
+        "Slightly fast",
+        "Normal on room air",
+        "Raised"
+       ]
+      },
+      {
+       "id": "cs2-fall-confusion-v3",
+       "from": 3,
+       "cells": [
+        "Later",
+        "Fast",
+        "Normal for her",
+        "Easy",
+        "Normal on room air",
+        "Raised"
+       ]
+      },
+      {
+       "id": "cs2-fall-confusion-v6",
+       "from": 6,
+       "cells": [
+        "Morning",
+        "Normal",
+        "Normal for her",
+        "Easy",
+        "Normal on room air",
+        "Near normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-fall-confusion-l1",
+       "from": 1,
+       "title": "Urine test",
+       "text": "Signs of infection. A culture has been sent."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-fall-confusion-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "IV fluids and an antibiotic. Walk with help. No restraint ordered."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-fall-confusion-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Mild memory trouble, lives with her daughter. Wears glasses and a hearing aid. Had one fall last year."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-fall-confusion-01",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--mental-health-concepts",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--mental-health-concepts--p01",
+      "psychosocial-integrity--mental-health-concepts--p05"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that suggest this confusion is new and needs a cause found.",
+     "caseStudy": {
+      "id": "cs2-fall-confusion",
+      "step": 1
+     },
+     "uses": [
+      "cs2-fall-confusion-n1",
+      "cs2-fall-confusion-h1",
+      "cs2-fall-confusion-v1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "she does not know where she is now",
+       "key": true,
+       "why": "Relevant. This is a new change in thinking."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "her temperature is raised",
+       "key": true,
+       "why": "Relevant. Infection is a common cause of delirium."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she wears glasses",
+       "key": false,
+       "why": "Glasses help, but wearing them does not explain the confusion."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she lives with her daughter",
+       "key": false,
+       "why": "This is background and does not explain the change."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she was calm and oriented earlier today",
+       "key": true,
+       "why": "Relevant. A sudden change suggests delirium."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Sudden confusion is delirium until another cause is shown.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-fall-confusion-02",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--accident-error-injury-prevention",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--accident-error-injury-prevention--p05",
+      "safety-infection-control--accident-error-injury-prevention--p04"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each factor, select whether it raises her risk of falling now.",
+     "caseStudy": {
+      "id": "cs2-fall-confusion",
+      "step": 2
+     },
+     "uses": [
+      "cs2-fall-confusion-n1",
+      "cs2-fall-confusion-n2",
+      "cs2-fall-confusion-h1"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Raises the risk",
+      "Does not raise it"
+     ],
+     "rows": [
+      {
+       "text": "Sudden confusion",
+       "key": 0,
+       "why": "She may try to get up without help."
+      },
+      {
+       "text": "Glasses out of reach",
+       "key": 0,
+       "why": "Poor vision adds to the risk."
+      },
+      {
+       "text": "A full bladder and urgency",
+       "key": 0,
+       "why": "She may rush to get to the toilet."
+      },
+      {
+       "text": "A daughter who visits",
+       "key": 1,
+       "why": "A familiar person usually helps."
+      }
+     ],
+     "rationale": "Find and remove every risk you can.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-fall-confusion-03",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--use-of-restraints-safety-devices",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--use-of-restraints-safety-devices--p01",
+      "safety-infection-control--use-of-restraints-safety-devices--p03"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "She keeps trying to get out of bed. What should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-fall-confusion",
+      "step": 3
+     },
+     "uses": [
+      "cs2-fall-confusion-n1",
+      "cs2-fall-confusion-n2"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Apply soft wrist restraints straight away so that she cannot pull the line or climb out of the bed",
+      "Leave her and go to get the next shift's opinion",
+      "Raise all side rails and close the door",
+      "Stay with her, check for pain and a full bladder and help her to the toilet"
+     ],
+     "optionRationales": [
+      "Incorrect. Restraints are a last resort and need an order.",
+      "Incorrect. She could fall while alone.",
+      "Incorrect. She may climb over them and fall further.",
+      "Correct. Meeting a basic need may settle the behaviour."
+     ],
+     "key": 3,
+     "rationale": "Look for the cause and try the least restrictive measure first.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-fall-confusion-04",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--accident-error-injury-prevention",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--accident-error-injury-prevention--p10",
+      "safety-infection-control--accident-error-injury-prevention--p02"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which measures help keep her safe without a restraint? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-fall-confusion",
+      "step": 4
+     },
+     "uses": [
+      "cs2-fall-confusion-n2",
+      "cs2-fall-confusion-n4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Tie her gown to the bed",
+      "Put her glasses and hearing aid on",
+      "Keep the bed low with brakes locked",
+      "Check her often and offer the toilet regularly",
+      "Turn off the call bell so she is not disturbed"
+     ],
+     "optionRationales": [
+      "Incorrect. This is a restraint and can harm.",
+      "Correct. Seeing and hearing reduce confusion.",
+      "Correct. This reduces harm from a fall.",
+      "Correct. This meets needs before she tries alone.",
+      "Incorrect. She must be able to call for help."
+     ],
+     "key": [
+      1,
+      2,
+      3
+     ],
+     "rationale": "Least restrictive measures and frequent checks are the first choice.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-fall-confusion-05",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--sensory-perceptual-alterations",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--sensory-perceptual-alterations--p03",
+      "psychosocial-integrity--sensory-perceptual-alterations--p04"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put these actions in order when she says she needs to find her baby.",
+     "caseStudy": {
+      "id": "cs2-fall-confusion",
+      "step": 5
+     },
+     "uses": [
+      "cs2-fall-confusion-n2",
+      "cs2-fall-confusion-n5"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Acknowledge her worry without arguing",
+       "why": "She feels heard."
+      },
+      {
+       "text": "Offer something familiar, such as her daughter's company",
+       "why": "Familiar people soothe."
+      },
+      {
+       "text": "Approach calmly from the front and say who you are",
+       "why": "This avoids startling her."
+      },
+      {
+       "text": "Gently tell her where she is and that she is safe",
+       "why": "This orients her without confrontation."
+      }
+     ],
+     "key": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "rationale": "Calm, honest, kind and familiar.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-fall-confusion-06",
+     "categoryId": "safety-infection-control",
+     "topicId": "safety-infection-control--accident-error-injury-prevention",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "safety-infection-control--accident-error-injury-prevention--p10"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding in the morning, select whether it shows the plan worked.",
+     "caseStudy": {
+      "id": "cs2-fall-confusion",
+      "step": 6
+     },
+     "uses": [
+      "cs2-fall-confusion-n6",
+      "cs2-fall-confusion-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Shows it worked",
+      "Does not show it"
+     ],
+     "rows": [
+      {
+       "text": "No falls overnight",
+       "key": 0,
+       "why": "Safety was kept."
+      },
+      {
+       "text": "She knows where she is",
+       "key": 0,
+       "why": "The delirium is improving."
+      },
+      {
+       "text": "The IV line is intact",
+       "key": 0,
+       "why": "The line was protected without restraint."
+      },
+      {
+       "text": "She is still pulling at the line every few minutes",
+       "key": 1,
+       "why": "This would mean the plan needs change."
+      }
+     ],
+     "rationale": "Judge the plan against safety and the client's thinking.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-postpartum-bleeding",
+   "title": "Heavy bleeding after birth",
+   "client": "Ms. K.",
+   "group": "Maternity",
+   "setting": "Birth unit, soon after delivery",
+   "summary": "A new mother begins to bleed heavily after giving birth.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-postpartum-bleeding-n1",
+       "from": 1,
+       "title": "Soon after birth",
+       "text": "Gave birth to a large baby after a long labour. The pad is soaked. The uterus feels soft and high. She says she feels a bit faint."
+      },
+      {
+       "id": "cs2-postpartum-bleeding-n2",
+       "from": 2,
+       "title": "A few minutes later",
+       "text": "The uterus firms with massage and then softens again. The bladder feels full above the pubic bone."
+      },
+      {
+       "id": "cs2-postpartum-bleeding-n3",
+       "from": 3,
+       "title": "Soon after",
+       "text": "She looks pale and sweaty."
+      },
+      {
+       "id": "cs2-postpartum-bleeding-n5",
+       "from": 5,
+       "title": "After treatment",
+       "text": "She passed urine. The prescriber ordered a medicine to contract the uterus and it has been given."
+      },
+      {
+       "id": "cs2-postpartum-bleeding-n6",
+       "from": 6,
+       "title": "Later",
+       "text": "The uterus stays firm at the level of the navel. Bleeding is light. She is warm and alert and holds the baby."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-postpartum-bleeding-v1",
+       "from": 1,
+       "cells": [
+        "Soon after birth",
+        "Fast",
+        "Near her usual",
+        "Slightly fast",
+        "Normal on room air",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-postpartum-bleeding-v3",
+       "from": 3,
+       "cells": [
+        "Later",
+        "Very fast",
+        "Falling",
+        "Fast",
+        "Slightly low",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-postpartum-bleeding-v6",
+       "from": 6,
+       "cells": [
+        "After treatment",
+        "Normal",
+        "Back to her usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-postpartum-bleeding-l3",
+       "from": 3,
+       "title": "Blood tests",
+       "text": "Sent urgently. Blood has been matched in case it is needed."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-postpartum-bleeding-o1",
+       "from": 1,
+       "title": "Standing orders",
+       "text": "Check the uterus and bleeding often. Call for heavy bleeding."
+      },
+      {
+       "id": "cs2-postpartum-bleeding-o4",
+       "from": 4,
+       "title": "Urgent orders",
+       "text": "IV fluids, a medicine to contract the uterus and repeat blood tests."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-postpartum-bleeding-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Several previous births. No known allergies. Labour lasted a long time."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-postpartum-bleeding-01",
+     "categoryId": "health-promotion",
+     "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p02"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that suggest a dangerous amount of bleeding.",
+     "caseStudy": {
+      "id": "cs2-postpartum-bleeding",
+      "step": 1
+     },
+     "uses": [
+      "cs2-postpartum-bleeding-n1",
+      "cs2-postpartum-bleeding-h1",
+      "cs2-postpartum-bleeding-v1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "she feels faint",
+       "key": true,
+       "why": "Relevant. This may mean falling blood volume."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the pad is soaked soon after birth",
+       "key": true,
+       "why": "Relevant. Heavy bleeding is a warning sign."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the uterus feels soft and high",
+       "key": true,
+       "why": "Relevant. A soft uterus cannot clamp the vessels."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she has no known allergies",
+       "key": false,
+       "why": "This does not show bleeding."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she has given birth several times before",
+       "key": false,
+       "why": "This is a risk factor but not itself a sign of current bleeding."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "A soft uterus with heavy bleeding needs action at once.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-postpartum-bleeding-02",
+     "categoryId": "health-promotion",
+     "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p02",
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p07"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each finding, select what it most likely contributes to.",
+     "caseStudy": {
+      "id": "cs2-postpartum-bleeding",
+      "step": 2
+     },
+     "uses": [
+      "cs2-postpartum-bleeding-n1",
+      "cs2-postpartum-bleeding-n2",
+      "cs2-postpartum-bleeding-h1"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Soft uterus that will not contract",
+      "Injury to the birth canal"
+     ],
+     "rows": [
+      {
+       "text": "A full bladder",
+       "key": 0,
+       "why": "A full bladder pushes the uterus up and stops it contracting."
+      },
+      {
+       "text": "Steady bright bleeding when the uterus is firm",
+       "key": 1,
+       "why": "A firm uterus with bleeding points to a tear."
+      },
+      {
+       "text": "The uterus softens again after massage",
+       "key": 0,
+       "why": "The muscle is not staying contracted."
+      },
+      {
+       "text": "A large baby and a long labour",
+       "key": 0,
+       "why": "These tire and overstretch the uterus."
+      }
+     ],
+     "rationale": "Find the cause: tone first, then trauma and other causes.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-postpartum-bleeding-03",
+     "categoryId": "health-promotion",
+     "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p02",
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p08"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "The pad is soaked and the uterus is soft. What should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-postpartum-bleeding",
+      "step": 3
+     },
+     "uses": [
+      "cs2-postpartum-bleeding-n1",
+      "cs2-postpartum-bleeding-n2",
+      "cs2-postpartum-bleeding-v1"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Finish the baby's first bath",
+      "Give her a warm drink and a blanket and recheck the pad later",
+      "Massage the uterus firmly and call for help",
+      "Let her walk to the toilet on her own"
+     ],
+     "optionRationales": [
+      "Incorrect. Her bleeding cannot wait.",
+      "Incorrect. Delay risks shock.",
+      "Correct. This helps the uterus contract while help arrives.",
+      "Incorrect. She may faint and bleed more."
+     ],
+     "key": 2,
+     "rationale": "Massage the uterus and get help straight away.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-postpartum-bleeding-04",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--medication-administration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--medication-administration--p04",
+      "pharmacological-parenteral--medication-administration--p13"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions belong in her care now? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-postpartum-bleeding",
+      "step": 4
+     },
+     "uses": [
+      "cs2-postpartum-bleeding-n2",
+      "cs2-postpartum-bleeding-n3",
+      "cs2-postpartum-bleeding-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Raise the head of the bed high and leave her alone",
+      "Keep massaging and help her empty her bladder",
+      "Check the uterotonic order and her history before giving it",
+      "Wait for the blood test results before doing anything",
+      "Make sure there is good IV access"
+     ],
+     "optionRationales": [
+      "Incorrect. She needs to lie flat and be watched.",
+      "Correct. An empty bladder lets the uterus contract.",
+      "Correct. Some of these medicines are unsafe with certain conditions.",
+      "Incorrect. Treatment starts while tests are pending.",
+      "Correct. Fluids and medicines can be given quickly."
+     ],
+     "key": [
+      1,
+      2,
+      4
+     ],
+     "rationale": "Act on the cause, get access and check medicines before giving them.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-postpartum-bleeding-05",
+     "categoryId": "health-promotion",
+     "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p02"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put these actions in a sensible order for this emergency.",
+     "caseStudy": {
+      "id": "cs2-postpartum-bleeding",
+      "step": 5
+     },
+     "uses": [
+      "cs2-postpartum-bleeding-n3",
+      "cs2-postpartum-bleeding-o4"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Call for help and massage the uterus",
+       "why": "Help and uterine tone come first."
+      },
+      {
+       "text": "Record times, amounts and her response",
+       "why": "The record guides further care."
+      },
+      {
+       "text": "Start the ordered IV fluids and medicine",
+       "why": "Treatment follows the order."
+      },
+      {
+       "text": "Check breathing and circulation and give oxygen if needed",
+       "why": "Support her while help arrives."
+      }
+     ],
+     "key": [
+      0,
+      3,
+      2,
+      1
+     ],
+     "rationale": "Help, support, treat, record. Check facility policy and the orders.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-postpartum-bleeding-06",
+     "categoryId": "health-promotion",
+     "topicId": "health-promotion--ante-intra-postpartum-and-newborn-care",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p02",
+      "health-promotion--ante-intra-postpartum-and-newborn-care--p08"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding later, select whether it shows she is stable.",
+     "caseStudy": {
+      "id": "cs2-postpartum-bleeding",
+      "step": 6
+     },
+     "uses": [
+      "cs2-postpartum-bleeding-n6",
+      "cs2-postpartum-bleeding-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Stable",
+      "Not stable"
+     ],
+     "rows": [
+      {
+       "text": "A racing pulse and clammy skin would return",
+       "key": 1,
+       "why": "This would show ongoing loss."
+      },
+      {
+       "text": "Bleeding is light",
+       "key": 0,
+       "why": "Loss has slowed."
+      },
+      {
+       "text": "The uterus stays firm at the level of the navel",
+       "key": 0,
+       "why": "Good tone controls bleeding."
+      },
+      {
+       "text": "Warm skin and alert",
+       "key": 0,
+       "why": "Blood flow is adequate."
+      }
+     ],
+     "rationale": "Keep checking tone, bleeding and vital signs.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-aspiration-dysphagia",
+   "title": "Eating safely after a stroke",
+   "client": "Mr. S.",
+   "group": "Older adult",
+   "setting": "Rehabilitation unit",
+   "summary": "An older man coughs at meals after a stroke. The nurse protects his airway and his nutrition.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-aspiration-dysphagia-n1",
+       "from": 1,
+       "title": "Lunch",
+       "text": "Coughs while drinking water and has a wet-sounding voice afterwards. Food collects in one cheek. Weak on the right side."
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-n2",
+       "from": 2,
+       "title": "After lunch",
+       "text": "He has eaten little this week. His clothes feel looser. His mouth is dry and coated."
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-n3",
+       "from": 3,
+       "title": "Evening",
+       "text": "He sounds congested and feels warm."
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-n5",
+       "from": 5,
+       "title": "Next day",
+       "text": "The speech-language pathologist advised a soft diet and thickened drinks, sitting fully upright."
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-n6",
+       "from": 6,
+       "title": "A week later",
+       "text": "He follows the plan, coughs much less, eats most meals and his mouth is clean."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-aspiration-dysphagia-v1",
+       "from": 1,
+       "cells": [
+        "At lunch",
+        "Regular, normal",
+        "Near his usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-v3",
+       "from": 3,
+       "cells": [
+        "Evening",
+        "Fast",
+        "Near his usual",
+        "Fast",
+        "A little low",
+        "Raised"
+       ]
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-v6",
+       "from": 6,
+       "cells": [
+        "A week later",
+        "Regular, normal",
+        "Near his usual",
+        "Easy",
+        "Normal on room air",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-aspiration-dysphagia-l1",
+       "from": 1,
+       "title": "Blood tests",
+       "text": "Reviewed by the provider. No urgent results."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-aspiration-dysphagia-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Regular diet until assessed. Weigh weekly."
+      },
+      {
+       "id": "cs2-aspiration-dysphagia-o4",
+       "from": 4,
+       "title": "New orders",
+       "text": "Nothing by mouth until swallowing is assessed. Refer to speech-language pathologist and dietitian. Chest check."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-aspiration-dysphagia-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Recent stroke. Wears dentures. Lived independently before."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-aspiration-dysphagia-01",
+     "categoryId": "basic-care-comfort",
+     "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "basic-care-comfort--nutrition-and-oral-hydration--p01"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that suggest he is not swallowing safely.",
+     "caseStudy": {
+      "id": "cs2-aspiration-dysphagia",
+      "step": 1
+     },
+     "uses": [
+      "cs2-aspiration-dysphagia-n1",
+      "cs2-aspiration-dysphagia-h1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "he coughs while drinking water",
+       "key": true,
+       "why": "Relevant. Liquid may be entering the airway."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he lived independently before",
+       "key": false,
+       "why": "This helps plan goals but is not a swallowing sign."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "food collects in one cheek",
+       "key": true,
+       "why": "Relevant. Weak mouth muscles leave food behind."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he wears dentures",
+       "key": false,
+       "why": "Dentures matter for chewing but are not signs of aspiration here."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "his voice sounds wet afterwards",
+       "key": true,
+       "why": "Relevant. Fluid may be sitting near the vocal cords."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Coughing, wet voice and pocketing food are warning signs.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-aspiration-dysphagia-02",
+     "categoryId": "basic-care-comfort",
+     "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "basic-care-comfort--nutrition-and-oral-hydration--p01",
+      "basic-care-comfort--nutrition-and-oral-hydration--p07"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each finding, select the risk it points to.",
+     "caseStudy": {
+      "id": "cs2-aspiration-dysphagia",
+      "step": 2
+     },
+     "uses": [
+      "cs2-aspiration-dysphagia-n1",
+      "cs2-aspiration-dysphagia-n2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Aspiration",
+      "Poor nutrition and hydration"
+     ],
+     "rows": [
+      {
+       "text": "Eating little for a week",
+       "key": 1,
+       "why": "Intake is too low."
+      },
+      {
+       "text": "Wet voice after drinking",
+       "key": 0,
+       "why": "Fluid may be in the airway."
+      },
+      {
+       "text": "Looser clothes",
+       "key": 1,
+       "why": "This suggests weight loss."
+      },
+      {
+       "text": "Food left in the cheek",
+       "key": 0,
+       "why": "Left food can be inhaled later."
+      }
+     ],
+     "rationale": "He faces two problems: unsafe swallowing and poor intake.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-aspiration-dysphagia-03",
+     "categoryId": "basic-care-comfort",
+     "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "basic-care-comfort--nutrition-and-oral-hydration--p01"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "What is the priority now?",
+     "caseStudy": {
+      "id": "cs2-aspiration-dysphagia",
+      "step": 3
+     },
+     "uses": [
+      "cs2-aspiration-dysphagia-n1",
+      "cs2-aspiration-dysphagia-n3",
+      "cs2-aspiration-dysphagia-v3"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Stop eating and drinking by mouth and report the signs of aspiration",
+      "Encourage him to take bigger drinks of water through the meal so that the cough is cleared away",
+      "Wait for the next weekly weighing",
+      "Lay him flat so he can rest"
+     ],
+     "optionRationales": [
+      "Correct. His airway and lungs come first.",
+      "Incorrect. This raises the risk of aspiration.",
+      "Incorrect. This delays an urgent problem.",
+      "Incorrect. Lying flat makes aspiration worse."
+     ],
+     "key": 0,
+     "rationale": "Protect the airway, then arrange assessment.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-aspiration-dysphagia-04",
+     "categoryId": "basic-care-comfort",
+     "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "basic-care-comfort--nutrition-and-oral-hydration--p01",
+      "basic-care-comfort--nutrition-and-oral-hydration--p11"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions belong in the plan? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-aspiration-dysphagia",
+      "step": 4
+     },
+     "uses": [
+      "cs2-aspiration-dysphagia-n2",
+      "cs2-aspiration-dysphagia-n3",
+      "cs2-aspiration-dysphagia-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Ask the dietitian to plan nutrition",
+      "Offer thin drinks with a straw to make them easier",
+      "Refer to the speech-language pathologist",
+      "Give regular gentle mouth care",
+      "Crush all tablets without checking"
+     ],
+     "optionRationales": [
+      "Correct. Intake and weight need support.",
+      "Incorrect. Straws and thin liquids can raise the risk.",
+      "Correct. They assess swallowing and advise textures.",
+      "Correct. A clean mouth lowers the germs that can be inhaled.",
+      "Incorrect. Some tablets must not be crushed."
+     ],
+     "key": [
+      0,
+      2,
+      3
+     ],
+     "rationale": "Team care, safe textures and mouth care.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-aspiration-dysphagia-05",
+     "categoryId": "basic-care-comfort",
+     "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "basic-care-comfort--nutrition-and-oral-hydration--p08",
+      "basic-care-comfort--nutrition-and-oral-hydration--p09"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put these steps for helping him eat safely in order.",
+     "caseStudy": {
+      "id": "cs2-aspiration-dysphagia",
+      "step": 5
+     },
+     "uses": [
+      "cs2-aspiration-dysphagia-n5"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Keep him upright for a while and check his mouth",
+       "why": "This stops food being inhaled later."
+      },
+      {
+       "text": "Check that the food and drink match the plan",
+       "why": "Wrong textures are dangerous."
+      },
+      {
+       "text": "Help him sit fully upright",
+       "why": "Position comes first."
+      },
+      {
+       "text": "Offer small mouthfuls and allow time to swallow",
+       "why": "Small amounts are safer."
+      }
+     ],
+     "key": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "rationale": "Position, check, pace, stay upright.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-aspiration-dysphagia-06",
+     "categoryId": "basic-care-comfort",
+     "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "basic-care-comfort--nutrition-and-oral-hydration--p07",
+      "basic-care-comfort--nutrition-and-oral-hydration--p13"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding a week later, select whether it shows the plan is working.",
+     "caseStudy": {
+      "id": "cs2-aspiration-dysphagia",
+      "step": 6
+     },
+     "uses": [
+      "cs2-aspiration-dysphagia-n6",
+      "cs2-aspiration-dysphagia-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Working",
+      "Not working"
+     ],
+     "rows": [
+      {
+       "text": "A wet voice after every drink",
+       "key": 1,
+       "why": "This would show continued aspiration."
+      },
+      {
+       "text": "Temperature is normal",
+       "key": 0,
+       "why": "No sign of chest infection."
+      },
+      {
+       "text": "Eats most meals",
+       "key": 0,
+       "why": "Intake has improved."
+      },
+      {
+       "text": "Coughs much less at meals",
+       "key": 0,
+       "why": "Swallowing is safer."
+      }
+     ],
+     "rationale": "Check safety, intake and lungs together.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-opioid-sedation",
+   "title": "Too sleepy after pain medicine",
+   "client": "Mrs. L.",
+   "group": "Adult",
+   "setting": "Surgical unit after abdominal surgery",
+   "summary": "A woman becomes very drowsy after opioid pain medicine.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-opioid-sedation-n1",
+       "from": 1,
+       "title": "Evening round",
+       "text": "Asleep and hard to wake. Breathing is slow and shallow and she snores. Her pain was high earlier and she received opioid medicine more than once."
+      },
+      {
+       "id": "cs2-opioid-sedation-n2",
+       "from": 2,
+       "title": "Moments later",
+       "text": "Pupils are very small. She mumbles when shaken, then drifts off."
+      },
+      {
+       "id": "cs2-opioid-sedation-n3",
+       "from": 3,
+       "title": "Monitor",
+       "text": "Her oxygen level has fallen."
+      },
+      {
+       "id": "cs2-opioid-sedation-n5",
+       "from": 5,
+       "title": "After treatment",
+       "text": "After the reversal medicine she wakes and breathes well, and says her pain is back."
+      },
+      {
+       "id": "cs2-opioid-sedation-n6",
+       "from": 6,
+       "title": "Later",
+       "text": "She stays awake and alert. Her pain is managed with a new plan."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-opioid-sedation-v1",
+       "from": 1,
+       "cells": [
+        "Evening",
+        "Slow",
+        "A little low",
+        "Slow and shallow",
+        "Low",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-opioid-sedation-v3",
+       "from": 3,
+       "cells": [
+        "Minutes later",
+        "Slow",
+        "Low",
+        "Very slow",
+        "Falling",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-opioid-sedation-v6",
+       "from": 6,
+       "cells": [
+        "Later",
+        "Normal",
+        "Near her usual",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-opioid-sedation-l1",
+       "from": 1,
+       "title": "Blood tests",
+       "text": "Nothing urgent from this morning."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-opioid-sedation-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Opioid by patient-controlled pump as prescribed. Monitor sedation and breathing."
+      },
+      {
+       "id": "cs2-opioid-sedation-o4",
+       "from": 4,
+       "title": "New orders",
+       "text": "Stop the opioid. Give naloxone as prescribed. Continuous monitoring. New pain plan after review."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-opioid-sedation-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Sleep apnea. Also takes a sleeping tablet at home. Older kidney problem."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-opioid-sedation-01",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--pharmacological-pain-management--p02",
+      "pharmacological-parenteral--pharmacological-pain-management--p05"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that show a dangerous response to the opioid.",
+     "caseStudy": {
+      "id": "cs2-opioid-sedation",
+      "step": 1
+     },
+     "uses": [
+      "cs2-opioid-sedation-n1",
+      "cs2-opioid-sedation-h1",
+      "cs2-opioid-sedation-v1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "her pain was high earlier",
+       "key": false,
+       "why": "This explains why medicine was given, not the danger now."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "her breathing is slow and shallow",
+       "key": true,
+       "why": "Relevant. Opioids depress breathing."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "her oxygen level is low",
+       "key": true,
+       "why": "Relevant. She is not getting enough oxygen."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she is hard to wake",
+       "key": true,
+       "why": "Relevant. Deep sedation comes before breathing failure."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "her temperature is normal",
+       "key": false,
+       "why": "This does not show toxicity."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Sedation and slow breathing are warning signs of opioid toxicity.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-opioid-sedation-02",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p01",
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p08"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 4,
+     "stem": "For each factor, select whether it raises her risk of slow breathing.",
+     "caseStudy": {
+      "id": "cs2-opioid-sedation",
+      "step": 2
+     },
+     "uses": [
+      "cs2-opioid-sedation-n1",
+      "cs2-opioid-sedation-h1"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Raises the risk",
+      "Does not raise it"
+     ],
+     "rows": [
+      {
+       "text": "Sleep apnea",
+       "key": 0,
+       "why": "Breathing is already disturbed in sleep."
+      },
+      {
+       "text": "A healed skin scar",
+       "key": 1,
+       "why": "This does not affect breathing."
+      },
+      {
+       "text": "A sleeping tablet at home",
+       "key": 0,
+       "why": "Sedatives add to opioid effects."
+      },
+      {
+       "text": "A kidney problem",
+       "key": 0,
+       "why": "Some opioid products may build up."
+      }
+     ],
+     "rationale": "Look for conditions and drugs that add to sedation.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-opioid-sedation-03",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--pharmacological-pain-management--p02",
+      "pharmacological-parenteral--pharmacological-pain-management--p05"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "She is very hard to wake. What should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-opioid-sedation",
+      "step": 3
+     },
+     "uses": [
+      "cs2-opioid-sedation-n1",
+      "cs2-opioid-sedation-n2",
+      "cs2-opioid-sedation-v1"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Let her sleep and check again later",
+      "Give the next opioid dose on schedule because her pain was high earlier in the day",
+      "Offer her a cup of tea",
+      "Stimulate her, support her breathing and call for urgent help"
+     ],
+     "optionRationales": [
+      "Incorrect. Sedation can end in arrest.",
+      "Incorrect. This would deepen the sedation.",
+      "Incorrect. She cannot safely drink.",
+      "Correct. Airway and breathing come first."
+     ],
+     "key": 3,
+     "rationale": "Rouse, breathe, call, then treat.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-opioid-sedation-04",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--pharmacological-pain-management--p02"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions are correct now? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-opioid-sedation",
+      "step": 4
+     },
+     "uses": [
+      "cs2-opioid-sedation-n2",
+      "cs2-opioid-sedation-n3",
+      "cs2-opioid-sedation-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Ask a relative to press the pain button for her",
+      "Lay her flat and leave the room",
+      "Give oxygen and naloxone as ordered",
+      "Stop the opioid infusion or pump",
+      "Stay and watch breathing, even after she wakes"
+     ],
+     "optionRationales": [
+      "Incorrect. Only the client presses it.",
+      "Incorrect. She needs watching and an open airway.",
+      "Correct. Naloxone reverses opioid effects.",
+      "Correct. No more drug should enter.",
+      "Correct. The reversal can wear off before the opioid does."
+     ],
+     "key": [
+      2,
+      3,
+      4
+     ],
+     "rationale": "Stop the drug, reverse it and keep monitoring.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-opioid-sedation-05",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--pharmacological-pain-management--p02",
+      "pharmacological-parenteral--pharmacological-pain-management--p05"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "After she wakes, put the next actions in order.",
+     "caseStudy": {
+      "id": "cs2-opioid-sedation",
+      "step": 5
+     },
+     "uses": [
+      "cs2-opioid-sedation-n5",
+      "cs2-opioid-sedation-o4"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Record the event and report it",
+       "why": "This supports learning and safety."
+      },
+      {
+       "text": "Ask the prescriber for a safer pain plan",
+       "why": "The plan needs to change."
+      },
+      {
+       "text": "Keep monitoring breathing and sedation closely",
+       "why": "Sedation can return."
+      },
+      {
+       "text": "Assess her pain and listen to her",
+       "why": "She now reports pain."
+      }
+     ],
+     "key": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "rationale": "Safety first, then pain, then plan and record.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-opioid-sedation-06",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--pharmacological-pain-management",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--pharmacological-pain-management--p05"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding later, select whether it shows a good outcome.",
+     "caseStudy": {
+      "id": "cs2-opioid-sedation",
+      "step": 6
+     },
+     "uses": [
+      "cs2-opioid-sedation-n6",
+      "cs2-opioid-sedation-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Good outcome",
+      "Concern"
+     ],
+     "rows": [
+      {
+       "text": "Drifting off again while talking",
+       "key": 1,
+       "why": "This would suggest returning sedation."
+      },
+      {
+       "text": "Pain managed with a new plan",
+       "key": 0,
+       "why": "Comfort is being met safely."
+      },
+      {
+       "text": "Breathing is easy",
+       "key": 0,
+       "why": "Breathing has recovered."
+      },
+      {
+       "text": "Awake and alert",
+       "key": 0,
+       "why": "Sedation has lifted."
+      }
+     ],
+     "rationale": "Keep watching for returning sedation.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-child-anaphylaxis",
+   "title": "A rash and wheeze during an antibiotic",
+   "client": "Child B.",
+   "group": "Pediatric",
+   "setting": "Children's unit",
+   "summary": "A school-age child reacts during a first dose of an intravenous antibiotic.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-child-anaphylaxis-n1",
+       "from": 1,
+       "title": "Infusion started",
+       "text": "A school-age child receiving a first dose of an antibiotic says their mouth tingles and their tummy hurts. Red welts appear on the chest. A parent is at the bedside."
+      },
+      {
+       "id": "cs2-child-anaphylaxis-n2",
+       "from": 2,
+       "title": "Moments later",
+       "text": "The lips are swelling. The child coughs and says it is hard to breathe. A wheeze is heard and the child looks pale."
+      },
+      {
+       "id": "cs2-child-anaphylaxis-n3",
+       "from": 3,
+       "title": "Soon after",
+       "text": "The voice sounds hoarse and the child is frightened and clings to the parent."
+      },
+      {
+       "id": "cs2-child-anaphylaxis-n5",
+       "from": 5,
+       "title": "After treatment",
+       "text": "After epinephrine the breathing eases and the child can talk."
+      },
+      {
+       "id": "cs2-child-anaphylaxis-n6",
+       "from": 6,
+       "title": "Some hours later",
+       "text": "The child is calm and breathing well. The parent asks what happens next."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-child-anaphylaxis-v1",
+       "from": 1,
+       "cells": [
+        "At start",
+        "Fast for age",
+        "Near usual",
+        "Slightly fast",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-child-anaphylaxis-v2",
+       "from": 2,
+       "cells": [
+        "Minutes later",
+        "Very fast for age",
+        "Falling",
+        "Fast and noisy",
+        "Low",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-child-anaphylaxis-v6",
+       "from": 6,
+       "cells": [
+        "Later",
+        "Near normal for age",
+        "Back to usual",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-child-anaphylaxis-l1",
+       "from": 1,
+       "title": "Tests",
+       "text": "None urgent. Allergy review to follow."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-child-anaphylaxis-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "First dose of intravenous antibiotic for a skin infection. Watch for reaction."
+      },
+      {
+       "id": "cs2-child-anaphylaxis-o4",
+       "from": 4,
+       "title": "Emergency orders",
+       "text": "Stop the antibiotic. Give epinephrine as prescribed, oxygen and IV fluids."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-child-anaphylaxis-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Skin infection. Asthma. No known drug allergy before today."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-child-anaphylaxis-01",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p03",
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p04"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that suggest an allergic reaction.",
+     "caseStudy": {
+      "id": "cs2-child-anaphylaxis",
+      "step": 1
+     },
+     "uses": [
+      "cs2-child-anaphylaxis-n1",
+      "cs2-child-anaphylaxis-h1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "red welts appear on the chest",
+       "key": true,
+       "why": "Relevant. Hives are a classic allergy sign."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "a parent is at the bedside",
+       "key": false,
+       "why": "Helpful support, but not a sign of allergy."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the mouth tingles",
+       "key": true,
+       "why": "Relevant. This can begin a serious reaction."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the infection is in the skin",
+       "key": false,
+       "why": "This is why the drug was given."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the tummy hurts",
+       "key": true,
+       "why": "Relevant. Gut symptoms can be part of the reaction."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Several body systems together suggest a severe allergy.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-child-anaphylaxis-02",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--medical-emergencies",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--medical-emergencies--p01"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 4,
+     "stem": "For each finding, select which body system it shows is affected.",
+     "caseStudy": {
+      "id": "cs2-child-anaphylaxis",
+      "step": 2
+     },
+     "uses": [
+      "cs2-child-anaphylaxis-n2",
+      "cs2-child-anaphylaxis-v2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Airway and breathing",
+      "Circulation",
+      "Skin"
+     ],
+     "rows": [
+      {
+       "text": "Red welts",
+       "key": 2,
+       "why": "Histamine acts on the skin."
+      },
+      {
+       "text": "Falling blood pressure",
+       "key": 1,
+       "why": "Blood vessels are widening."
+      },
+      {
+       "text": "Swollen lips and a wheeze",
+       "key": 0,
+       "why": "The airway is narrowing."
+      },
+      {
+       "text": "Hard to breathe",
+       "key": 0,
+       "why": "This is a threat to life."
+      }
+     ],
+     "rationale": "Anaphylaxis can affect airway, circulation and skin at once.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-child-anaphylaxis-03",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--medical-emergencies",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--medical-emergencies--p02",
+      "physiological-adaptation--medical-emergencies--p05"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 4,
+     "stem": "The lips are swelling and breathing is hard. What should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-child-anaphylaxis",
+      "step": 3
+     },
+     "uses": [
+      "cs2-child-anaphylaxis-n2",
+      "cs2-child-anaphylaxis-v1"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Slow the antibiotic and wait to see",
+      "Stop the antibiotic, call for emergency help and prepare epinephrine",
+      "Give an antihistamine by mouth, keep the infusion running and check again a little later",
+      "Send the parent to the waiting room"
+     ],
+     "optionRationales": [
+      "Incorrect. The reaction can progress quickly.",
+      "Correct. Stopping the trigger and giving epinephrine save lives.",
+      "Incorrect. This does not treat airway swelling.",
+      "Incorrect. This does not treat the child."
+     ],
+     "key": 1,
+     "rationale": "Stop, call, treat with epinephrine.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-child-anaphylaxis-04",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--medication-administration",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--medication-administration--p13",
+      "pharmacological-parenteral--medication-administration--p07"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 4,
+     "stem": "Which actions are correct in this emergency? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-child-anaphylaxis",
+      "step": 4
+     },
+     "uses": [
+      "cs2-child-anaphylaxis-n3",
+      "cs2-child-anaphylaxis-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Let the child walk around to calm down",
+      "Keep IV access with new tubing and fluids as ordered",
+      "Restart the antibiotic when the welts fade",
+      "Give epinephrine into the muscle as ordered",
+      "Give oxygen and keep the airway open"
+     ],
+     "optionRationales": [
+      "Incorrect. Movement can worsen falling pressure.",
+      "Correct. Fluids support falling pressure.",
+      "Incorrect. Re-exposure can be fatal.",
+      "Correct. It opens the airway and supports circulation.",
+      "Correct. Breathing needs support."
+     ],
+     "key": [
+      1,
+      3,
+      4
+     ],
+     "rationale": "Treat fast and do not restart the drug.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-child-anaphylaxis-05",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--medical-emergencies",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--medical-emergencies--p05",
+      "physiological-adaptation--medical-emergencies--p04"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put the first actions in order.",
+     "caseStudy": {
+      "id": "cs2-child-anaphylaxis",
+      "step": 5
+     },
+     "uses": [
+      "cs2-child-anaphylaxis-n3",
+      "cs2-child-anaphylaxis-o4"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Monitor closely and record times",
+       "why": "Watch for return of symptoms."
+      },
+      {
+       "text": "Call for help",
+       "why": "Extra hands and drugs are needed."
+      },
+      {
+       "text": "Stop the infusion",
+       "why": "Remove the cause."
+      },
+      {
+       "text": "Give epinephrine as ordered and oxygen",
+       "why": "Treat the reaction."
+      }
+     ],
+     "key": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "rationale": "Stop, call, treat, monitor. Check facility policy and the orders.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-child-anaphylaxis-06",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p09",
+      "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions--p07"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each plan after recovery, select whether it is correct.",
+     "caseStudy": {
+      "id": "cs2-child-anaphylaxis",
+      "step": 6
+     },
+     "uses": [
+      "cs2-child-anaphylaxis-n6",
+      "cs2-child-anaphylaxis-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Correct",
+      "Not correct"
+     ],
+     "rows": [
+      {
+       "text": "Arrange allergy follow-up",
+       "key": 0,
+       "why": "This confirms the allergy and plans care."
+      },
+      {
+       "text": "Record the allergy and tell the family",
+       "key": 0,
+       "why": "This protects the child in future."
+      },
+      {
+       "text": "Give the same antibiotic at home",
+       "key": 1,
+       "why": "The child must avoid it."
+      },
+      {
+       "text": "Keep watching because symptoms can return",
+       "key": 0,
+       "why": "A second wave can occur."
+      }
+     ],
+     "rationale": "Observe, record, teach, follow up.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-cast-compartment",
+   "title": "Pain that does not settle in a cast",
+   "client": "Teen C.",
+   "group": "Pediatric",
+   "setting": "Orthopedic unit",
+   "summary": "An adolescent with a new cast has rising pain and changes in the toes.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-cast-compartment-n1",
+       "from": 1,
+       "title": "After cast",
+       "text": "An adolescent with a broken lower leg has a new cast. Pain is rising although medicine was given. It is worse when the toes are gently moved. The toes are puffy and feel tingly."
+      },
+      {
+       "id": "cs2-cast-compartment-n2",
+       "from": 2,
+       "title": "Later",
+       "text": "The cast feels very tight and the toes are puffier than before."
+      },
+      {
+       "id": "cs2-cast-compartment-n3",
+       "from": 3,
+       "title": "Soon after",
+       "text": "The toes are pale and cool."
+      },
+      {
+       "id": "cs2-cast-compartment-n5",
+       "from": 5,
+       "title": "After the cast is split",
+       "text": "The team split the cast. Pain is less and the toes are warmer."
+      },
+      {
+       "id": "cs2-cast-compartment-n6",
+       "from": 6,
+       "title": "Next morning",
+       "text": "The toes are pink and warm, move well and feel normal."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-cast-compartment-v1",
+       "from": 1,
+       "cells": [
+        "After cast",
+        "Fast for age",
+        "Normal",
+        "Normal",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-cast-compartment-v3",
+       "from": 3,
+       "cells": [
+        "Later",
+        "Faster",
+        "Slightly high",
+        "Fast",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-cast-compartment-v6",
+       "from": 6,
+       "cells": [
+        "Next morning",
+        "Normal for age",
+        "Normal",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-cast-compartment-l1",
+       "from": 1,
+       "title": "Tests",
+       "text": "Imaging showed the break. No urgent blood results."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-cast-compartment-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Elevate the leg. Ice as ordered. Pain medicine. Check circulation often."
+      },
+      {
+       "id": "cs2-cast-compartment-o4",
+       "from": 4,
+       "title": "Urgent orders",
+       "text": "Do not eat or drink. Surgical team to review now. Split the cast."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-cast-compartment-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Fall from a bicycle. No known allergies."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-cast-compartment-01",
+     "categoryId": "reduction-risk-potential",
+     "topicId": "reduction-risk-potential--system-specific-assessments",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "reduction-risk-potential--system-specific-assessments--p01"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that may mean the leg is in danger.",
+     "caseStudy": {
+      "id": "cs2-cast-compartment",
+      "step": 1
+     },
+     "uses": [
+      "cs2-cast-compartment-n1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "pain is worse when the toes are moved",
+       "key": true,
+       "why": "Relevant. This suggests high pressure in the muscle space."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the toes feel tingly",
+       "key": true,
+       "why": "Relevant. Nerves are being affected."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the break came from a bicycle fall",
+       "key": false,
+       "why": "This explains the injury but not the danger now."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "there are no known allergies",
+       "key": false,
+       "why": "This does not relate to the leg."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "pain is rising although medicine was given",
+       "key": true,
+       "why": "Relevant. Pain that does not settle is an early warning."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Pain out of proportion and on movement, with tingling, points to compartment syndrome.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cast-compartment-02",
+     "categoryId": "reduction-risk-potential",
+     "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p13",
+      "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p15"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 4,
+     "stem": "For each finding, select whether it is an early or a late warning.",
+     "caseStudy": {
+      "id": "cs2-cast-compartment",
+      "step": 2
+     },
+     "uses": [
+      "cs2-cast-compartment-n1",
+      "cs2-cast-compartment-n2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Early warning",
+      "Late warning"
+     ],
+     "rows": [
+      {
+       "text": "Tingling",
+       "key": 0,
+       "why": "Nerve signals change early."
+      },
+      {
+       "text": "Pale, cool toes",
+       "key": 1,
+       "why": "Loss of blood flow is a later, serious sign."
+      },
+      {
+       "text": "Loss of the pulse",
+       "key": 1,
+       "why": "This is a very late sign."
+      },
+      {
+       "text": "Pain on passive movement of the toes",
+       "key": 0,
+       "why": "This appears early."
+      }
+     ],
+     "rationale": "Act on early signs and do not wait for late ones.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cast-compartment-03",
+     "categoryId": "reduction-risk-potential",
+     "topicId": "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "reduction-risk-potential--potential-for-complications-of-diagnostic-tests-treatments-procedures--p13"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "What is the priority action?",
+     "caseStudy": {
+      "id": "cs2-cast-compartment",
+      "step": 3
+     },
+     "uses": [
+      "cs2-cast-compartment-n2",
+      "cs2-cast-compartment-n3",
+      "cs2-cast-compartment-v3"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Call the surgical team urgently and report the changes",
+      "Raise the leg far above the heart on several pillows and wait to see whether it settles",
+      "Give more medicine and recheck next shift",
+      "Apply a warm pack to the toes"
+     ],
+     "optionRationales": [
+      "Correct. Pressure must be relieved quickly.",
+      "Incorrect. This may reduce blood flow further.",
+      "Incorrect. Masking pain delays treatment.",
+      "Incorrect. This does not relieve pressure."
+     ],
+     "key": 0,
+     "rationale": "This is a limb emergency. Check facility policy and the orders.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cast-compartment-04",
+     "categoryId": "reduction-risk-potential",
+     "topicId": "reduction-risk-potential--system-specific-assessments",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "reduction-risk-potential--system-specific-assessments--p01",
+      "reduction-risk-potential--system-specific-assessments--p06"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "The toes are pale and cool. Which actions are correct now? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-cast-compartment",
+      "step": 4
+     },
+     "uses": [
+      "cs2-cast-compartment-n3",
+      "cs2-cast-compartment-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Keep the client without food or drink as ordered",
+      "Wrap the leg more tightly",
+      "Keep the leg at the level of the heart",
+      "Put something under the cast to scratch the skin",
+      "Check colour, warmth, feeling and movement often"
+     ],
+     "optionRationales": [
+      "Correct. Surgery may be needed.",
+      "Incorrect. This adds pressure.",
+      "Correct. This helps blood flow.",
+      "Incorrect. This can injure the skin.",
+      "Correct. Changes guide urgency."
+     ],
+     "key": [
+      0,
+      2,
+      4
+     ],
+     "rationale": "Level leg, close checks, prepare.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cast-compartment-05",
+     "categoryId": "reduction-risk-potential",
+     "topicId": "reduction-risk-potential--therapeutic-procedures",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "reduction-risk-potential--therapeutic-procedures--p06"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put the nursing actions around splitting the cast in order.",
+     "caseStudy": {
+      "id": "cs2-cast-compartment",
+      "step": 5
+     },
+     "uses": [
+      "cs2-cast-compartment-n5",
+      "cs2-cast-compartment-o4"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Explain what will happen to the adolescent and family",
+       "why": "This reduces fear."
+      },
+      {
+       "text": "Help the team split the cast",
+       "why": "Pressure is relieved."
+      },
+      {
+       "text": "Check again and record the change",
+       "why": "This shows the effect."
+      },
+      {
+       "text": "Check circulation, feeling and movement as a baseline",
+       "why": "Needed to compare after."
+      }
+     ],
+     "key": [
+      0,
+      3,
+      1,
+      2
+     ],
+     "rationale": "Explain, baseline, act, compare.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-cast-compartment-06",
+     "categoryId": "reduction-risk-potential",
+     "topicId": "reduction-risk-potential--system-specific-assessments",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "reduction-risk-potential--system-specific-assessments--p01",
+      "reduction-risk-potential--system-specific-assessments--p06"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding next morning, select whether it shows recovery.",
+     "caseStudy": {
+      "id": "cs2-cast-compartment",
+      "step": 6
+     },
+     "uses": [
+      "cs2-cast-compartment-n6",
+      "cs2-cast-compartment-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Shows recovery",
+      "Concern"
+     ],
+     "rows": [
+      {
+       "text": "Normal feeling",
+       "key": 0,
+       "why": "Nerve pressure has eased."
+      },
+      {
+       "text": "Numb toes that are getting worse",
+       "key": 1,
+       "why": "This would need urgent review."
+      },
+      {
+       "text": "Pink, warm toes",
+       "key": 0,
+       "why": "Blood flow has returned."
+      },
+      {
+       "text": "Toes move well",
+       "key": 0,
+       "why": "Nerves and muscles work."
+      }
+     ],
+     "rationale": "Keep checking because pressure can return.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-head-injury-icp",
+   "title": "Slowly getting sleepier after a fall",
+   "client": "Mr. R.",
+   "group": "Adult",
+   "setting": "Neurology observation unit",
+   "summary": "A man admitted after a head injury becomes harder to wake.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-head-injury-icp-n1",
+       "from": 1,
+       "title": "Admission",
+       "text": "Fell and hit his head. Briefly confused at the scene. He is awake, but slower to answer than an hour ago. The headache is getting worse and he has vomited once without nausea."
+      },
+      {
+       "id": "cs2-head-injury-icp-n2",
+       "from": 2,
+       "title": "Later",
+       "text": "He is harder to wake. One pupil is larger than the other."
+      },
+      {
+       "id": "cs2-head-injury-icp-n3",
+       "from": 3,
+       "title": "Soon after",
+       "text": "He now answers only with single words."
+      },
+      {
+       "id": "cs2-head-injury-icp-n5",
+       "from": 5,
+       "title": "After review",
+       "text": "The team arranged an urgent scan and prepared for surgery."
+      },
+      {
+       "id": "cs2-head-injury-icp-n6",
+       "from": 6,
+       "title": "After treatment",
+       "text": "He is easier to wake, the pupils match, and the headache is less."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-head-injury-icp-v1",
+       "from": 1,
+       "cells": [
+        "On admission",
+        "Normal",
+        "Normal",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-head-injury-icp-v2",
+       "from": 2,
+       "cells": [
+        "Later",
+        "Slow",
+        "Rising",
+        "Irregular",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-head-injury-icp-v6",
+       "from": 6,
+       "cells": [
+        "After treatment",
+        "Normal",
+        "Near usual",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-head-injury-icp-l1",
+       "from": 1,
+       "title": "Tests",
+       "text": "Clotting results are being checked because he takes a blood thinner."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-head-injury-icp-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Neurological checks often. Head of bed raised. Call for any change."
+      },
+      {
+       "id": "cs2-head-injury-icp-o4",
+       "from": 4,
+       "title": "Urgent orders",
+       "text": "Urgent scan. Neurosurgical review. Hold blood thinner."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-head-injury-icp-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Takes a blood thinner for an irregular heartbeat. No known allergies."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-head-injury-icp-01",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--alterations-in-body-systems",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--alterations-in-body-systems--p25"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that suggest pressure in the skull is rising.",
+     "caseStudy": {
+      "id": "cs2-head-injury-icp",
+      "step": 1
+     },
+     "uses": [
+      "cs2-head-injury-icp-n1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "he has no known allergies",
+       "key": false,
+       "why": "This is unrelated."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "the headache is getting worse",
+       "key": true,
+       "why": "Relevant. A worsening headache is a warning."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he vomited without nausea",
+       "key": true,
+       "why": "Relevant. This can mean pressure on the brain."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he fell and hit his head",
+       "key": false,
+       "why": "This is the cause, not a sign of current change."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he is slower to answer than before",
+       "key": true,
+       "why": "Relevant. A change in alertness is the key sign."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Changes over time matter more than one reading.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-head-injury-icp-02",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--alterations-in-body-systems",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--alterations-in-body-systems--p25",
+      "physiological-adaptation--alterations-in-body-systems--p29"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 4,
+     "stem": "For each change, select whether it is a warning of rising pressure.",
+     "caseStudy": {
+      "id": "cs2-head-injury-icp",
+      "step": 2
+     },
+     "uses": [
+      "cs2-head-injury-icp-n2",
+      "cs2-head-injury-icp-v2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Warning sign",
+      "Not a warning sign"
+     ],
+     "rows": [
+      {
+       "text": "Irregular breathing",
+       "key": 0,
+       "why": "Brain control of breathing is affected."
+      },
+      {
+       "text": "Unequal pupils",
+       "key": 0,
+       "why": "Pressure on a nerve."
+      },
+      {
+       "text": "Slowing pulse with rising blood pressure",
+       "key": 0,
+       "why": "This is a late, serious pattern."
+      },
+      {
+       "text": "Asking for a blanket",
+       "key": 1,
+       "why": "This is not a warning."
+      }
+     ],
+     "rationale": "Pulse, pressure, breathing and pupils together tell the story.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-head-injury-icp-03",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--medical-emergencies",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--medical-emergencies--p04",
+      "physiological-adaptation--medical-emergencies--p02"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 4,
+     "stem": "He is becoming harder to wake. What is the priority?",
+     "caseStudy": {
+      "id": "cs2-head-injury-icp",
+      "step": 3
+     },
+     "uses": [
+      "cs2-head-injury-icp-n3",
+      "cs2-head-injury-icp-v2"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Let him sleep so his headache eases",
+      "Call the provider urgently and support the airway",
+      "Give the usual blood thinner on time and recheck at the next round",
+      "Sit him in a chair to wake him"
+     ],
+     "optionRationales": [
+      "Incorrect. Sleep hides deterioration.",
+      "Correct. A sleepier client with unequal pupils needs immediate action.",
+      "Incorrect. This can worsen bleeding.",
+      "Incorrect. He needs urgent review and safe positioning."
+     ],
+     "key": 1,
+     "rationale": "Report at once and protect airway and brain.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-head-injury-icp-04",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--alterations-in-body-systems",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--alterations-in-body-systems--p25"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 4,
+     "stem": "Which actions help while waiting? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-head-injury-icp",
+      "step": 4
+     },
+     "uses": [
+      "cs2-head-injury-icp-n3",
+      "cs2-head-injury-icp-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Hold the blood thinner",
+      "Cluster many stimulating tasks together",
+      "Encourage him to cough and strain",
+      "Keep the head raised and the neck straight",
+      "Repeat neurological checks closely"
+     ],
+     "optionRationales": [
+      "Correct. It can worsen bleeding.",
+      "Incorrect. This can raise pressure.",
+      "Incorrect. Straining raises pressure.",
+      "Correct. This helps blood drain from the head.",
+      "Correct. Change can be quick."
+     ],
+     "key": [
+      0,
+      3,
+      4
+     ],
+     "rationale": "Position, monitor and avoid anything that raises pressure.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-head-injury-icp-05",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--medical-emergencies",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--medical-emergencies--p02",
+      "physiological-adaptation--medical-emergencies--p04"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put these actions in order before he goes for the scan.",
+     "caseStudy": {
+      "id": "cs2-head-injury-icp",
+      "step": 5
+     },
+     "uses": [
+      "cs2-head-injury-icp-n5",
+      "cs2-head-injury-icp-o4"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Confirm orders and hold the blood thinner",
+       "why": "Follow the plan."
+      },
+      {
+       "text": "Make sure the airway and breathing are supported",
+       "why": "The brain needs oxygen."
+      },
+      {
+       "text": "Transfer with monitoring and give a clear handover",
+       "why": "Safe transfer keeps watching."
+      },
+      {
+       "text": "Report the change and call for help",
+       "why": "Speed matters."
+      }
+     ],
+     "key": [
+      3,
+      1,
+      0,
+      2
+     ],
+     "rationale": "Report, support, confirm, transfer.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-head-injury-icp-06",
+     "categoryId": "physiological-adaptation",
+     "topicId": "physiological-adaptation--alterations-in-body-systems",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "physiological-adaptation--alterations-in-body-systems--p29",
+      "physiological-adaptation--alterations-in-body-systems--p28"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding after treatment, select whether it shows improvement.",
+     "caseStudy": {
+      "id": "cs2-head-injury-icp",
+      "step": 6
+     },
+     "uses": [
+      "cs2-head-injury-icp-n6",
+      "cs2-head-injury-icp-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Improvement",
+      "Concern"
+     ],
+     "rows": [
+      {
+       "text": "Pupils match",
+       "key": 0,
+       "why": "Pressure on the nerve has eased."
+      },
+      {
+       "text": "New weakness in one arm",
+       "key": 1,
+       "why": "This would need urgent report."
+      },
+      {
+       "text": "Headache is less",
+       "key": 0,
+       "why": "A good sign. Check the whole picture."
+      },
+      {
+       "text": "Easier to wake",
+       "key": 0,
+       "why": "Consciousness is returning."
+      }
+     ],
+     "rationale": "Compare with the earlier baseline.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-elder-neglect",
+   "title": "Signs of neglect at home",
+   "client": "Mrs. P.",
+   "group": "Older adult",
+   "setting": "Home care visit",
+   "summary": "A home care nurse finds signs that an older woman may not be getting the care she needs.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-elder-neglect-n1",
+       "from": 1,
+       "title": "Visit",
+       "text": "Clothes are soiled and she smells of urine. A sore area on her tailbone. Her daughter's partner answers every question for her. She looks away."
+      },
+      {
+       "id": "cs2-elder-neglect-n2",
+       "from": 2,
+       "title": "Alone with her",
+       "text": "She whispers that meals are sometimes missed and that she is told not to bother people. There is little fresh food and several medicine bottles are unopened."
+      },
+      {
+       "id": "cs2-elder-neglect-n3",
+       "from": 3,
+       "title": "Phone call",
+       "text": "Her daughter calls and says she did not know that meals were being missed."
+      },
+      {
+       "id": "cs2-elder-neglect-n5",
+       "from": 5,
+       "title": "After a call",
+       "text": "The nurse reports to the adult protection service as local law requires, and arranges a doctor review."
+      },
+      {
+       "id": "cs2-elder-neglect-n6",
+       "from": 6,
+       "title": "Two weeks later",
+       "text": "Home support visits daily. The sore is healing and she has gained energy. Her daughter is now involved."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-elder-neglect-v1",
+       "from": 1,
+       "cells": [
+        "First visit",
+        "Slightly fast",
+        "Low for her",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-elder-neglect-v4",
+       "from": 4,
+       "cells": [
+        "Later",
+        "Slightly fast",
+        "Low when standing",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      },
+      {
+       "id": "cs2-elder-neglect-v6",
+       "from": 6,
+       "cells": [
+        "Two weeks later",
+        "Normal",
+        "Near her usual",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-elder-neglect-l2",
+       "from": 2,
+       "title": "Tests",
+       "text": "The doctor will review her fluid and nutrition tests."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-elder-neglect-o1",
+       "from": 1,
+       "title": "Home care plan",
+       "text": "Weekly nursing visit. Family provides daily care."
+      },
+      {
+       "id": "cs2-elder-neglect-o5",
+       "from": 5,
+       "title": "New plan",
+       "text": "Daily home support, wound care, nutrition plan and social work follow-up."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-elder-neglect-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Uses a walker. Mild memory trouble. Lives with her daughter's partner and grandchild."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-elder-neglect-01",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--abuse-or-neglect",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--abuse-or-neglect--p01"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that raise concern about neglect or abuse.",
+     "caseStudy": {
+      "id": "cs2-elder-neglect",
+      "step": 1
+     },
+     "uses": [
+      "cs2-elder-neglect-n1",
+      "cs2-elder-neglect-h1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "her clothes are soiled and she smells of urine",
+       "key": true,
+       "why": "Relevant. Basic care may be missed."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she uses a walker",
+       "key": false,
+       "why": "This is a mobility need, not a sign of abuse."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she has a sore area on her tailbone",
+       "key": true,
+       "why": "Relevant. This may be from long pressure and moisture."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "she lives with a grandchild",
+       "key": false,
+       "why": "Living arrangements alone are not a warning."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "another person answers every question for her",
+       "key": true,
+       "why": "Relevant. Control over her voice is a warning sign."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Look for unmet needs, unexplained harm and control.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-elder-neglect-02",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--abuse-or-neglect",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--abuse-or-neglect--p02",
+      "psychosocial-integrity--abuse-or-neglect--p01"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 3,
+     "stem": "For each finding, select the concern it most supports.",
+     "caseStudy": {
+      "id": "cs2-elder-neglect",
+      "step": 2
+     },
+     "uses": [
+      "cs2-elder-neglect-n1",
+      "cs2-elder-neglect-n2"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Neglect",
+      "Emotional abuse"
+     ],
+     "rows": [
+      {
+       "text": "She looks away when another person speaks",
+       "key": 1,
+       "why": "Fear may be present."
+      },
+      {
+       "text": "Meals are sometimes missed",
+       "key": 0,
+       "why": "Food needs are not met."
+      },
+      {
+       "text": "She is told not to bother people",
+       "key": 1,
+       "why": "This silences and isolates her."
+      },
+      {
+       "text": "Medicine bottles are unopened",
+       "key": 0,
+       "why": "Care needs are not met."
+      }
+     ],
+     "rationale": "Different signs point to different kinds of harm.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-elder-neglect-03",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--abuse-or-neglect",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--abuse-or-neglect--p01",
+      "psychosocial-integrity--abuse-or-neglect--p05"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "After hearing what she whispered, what should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-elder-neglect",
+      "step": 3
+     },
+     "uses": [
+      "cs2-elder-neglect-n2",
+      "cs2-elder-neglect-h1"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Confront the relative in front of her",
+      "Promise to tell no one so she will talk",
+      "Check she is safe now and speak with her privately",
+      "Wait several visits to be certain"
+     ],
+     "optionRationales": [
+      "Incorrect. This may put her in more danger.",
+      "Incorrect. The nurse may have a duty to report.",
+      "Correct. Safety and her own account come first.",
+      "Incorrect. Delay leaves her at risk."
+     ],
+     "key": 2,
+     "rationale": "Protect first, then report as the law requires.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-elder-neglect-04",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--abuse-or-neglect",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--abuse-or-neglect--p03",
+      "psychosocial-integrity--abuse-or-neglect--p05"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions are appropriate? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-elder-neglect",
+      "step": 4
+     },
+     "uses": [
+      "cs2-elder-neglect-n3",
+      "cs2-elder-neglect-n2"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Investigate alone by searching the home",
+      "Report the concern as local law and policy require",
+      "Arrange help with food, medicines and hygiene",
+      "Tell the relative exactly what she said about them",
+      "Record what was seen and said in her words"
+     ],
+     "optionRationales": [
+      "Incorrect. This is not the nurse's role.",
+      "Correct. Reporting duties differ by province and territory.",
+      "Correct. Unmet needs are addressed now.",
+      "Incorrect. This could increase danger.",
+      "Correct. Facts support later action."
+     ],
+     "key": [
+      1,
+      2,
+      4
+     ],
+     "rationale": "Document, report, meet needs, keep her safe.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-elder-neglect-05",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--abuse-or-neglect",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--abuse-or-neglect--p01",
+      "psychosocial-integrity--abuse-or-neglect--p05"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put the nursing actions in order.",
+     "caseStudy": {
+      "id": "cs2-elder-neglect",
+      "step": 5
+     },
+     "uses": [
+      "cs2-elder-neglect-n2",
+      "cs2-elder-neglect-n5"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Speak with her alone and listen",
+       "why": "Her account matters."
+      },
+      {
+       "text": "Record objective findings",
+       "why": "Facts before opinions."
+      },
+      {
+       "text": "Report and arrange support",
+       "why": "Follow law and plan care."
+      },
+      {
+       "text": "Make sure she is safe now",
+       "why": "Immediate safety first."
+      }
+     ],
+     "key": [
+      3,
+      0,
+      1,
+      2
+     ],
+     "rationale": "Safety, listen, record, report.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-elder-neglect-06",
+     "categoryId": "psychosocial-integrity",
+     "topicId": "psychosocial-integrity--abuse-or-neglect",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "psychosocial-integrity--abuse-or-neglect--p06"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding two weeks later, select whether it shows the plan is helping.",
+     "caseStudy": {
+      "id": "cs2-elder-neglect",
+      "step": 6
+     },
+     "uses": [
+      "cs2-elder-neglect-n6",
+      "cs2-elder-neglect-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Helping",
+      "Not helping"
+     ],
+     "rows": [
+      {
+       "text": "She is told again not to speak to staff",
+       "key": 1,
+       "why": "This would show continued risk."
+      },
+      {
+       "text": "She has gained energy",
+       "key": 0,
+       "why": "Food and care have improved."
+      },
+      {
+       "text": "Daily support is in place",
+       "key": 0,
+       "why": "Care needs are being met."
+      },
+      {
+       "text": "The sore is healing",
+       "key": 0,
+       "why": "Skin care is working."
+      }
+     ],
+     "rationale": "Evaluate safety, skin, nutrition and her voice.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
+  },
+  {
+   "id": "cs2-transfusion-reaction",
+   "title": "Chills during a blood transfusion",
+   "client": "Mr. N.",
+   "group": "Adult",
+   "setting": "Medical unit",
+   "summary": "A man develops symptoms soon after a blood transfusion starts.",
+   "tabs": [
+    {
+     "id": "notes",
+     "label": "Nurses' notes",
+     "entries": [
+      {
+       "id": "cs2-transfusion-reaction-n1",
+       "from": 1,
+       "title": "Start",
+       "text": "The transfusion began a short time ago. He says he feels cold and has lower back pain. He is shivering and anxious and the IV site burns."
+      },
+      {
+       "id": "cs2-transfusion-reaction-n2",
+       "from": 2,
+       "title": "Moments later",
+       "text": "His urine is dark red-brown."
+      },
+      {
+       "id": "cs2-transfusion-reaction-n3",
+       "from": 3,
+       "title": "Soon after",
+       "text": "He says something feels very wrong and his chest is tight."
+      },
+      {
+       "id": "cs2-transfusion-reaction-n5",
+       "from": 5,
+       "title": "After action",
+       "text": "The transfusion is stopped and saline is running through new tubing. The provider and blood bank are informed."
+      },
+      {
+       "id": "cs2-transfusion-reaction-n6",
+       "from": 6,
+       "title": "Later",
+       "text": "He says the back pain is gone. Urine is pale. He is calm."
+      }
+     ]
+    },
+    {
+     "id": "vitals",
+     "label": "Vital signs",
+     "columns": [
+      "Time",
+      "Heart rate",
+      "Blood pressure",
+      "Breathing",
+      "Oxygen level",
+      "Temperature"
+     ],
+     "rows": [
+      {
+       "id": "cs2-transfusion-reaction-v1",
+       "from": 1,
+       "cells": [
+        "Soon after it started",
+        "Fast",
+        "Lower than before",
+        "Fast",
+        "Slightly low",
+        "Raised"
+       ]
+      },
+      {
+       "id": "cs2-transfusion-reaction-v3",
+       "from": 3,
+       "cells": [
+        "A little later",
+        "Very fast",
+        "Falling",
+        "Fast",
+        "Low",
+        "Raised"
+       ]
+      },
+      {
+       "id": "cs2-transfusion-reaction-v6",
+       "from": 6,
+       "cells": [
+        "Later",
+        "Normal",
+        "Near usual",
+        "Easy",
+        "Normal",
+        "Normal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "labs",
+     "label": "Lab results",
+     "entries": [
+      {
+       "id": "cs2-transfusion-reaction-l3",
+       "from": 3,
+       "title": "Samples",
+       "text": "Blood and urine samples were sent to check for destroyed red cells."
+      }
+     ]
+    },
+    {
+     "id": "orders",
+     "label": "Orders and medications",
+     "entries": [
+      {
+       "id": "cs2-transfusion-reaction-o1",
+       "from": 1,
+       "title": "Orders",
+       "text": "Transfuse one unit of red cells. Monitor as per policy."
+      },
+      {
+       "id": "cs2-transfusion-reaction-o4",
+       "from": 4,
+       "title": "New orders",
+       "text": "Stop the transfusion. Saline by new tubing. Return the unit. Blood and urine tests. Monitor urine."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "label": "History and physical",
+     "entries": [
+      {
+       "id": "cs2-transfusion-reaction-h1",
+       "from": 1,
+       "title": "History",
+       "text": "Anaemia from blood loss. Had a transfusion many years ago."
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "q2-cs2-transfusion-reaction-01",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--blood-and-blood-products",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--blood-and-blood-products--p04"
+     ],
+     "cjStep": "recognize-cues",
+     "integratedProcess": "nursing-process",
+     "type": "highlight",
+     "difficulty": 3,
+     "stem": "Select the findings that suggest a transfusion reaction.",
+     "caseStudy": {
+      "id": "cs2-transfusion-reaction",
+      "step": 1
+     },
+     "uses": [
+      "cs2-transfusion-reaction-n1",
+      "cs2-transfusion-reaction-v1"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.",
+     "segments": [
+      {
+       "text": "Findings: "
+      },
+      {
+       "text": "his temperature has risen",
+       "key": true,
+       "why": "Relevant. Fever can signal a reaction."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he has anaemia from blood loss",
+       "key": false,
+       "why": "This is why he needs blood."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he feels cold and has lower back pain",
+       "key": true,
+       "why": "Relevant. This is a classic warning sign."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he is shivering and anxious",
+       "key": true,
+       "why": "Relevant. This can begin a serious reaction."
+      },
+      {
+       "text": "; "
+      },
+      {
+       "text": "he had a transfusion years ago",
+       "key": false,
+       "why": "A history point, not a current sign."
+      },
+      {
+       "text": "."
+      }
+     ],
+     "rationale": "Back pain, chills and fever during transfusion mean stop and check.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-transfusion-reaction-02",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--blood-and-blood-products",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--blood-and-blood-products--p04",
+      "pharmacological-parenteral--blood-and-blood-products--p01"
+     ],
+     "cjStep": "analyze-cues",
+     "integratedProcess": "clinical-judgment",
+     "type": "matrix",
+     "difficulty": 4,
+     "stem": "For each finding, select the type of reaction it most suggests.",
+     "caseStudy": {
+      "id": "cs2-transfusion-reaction",
+      "step": 2
+     },
+     "uses": [
+      "cs2-transfusion-reaction-n1",
+      "cs2-transfusion-reaction-n2",
+      "cs2-transfusion-reaction-v1"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Destroyed red cells",
+      "Fluid overload"
+     ],
+     "rows": [
+      {
+       "text": "Lower back pain with fever",
+       "key": 0,
+       "why": "A typical sign of hemolysis."
+      },
+      {
+       "text": "Dark red-brown urine",
+       "key": 0,
+       "why": "Broken red cells pass into the urine."
+      },
+      {
+       "text": "Burning at the IV site with falling pressure",
+       "key": 0,
+       "why": "These can happen with hemolysis."
+      },
+      {
+       "text": "Crackles and breathlessness with full neck veins",
+       "key": 1,
+       "why": "These suggest too much fluid."
+      }
+     ],
+     "rationale": "Different reactions look different, but stop first in each case.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-transfusion-reaction-03",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--blood-and-blood-products",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--blood-and-blood-products--p04"
+     ],
+     "cjStep": "prioritize-hypotheses",
+     "integratedProcess": "nursing-process",
+     "type": "mcq",
+     "difficulty": 3,
+     "stem": "He has chills and back pain. What should the nurse do first?",
+     "caseStudy": {
+      "id": "cs2-transfusion-reaction",
+      "step": 3
+     },
+     "uses": [
+      "cs2-transfusion-reaction-n1",
+      "cs2-transfusion-reaction-n2",
+      "cs2-transfusion-reaction-v1"
+     ],
+     "scoring": "All or nothing: 1 point for the right answer.",
+     "options": [
+      "Slow the transfusion and give a blanket",
+      "Finish the unit while watching closely",
+      "Write the incident report first",
+      "Stop the transfusion"
+     ],
+     "optionRationales": [
+      "Incorrect. The reaction would continue.",
+      "Incorrect. This could be fatal.",
+      "Incorrect. Care comes before paperwork.",
+      "Correct. No more incompatible blood must enter."
+     ],
+     "key": 3,
+     "rationale": "Stop the blood first. Check facility policy and the orders.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-transfusion-reaction-04",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--blood-and-blood-products",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--blood-and-blood-products--p04",
+      "pharmacological-parenteral--blood-and-blood-products--p02"
+     ],
+     "cjStep": "generate-solutions",
+     "integratedProcess": "nursing-process",
+     "type": "sata",
+     "difficulty": 3,
+     "stem": "Which actions are correct next? Select all that apply.",
+     "caseStudy": {
+      "id": "cs2-transfusion-reaction",
+      "step": 4
+     },
+     "uses": [
+      "cs2-transfusion-reaction-n3",
+      "cs2-transfusion-reaction-o4"
+     ],
+     "scoring": "Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.",
+     "options": [
+      "Run saline through new tubing",
+      "Flush the old tubing of blood into the client",
+      "Discard the bag in the waste bin",
+      "Return the bag and tubing to the blood bank",
+      "Monitor vital signs and urine output"
+     ],
+     "optionRationales": [
+      "Correct. This keeps the line open without more blood.",
+      "Incorrect. This gives more of the unit.",
+      "Incorrect. The bank needs it.",
+      "Correct. They are tested.",
+      "Correct. The kidneys are at risk."
+     ],
+     "key": [
+      0,
+      3,
+      4
+     ],
+     "rationale": "Keep the line, return the unit, watch closely.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-transfusion-reaction-05",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--blood-and-blood-products",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--blood-and-blood-products--p04",
+      "pharmacological-parenteral--blood-and-blood-products--p03"
+     ],
+     "cjStep": "take-action",
+     "integratedProcess": "nursing-process",
+     "type": "dragdrop",
+     "difficulty": 3,
+     "stem": "Put these actions in order.",
+     "caseStudy": {
+      "id": "cs2-transfusion-reaction",
+      "step": 5
+     },
+     "uses": [
+      "cs2-transfusion-reaction-n5",
+      "cs2-transfusion-reaction-o4"
+     ],
+     "scoring": "1 point for each item that you place in the right position.",
+     "mode": "order",
+     "items": [
+      {
+       "text": "Keep the line open with saline on new tubing",
+       "why": "Access stays for treatment."
+      },
+      {
+       "text": "Collect samples, return the unit and record",
+       "why": "Complete the investigation."
+      },
+      {
+       "text": "Stop the transfusion",
+       "why": "Stop the cause."
+      },
+      {
+       "text": "Assess and call the provider and blood bank",
+       "why": "Report and get orders."
+      }
+     ],
+     "key": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "rationale": "Stop, keep open, report, investigate.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    },
+    {
+     "id": "q2-cs2-transfusion-reaction-06",
+     "categoryId": "pharmacological-parenteral",
+     "topicId": "pharmacological-parenteral--blood-and-blood-products",
+     "secondaryTopicIds": [],
+     "learningPointIds": [
+      "pharmacological-parenteral--blood-and-blood-products--p04"
+     ],
+     "cjStep": "evaluate-outcomes",
+     "integratedProcess": "nursing-process",
+     "type": "matrix",
+     "difficulty": 2,
+     "stem": "For each finding later, select whether it shows recovery.",
+     "caseStudy": {
+      "id": "cs2-transfusion-reaction",
+      "step": 6
+     },
+     "uses": [
+      "cs2-transfusion-reaction-n6",
+      "cs2-transfusion-reaction-v6"
+     ],
+     "scoring": "1 point for each row that you answer correctly.",
+     "cols": [
+      "Shows recovery",
+      "Concern"
+     ],
+     "rows": [
+      {
+       "text": "Vital signs near usual",
+       "key": 0,
+       "why": "Circulation is stable."
+      },
+      {
+       "text": "Back pain is gone",
+       "key": 0,
+       "why": "Symptoms have settled."
+      },
+      {
+       "text": "Urine is pale",
+       "key": 0,
+       "why": "Red cell pigment is clearing."
+      },
+      {
+       "text": "Very little urine",
+       "key": 1,
+       "why": "This would suggest kidney injury."
+      }
+     ],
+     "rationale": "Watch urine and kidneys after a reaction.",
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "New case study: please check the story, every key and every explanation."
+    }
+   ]
   }
  ]
 }
