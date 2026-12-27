@@ -10,15 +10,15 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 | --- | ---: | ---: |
 | Management of Care | 139 | 73 |
 | Safety and Infection Prevention and Control | 91 | 58 |
-| Health Promotion and Maintenance | 98 | 55 |
+| Health Promotion and Maintenance | 98 | 56 |
 | Psychosocial Integrity | 127 | 69 |
 | Basic Care and Comfort | 89 | 51 |
 | Pharmacological and Parenteral Therapies | 102 | 57 |
 | Reduction of Risk Potential | 89 | 41 |
-| Physiological Adaptation | 130 | 43 |
-| **All categories** | **865** | **447** |
+| Physiological Adaptation | 130 | 47 |
+| **All categories** | **865** | **452** |
 
-## Marked for review (447)
+## Marked for review (452)
 
 ### q2-moc-adv-01
 
@@ -7690,6 +7690,55 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > C. Incorrect. They will not retain it.
 > D. Correct. Help prevents burnout.
 > E. Correct. Practice builds confidence.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q-hp-assess-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Techniques of Physical Assessment
+- **Type:** trend
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** numbers changed to match the verified key numbers
+
+**Stem**
+
+> A 6-month-old infant is being treated for bronchiolitis. The nurse reviews the vital signs over 6 hours. For each measure, select the trend.
+> [Exhibit] Infant vital signs
+> Measure | 06:00 | 09:00 | 12:00
+> Heart rate (per minute) | 138 | 152 | 210
+> Respiratory rate (per minute) | 42 | 50 | 66
+> Oxygen saturation (%) | 97 | 94 | 90
+> Temperature, °C [°F] | 37.4 [99.3] | 37.4 [99.3] | 37.4 [99.3]
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Improving | B. No change | C. Worsening
+> Rows:
+> 1. Heart rate
+> 2. Respiratory rate
+> 3. Oxygen saturation
+> 4. Temperature
+
+**Key (right answer)**
+
+> 1 → C; 2 → C; 3 → C; 4 → B
+
+**Rationale**
+
+> The normal vital signs of children change with age, so the nurse compares each value with the range for the child's age and looks at the trend. For a 6-month-old infant the heart rate is usually about 100 to 190 beats/min when awake (90 to 160 asleep) and the respiratory rate about 30 to 53 breaths/min. A rising heart and respiratory rate with a falling oxygen saturation is a worsening child, and is reported at once.
+
+**Why each choice**
+
+> 1. A heart rate that rises from a normal value of 138 to 210 beats/min is above the range for an infant. The heart is working harder because of low oxygen or distress.
+> 2. A rate of 66 breaths/min is above the usual range for an infant of 6 months. Fast breathing with low oxygen is a sign that the infant is working hard to breathe.
+> 3. A saturation that falls from 97% to 90% is worsening, and the infant needs oxygen and a prompt assessment.
+> 4. The temperature has not changed.
 
 **Reviewer verdict:** 
 
@@ -16981,6 +17030,106 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q-cs-bq-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** numbers changed to match the verified key numbers
+
+**Stem**
+
+> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] 16:00 Triage note: Her nose is blocked with clear mucus. She breathes fast, with her nostrils flaring and the skin between her ribs pulling in with each breath. Wheeze and crackles are heard in both lungs. She is irritable but can be settled by her mother. Dry lips and a soft, slightly sunken fontanelle. She cannot feed at the breast for more than a minute without stopping to breathe.
+> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
+> 16:00 | 208 | 88/54 | 62 | 89 (room air) | 38.1 [100.6]
+> [History and physical] History and physical: 4-month-old girl, born at term, previously healthy. Weight 6.2 kg (birth weight 3.4 kg). She is breastfed. Her 3-year-old brother has had a cold. She has had a runny nose for 3 days, and a cough and fast breathing since yesterday. She took only half of her usual feeds today and had 2 wet diapers in the last 24 hours. No known allergies. No medicines.
+> [Question] The nurse reviews the Nurses' notes, Vital signs and History and physical for Baby E. Select the findings that show that the baby has a lung infection and is having trouble breathing.
+
+**Options**
+
+> Findings: [1] a respiratory rate of 62 breaths per minute , [2] flaring nostrils and the skin between the ribs pulling in , [3] wheeze and crackles in both lungs , [4] an SpO₂ of 89% on room air , [5] a heart rate of 208 beats per minute , [6] a 3-year-old brother with a cold , [7] she took only half her usual feeds and had 2 wet diapers in 24 hours , [8] she has gained 2.8 kg since birth , and [9] she was born at term .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2, 3, 4, 5, 6, 7
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Fast breathing, nasal flaring, chest retractions, wheeze, crackles and a low SpO₂ in an infant who has had a cold for 3 days and has a sick contact point to bronchiolitis. Poor feeding with few wet diapers shows a risk of dehydration.
+
+**Why each choice**
+
+> 1. (select) Relevant. For a 4-month-old, a rate above about 53 breaths per minute is fast.
+> 2. (select) Relevant. These are signs that the baby is working hard to breathe.
+> 3. (select) Relevant. They show narrowed, mucus-filled small airways, which is the picture of bronchiolitis.
+> 4. (select) Relevant. This is low and shows that the baby is not getting enough oxygen.
+> 5. (select) Relevant. A pulse above about 190 in an awake infant shows distress, fever or low oxygen.
+> 6. (select) Relevant. It is the likely source of the infection, since RSV is spread in the home by droplets and contact.
+> 7. (select) Relevant. It shows a risk of dehydration from poor feeding and fast breathing.
+> 8. (do not select) Not relevant. Her weight gain is appropriate for 4 months.
+> 9. (do not select) Not relevant to the current problem.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q-cs-bq-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** numbers changed to match the verified key numbers
+
+**Stem**
+
+> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] 16:30 Nurse note: A nasal swab is positive for respiratory syncytial virus (RSV). Her mother says that she is "breathing even faster" and is sleepy between cries. The ribs pull in more deeply with each breath.
+> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
+> 16:30 | 212 | 86/52 | 66 | 88 (room air) | 38.2 [100.8]
+> [Lab results] Tests at 16:20
+> Test | Result | Reference range
+> RSV swab | Positive | Negative
+> Glucose, mmol/L [mg/dL] | 4.6 [83] | 3.3 to 5.6 [60 to 100]
+> Sodium, mmol/L [mEq/L] | 138 [138] | 135 to 145
+> Chest x-ray | Over-inflated lungs with patchy areas | No pneumonia
+> [Question] It is 16:30. Her breathing has become faster at 66 breaths per minute with a pulse of 212 and deeper retractions. She is sleepy between cries. Which problem is the highest priority?
+
+**Options**
+
+> A. Dehydration from poor feeding, which should be treated before the breathing by giving her a large breast feed or bottle
+> B. Worsening respiratory distress and low oxygen, with a risk that she will tire and develop respiratory failure
+> C. A fever of 38.2 °C [100.8 °F], which should be treated first with an antipyretic and a cool bath
+> D. Parental anxiety about the hospital stay, which should be settled before any new treatment is started
+
+**Key (right answer)**
+
+> B
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> In an infant with bronchiolitis, increasing work of breathing and sleepiness are signs of fatigue and impending respiratory failure. The airway and the breathing take priority over the hydration, the fever and the family's anxiety.
+
+**Why each choice**
+
+> A. Incorrect. The dehydration is real, but feeding an infant in respiratory distress risks aspiration, and the breathing is the more urgent problem.
+> B. Correct. Breathing comes first. A sleepy infant with deeper retractions and a low SpO₂ is becoming tired, which is a warning of respiratory failure.
+> C. Incorrect. The fever is mild and it is not the main threat. A cool bath would increase her work of breathing.
+> D. Incorrect. The parents need support, but it should not delay the care of a baby in respiratory distress.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-cs-bq-04
 
 - **Category:** Physiological Adaptation
@@ -17027,6 +17176,67 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > F. Incorrect. Chest physiotherapy does not help in bronchiolitis and can distress the baby and increase the work of breathing.
 > G. Correct. An upright position helps the chest to expand, and rest lowers the oxygen demand.
 > H. Incorrect. Bronchiolitis is caused by a virus, and antibiotics do not help. The chest x-ray shows no pneumonia.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q-cs-bq-06
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** trend
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** numbers changed to match the verified key numbers
+
+**Stem**
+
+> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Next day, 08:00 Nurse note: Awake and alert, and looking around. She has fed from the breast for 10 minutes. Mild pulling in between the ribs. She has had 3 wet diapers since midnight. The mouth is moist and the fontanelle is flat.
+> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
+> 08:00 | 142 | 92/58 | 44 | 96 (oxygen 0.5 L/min) | 37.8 [100.0]
+> [Orders and medications] 08:10 New orders: Wean the oxygen to keep the SpO₂ at 92% or higher. Continue the feeds on demand. Continue droplet and contact precautions. Home planning with the family when she is on room air and feeding well.
+> [Question] It is 08:10 the next day. The nurse compares her findings with those at 19:00. For each measure, select the trend.
+> [Exhibit] Findings after treatment
+> Measure | 19:00 | 08:00
+> Respiratory rate (/min) | 74 | 44
+> Heart rate (/min) | 216 | 142
+> SpO₂ (%) | 85 (oxygen 1 L/min) | 96 (oxygen 0.5 L/min)
+> Alertness | Limp, not responding | Awake, alert
+> Wet diapers since midnight | Not counted | 3
+> Temperature, °C [°F] | 38.0 [100.4] | 37.8 [100.0]
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Improving | B. No change | C. Worsening
+> Rows:
+> 1. Breathing rate
+> 2. Heart rate
+> 3. Oxygen level
+> 4. Alertness
+> 5. Hydration
+> 6. Temperature
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → A; 5 → A; 6 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> The baby is recovering: she is breathing more easily, her oxygen has risen, she is alert and she is feeding with wet diapers. The nurse continues to watch for a relapse, as bronchiolitis can peak on days 3 to 5, keeps the isolation precautions and teaches the family about nasal suction, hand washing and the signs of trouble.
+
+**Why each choice**
+
+> 1. The rate has fallen from 74 to 44 breaths per minute, which is within the expected range for an infant.
+> 2. The pulse has fallen from 216 to 142, which is within the expected range.
+> 3. The SpO₂ has risen to 96% on less oxygen, so she can be weaned.
+> 4. She is awake and looking around, so her brain is getting enough oxygen.
+> 5. She has made 3 wet diapers, the mouth is moist and the fontanelle is flat. She is feeding at the breast.
+> 6. The temperature has changed by only 0.2 °C. A mild fever is common in bronchiolitis and is not treated with an antibiotic.
 
 **Reviewer verdict:** 
 
@@ -18055,6 +18265,52 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q-cs-bq-05
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** numbers changed to match the verified key numbers
+
+**Stem**
+
+> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 5 of 6: take-action.
+> [Nurses' notes] 19:00 Nurse note on the unit: She is limp and tired. She grunts with each breath and the ribs are pulling in deeply. She does not respond when the nurse rubs her foot. Pale and mottled skin. The oxygen is on at 1 L/min by nasal prongs.
+> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
+> 19:00 | 216 | 78/44 | 74 | 85 (oxygen 1 L/min) | 38.0 [100.4]
+> [Orders and medications] 19:05 New orders: Call the pediatric rapid response team. Blood gas now. Oxygen to keep the SpO₂ at 92% or higher. Nothing by mouth. Prepare for high-flow oxygen or transfer to the intensive care unit. IV access.
+> [Question] At 19:00 the baby is limp, grunting and pale and mottled, with a respiratory rate of 74 breaths per minute, a pulse of 216 and an SpO₂ of 85% on oxygen at 1 L/min. What should the nurse do first?
+
+**Options**
+
+> A. Stay with her, open the airway by gently suctioning the nose and positioning her, give more oxygen as ordered, and call the rapid response team at once
+> B. Offer a breast feed to settle her, since she is crying less and may be tired from the lack of food
+> C. Repeat her vital signs in 15 minutes to see whether the oxygen has improved her breathing
+> D. Give acetaminophen for the fever and a small drink of water, then record the observations
+
+**Key (right answer)**
+
+> A
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Grunting, deep retractions, limpness, mottling, a very fast pulse and falling oxygen show respiratory failure in an infant, which can progress to cardiac arrest. The nurse stays, clears the airway, increases the oxygen and calls for help.
+
+**Why each choice**
+
+> A. Correct. She is in respiratory failure. The airway and oxygen come first, and she needs the team at the bedside, without waiting.
+> B. Incorrect. A limp baby is not calm but exhausted. Feeding would risk aspiration.
+> C. Incorrect. Her signs are already life-threatening. Waiting could allow a respiratory arrest.
+> D. Incorrect. The fever is not the problem. She needs airway support and oxygen, and she must be nothing by mouth.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-cs-dk-05
 
 - **Category:** Physiological Adaptation
@@ -18853,7 +19109,7 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
-## All other questions (418)
+## All other questions (413)
 
 ### q-moc-advdir-01
 
@@ -24502,53 +24758,6 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. Her feelings are a sign that she needs help, and she should be encouraged to talk about them.
 > C. Correct. The caregiver's own health and well-being affect the care of the person with dementia. Respite and support help her to keep going, and also help her mother.
 > D. Incorrect. The decision is hers and her family's, and the nurse offers information and support without pressure.
-
-**Reviewer verdict:** 
-
-**Comments:** 
-
----
-
-### q-hp-assess-01
-
-- **Category:** Health Promotion and Maintenance
-- **Topic:** Techniques of Physical Assessment
-- **Type:** trend
-
-**Stem**
-
-> A 6-month-old infant is being treated for bronchiolitis. The nurse reviews the vital signs over 6 hours. For each measure, select the trend.
-> [Exhibit] Infant vital signs
-> Measure | 06:00 | 09:00 | 12:00
-> Heart rate (per minute) | 138 | 152 | 176
-> Respiratory rate (per minute) | 42 | 50 | 58
-> Oxygen saturation (%) | 97 | 94 | 90
-> Temperature, °C [°F] | 37.4 [99.3] | 37.4 [99.3] | 37.4 [99.3]
-
-**Options**
-
-> Choose one column for each row.
-> Columns: A. Improving | B. No change | C. Worsening
-> Rows:
-> 1. Heart rate
-> 2. Respiratory rate
-> 3. Oxygen saturation
-> 4. Temperature
-
-**Key (right answer)**
-
-> 1 → C; 2 → C; 3 → C; 4 → B
-
-**Rationale**
-
-> The normal vital signs of children change with age, so the nurse compares each value with the range for the child's age and looks at the trend. For a 6-month-old infant the heart rate is usually about 110 to 150 beats/min and the respiratory rate about 25 to 45 breaths/min. A rising heart and respiratory rate with a falling oxygen saturation is a worsening child, and is reported at once.
-
-**Why each choice**
-
-> 1. A heart rate that rises from a normal value of 138 to 176 beats/min is above the range for an infant. The heart is working harder because of low oxygen or distress.
-> 2. A rate of 58 breaths/min is above the usual range for an infant of 6 months. Fast breathing with low oxygen is a sign that the infant is working hard to breathe.
-> 3. A saturation that falls from 97% to 90% is worsening, and the infant needs oxygen and a prompt assessment.
-> 4. The temperature has not changed.
 
 **Reviewer verdict:** 
 
@@ -32467,53 +32676,6 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
-### q-cs-bq-01
-
-- **Category:** Physiological Adaptation
-- **Topic:** Alterations in Body Systems
-- **Type:** highlight
-
-**Stem**
-
-> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 1 of 6: recognize-cues.
-> [Nurses' notes] 16:00 Triage note: Her nose is blocked with clear mucus. She breathes fast, with her nostrils flaring and the skin between her ribs pulling in with each breath. Wheeze and crackles are heard in both lungs. She is irritable but can be settled by her mother. Dry lips and a soft, slightly sunken fontanelle. She cannot feed at the breast for more than a minute without stopping to breathe.
-> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
-> 16:00 | 172 | 88/54 | 62 | 89 (room air) | 38.1 [100.6]
-> [History and physical] History and physical: 4-month-old girl, born at term, previously healthy. Weight 6.2 kg (birth weight 3.4 kg). She is breastfed. Her 3-year-old brother has had a cold. She has had a runny nose for 3 days, and a cough and fast breathing since yesterday. She took only half of her usual feeds today and had 2 wet diapers in the last 24 hours. No known allergies. No medicines.
-> [Question] The nurse reviews the Nurses' notes, Vital signs and History and physical for Baby E. Select the findings that show that the baby has a lung infection and is having trouble breathing.
-
-**Options**
-
-> Findings: [1] a respiratory rate of 62 breaths per minute , [2] flaring nostrils and the skin between the ribs pulling in , [3] wheeze and crackles in both lungs , [4] an SpO₂ of 89% on room air , [5] a heart rate of 172 beats per minute , [6] a 3-year-old brother with a cold , [7] she took only half her usual feeds and had 2 wet diapers in 24 hours , [8] she has gained 2.8 kg since birth , and [9] she was born at term .
-> (Selectable statements are numbered.)
-
-**Key (right answer)**
-
-> Select: 1, 2, 3, 4, 5, 6, 7
-> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
-
-**Rationale**
-
-> Fast breathing, nasal flaring, chest retractions, wheeze, crackles and a low SpO₂ in an infant who has had a cold for 3 days and has a sick contact point to bronchiolitis. Poor feeding with few wet diapers shows a risk of dehydration.
-
-**Why each choice**
-
-> 1. (select) Relevant. For a 4-month-old, a rate above about 50 breaths per minute is fast.
-> 2. (select) Relevant. These are signs that the baby is working hard to breathe.
-> 3. (select) Relevant. They show narrowed, mucus-filled small airways, which is the picture of bronchiolitis.
-> 4. (select) Relevant. This is low and shows that the baby is not getting enough oxygen.
-> 5. (select) Relevant. A pulse above about 150 in an infant shows distress, fever or low oxygen.
-> 6. (select) Relevant. It is the likely source of the infection, since RSV is spread in the home by droplets and contact.
-> 7. (select) Relevant. It shows a risk of dehydration from poor feeding and fast breathing.
-> 8. (do not select) Not relevant. Her weight gain is appropriate for 4 months.
-> 9. (do not select) Not relevant to the current problem.
-
-**Reviewer verdict:** 
-
-**Comments:** 
-
----
-
 ### q-cs-bq-02
 
 - **Category:** Physiological Adaptation
@@ -32531,7 +32693,7 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > Chest x-ray | Over-inflated lungs with patchy areas | No pneumonia
 > [Nurses' notes] 16:00 Triage note: Her nose is blocked with clear mucus. She breathes fast, with her nostrils flaring and the skin between her ribs pulling in with each breath. Wheeze and crackles are heard in both lungs. She is irritable but can be settled by her mother. Dry lips and a soft, slightly sunken fontanelle. She cannot feed at the breast for more than a minute without stopping to breathe.
 > [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
-> 16:00 | 172 | 88/54 | 62 | 89 (room air) | 38.1 [100.6]
+> 16:00 | 208 | 88/54 | 62 | 89 (room air) | 38.1 [100.6]
 > [Question] The first tests and the assessment are complete. For each finding, select what it shows.
 
 **Options**
@@ -32561,114 +32723,6 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > 3. The oxygen level is low, which shows poor gas exchange in the lungs.
 > 4. Dry lips, a sunken soft spot and few wet diapers are signs of dehydration in an infant, since normally an infant has 6 or more wet diapers a day.
 > 5. Over-inflation shows air trapped behind narrowed small airways, which is typical of bronchiolitis. A bacterial pneumonia would show a solid patch.
-
-**Reviewer verdict:** 
-
-**Comments:** 
-
----
-
-### q-cs-bq-03
-
-- **Category:** Physiological Adaptation
-- **Topic:** Alterations in Body Systems
-- **Type:** mcq
-
-**Stem**
-
-> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 3 of 6: prioritize-hypotheses.
-> [Nurses' notes] 16:30 Nurse note: A nasal swab is positive for respiratory syncytial virus (RSV). Her mother says that she is "breathing even faster" and is sleepy between cries. The ribs pull in more deeply with each breath.
-> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
-> 16:30 | 176 | 86/52 | 66 | 88 (room air) | 38.2 [100.8]
-> [Lab results] Tests at 16:20
-> Test | Result | Reference range
-> RSV swab | Positive | Negative
-> Glucose, mmol/L [mg/dL] | 4.6 [83] | 3.3 to 5.6 [60 to 100]
-> Sodium, mmol/L [mEq/L] | 138 [138] | 135 to 145
-> Chest x-ray | Over-inflated lungs with patchy areas | No pneumonia
-> [Question] It is 16:30. Her breathing has become faster at 66 breaths per minute with a pulse of 176 and deeper retractions. She is sleepy between cries. Which problem is the highest priority?
-
-**Options**
-
-> A. Dehydration from poor feeding, which should be treated before the breathing by giving her a large breast feed or bottle
-> B. Worsening respiratory distress and low oxygen, with a risk that she will tire and develop respiratory failure
-> C. A fever of 38.2 °C [100.8 °F], which should be treated first with an antipyretic and a cool bath
-> D. Parental anxiety about the hospital stay, which should be settled before any new treatment is started
-
-**Key (right answer)**
-
-> B
-> Scoring: All or nothing: 1 point for the right answer.
-
-**Rationale**
-
-> In an infant with bronchiolitis, increasing work of breathing and sleepiness are signs of fatigue and impending respiratory failure. The airway and the breathing take priority over the hydration, the fever and the family's anxiety.
-
-**Why each choice**
-
-> A. Incorrect. The dehydration is real, but feeding an infant in respiratory distress risks aspiration, and the breathing is the more urgent problem.
-> B. Correct. Breathing comes first. A sleepy infant with deeper retractions and a low SpO₂ is becoming tired, which is a warning of respiratory failure.
-> C. Incorrect. The fever is mild and it is not the main threat. A cool bath would increase her work of breathing.
-> D. Incorrect. The parents need support, but it should not delay the care of a baby in respiratory distress.
-
-**Reviewer verdict:** 
-
-**Comments:** 
-
----
-
-### q-cs-bq-06
-
-- **Category:** Physiological Adaptation
-- **Topic:** Alterations in Body Systems
-- **Type:** trend
-
-**Stem**
-
-> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 6 of 6: evaluate-outcomes.
-> [Nurses' notes] Next day, 08:00 Nurse note: Awake and alert, and looking around. She has fed from the breast for 10 minutes. Mild pulling in between the ribs. She has had 3 wet diapers since midnight. The mouth is moist and the fontanelle is flat.
-> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
-> 08:00 | 142 | 92/58 | 44 | 96 (oxygen 0.5 L/min) | 37.8 [100.0]
-> [Orders and medications] 08:10 New orders: Wean the oxygen to keep the SpO₂ at 92% or higher. Continue the feeds on demand. Continue droplet and contact precautions. Home planning with the family when she is on room air and feeding well.
-> [Question] It is 08:10 the next day. The nurse compares her findings with those at 19:00. For each measure, select the trend.
-> [Exhibit] Findings after treatment
-> Measure | 19:00 | 08:00
-> Respiratory rate (/min) | 74 | 44
-> Heart rate (/min) | 184 | 142
-> SpO₂ (%) | 85 (oxygen 1 L/min) | 96 (oxygen 0.5 L/min)
-> Alertness | Limp, not responding | Awake, alert
-> Wet diapers since midnight | Not counted | 3
-> Temperature, °C [°F] | 38.0 [100.4] | 37.8 [100.0]
-
-**Options**
-
-> Choose one column for each row.
-> Columns: A. Improving | B. No change | C. Worsening
-> Rows:
-> 1. Breathing rate
-> 2. Heart rate
-> 3. Oxygen level
-> 4. Alertness
-> 5. Hydration
-> 6. Temperature
-
-**Key (right answer)**
-
-> 1 → A; 2 → A; 3 → A; 4 → A; 5 → A; 6 → B
-> Scoring: 1 point for each row that you answer correctly.
-
-**Rationale**
-
-> The baby is recovering: she is breathing more easily, her oxygen has risen, she is alert and she is feeding with wet diapers. The nurse continues to watch for a relapse, as bronchiolitis can peak on days 3 to 5, keeps the isolation precautions and teaches the family about nasal suction, hand washing and the signs of trouble.
-
-**Why each choice**
-
-> 1. The rate has fallen from 74 to 44 breaths per minute, which is within the expected range for an infant.
-> 2. The pulse has fallen from 184 to 142, which is within the expected range.
-> 3. The SpO₂ has risen to 96% on less oxygen, so she can be weaned.
-> 4. She is awake and looking around, so her brain is getting enough oxygen.
-> 5. She has made 3 wet diapers, the mouth is moist and the fontanelle is flat. She is feeding at the breast.
-> 6. The temperature has changed by only 0.2 °C. A mild fever is common in bronchiolitis and is not treated with an antibiotic.
 
 **Reviewer verdict:** 
 
@@ -34899,50 +34953,6 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > 3. 
 > 4. 
 > 5. 
-
-**Reviewer verdict:** 
-
-**Comments:** 
-
----
-
-### q-cs-bq-05
-
-- **Category:** Physiological Adaptation
-- **Topic:** Medical Emergencies
-- **Type:** mcq
-
-**Stem**
-
-> [Case study] A baby who breathes fast and will not feed. Baby E., 4-month-old girl (Pediatric, Emergency department and pediatric unit). Question 5 of 6: take-action.
-> [Nurses' notes] 19:00 Nurse note on the unit: She is limp and tired. She grunts with each breath and the ribs are pulling in deeply. She does not respond when the nurse rubs her foot. Pale and mottled skin. The oxygen is on at 1 L/min by nasal prongs.
-> [Vital signs] Time | HR (/min) | BP (mmHg) | RR (/min) | SpO₂ (%) | Temp °C [°F]
-> 19:00 | 184 | 78/44 | 74 | 85 (oxygen 1 L/min) | 38.0 [100.4]
-> [Orders and medications] 19:05 New orders: Call the pediatric rapid response team. Blood gas now. Oxygen to keep the SpO₂ at 92% or higher. Nothing by mouth. Prepare for high-flow oxygen or transfer to the intensive care unit. IV access.
-> [Question] At 19:00 the baby is limp, grunting and pale and mottled, with a respiratory rate of 74 breaths per minute, a pulse of 184 and an SpO₂ of 85% on oxygen at 1 L/min. What should the nurse do first?
-
-**Options**
-
-> A. Stay with her, open the airway by gently suctioning the nose and positioning her, give more oxygen as ordered, and call the rapid response team at once
-> B. Offer a breast feed to settle her, since she is crying less and may be tired from the lack of food
-> C. Repeat her vital signs in 15 minutes to see whether the oxygen has improved her breathing
-> D. Give acetaminophen for the fever and a small drink of water, then record the observations
-
-**Key (right answer)**
-
-> A
-> Scoring: All or nothing: 1 point for the right answer.
-
-**Rationale**
-
-> Grunting, deep retractions, limpness, mottling, a very fast pulse and falling oxygen show respiratory failure in an infant, which can progress to cardiac arrest. The nurse stays, clears the airway, increases the oxygen and calls for help.
-
-**Why each choice**
-
-> A. Correct. She is in respiratory failure. The airway and oxygen come first, and she needs the team at the bedside, without waiting.
-> B. Incorrect. A limp baby is not calm but exhausted. Feeding would risk aspiration.
-> C. Incorrect. Her signs are already life-threatening. Waiting could allow a respiratory arrest.
-> D. Incorrect. The fever is not the problem. She needs airway support and oxygen, and she must be nothing by mouth.
 
 **Reviewer verdict:** 
 
