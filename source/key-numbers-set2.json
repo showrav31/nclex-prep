@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Key numbers for NCLEX-RN lessons: verified set 2",
-  "lastVerified": "2026-12-24",
-  "revision": 1,
+  "lastVerified": "2026-12-26",
+  "revision": 2,
   "fields": "studentNote is shown to students under the value. devNote is for developers and must never be shown in the app.",
   "confidenceKey": {
    "verified": "confirmed on official or well-established sources",
@@ -52,13 +52,14 @@
     "ante-intra-postpartum-and-newborn-care"
    ],
    "label": "Term definitions by gestational age",
-   "value": "Early term: 37 weeks to 38 weeks 6 days. Full term: 39 weeks to 40 weeks 6 days. Late term: 41 weeks to 41 weeks 6 days. Postterm: after 42 weeks.",
+   "value": "Early term: 37 weeks to 38 weeks 6 days. Full term: 39 weeks to 40 weeks 6 days. Late term: 41 weeks to 41 weeks 6 days. Postterm: 42 weeks 0 days or later.",
    "region": "General",
    "sourceIds": [
     "term-cedars"
    ],
-   "confidence": "verified",
-   "devNote": "Single institutional source. Preterm (before 37 weeks) was not in the source text; confirm before teaching a number for it."
+   "confidence": "verified-with-variation",
+   "devNote": "Cedars-Sinai says 'after 42 weeks', which leaves 42w0d unnamed; ACOG counts 42w0d onward as postterm, so the value uses that. Preterm (before 37 weeks) is standard teaching but was not in the fetched source: confirm.",
+   "studentNote": "Preterm means born before 37 weeks."
   },
   {
    "id": "infant-birth-weight",
@@ -67,16 +68,19 @@
     "ante-intra-postpartum-and-newborn-care"
    ],
    "label": "Infant weight pattern",
-   "value": "Newborns lose about 5 to 8 percent of birth weight in the first few days and regain it by about 10 to 14 days. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months.",
+   "value": "Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight, and most regain it by about 10 to 14 days. Weight loss of more than 10 percent, or birth weight not regained by day 10, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months.",
    "region": "General; Canadian sources agree",
    "sourceIds": [
     "weight-aboutkids",
     "weight-msd",
     "weight-healthlinkbc",
-    "weight-mayo"
+    "weight-mayo",
+    "weight-toronto",
+    "weight-stanford"
    ],
    "confidence": "verified-with-variation",
-   "studentNote": "Books say doubling happens between 4 and 6 months. Babies grow at their own pace."
+   "studentNote": "Sources give slightly different normal ranges for early weight loss (some say up to 7 percent, others up to 10). Babies grow at their own pace.",
+   "devNote": "Sources: MSD 5-8%; Stanford up to 7%; Toronto avg 7-8% breastfed with concern above 10%; NHS 5-7% breastfed; one blog 7-10%. Question q-hp-ante-07 teaches up to about 7-10%, which sits inside the spread, so the question is left as is."
   },
   {
    "id": "aptt-heparin",
@@ -281,6 +285,18 @@
    "title": "Canadian Paediatric Society: paediatric basic and advanced life support",
    "url": "https://cps.ca/en/documents/position/paediatric-basic-advanced-life-support",
    "type": "official-canadian"
+  },
+  {
+   "id": "weight-toronto",
+   "title": "Toronto Public Health: management of poor infant weight gain",
+   "url": "https://www.toronto.ca/community-people/health-wellness-care/information-for-healthcare-professionals/maternal-child-health-info-for-doctors/breastfeeding/management-of-poor-infant-weight-gain/",
+   "type": "official-canadian"
+  },
+  {
+   "id": "weight-stanford",
+   "title": "Stanford Newborn Nursery: infant with loss of 10% birth weight",
+   "url": "https://med.stanford.edu/newborns/professional-education/breastfeeding/babies-at-risk/infant-with-loss-of-10--birth-weight.html",
+   "type": "university"
   }
  ]
 }
