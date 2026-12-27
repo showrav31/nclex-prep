@@ -48,7 +48,8 @@ let vizLoad = null;
 const loadViz = () => vizLoad || (vizLoad = loadScript("js/viz/screen.js").catch(e => { vizLoad = null; throw e; }));
 const renderVisuals = () => loadViz().then(() => VIZ.renderList(), () => { $("vizList").innerHTML = `<p class="note">Couldn't load the visuals. Check your internet connection and tap Visuals again.</p>`; });
 /* a place for "See it" buttons (data-topic or data-lesson); it fills itself once it is on the page, and stays empty if no visual matches */
-function seeItSlot(kind, id) { setTimeout(() => loadViz().then(() => VIZ.fillSlots(), () => {}), 0); return `<div class="seeit" data-${kind}="${id}"></div>`; }
+function seeItSlot(kind, id, max) { setTimeout(() => loadViz().then(() => VIZ.fillSlots(), () => {}), 0); return `<div class="seeit" data-${kind}="${id}"${max ? ` data-max="${max}"` : ""}></div>`; }
+const tryVisual = () => loadViz().then(() => VIZ.openRandom(), () => toast("Couldn't load the visuals. Check your internet connection and try again.")); // the Home card
 
 /* ---------- START-UP ---------- */
 /* Two steps, so the first screen appears fast on slow internet:

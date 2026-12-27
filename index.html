@@ -78,6 +78,11 @@
   <div class="card" id="hInstall" hidden></div>
   <div class="card task" id="hTask"></div>
   <div class="card" id="hFocus"></div>
+  <div class="card" id="hViz">
+    <h3>👁 Try a visual</h3>
+    <p class="note" style="margin-top:0">One picture to tap and step through, picked at random.</p>
+    <button type="button" class="btn ghost" id="hVizBtn" onclick="tryVisual()">Show me one</button>
+  </div>
   <div class="stats">
     <div class="stat"><div class="n" id="sSyl">0%</div><div class="l">syllabus confident</div></div>
     <div class="stat"><div class="n" id="sQ">0</div><div class="l">questions answered</div></div>
@@ -168,6 +173,8 @@
     <div class="card">
       <h3>👁 Visuals</h3>
       <p class="note" style="margin-top:0">Pictures you can turn, tap and step through.</p>
+      <input class="search" id="vizSearch" type="search" placeholder="🔍 Search a body part or topic" aria-label="Search visuals">
+      <div class="chips scroll-x" id="vizGroups" aria-label="Filter by group"></div>
       <div id="vizList"></div>
     </div>
   </div>
