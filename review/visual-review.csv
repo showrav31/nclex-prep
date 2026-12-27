@@ -344,3 +344,391 @@ Table ""Normal ranges"", read from data/reference.json (labs: lab-potassium, lab
 3. Tap the number measured during the squeeze. -> Top number
 4. Tap the number measured during rest. -> Bottom number
 5. Tap the main pumps. -> Ventricles","Watch one heartbeat fill and squeeze, see the valves open and close, and learn what the two blood pressure numbers mean.","Clinical check (real doubt about the clinical answer)","Check the order of the valve movements, the heart sounds and where on the ECG beat each step is marked.","","",""
+"vz-isolation","Isolation gear","Safety and emergencies","animation","1. Clean hands: Stops germs moving from your hands to you or the next client.
+2. Gown: Keeps germs off your clothes and arms.
+3. Mask or respirator: Protects your nose and mouth. Airborne care needs a fitted respirator.
+4. Eye protection: Protects your eyes from splashes.
+5. Gloves: Protect your hands. They do not replace hand cleaning.
+6. Negative pressure room: Air flows into the room, so germs do not drift out. Keep the door closed.
+7. Private room: Keeps the client apart from others.","1. [Putting on] Clean your hands: Do this before you touch any clean gear.
+2. [Putting on] Gown: Cover from neck to knees and arms. Tie it at the back.
+3. [Putting on] Mask or respirator: Fit it over nose and chin. Check the seal of a respirator.
+4. [Putting on] Eye protection: Put goggles or a face shield over your eyes.
+5. [Putting on] Gloves last: Pull the gloves over the cuffs of the gown.
+6. [Taking off] Gloves first: They are usually the dirtiest. Peel them inside out.
+7. [Taking off] Eye protection: Touch only the side pieces. Some places remove the gown before this.
+8. [Taking off] Gown: Pull it away from your body and roll it inside out.
+9. [Taking off] Mask last: Touch only the ties. Remove a respirator after leaving the room.
+10. [Taking off] Clean your hands: Clean them at once, and any time they get dirty on the way.
+11. [Airborne] Before you go in: Clean hands and put on a fitted respirator.
+12. [Airborne] The room: A negative pressure room with the door kept closed.
+13. [Airborne] Leaving the room: If the client must leave, the client wears a surgical mask.
+14. [Droplet] Before you go in: Clean hands and put on a surgical mask.
+15. [Droplet] The room: A private room. Add eye protection if splashes are likely.
+16. [Droplet] Leaving the room: If the client must leave, the client wears a surgical mask.
+17. [Contact] Before you go in: Clean hands, then gown and gloves.
+18. [Contact] Equipment: Keep equipment in the room for this client only.
+19. [Contact] After: Remove gear before leaving. Some germs need soap and water.","1. Tap what you do first. -> Clean hands
+2. Tap the next item you put on. -> Gown
+3. And the next one? -> Mask or respirator
+4. And the next one? -> Eye protection
+5. Tap what goes on last. -> Gloves
+6. Tap what comes off first. -> Gloves
+7. Tap the next item to remove. -> Eye protection
+8. And the next one? -> Gown
+9. And the next one? -> Mask or respirator
+10. Tap what you do last. -> Clean hands
+11. Tap what protects your lungs. -> Mask or respirator
+12. Tap what stops air drifting out. -> Negative pressure room
+13. Tap what you do before anything. -> Clean hands
+14. Tap what goes over your mouth. -> Mask or respirator
+15. Tap where the client stays. -> Private room
+16. Tap what you do first. -> Clean hands
+17. Tap what covers your clothes. -> Gown
+18. Tap what covers your hands. -> Gloves
+19. Tap what you do first. -> Clean hands","The order for putting gear on and taking it off, and the set-up for airborne, droplet and contact precautions.","Clinical check (real doubt about the clinical answer)","Order of putting on and removing gear follows the CDC order used by the exam; some Canadian provinces remove the gown before eye protection. Check the set-ups and the figure.","","",""
+"vz-sterile","Clean hands, sterile field","Safety and emergencies","diagram","1. Palms: The widest surface. Rub palm to palm first.
+2. Backs of hands: Often missed. Rub each back with the other palm.
+3. Between fingers: Germs hide here. Lace the fingers and rub.
+4. Thumbs: Very often missed. Wrap each thumb and turn.
+5. Fingertips and nails: They touch clients most. Rub them into the other palm.
+6. Wrists: Finish here so the whole hand is covered.
+7. Sterile area: Only sterile items may touch it.
+8. Outer border: The border is not sterile. Keep items well inside it.
+9. Wet spot: Water carries germs up through the drape. It is no longer sterile.
+10. Reaching across: Germs can fall from arms and sleeves onto the field.
+11. Talking over it: Droplets from the mouth land on the field.
+12. Below the waist: Anything below waist level counts as not sterile.
+13. Turned back: A field you cannot see may have been touched.","1. [Cleaning hands] Palm to palm: Wet hands, add soap and rub the palms together.
+2. [Cleaning hands] Backs: Rub the back of each hand with the other palm.
+3. [Cleaning hands] Between: Lace the fingers and rub between them and their backs.
+4. [Cleaning hands] Thumbs: Hold each thumb in the other hand and turn.
+5. [Cleaning hands] Fingertips: Turn the fingertips in the other palm.
+6. [Cleaning hands] Wrists, rinse, dry: Wash wrists, rinse, and dry with a clean towel.
+7. [Sterile field] Start sterile: A dry, sterile drape at or above waist level, in your sight.
+8. [Sterile field] The border: Treat the outer border as not sterile.
+9. [Sterile field] What breaks it: Wet spots, reaching across, talking over it.
+10. [Sterile field] Also not sterile: Below the waist, or out of your sight.
+11. [Sterile field] If in doubt: Treat it as contaminated and start again.","1. Tap the part often missed, on its own. -> Thumbs
+2. Tap the part that touches clients most. -> Fingertips and nails
+3. Tap where you rub first. -> Palms
+4. Tap the part of the drape that is not sterile. -> Outer border
+5. Tap the problem made by water. -> Wet spot
+6. Tap the problem made by your arm. -> Reaching across
+Put in order, ""Washing with soap and water"" (right order): 1) Wet your hands [Soap spreads better on wet skin.]; 2) Take soap [Soap lifts germs off the skin.]; 3) Rub every surface [Rubbing is what removes germs.]; 4) Rinse under running water [Water carries the germs away.]; 5) Dry with a clean towel [Wet hands pick up germs easily.]; 6) Turn off tap with towel [The tap was touched with dirty hands.]
+Put in order, ""Putting on sterile gloves"" (right order): 1) Clean your hands [Clean hands before any sterile task.]; 2) Open the glove packet [Touch only the outside of the wrapper.]; 3) Pick up one cuff edge [You touch only the inside of this glove.]; 4) Put on first glove [Do not touch its outside with bare skin.]; 5) Slide fingers under other cuff [Sterile glove touches only the sterile outside.]; 6) Put on second glove [Keep your thumb away from bare skin.]","Which part of the hands each step cleans, what breaks a sterile field, and two put-in-order exercises.","Clinical check (real doubt about the clinical answer)","Check the hand cleaning steps and sterile field rules against local policy; hands and field are simplified.","","",""
+"vz-cpr","CPR, AED and choking","Safety and emergencies","diagram","1. Open the airway: Tilt the head and lift the chin, unless a neck injury is likely.
+2. Pulse check: Adult and child: neck. Infant: inner upper arm.
+3. Lower half of breastbone: Pressing here moves blood. Let the chest rise fully.
+4. Hands: Adult: two hands. Child: one or two hands.
+5. Two thumbs around chest: Gives good depth. The heel of one hand is another way.
+6. Pad: upper right: Below the collarbone on the client's right.
+7. Pad: lower left side: On the client's left side, below the armpit.
+8. AED: It reads the rhythm and says if a shock is needed.
+9. Back blows: Firm blows between the shoulder blades, leaning forward.
+10. Abdominal thrusts: Just above the navel, in and up.
+11. Infant held face down: Head lower than chest, jaw supported on your arm.
+12. Infant back blows: Then turn over for chest thrusts. Never belly thrusts.","1. [Adult] Safe and responsive?: Check the scene, then tap and shout.
+2. [Adult] Call for help: Get help and an AED at once.
+3. [Adult] Check breathing and pulse: Check quickly, at the same time.
+4. [Adult] Push hard and fast: Two hands on the lower half of the breastbone.
+5. [Adult] Airway and breaths: Open the airway and give breaths that lift the chest.
+6. [Child] Safe and responsive?: Check the scene, then tap and shout.
+7. [Child] Breathing and pulse: Feel at the neck or the top of the leg.
+8. [Child] Compressions: One or two hands on the lower half of the breastbone.
+9. [Child] Breaths matter: Children usually stop breathing before the heart stops.
+10. [Infant] Safe and responsive?: Check the scene, tap the foot and shout.
+11. [Infant] Breathing and pulse: Feel inside the upper arm.
+12. [Infant] Compressions: Two thumbs or one heel, just below the nipple line.
+13. [Infant] Head position: Keep the head level. Do not tilt it far back.
+14. [AED pads] Switch it on: Turn it on and follow the voice.
+15. [AED pads] Bare, dry chest: Place the pads as the pictures on them show.
+16. [AED pads] Stand clear: Nobody touches the client while it reads or shocks.
+17. [AED pads] Start CPR again: Restart compressions right after the shock or message.
+18. [AED pads] Small child: If pads would touch, put one in front, one on the back.
+19. [Choking] Can they cough?: If they cough or speak, encourage coughing and stay.
+20. [Choking] Cannot breathe or speak: Give back blows and abdominal thrusts, as you are trained.
+21. [Choking] Pregnant or very large: Use chest thrusts in place of abdominal thrusts.
+22. [Choking] Infant: Back blows and chest thrusts, head low.
+23. [Choking] Becomes unresponsive: Start CPR. Remove only an object you can see.","1. Tap where you press. -> Lower half of breastbone
+2. Tap where you feel an adult pulse. -> Pulse check
+3. Tap where you press on a child. -> Lower half of breastbone
+4. Tap where you feel an infant pulse. -> Pulse check
+5. Tap what does the pressing. -> Two thumbs around chest
+6. Tap the pad on the client's right. -> Pad: upper right
+7. Tap the pad on the side. -> Pad: lower left side
+8. Tap the infant position. -> Infant held face down
+9. Tap the thrust above the navel. -> Abdominal thrusts","Where to put hands for an adult, child and infant, where AED pads go, and what to do for choking.
+Table ""CPR numbers"", read from data/reference.json (keyNumbers: cpr-rate, cpr-depth-adult, cpr-ratio, cpr-advanced-airway, cpr-age-groups, cpr-canada)
+Table ""CPR numbers"", read from data/reference.json (keyNumbers: cpr-rate, cpr-depth-child-infant, cpr-ratio, cpr-advanced-airway, cpr-age-groups, cpr-canada)
+Table ""CPR numbers"", read from data/reference.json (keyNumbers: cpr-rate, cpr-depth-child-infant, cpr-ratio, cpr-advanced-airway, cpr-age-groups, cpr-canada)
+Table ""AED numbers"", read from data/reference.json (keyNumbers: aed-pads)","Clinical check (real doubt about the clinical answer)","Follows the current heart association guidance as understood (infant two-finger method no longer advised; back blows with thrusts for severe choking). Confirm against her course and Canadian guidance.","","",""
+"vz-positions","Positions and safe lifting","Everyday nursing care","diagram","1. Head and neck: Keep in line with the spine.
+2. Trunk: Its angle changes how easily the lungs expand.
+3. Knees: Let the strong leg muscles bend and do the work.
+4. Head of the bed: Raising it helps breathing and lowers aspiration risk.
+5. Support pillow: Holds the position and protects skin.
+6. Table to lean on: Takes the weight of the arms off the chest.
+7. Wide base of support: Feet apart, one a little ahead, gives balance.
+8. Straight back: Keeps the load off the lower spine.
+9. Load held close: A close load strains the back far less.","1. [Supine] Flat on the back: Look at the trunk, head and knees.
+2. [Supine] When it helps: Used to keep the spine straight and after some procedures.
+3. [Supine] Take care: Not good for breathing problems or a full stomach.
+4. [Semi-Fowler's] Head of bed partly up: Look at the trunk, head and knees.
+5. [Semi-Fowler's] When it helps: Helps breathing, tube feeding and raised pressure in the head.
+6. [Semi-Fowler's] Take care: Keep the neck straight.
+7. [High Fowler's] Sitting upright: Look at the trunk, head and knees.
+8. [High Fowler's] When it helps: For trouble breathing, eating and placing a stomach tube.
+9. [High Fowler's] Take care: Check that the client does not slide down.
+10. [Tripod] Leaning forward on a table: Look at the trunk, head and knees.
+11. [Tripod] When it helps: Opens the chest. Often chosen in COPD.
+12. [Tripod] Take care: Support the arms and stay close.
+13. [Prone] Lying on the front: Look at the trunk, head and knees.
+14. [Prone] When it helps: Can improve oxygen in severe lung failure. Stretches the hips.
+15. [Prone] Take care: Watch the airway, tubes and pressure areas.
+16. [Side-lying] Lying on one side: Look at the trunk, head and knees.
+17. [Side-lying] When it helps: Lets fluid drain from the mouth. Left side in pregnancy.
+18. [Side-lying] Take care: Pad between the knees and turn often.
+19. [Sims'] Half on the front: Look at the trunk, head and knees.
+20. [Sims'] When it helps: Used for enemas and some rectal care, usually on the left.
+21. [Sims'] Take care: Protect the lower arm and shoulder.
+22. [Legs raised] Flat with legs raised: Look at the trunk, head and knees.
+23. [Legs raised] When it helps: Sends blood back to the heart. Reduces leg swelling.
+24. [Legs raised] Take care: Not with breathing trouble or head injury.
+25. [Knee-chest] Chest down, hips up: Look at the trunk, head and knees.
+26. [Knee-chest] When it helps: Takes pressure off a prolapsed cord until help acts.
+27. [Knee-chest] Take care: An emergency. Stay and call for help.
+28. [Lifting safely] Plan first: Check the client, the load and your helpers.
+29. [Lifting safely] Feet and knees: Feet apart, bend at hips and knees.
+30. [Lifting safely] Lift close: Keep the back straight and the load near you. Do not twist.
+31. [Lifting safely] Use equipment: Use a lift or slide sheet. Never lift alone if unsafe.","1. Tap what you raise to help breathing. -> Head of the bed
+2. Tap what the arms rest on. -> Table to lean on
+3. Tap what holds the legs up. -> Support pillow
+4. Tap what gives you balance. -> Wide base of support
+5. Tap what should stay straight. -> Straight back
+6. Tap what should stay close. -> Load held close
+7. Tap the part to keep in line. -> Head and neck
+8. Tap the support between the legs. -> Support pillow","The common client positions, when each one helps, and how to move a client without hurting your back.","Clinical check (real doubt about the clinical answer)","Simplified figures; check the position choices against local protocols.","","",""
+"vz-abdomen","The abdomen","Everyday nursing care","diagram","1. Right upper quadrant: Liver and gallbladder. Also right kidney behind.
+2. Left upper quadrant: Stomach, spleen and pancreas. Also left kidney behind.
+3. Right lower quadrant: Appendix and start of colon. Pain here can mean appendicitis.
+4. Left lower quadrant: Lower colon. Pain here can mean diverticulitis.
+5. Right hypochondriac: Liver and gallbladder.
+6. Epigastric: Stomach and pancreas. Heartburn is felt here.
+7. Left hypochondriac: Spleen and part of the stomach.
+8. Right lumbar: Right colon and kidney. Flank pain.
+9. Umbilical: Small intestine. Early appendix pain.
+10. Left lumbar: Left colon and kidney. Flank pain.
+11. Right iliac: Appendix and right ovary.
+12. Suprapubic: Bladder and uterus. A full bladder is felt here.
+13. Left iliac: Lower colon and left ovary.","1. [Quadrants] Whose right?: Right and left are always the client's own.
+2. [Quadrants] Upper right: Gallbladder pain often follows a fatty meal.
+3. [Quadrants] Upper left: Watch for spleen injury after a blow here.
+4. [Quadrants] Lower right: Sudden relief of appendix pain can mean it burst.
+5. [Quadrants] Lower left: Stool can often be felt in the lower colon.
+6. [Nine regions] Upper row: Two side regions and the stomach area between them.
+7. [Nine regions] Middle row: The flanks, with the navel region between them.
+8. [Nine regions] Lower row: The hip regions, with the bladder region between them.
+9. [Order of checks] Look: Shape, swelling, scars and movement.
+10. [Order of checks] Listen: Listen before touching. Start at the lower right and follow the arrow.
+11. [Order of checks] Tap: Percuss gently to hear gas or fluid.
+12. [Order of checks] Feel: Palpate last. Leave the painful area to the very end.
+13. [Order of checks] Stop if: Do not palpate a pulsing mass. Report it at once.","1. Tap where the liver mostly sits. -> Right upper quadrant
+2. Tap where appendix pain settles. -> Right lower quadrant
+3. Tap where the spleen is. -> Left upper quadrant
+4. Tap where heartburn is felt. -> Epigastric
+5. Tap where a full bladder is felt. -> Suprapubic
+6. Tap the region around the navel. -> Umbilical
+7. Tap where listening starts. -> Right lower quadrant","Four quadrants and nine regions with their organs, and the order for examining the abdomen.","Clinical check (real doubt about the clinical answer)","Organ positions are simplified; check the organ lists and the examination order.","","",""
+"vz-tubes","Tubes and ostomies","Everyday nursing care","diagram","1. Stomach tube: Removes stomach contents or gives food and medicine.
+2. Exit mark: If the mark has moved, the tube may have moved.
+3. Airway: A tube here can cause severe harm if used.
+4. Food pipe: The correct path, behind the airway.
+5. Stomach: Where the tube tip should end.
+6. Bladder: The catheter drains urine from here.
+7. Balloon: Holds the catheter in. Fill only when inside the bladder.
+8. Urethra: Germs can travel up it. Use sterile technique.
+9. Drainage tube: Keep it free of kinks and loops.
+10. Securing strap: Stops pulling on the urethra.
+11. Drainage bag: Keep below the bladder and off the floor.
+12. Windpipe: The opening in the neck leads straight here.
+13. Outer cannula: Keeps the opening open.
+14. Inner cannula: Comes out for cleaning, to clear mucus.
+15. Cuff: Seals the windpipe. Let it down before a speaking valve.
+16. Pilot balloon: Shows whether the cuff has air.
+17. Neck plate: Rests on the neck. Check the skin under it.
+18. Neck ties: Hold the tube. A finger should slip under them.
+19. Obturator: Guides a new tube in. Keep it at the bedside.
+20. Ileostomy: Liquid output. Risk of fluid loss and sore skin.
+21. Ascending colostomy: Liquid or loose output.
+22. Transverse colostomy: Soft, paste-like output.
+23. Sigmoid colostomy: Formed stool, much like normal.","1. [Stomach tube] Sit up: Sit the client upright, chin slightly down, swallowing.
+2. [Stomach tube] Confirm first: An X-ray confirms the tip before the first use.
+3. [Stomach tube] Before each use: Check the exit mark and the acidity of stomach fluid.
+4. [Stomach tube] Do not trust sound: Blowing air and listening does not prove placement.
+5. [Stomach tube] Danger signs: Coughing, cannot speak, blue colour: stop and withdraw.
+6. [Catheter] Sterile insertion: Use sterile gear and clean the opening.
+7. [Catheter] Balloon: Advance until urine flows, then a bit more, then fill.
+8. [Catheter] Secure: Fix it to the thigh so it cannot pull.
+9. [Catheter] Closed system: Bag below the bladder, tube without kinks.
+10. [Catheter] Remove early: Ask every day if it is still needed.
+11. [Tracheostomy] Airway first: Check breathing, noise and secretions.
+12. [Tracheostomy] Bedside kit: A spare tube, the obturator and suction stay close.
+13. [Tracheostomy] Cleaning: Clean or change the inner cannula with sterile technique.
+14. [Tracheostomy] Cuff and voice: A speaking valve needs the cuff fully down.
+15. [Tracheostomy] Tube comes out: Call for help at once and keep the airway open.
+16. [Ostomies] Healthy stoma: Pink or red and moist. Dark or pale is urgent.
+17. [Ostomies] Higher means wetter: The nearer the small bowel, the more liquid the output.
+18. [Ostomies] Further along: More water is taken back, so stool gets firmer.
+19. [Ostomies] Protect the skin: Cut the barrier to fit close around the stoma.","1. Tap where the tip should end. -> Stomach
+2. Tap the dangerous path. -> Airway
+3. Tap what holds the catheter in. -> Balloon
+4. Tap what stays below the bladder. -> Drainage bag
+5. Tap the part removed for cleaning. -> Inner cannula
+6. Tap the part that seals the airway. -> Cuff
+7. Tap the spare guide to keep close. -> Obturator
+8. Tap the stoma with formed stool. -> Sigmoid colostomy
+9. Tap the stoma on the small intestine. -> Ileostomy","A stomach tube, a urinary catheter, the parts of a tracheostomy and where bowel stomas sit.","Clinical check (real doubt about the clinical answer)","Simplified cut-away drawings; check tube care steps against local policy.","","",""
+"vz-maps","Growth and thinking maps","Thinking and communication","diagram","1. Trust or mistrust: Infant. Needs met reliably build trust.
+2. Autonomy or shame: Toddler. Offer simple choices.
+3. Initiative or guilt: Preschool. Allow play and questions.
+4. Industry or inferiority: School age. Praise real tasks and skills.
+5. Identity or confusion: Adolescent. Friends and self-image matter.
+6. Intimacy or isolation: Young adult. Close relationships.
+7. Generativity or stagnation: Middle adult. Work, family, giving back.
+8. Integrity or despair: Older adult. Looking back on life.
+9. Sensorimotor: Learns by senses and movement. Out of sight starts to exist.
+10. Preoperational: Pretend play and magical thinking. Own point of view.
+11. Concrete operational: Logical about real things. Use models and pictures.
+12. Formal operational: Can think about ideas and what might happen.
+13. Body needs: Air, water, food, warmth, rest. Meet these first.
+14. Safety: Protection from harm, falls and fear.
+15. Love and belonging: Family, friends and connection.
+16. Esteem: Respect, confidence and independence.
+17. Self-fulfilment: Reaching personal goals.
+18. Recognize cues: Notice what is different.
+19. Analyze cues: Decide what the findings mean together.
+20. Prioritize hypotheses: Pick the most urgent problem.
+21. Generate solutions: List safe actions and expected results.
+22. Take action: Do the most important actions first.
+23. Evaluate outcomes: Check whether it worked.","1. [Erikson] Read from the top: Each stage has one task with two outcomes.
+2. [Erikson] Early childhood: Trust, then independence, then trying new things.
+3. [Erikson] School and teens: Skills first, then a sense of self.
+4. [Erikson] Adult life: Closeness, then giving to others, then looking back.
+5. [Piaget] Senses first: The baby learns by touching and moving.
+6. [Piaget] Pretend: Words and play, but not yet logic.
+7. [Piaget] Real logic: Sorting and cause and effect with real objects.
+8. [Piaget] Abstract ideas: Can weigh options and future effects.
+9. [Maslow] Body first: A client who cannot breathe comes before anything.
+10. [Maslow] Then safety: Next, a client who may fall or be harmed.
+11. [Maslow] Then connection: Loneliness matters once the body is safe.
+12. [Maslow] Higher needs: Respect and goals come later.
+13. [Maslow] A warning: An airway, breathing or circulation problem still comes first.
+14. [Judgment steps] Cues: After surgery: restless, pale, fast pulse, wet dressing.
+15. [Judgment steps] Meaning: Together these findings suggest blood loss.
+16. [Judgment steps] Priority: Bleeding is the most urgent problem now.
+17. [Judgment steps] Options: Pressure, call the surgeon, fluids as ordered.
+18. [Judgment steps] Act: Press on the wound, stay and call for help.
+19. [Judgment steps] Check: Has bleeding slowed and the pulse settled?","1. Tap the task of a toddler. -> Autonomy or shame
+2. Tap the task of a teenager. -> Identity or confusion
+3. Tap the task of an older adult. -> Integrity or despair
+4. Tap the stage of pretend play. -> Preoperational
+5. Tap the stage of abstract ideas. -> Formal operational
+6. Tap the need to meet first. -> Body needs
+7. Tap where a fall risk belongs. -> Safety
+8. Tap the step that checks results. -> Evaluate outcomes
+9. Tap the step that picks the urgent problem. -> Prioritize hypotheses","Erikson's and Piaget's stages, Maslow's needs, and the six clinical judgment steps with one example.
+Table ""Typical ages"", read from data/reference.json (keyNumbers: erikson-ages)
+Table ""Typical ages"", read from data/reference.json (keyNumbers: piaget-ages)","Clinical check (real doubt about the clinical answer)","Check the stage summaries and the worked example.","","",""
+"vz-meds","Medicine in the body","Everyday nursing care","animation","1. Absorbed: From the gut into the blood. A vein dose skips this.
+2. Distributed: Blood carries it to tissues. Protein binding matters.
+3. Broken down: Mostly by the liver. Liver disease slows this.
+4. Removed: Mostly by the kidneys, into urine.
+5. Drug level: Each dose lifts it, then the body lowers it.
+6. Peak: Highest level. Watch for side effects.
+7. Trough: Lowest level, just before the next dose.
+8. Half-life: Time for the level to fall by half.
+9. Safe and useful zone: Above it can harm. Below it may not work.
+10. Weak kidneys: Less drug leaves in the urine.
+11. Weak liver: Less drug is broken down.
+12. Very young or old: Organs that remove drugs work less well.
+13. Other drugs: Some block the breakdown or removal of others.
+14. Weak blood flow: Heart failure or shock slows delivery for removal.","1. [Through the body] Absorb: A swallowed drug passes from the gut into blood.
+2. [Through the body] First pass: The liver breaks some down before it reaches the body.
+3. [Through the body] Spread: Blood carries the rest to the tissues.
+4. [Through the body] Break down: The liver changes the drug so it can leave.
+5. [Through the body] Remove: Kidneys or bowel carry it out.
+6. [Levels over time] First dose: The level rises, then starts to fall.
+7. [Levels over time] Steady state: After several doses, rise and fall balance out.
+8. [Levels over time] Peak: Drawn shortly after a dose, as the order says.
+9. [Levels over time] Trough: Drawn just before the next dose.
+10. [Levels over time] Half-life: A long half-life means the drug stays longer.
+11. [Why it builds up] Check organs: Look at kidney and liver results before giving.
+12. [Why it builds up] Check the person: Age changes how drugs are handled.
+13. [Why it builds up] Check the list: Ask about all medicines and herbs.
+14. [Why it builds up] Check circulation: Poor blood flow lets drugs linger.
+15. [Why it builds up] Act: Report signs of too much drug and ask about the dose.","1. Tap the organ that breaks most drugs down. -> Broken down
+2. Tap the organ that removes into urine. -> Removed
+3. Tap where a swallowed drug starts. -> Absorbed
+4. Tap the highest level. -> Peak
+5. Tap the level just before a dose. -> Trough
+6. Tap the time to fall by half. -> Half-life
+7. Tap the problem with urine removal. -> Weak kidneys
+8. Tap the problem of mixing medicines. -> Other drugs","How a medicine is absorbed, spread, broken down and removed, what peak, trough and half-life mean, and why drugs build up.","Clinical check (real doubt about the clinical answer)","A simplified model of drug handling; the curve is only a shape.","","",""
+"vz-burns","Burns and wound healing","Safety and emergencies","diagram","1. Outer skin: The barrier against germs and water loss.
+2. Inner skin: Holds blood vessels, nerves and hair roots.
+3. Fat layer: Cushions and keeps warmth.
+4. Muscle: Very deep burns can reach muscle and bone.
+5. Burned area: Depth decides pain, healing and need for grafts.
+6. Hair root: New skin can grow from roots that survive.
+7. Nerve ending: If burned away, the spot may not hurt.
+8. Stop bleeding: A clot seals the wound.
+9. Clean up: Red, warm, swollen. White cells clear germs.
+10. Rebuild: New pink tissue and vessels fill the gap.
+11. Strengthen: The scar matures and gets stronger over time.","1. [Superficial] Only outer skin: Red, dry and painful. No blisters.
+2. [Superficial] Healing: Heals on its own, usually without a scar.
+3. [Partial] Into inner skin: Blisters, moist, pink and very painful.
+4. [Partial] Healing: Usually heals from the hair roots left alive.
+5. [Deep partial] Deep inner skin: Patchy red and white, drier, less pain.
+6. [Deep partial] Healing: Heals slowly and scars. It may need a graft.
+7. [Full] All skin layers: White, brown or black, leathery and dry.
+8. [Full] Little pain: The nerve endings are destroyed in the centre.
+9. [Full] Healing: Cannot regrow skin. It needs grafting.
+10. [Full] Watch: A tight ring of burn can cut off blood flow.
+11. [Healing] Stop bleeding: Starts at once.
+12. [Healing] Inflammation: Some redness and warmth are normal now.
+13. [Healing] Rebuilding: Pink, bumpy tissue is a good sign.
+14. [Healing] Remodelling: The scar is never as strong as normal skin.
+15. [Healing] Slow healing: Poor food, diabetes, infection and pressure delay it.","1. Tap the only layer burned here. -> Outer skin
+2. Tap the root that can regrow skin. -> Hair root
+3. Tap what senses pain. -> Nerve ending
+4. Tap the burned area. -> Burned area
+5. Tap the stage that seals the wound. -> Stop bleeding
+6. Tap the stage with new pink tissue. -> Rebuild
+7. Tap the normal red, warm stage. -> Clean up","How deep each burn goes in the skin, what it looks like, and the stages of wound healing.","Clinical check (real doubt about the clinical answer)","Burn depth descriptions and the drawing are simplified; names vary between sources.","","",""
+"vz-talk","Calm words ladder","Thinking and communication","diagram","1. Stay safe: Keep space, a clear exit and help nearby.
+2. Listen: Let the person finish before you answer.
+3. Name the feeling: Being understood lowers tension.
+4. Offer choices: Gives back some control.
+5. Set calm limits: Clear and respectful rules keep everyone safe.
+6. Get help: Call the team early, not at the last moment.
+7. Ask directly: Asking about suicide does not put the idea there.
+8. Stay with them: Do not leave the person alone.
+9. Remove dangers: Take away anything that could be used to hurt.
+10. Tell the team: Never promise to keep this secret.
+11. Record: Write what was said, seen and done.","1. [Someone upset] Stay safe: Say: ""I am here."" Avoid standing over or blocking.
+2. [Someone upset] Listen: Say: ""Tell me what happened."" Avoid interrupting.
+3. [Someone upset] Name it: Say: ""You seem very frustrated."" Avoid ""Calm down.""
+4. [Someone upset] Choices: Say: ""Sit here or walk with me?"" Avoid orders.
+5. [Someone upset] Limits: Say: ""I will help. Please stop shouting."" Avoid threats.
+6. [Someone upset] Get help: If danger grows, step back and call the team.
+7. [May not be safe] Ask: Say: ""Are you thinking about suicide?"" Avoid hints or judging.
+8. [May not be safe] Stay: Say: ""I will stay with you."" Avoid ""Everything is fine.""
+9. [May not be safe] Remove dangers: Make the space safe, following unit policy.
+10. [May not be safe] Tell: Say: ""I must tell the team so we can help.""
+11. [May not be safe] Record: Write the exact words and your actions.","1. Tap what comes before anything else. -> Stay safe
+2. Tap the rung that gives back control. -> Offer choices
+3. Tap the rung that says the feeling. -> Name the feeling
+4. Tap the first thing to do. -> Ask directly
+5. Tap the rung where secrets are refused. -> Tell the team
+6. Tap the rung about the client being alone. -> Stay with them","What to say and avoid, step by step, with someone who is upset or may not be safe.","Clinical check (real doubt about the clinical answer)","Example phrases are original; check the safety steps against unit policy.","","",""

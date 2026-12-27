@@ -2157,6 +2157,7 @@ const V5 = {
     /* tap a part on the picture like a finger would; turns a 3D model to find a part that is behind */
     const tapPart = async (p, id) => {
       for (let turn = 0; turn < 10; turn++) {
+        await p.waitForTimeout(340); // any scrolling has settled, and two taps are not read as a double tap
         const pt = await p.evaluate(id => {
           const c = VIZ.current(), cv = document.querySelector("#vzStage canvas");
           if (cv && c.engine) { cv.scrollIntoView({ block: "center" }); const q = c.engine.pointOf(id); if (!q) return null; const r = cv.getBoundingClientRect(); return [q[0] + r.left, q[1] + r.top]; }
@@ -2164,13 +2165,14 @@ const V5 = {
             el.scrollIntoView({ block: "center" });
             const r = el.getBoundingClientRect();
             for (const fy of [0.5, 0.25, 0.75, 0.1, 0.9]) for (const fx of [0.5, 0.25, 0.75, 0.1, 0.9]) {
-              const x = r.left + r.width * fx, y = r.top + r.height * fy, hit = document.elementFromPoint(x, y), g = hit && hit.closest("[data-part]");
-              if (g && g.dataset.part === id) return [x, y];
+              const x = Math.round(r.left + r.width * fx), y = Math.round(r.top + r.height * fy);
+              const on = (dx, dy) => { const hit = document.elementFromPoint(x + dx, y + dy), g = hit && hit.closest("[data-part]"); return !!g && g.dataset.part === id; };
+              if (on(0, 0) && on(-1, 0) && on(1, 0) && on(0, -1) && on(0, 1)) return [x, y]; // not on the very edge of a thin line
             }
           }
           return null;
         }, id);
-        if (pt) { await p.waitForTimeout(340); await p.mouse.click(pt[0], pt[1]); return true; } // waits so that two taps are not read as a double tap
+        if (pt) { await p.mouse.click(pt[0], pt[1]); return true; }
         const box = await (await p.$("#vzStage")).boundingBox();
         await p.mouse.move(box.x + 60, box.y + box.height / 2); await p.mouse.down(); await p.mouse.move(box.x + 118, box.y + box.height / 2, { steps: 4 }); await p.mouse.up();
         await p.waitForTimeout(80);
@@ -2255,6 +2257,35 @@ const V5 = {
     await tapPart(p, wrong);
     check((await p.textContent("#vzQuiz")).includes("Not that one") && (await p.textContent("#vzQuiz")).includes("score 0"), "a wrong tap is marked and the right part is named");
     check(await p.evaluate(() => localStorage.getItem("nclexDash2")) === before3, "a visual quiz saves nothing");
+
+    // 3b. "put it in order": the right order scores full marks, a wrong one does not, nothing is saved
+    const ordBad = [];
+    for (const v of VD.visuals.filter(x => x.order)) {
+      for (let i = 0; i < v.order.length; i++) {
+        const items = v.order[i].items, saved = await p.evaluate(() => localStorage.getItem("nclexDash2"));
+        const play = async texts => {
+          for (const t of texts) await p.evaluate(t => [...document.querySelectorAll("#vzOrder .vzordopt")].find(b => b.lastElementChild.textContent === t).click(), t);
+          await p.click("#vzCheck");
+          return p.textContent("#vzOrder .vzres");
+        };
+        await open(p, v.id); await p.click(`#vzOrder .vzordstart[data-i="${i}"]`);
+        const full = await play(items.map(x => x.text));
+        if (!full.includes(`${items.length} of ${items.length}`) || !(await p.textContent("#vzOrder")).includes(items[0].why)) ordBad.push(`${v.id} ${i}: ${full}`);
+        await p.click("#vzAgainOrder");
+        const worse = await play(items.map(x => x.text).reverse());
+        if (worse.includes(`${items.length} of ${items.length}`)) ordBad.push(`${v.id} ${i}: a reversed order scored full`);
+        if (await noSideScroll(p) !== true) ordBad.push(`${v.id} ${i}: side scroll`);
+        if (await p.evaluate(() => localStorage.getItem("nclexDash2")) !== saved) ordBad.push(`${v.id} ${i}: saved something`);
+      }
+    }
+    check(VD.visuals.some(x => x.order) && !ordBad.length, "visuals: 'Put in order' scores the order, explains it and saves nothing" + (ordBad.length ? ": " + ordBad.join(" | ") : ""));
+
+    // 3c. numbers under a picture come from the verified key numbers, and only in the views that need them
+    await open(p, "vz-cpr", "adult");
+    const adult = await p.textContent("#vzRef");
+    await p.click('#vzViews [data-view="choke"]'); await p.waitForTimeout(80);
+    const chokeRef = (await p.textContent("#vzRef")).trim();
+    check(adult.includes("100 to 120 per minute") && !chokeRef, "CPR numbers show under the adult picture from keyNumbers, and not under choking");
 
     // 4. report a problem, and the link from a topic page
     await open(p, "vz-heart");

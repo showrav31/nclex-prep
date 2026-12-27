@@ -213,10 +213,11 @@ function buildVisuals() {
     id: v.id, needs: !!v.needsReview, title: v.title, group: group(v.group), kind: v.kind,
     parts: v.parts.map((p, i) => `${i + 1}. ${plain(p.label)}: ${plain(p.why)}`).join("\n"),
     steps: (v.steps || []).map((s, i) => `${i + 1}. ${s.view ? "[" + ((v.views || []).find(x => x.id === s.view) || {}).label + "] " : ""}${plain(s.title)}: ${plain(s.text)}`).join("\n"),
-    quiz: (v.quiz || []).map((q, i) => `${i + 1}. ${plain(q.prompt)} -> ${plain((v.parts.find(p => p.id === q.partId) || {}).label || q.partId)}`).join("\n"),
+    quiz: (v.quiz || []).map((q, i) => `${i + 1}. ${plain(q.prompt)} -> ${plain((v.parts.find(p => p.id === q.partId) || {}).label || q.partId)}`)
+      .concat((v.order || []).map(o => `Put in order, "${plain(o.title)}" (right order): ` + o.items.map((it, i) => `${i + 1}) ${plain(it.text)} [${plain(it.why)}]`).join("; "))).join("\n"),
     description: [plain(v.summary)]
       .concat((v.views || []).filter(x => x.ecg).map(x => `[${plain(x.label)}] rhythm strip shown: ${x.ecg.rhythm}. ${plain(x.ecg.note)}`))
-      .concat([].concat(v.refTable || []).map(rt => `Table "${plain(rt.title)}", read from data/reference.json (${rt.source}: ${(rt.ids || []).join(", ")})`)).join("\n"), module: "js/viz/" + v.id.slice(3) + ".js",
+      .concat([].concat(v.refTable || [], ...(v.views || []).map(x => x.refTable || [])).map(rt => `Table "${plain(rt.title)}", read from data/reference.json (${rt.source}: ${(rt.ids || []).join(", ")})`)).join("\n"), module: "js/viz/" + v.id.slice(3) + ".js",
     review: v.needsReview ? "Clinical check (real doubt about the clinical answer)" : "", reason: v.needsReview ? plain(v.reviewNote) : "",
     reviewed: v.reviewed ? `${v.reviewed.verdict}${v.reviewed.date ? " on " + v.reviewed.date : ""}` : ""
   }));

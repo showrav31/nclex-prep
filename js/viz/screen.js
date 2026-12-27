@@ -102,8 +102,9 @@ function shell(v) {
     <div class="vzstep" id="vzStep"></div>
     <div class="vzinfo" id="vzInfo" aria-live="polite"></div>
     <div id="vzQuizStart"></div>
+    <div id="vzOrder"></div>
     <div id="vzParts"></div>
-    ${v.refTable ? lessonRefTables(v) : ""}
+    <div id="vzRef"></div>
     ${lessons.length ? `<h4 class="sub-h">Related lessons</h4>${lessons.map(t => `<button type="button" class="btn ghost small vzlink" onclick="readLesson('${t}')">📖 ${esc(TOPIC[t].name)}</button>`).join("")}` : ""}
     ${topics.length ? `<h4 class="sub-h">Related topics</h4>${topics.map(t => `<button type="button" class="btn ghost small vzlink" onclick="closeSheet(() => openTopic('${t}'))">${esc(TOPIC[t].name)}</button>`).join("")}` : ""}
     ${reportBar("v", v.id)}</div>`;
@@ -138,6 +139,8 @@ function draw(c, keepCam) {
     const pic = stage.querySelector("svg");
     if (pic) { pic.setAttribute("role", "img"); pic.setAttribute("aria-label", c.v.title + ". " + c.v.summary + " The parts are listed below."); }
   }
+  const ref = document.getElementById("vzRef"), rt = (s.viewData && s.viewData.refTable) || c.v.refTable;
+  if (ref && ref.dataset.view !== "v" + c.view) { ref.dataset.view = "v" + c.view; ref.innerHTML = rt ? lessonRefTables({ refTable: rt }) : ""; } // kept while stepping, so an open table stays open
   const below = document.getElementById("vzBelow");
   if (below) below.innerHTML = mod.below ? mod.below(s) : "";
 }
@@ -160,6 +163,7 @@ function paint(c, all) {
   if ($v("vzPrev")) { $v("vzPrev").onclick = () => setStep(c, c.n - 1); $v("vzNext").onclick = () => setStep(c, c.n + 1); }
   $v("vzInfo").innerHTML = c.quiz ? "" : part ? `<b>${esc(part.label)}</b><p>${esc(part.why)}</p>` : `<p class="note">${c.engine ? "Drag to turn. Pinch or use + and − to zoom. Tap a part to learn why it matters." : "Tap a part to learn why it matters."}</p>`;
   paintQuiz(c);
+  paintOrder(c);
   $v("vzParts").innerHTML = c.quiz ? "" : `<details class="item vzparts"><summary><b>All parts (${partsIn(c).length})</b></summary><ul>${partsIn(c).map(p => `<li><button type="button" class="vzpart ${p.id === c.sel ? "on" : ""}" data-p="${p.id}"><b>${esc(p.label)}</b><span>${esc(p.why)}</span></button></li>`).join("")}</ul></details>` +
     (steps.length ? `<details class="item vzparts"><summary><b>All steps in words</b></summary><ol>${steps.map(s => `<li><b>${esc(s.title)}</b><br>${esc(s.text)}</li>`).join("")}</ol></details>` : "");
   const open = c.partsOpen, d = $v("vzParts").querySelector("details");
@@ -198,7 +202,8 @@ function tap(c, id) {
 const showQuiz = () => { const el = document.getElementById("vzQuiz"); if (el) el.scrollIntoView({ block: "start" }); };
 const quizList = c => (c.v.quiz || []).filter(q => partOf(c.v, q.partId));
 function startQuiz(c) {
-  const list = quizList(c).map(q => [Math.random(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  const list = c.v.quizOrdered ? quizList(c) // "what comes next" keeps its order
+    : quizList(c).map(q => [Math.random(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
   c.quiz = { list, i: 0, score: 0, done: false, last: "" };
   askQuiz(c);
   showQuiz();
@@ -232,6 +237,44 @@ function paintQuiz(c) {
   on("vzNextQ", () => { q.i++; if (q.i < q.list.length) askQuiz(c); else { c.sel = null; redraw(c); paint(c); } showQuiz(); });
   on("vzAgain", () => startQuiz(c));
   on("vzEnd", () => { c.quiz = null; c.sel = null; draw(c, true); paint(c, true); });
+}
+
+/* ---------- "Put it in order": the same tap-in-order look as the ordering questions, but nothing is saved ---------- */
+function startOrder(c, i) {
+  const n = c.v.order[i].items.length;
+  let mix;
+  do { mix = [...Array(n).keys()].map(k => [Math.random(), k]).sort((a, b) => a[0] - b[0]).map(x => x[1]); } while (mix.every((k, pos) => k === pos));
+  c.order = { i, mix, picked: [], checked: false };
+  paintOrder(c);
+  const el = document.getElementById("vzOrder"); if (el) el.scrollIntoView({ block: "start" });
+}
+function paintOrder(c) {
+  const el = document.getElementById("vzOrder"); if (!el) return;
+  const all = c.v.order || [], o = c.order;
+  if (c.quiz) { el.innerHTML = ""; return; }
+  if (!o) {
+    el.innerHTML = all.map((x, i) => `<button type="button" class="btn block ghost vzordstart" data-i="${i}">↕ Put in order: ${esc(x.title)}</button>`).join("");
+    el.querySelectorAll("button").forEach(b => b.onclick = () => startOrder(c, +b.dataset.i));
+    return;
+  }
+  const x = all[o.i], right = pos => x.items[o.picked[pos]].text === x.items[pos].text; // two equal steps may swap
+  const left = o.mix.filter(k => !o.picked.includes(k));
+  let h = `<div class="vzquiz"><p><b>${esc(x.title)}</b></p>`;
+  h += o.picked.length ? `<ol class="ord">${o.picked.map((k, pos) => `<li class="${o.checked ? (right(pos) ? "right" : "wrong") : ""}">${esc(x.items[k].text)}</li>`).join("")}</ol>` : `<p class="note">Tap the steps in the order you would do them.</p>`;
+  if (!o.checked) {
+    h += left.map(k => `<button type="button" class="opt vzordopt" data-k="${k}"><span class="k">＋</span><span>${esc(x.items[k].text)}</span></button>`).join("");
+    h += `<div class="row">${left.length ? "" : `<button type="button" class="btn" id="vzCheck">Check</button>`}${o.picked.length ? `<button type="button" class="chip" id="vzUndo">↺ Start over</button>` : ""}</div>`;
+  } else {
+    const got = o.picked.filter((_, pos) => right(pos)).length;
+    h += `<p class="vzres ${got === x.items.length ? "right" : "wrong"}" role="status">${got} of ${x.items.length} in the right place. Not saved.</p><h4 class="sub-h">The right order, and why</h4><ol>${x.items.map(it => `<li><b>${esc(it.text)}</b><br>${esc(it.why)}</li>`).join("")}</ol><button type="button" class="btn ghost" id="vzAgainOrder">Try again</button>`;
+  }
+  el.innerHTML = h + `<button type="button" class="linkbtn vzstop" id="vzEndOrder">Close</button></div>`;
+  const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
+  el.querySelectorAll(".vzordopt").forEach(b => b.onclick = () => { o.picked.push(+b.dataset.k); paintOrder(c); });
+  on("vzCheck", () => { o.checked = true; paintOrder(c); });
+  on("vzUndo", () => { o.picked = []; paintOrder(c); });
+  on("vzAgainOrder", () => startOrder(c, o.i));
+  on("vzEndOrder", () => { c.order = null; paintOrder(c); });
 }
 
 /* ---------- "See it" links (topic page, lesson, wrong answer) ---------- */

@@ -89,3 +89,10 @@ The pictures teach these in words only. Each entry: visual id · the number · w
 - `vz-glucose` · the blood sugar values that mean low and high, and the amount of fast sugar to give · commonly tested. Regional (units differ).
 - `vz-stroke` · the time window for clot-busting treatment · commonly tested. Regional (protocol).
 - `vz-cycle` · the blood pressure ranges for normal and high · Regional (Canadian targets differ from US).
+- `vz-isolation` · how close you must be to need a mask for droplet precautions; air changes for a negative pressure room · sometimes tested. Regional (policy).
+- `vz-sterile` · how long to scrub and to use hand rub; the width of the unsterile border on a drape · commonly tested.
+- `vz-cpr` · how long to check the pulse; how many back blows and thrusts in each turn · commonly tested. (Compression and ratio numbers already come from keyNumbers.)
+- `vz-positions` · the head-of-bed angle for semi-Fowler's and high Fowler's · commonly tested.
+- `vz-tubes` · the stomach acidity value that supports placement; usual balloon volume; trach cuff pressure · Regional (policy).
+- `vz-meds` · how many half-lives to reach a steady level and to clear a drug · commonly tested.
+- `vz-burns` · the percentage of body surface for each body part and the fluid formula · commonly tested. (Left out on purpose.)

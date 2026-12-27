@@ -15,6 +15,18 @@
   {
    "id": "body",
    "name": "Body systems and fluids"
+  },
+  {
+   "id": "safe",
+   "name": "Safety and emergencies"
+  },
+  {
+   "id": "care",
+   "name": "Everyday nursing care"
+  },
+  {
+   "id": "think",
+   "name": "Thinking and communication"
   }
  ],
  "visuals": [
@@ -3445,6 +3457,3728 @@
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "Check the order of the valve movements, the heart sounds and where on the ECG beat each step is marked."
+  },
+  {
+   "id": "vz-isolation",
+   "title": "Isolation gear",
+   "group": "safe",
+   "kind": "animation",
+   "topicIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "lessonIds": [
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "summary": "The order for putting gear on and taking it off, and the set-up for airborne, droplet and contact precautions.",
+   "views": [
+    {
+     "id": "on",
+     "label": "Putting on"
+    },
+    {
+     "id": "off",
+     "label": "Taking off"
+    },
+    {
+     "id": "airborne",
+     "label": "Airborne"
+    },
+    {
+     "id": "droplet",
+     "label": "Droplet"
+    },
+    {
+     "id": "contact",
+     "label": "Contact"
+    }
+   ],
+   "parts": [
+    {
+     "id": "hands",
+     "label": "Clean hands",
+     "why": "Stops germs moving from your hands to you or the next client.",
+     "color": "water"
+    },
+    {
+     "id": "gown",
+     "label": "Gown",
+     "why": "Keeps germs off your clothes and arms.",
+     "color": "caution"
+    },
+    {
+     "id": "mask",
+     "label": "Mask or respirator",
+     "why": "Protects your nose and mouth. Airborne care needs a fitted respirator.",
+     "color": "steel"
+    },
+    {
+     "id": "eyes",
+     "label": "Eye protection",
+     "why": "Protects your eyes from splashes.",
+     "color": "water"
+    },
+    {
+     "id": "gloves",
+     "label": "Gloves",
+     "why": "Protect your hands. They do not replace hand cleaning.",
+     "color": "blue"
+    },
+    {
+     "id": "room",
+     "label": "Negative pressure room",
+     "why": "Air flows into the room, so germs do not drift out. Keep the door closed.",
+     "color": "site",
+     "views": [
+      "airborne"
+     ]
+    },
+    {
+     "id": "door",
+     "label": "Private room",
+     "why": "Keeps the client apart from others.",
+     "color": "steel",
+     "views": [
+      "droplet"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Clean your hands",
+     "text": "Do this before you touch any clean gear.",
+     "highlight": [
+      "hands"
+     ],
+     "view": "on"
+    },
+    {
+     "title": "Gown",
+     "text": "Cover from neck to knees and arms. Tie it at the back.",
+     "highlight": [
+      "gown"
+     ],
+     "view": "on"
+    },
+    {
+     "title": "Mask or respirator",
+     "text": "Fit it over nose and chin. Check the seal of a respirator.",
+     "highlight": [
+      "mask"
+     ],
+     "view": "on"
+    },
+    {
+     "title": "Eye protection",
+     "text": "Put goggles or a face shield over your eyes.",
+     "highlight": [
+      "eyes"
+     ],
+     "view": "on"
+    },
+    {
+     "title": "Gloves last",
+     "text": "Pull the gloves over the cuffs of the gown.",
+     "highlight": [
+      "gloves"
+     ],
+     "view": "on"
+    },
+    {
+     "title": "Gloves first",
+     "text": "They are usually the dirtiest. Peel them inside out.",
+     "highlight": [
+      "gloves"
+     ],
+     "view": "off"
+    },
+    {
+     "title": "Eye protection",
+     "text": "Touch only the side pieces. Some places remove the gown before this.",
+     "highlight": [
+      "eyes"
+     ],
+     "view": "off"
+    },
+    {
+     "title": "Gown",
+     "text": "Pull it away from your body and roll it inside out.",
+     "highlight": [
+      "gown"
+     ],
+     "view": "off"
+    },
+    {
+     "title": "Mask last",
+     "text": "Touch only the ties. Remove a respirator after leaving the room.",
+     "highlight": [
+      "mask"
+     ],
+     "view": "off"
+    },
+    {
+     "title": "Clean your hands",
+     "text": "Clean them at once, and any time they get dirty on the way.",
+     "highlight": [
+      "hands"
+     ],
+     "view": "off"
+    },
+    {
+     "title": "Before you go in",
+     "text": "Clean hands and put on a fitted respirator.",
+     "highlight": [
+      "hands",
+      "mask"
+     ],
+     "view": "airborne"
+    },
+    {
+     "title": "The room",
+     "text": "A negative pressure room with the door kept closed.",
+     "highlight": [
+      "room"
+     ],
+     "view": "airborne"
+    },
+    {
+     "title": "Leaving the room",
+     "text": "If the client must leave, the client wears a surgical mask.",
+     "highlight": [
+      "mask"
+     ],
+     "view": "airborne"
+    },
+    {
+     "title": "Before you go in",
+     "text": "Clean hands and put on a surgical mask.",
+     "highlight": [
+      "hands",
+      "mask"
+     ],
+     "view": "droplet"
+    },
+    {
+     "title": "The room",
+     "text": "A private room. Add eye protection if splashes are likely.",
+     "highlight": [
+      "door"
+     ],
+     "view": "droplet"
+    },
+    {
+     "title": "Leaving the room",
+     "text": "If the client must leave, the client wears a surgical mask.",
+     "highlight": [
+      "mask"
+     ],
+     "view": "droplet"
+    },
+    {
+     "title": "Before you go in",
+     "text": "Clean hands, then gown and gloves.",
+     "highlight": [
+      "hands",
+      "gown",
+      "gloves"
+     ],
+     "view": "contact"
+    },
+    {
+     "title": "Equipment",
+     "text": "Keep equipment in the room for this client only.",
+     "highlight": [
+      "gown",
+      "gloves"
+     ],
+     "view": "contact"
+    },
+    {
+     "title": "After",
+     "text": "Remove gear before leaving. Some germs need soap and water.",
+     "highlight": [
+      "hands"
+     ],
+     "view": "contact"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap what you do first.",
+     "partId": "hands",
+     "view": "on"
+    },
+    {
+     "prompt": "Tap the next item you put on.",
+     "partId": "gown",
+     "view": "on"
+    },
+    {
+     "prompt": "And the next one?",
+     "partId": "mask",
+     "view": "on"
+    },
+    {
+     "prompt": "And the next one?",
+     "partId": "eyes",
+     "view": "on"
+    },
+    {
+     "prompt": "Tap what goes on last.",
+     "partId": "gloves",
+     "view": "on"
+    },
+    {
+     "prompt": "Tap what comes off first.",
+     "partId": "gloves",
+     "view": "off"
+    },
+    {
+     "prompt": "Tap the next item to remove.",
+     "partId": "eyes",
+     "view": "off"
+    },
+    {
+     "prompt": "And the next one?",
+     "partId": "gown",
+     "view": "off"
+    },
+    {
+     "prompt": "And the next one?",
+     "partId": "mask",
+     "view": "off"
+    },
+    {
+     "prompt": "Tap what you do last.",
+     "partId": "hands",
+     "view": "off"
+    },
+    {
+     "prompt": "Tap what protects your lungs.",
+     "partId": "mask",
+     "view": "airborne"
+    },
+    {
+     "prompt": "Tap what stops air drifting out.",
+     "partId": "room",
+     "view": "airborne"
+    },
+    {
+     "prompt": "Tap what you do before anything.",
+     "partId": "hands",
+     "view": "airborne"
+    },
+    {
+     "prompt": "Tap what goes over your mouth.",
+     "partId": "mask",
+     "view": "droplet"
+    },
+    {
+     "prompt": "Tap where the client stays.",
+     "partId": "door",
+     "view": "droplet"
+    },
+    {
+     "prompt": "Tap what you do first.",
+     "partId": "hands",
+     "view": "droplet"
+    },
+    {
+     "prompt": "Tap what covers your clothes.",
+     "partId": "gown",
+     "view": "contact"
+    },
+    {
+     "prompt": "Tap what covers your hands.",
+     "partId": "gloves",
+     "view": "contact"
+    },
+    {
+     "prompt": "Tap what you do first.",
+     "partId": "hands",
+     "view": "contact"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Order of putting on and removing gear follows the CDC order used by the exam; some Canadian provinces remove the gown before eye protection. Check the set-ups and the figure.",
+   "quizOrdered": true
+  },
+  {
+   "id": "vz-sterile",
+   "title": "Clean hands, sterile field",
+   "group": "safe",
+   "kind": "diagram",
+   "topicIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "lessonIds": [
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "summary": "Which part of the hands each step cleans, what breaks a sterile field, and two put-in-order exercises.",
+   "views": [
+    {
+     "id": "hands",
+     "label": "Cleaning hands"
+    },
+    {
+     "id": "field",
+     "label": "Sterile field"
+    }
+   ],
+   "parts": [
+    {
+     "id": "palms",
+     "label": "Palms",
+     "why": "The widest surface. Rub palm to palm first.",
+     "color": "site",
+     "views": [
+      "hands"
+     ]
+    },
+    {
+     "id": "backs",
+     "label": "Backs of hands",
+     "why": "Often missed. Rub each back with the other palm.",
+     "color": "violet",
+     "views": [
+      "hands"
+     ]
+    },
+    {
+     "id": "between",
+     "label": "Between fingers",
+     "why": "Germs hide here. Lace the fingers and rub.",
+     "color": "site",
+     "views": [
+      "hands"
+     ]
+    },
+    {
+     "id": "thumbs",
+     "label": "Thumbs",
+     "why": "Very often missed. Wrap each thumb and turn.",
+     "color": "site",
+     "views": [
+      "hands"
+     ]
+    },
+    {
+     "id": "tips",
+     "label": "Fingertips and nails",
+     "why": "They touch clients most. Rub them into the other palm.",
+     "color": "caution",
+     "views": [
+      "hands"
+     ]
+    },
+    {
+     "id": "wrists",
+     "label": "Wrists",
+     "why": "Finish here so the whole hand is covered.",
+     "color": "rose",
+     "views": [
+      "hands"
+     ]
+    },
+    {
+     "id": "inside",
+     "label": "Sterile area",
+     "why": "Only sterile items may touch it.",
+     "color": "green",
+     "views": [
+      "field"
+     ]
+    },
+    {
+     "id": "edge",
+     "label": "Outer border",
+     "why": "The border is not sterile. Keep items well inside it.",
+     "color": "caution",
+     "views": [
+      "field"
+     ]
+    },
+    {
+     "id": "wet",
+     "label": "Wet spot",
+     "why": "Water carries germs up through the drape. It is no longer sterile.",
+     "color": "water",
+     "views": [
+      "field"
+     ]
+    },
+    {
+     "id": "reach",
+     "label": "Reaching across",
+     "why": "Germs can fall from arms and sleeves onto the field.",
+     "color": "skin",
+     "views": [
+      "field"
+     ]
+    },
+    {
+     "id": "talk",
+     "label": "Talking over it",
+     "why": "Droplets from the mouth land on the field.",
+     "color": "water",
+     "views": [
+      "field"
+     ]
+    },
+    {
+     "id": "below",
+     "label": "Below the waist",
+     "why": "Anything below waist level counts as not sterile.",
+     "color": "steel",
+     "views": [
+      "field"
+     ]
+    },
+    {
+     "id": "away",
+     "label": "Turned back",
+     "why": "A field you cannot see may have been touched.",
+     "color": "steel",
+     "views": [
+      "field"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Palm to palm",
+     "text": "Wet hands, add soap and rub the palms together.",
+     "highlight": [
+      "palms"
+     ],
+     "view": "hands"
+    },
+    {
+     "title": "Backs",
+     "text": "Rub the back of each hand with the other palm.",
+     "highlight": [
+      "backs"
+     ],
+     "view": "hands"
+    },
+    {
+     "title": "Between",
+     "text": "Lace the fingers and rub between them and their backs.",
+     "highlight": [
+      "between"
+     ],
+     "view": "hands"
+    },
+    {
+     "title": "Thumbs",
+     "text": "Hold each thumb in the other hand and turn.",
+     "highlight": [
+      "thumbs"
+     ],
+     "view": "hands"
+    },
+    {
+     "title": "Fingertips",
+     "text": "Turn the fingertips in the other palm.",
+     "highlight": [
+      "tips"
+     ],
+     "view": "hands"
+    },
+    {
+     "title": "Wrists, rinse, dry",
+     "text": "Wash wrists, rinse, and dry with a clean towel.",
+     "highlight": [
+      "wrists"
+     ],
+     "view": "hands"
+    },
+    {
+     "title": "Start sterile",
+     "text": "A dry, sterile drape at or above waist level, in your sight.",
+     "highlight": [
+      "inside"
+     ],
+     "view": "field"
+    },
+    {
+     "title": "The border",
+     "text": "Treat the outer border as not sterile.",
+     "highlight": [
+      "edge"
+     ],
+     "view": "field"
+    },
+    {
+     "title": "What breaks it",
+     "text": "Wet spots, reaching across, talking over it.",
+     "highlight": [
+      "wet",
+      "reach",
+      "talk"
+     ],
+     "view": "field"
+    },
+    {
+     "title": "Also not sterile",
+     "text": "Below the waist, or out of your sight.",
+     "highlight": [
+      "below",
+      "away"
+     ],
+     "view": "field"
+    },
+    {
+     "title": "If in doubt",
+     "text": "Treat it as contaminated and start again.",
+     "highlight": [
+      "inside"
+     ],
+     "view": "field"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap the part often missed, on its own.",
+     "partId": "thumbs",
+     "view": "hands"
+    },
+    {
+     "prompt": "Tap the part that touches clients most.",
+     "partId": "tips",
+     "view": "hands"
+    },
+    {
+     "prompt": "Tap where you rub first.",
+     "partId": "palms",
+     "view": "hands"
+    },
+    {
+     "prompt": "Tap the part of the drape that is not sterile.",
+     "partId": "edge",
+     "view": "field"
+    },
+    {
+     "prompt": "Tap the problem made by water.",
+     "partId": "wet",
+     "view": "field"
+    },
+    {
+     "prompt": "Tap the problem made by your arm.",
+     "partId": "reach",
+     "view": "field"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the hand cleaning steps and sterile field rules against local policy; hands and field are simplified.",
+   "order": [
+    {
+     "title": "Washing with soap and water",
+     "items": [
+      {
+       "text": "Wet your hands",
+       "why": "Soap spreads better on wet skin."
+      },
+      {
+       "text": "Take soap",
+       "why": "Soap lifts germs off the skin."
+      },
+      {
+       "text": "Rub every surface",
+       "why": "Rubbing is what removes germs."
+      },
+      {
+       "text": "Rinse under running water",
+       "why": "Water carries the germs away."
+      },
+      {
+       "text": "Dry with a clean towel",
+       "why": "Wet hands pick up germs easily."
+      },
+      {
+       "text": "Turn off tap with towel",
+       "why": "The tap was touched with dirty hands."
+      }
+     ]
+    },
+    {
+     "title": "Putting on sterile gloves",
+     "items": [
+      {
+       "text": "Clean your hands",
+       "why": "Clean hands before any sterile task."
+      },
+      {
+       "text": "Open the glove packet",
+       "why": "Touch only the outside of the wrapper."
+      },
+      {
+       "text": "Pick up one cuff edge",
+       "why": "You touch only the inside of this glove."
+      },
+      {
+       "text": "Put on first glove",
+       "why": "Do not touch its outside with bare skin."
+      },
+      {
+       "text": "Slide fingers under other cuff",
+       "why": "Sterile glove touches only the sterile outside."
+      },
+      {
+       "text": "Put on second glove",
+       "why": "Keep your thumb away from bare skin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vz-cpr",
+   "title": "CPR, AED and choking",
+   "group": "safe",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--medical-emergencies"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--medical-emergencies"
+   ],
+   "summary": "Where to put hands for an adult, child and infant, where AED pads go, and what to do for choking.",
+   "views": [
+    {
+     "id": "adult",
+     "label": "Adult",
+     "refTable": {
+      "title": "CPR numbers",
+      "source": "keyNumbers",
+      "ids": [
+       "cpr-rate",
+       "cpr-depth-adult",
+       "cpr-ratio",
+       "cpr-advanced-airway",
+       "cpr-age-groups",
+       "cpr-canada"
+      ],
+      "layout": "list"
+     }
+    },
+    {
+     "id": "child",
+     "label": "Child",
+     "refTable": {
+      "title": "CPR numbers",
+      "source": "keyNumbers",
+      "ids": [
+       "cpr-rate",
+       "cpr-depth-child-infant",
+       "cpr-ratio",
+       "cpr-advanced-airway",
+       "cpr-age-groups",
+       "cpr-canada"
+      ],
+      "layout": "list"
+     }
+    },
+    {
+     "id": "infant",
+     "label": "Infant",
+     "refTable": {
+      "title": "CPR numbers",
+      "source": "keyNumbers",
+      "ids": [
+       "cpr-rate",
+       "cpr-depth-child-infant",
+       "cpr-ratio",
+       "cpr-advanced-airway",
+       "cpr-age-groups",
+       "cpr-canada"
+      ],
+      "layout": "list"
+     }
+    },
+    {
+     "id": "aed",
+     "label": "AED pads",
+     "refTable": {
+      "title": "AED numbers",
+      "source": "keyNumbers",
+      "ids": [
+       "aed-pads"
+      ],
+      "layout": "list"
+     }
+    },
+    {
+     "id": "choke",
+     "label": "Choking"
+    }
+   ],
+   "parts": [
+    {
+     "id": "head",
+     "label": "Open the airway",
+     "why": "Tilt the head and lift the chin, unless a neck injury is likely.",
+     "color": "violet",
+     "views": [
+      "adult",
+      "child",
+      "infant"
+     ]
+    },
+    {
+     "id": "pulse",
+     "label": "Pulse check",
+     "why": "Adult and child: neck. Infant: inner upper arm.",
+     "color": "red",
+     "views": [
+      "adult",
+      "child",
+      "infant"
+     ]
+    },
+    {
+     "id": "chest",
+     "label": "Lower half of breastbone",
+     "why": "Pressing here moves blood. Let the chest rise fully.",
+     "color": "hl",
+     "views": [
+      "adult",
+      "child",
+      "infant"
+     ]
+    },
+    {
+     "id": "hands",
+     "label": "Hands",
+     "why": "Adult: two hands. Child: one or two hands.",
+     "color": "peach",
+     "views": [
+      "adult",
+      "child"
+     ]
+    },
+    {
+     "id": "thumbs",
+     "label": "Two thumbs around chest",
+     "why": "Gives good depth. The heel of one hand is another way.",
+     "color": "peach",
+     "views": [
+      "infant"
+     ]
+    },
+    {
+     "id": "pad1",
+     "label": "Pad: upper right",
+     "why": "Below the collarbone on the client's right.",
+     "color": "caution",
+     "views": [
+      "aed"
+     ]
+    },
+    {
+     "id": "pad2",
+     "label": "Pad: lower left side",
+     "why": "On the client's left side, below the armpit.",
+     "color": "caution",
+     "views": [
+      "aed"
+     ]
+    },
+    {
+     "id": "aed",
+     "label": "AED",
+     "why": "It reads the rhythm and says if a shock is needed.",
+     "color": "caution",
+     "views": [
+      "aed"
+     ]
+    },
+    {
+     "id": "blows",
+     "label": "Back blows",
+     "why": "Firm blows between the shoulder blades, leaning forward.",
+     "color": "hl",
+     "views": [
+      "choke"
+     ]
+    },
+    {
+     "id": "thrusts",
+     "label": "Abdominal thrusts",
+     "why": "Just above the navel, in and up.",
+     "color": "peach",
+     "views": [
+      "choke"
+     ]
+    },
+    {
+     "id": "infant",
+     "label": "Infant held face down",
+     "why": "Head lower than chest, jaw supported on your arm.",
+     "color": "baby",
+     "views": [
+      "choke"
+     ]
+    },
+    {
+     "id": "iblows",
+     "label": "Infant back blows",
+     "why": "Then turn over for chest thrusts. Never belly thrusts.",
+     "color": "hl",
+     "views": [
+      "choke"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Safe and responsive?",
+     "text": "Check the scene, then tap and shout.",
+     "highlight": [
+      "head"
+     ],
+     "view": "adult"
+    },
+    {
+     "title": "Call for help",
+     "text": "Get help and an AED at once.",
+     "highlight": [
+      "head"
+     ],
+     "view": "adult"
+    },
+    {
+     "title": "Check breathing and pulse",
+     "text": "Check quickly, at the same time.",
+     "highlight": [
+      "pulse"
+     ],
+     "view": "adult"
+    },
+    {
+     "title": "Push hard and fast",
+     "text": "Two hands on the lower half of the breastbone.",
+     "highlight": [
+      "chest",
+      "hands"
+     ],
+     "view": "adult"
+    },
+    {
+     "title": "Airway and breaths",
+     "text": "Open the airway and give breaths that lift the chest.",
+     "highlight": [
+      "head"
+     ],
+     "view": "adult"
+    },
+    {
+     "title": "Safe and responsive?",
+     "text": "Check the scene, then tap and shout.",
+     "highlight": [
+      "head"
+     ],
+     "view": "child"
+    },
+    {
+     "title": "Breathing and pulse",
+     "text": "Feel at the neck or the top of the leg.",
+     "highlight": [
+      "pulse"
+     ],
+     "view": "child"
+    },
+    {
+     "title": "Compressions",
+     "text": "One or two hands on the lower half of the breastbone.",
+     "highlight": [
+      "chest",
+      "hands"
+     ],
+     "view": "child"
+    },
+    {
+     "title": "Breaths matter",
+     "text": "Children usually stop breathing before the heart stops.",
+     "highlight": [
+      "head"
+     ],
+     "view": "child"
+    },
+    {
+     "title": "Safe and responsive?",
+     "text": "Check the scene, tap the foot and shout.",
+     "highlight": [
+      "head"
+     ],
+     "view": "infant"
+    },
+    {
+     "title": "Breathing and pulse",
+     "text": "Feel inside the upper arm.",
+     "highlight": [
+      "pulse"
+     ],
+     "view": "infant"
+    },
+    {
+     "title": "Compressions",
+     "text": "Two thumbs or one heel, just below the nipple line.",
+     "highlight": [
+      "chest",
+      "thumbs"
+     ],
+     "view": "infant"
+    },
+    {
+     "title": "Head position",
+     "text": "Keep the head level. Do not tilt it far back.",
+     "highlight": [
+      "head"
+     ],
+     "view": "infant"
+    },
+    {
+     "title": "Switch it on",
+     "text": "Turn it on and follow the voice.",
+     "highlight": [
+      "aed"
+     ],
+     "view": "aed"
+    },
+    {
+     "title": "Bare, dry chest",
+     "text": "Place the pads as the pictures on them show.",
+     "highlight": [
+      "pad1",
+      "pad2"
+     ],
+     "view": "aed"
+    },
+    {
+     "title": "Stand clear",
+     "text": "Nobody touches the client while it reads or shocks.",
+     "highlight": [
+      "aed"
+     ],
+     "view": "aed"
+    },
+    {
+     "title": "Start CPR again",
+     "text": "Restart compressions right after the shock or message.",
+     "highlight": [
+      "aed"
+     ],
+     "view": "aed"
+    },
+    {
+     "title": "Small child",
+     "text": "If pads would touch, put one in front, one on the back.",
+     "highlight": [
+      "pad1",
+      "pad2"
+     ],
+     "view": "aed"
+    },
+    {
+     "title": "Can they cough?",
+     "text": "If they cough or speak, encourage coughing and stay.",
+     "highlight": [
+      "thrusts"
+     ],
+     "view": "choke"
+    },
+    {
+     "title": "Cannot breathe or speak",
+     "text": "Give back blows and abdominal thrusts, as you are trained.",
+     "highlight": [
+      "blows",
+      "thrusts"
+     ],
+     "view": "choke"
+    },
+    {
+     "title": "Pregnant or very large",
+     "text": "Use chest thrusts in place of abdominal thrusts.",
+     "highlight": [
+      "thrusts"
+     ],
+     "view": "choke"
+    },
+    {
+     "title": "Infant",
+     "text": "Back blows and chest thrusts, head low.",
+     "highlight": [
+      "infant",
+      "iblows"
+     ],
+     "view": "choke"
+    },
+    {
+     "title": "Becomes unresponsive",
+     "text": "Start CPR. Remove only an object you can see.",
+     "highlight": [
+      "thrusts"
+     ],
+     "view": "choke"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap where you press.",
+     "partId": "chest",
+     "view": "adult"
+    },
+    {
+     "prompt": "Tap where you feel an adult pulse.",
+     "partId": "pulse",
+     "view": "adult"
+    },
+    {
+     "prompt": "Tap where you press on a child.",
+     "partId": "chest",
+     "view": "child"
+    },
+    {
+     "prompt": "Tap where you feel an infant pulse.",
+     "partId": "pulse",
+     "view": "infant"
+    },
+    {
+     "prompt": "Tap what does the pressing.",
+     "partId": "thumbs",
+     "view": "infant"
+    },
+    {
+     "prompt": "Tap the pad on the client's right.",
+     "partId": "pad1",
+     "view": "aed"
+    },
+    {
+     "prompt": "Tap the pad on the side.",
+     "partId": "pad2",
+     "view": "aed"
+    },
+    {
+     "prompt": "Tap the infant position.",
+     "partId": "infant",
+     "view": "choke"
+    },
+    {
+     "prompt": "Tap the thrust above the navel.",
+     "partId": "thrusts",
+     "view": "choke"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Follows the current heart association guidance as understood (infant two-finger method no longer advised; back blows with thrusts for severe choking). Confirm against her course and Canadian guidance."
+  },
+  {
+   "id": "vz-positions",
+   "title": "Positions and safe lifting",
+   "group": "care",
+   "kind": "diagram",
+   "topicIds": [
+    "basic-care-comfort--mobility-immobility",
+    "safety-infection-control--ergonomic-principles"
+   ],
+   "lessonIds": [
+    "les-basic-care-comfort--mobility-immobility",
+    "les-safety-infection-control--ergonomic-principles"
+   ],
+   "summary": "The common client positions, when each one helps, and how to move a client without hurting your back.",
+   "views": [
+    {
+     "id": "supine",
+     "label": "Supine"
+    },
+    {
+     "id": "semi",
+     "label": "Semi-Fowler's"
+    },
+    {
+     "id": "high",
+     "label": "High Fowler's"
+    },
+    {
+     "id": "tripod",
+     "label": "Tripod"
+    },
+    {
+     "id": "prone",
+     "label": "Prone"
+    },
+    {
+     "id": "lateral",
+     "label": "Side-lying"
+    },
+    {
+     "id": "sims",
+     "label": "Sims'"
+    },
+    {
+     "id": "legs",
+     "label": "Legs raised"
+    },
+    {
+     "id": "knee",
+     "label": "Knee-chest"
+    },
+    {
+     "id": "body",
+     "label": "Lifting safely"
+    }
+   ],
+   "parts": [
+    {
+     "id": "head",
+     "label": "Head and neck",
+     "why": "Keep in line with the spine.",
+     "color": "skin",
+     "views": [
+      "supine",
+      "semi",
+      "high",
+      "tripod",
+      "prone",
+      "lateral",
+      "sims",
+      "legs",
+      "knee"
+     ]
+    },
+    {
+     "id": "trunk",
+     "label": "Trunk",
+     "why": "Its angle changes how easily the lungs expand.",
+     "color": "pleura",
+     "views": [
+      "supine",
+      "semi",
+      "high",
+      "tripod",
+      "prone",
+      "lateral",
+      "sims",
+      "legs",
+      "knee"
+     ]
+    },
+    {
+     "id": "knees",
+     "label": "Knees",
+     "why": "Let the strong leg muscles bend and do the work.",
+     "color": "violet",
+     "views": [
+      "supine",
+      "semi",
+      "high",
+      "tripod",
+      "prone",
+      "lateral",
+      "sims",
+      "legs",
+      "knee",
+      "body"
+     ]
+    },
+    {
+     "id": "bedhead",
+     "label": "Head of the bed",
+     "why": "Raising it helps breathing and lowers aspiration risk.",
+     "color": "glass",
+     "views": [
+      "semi",
+      "high"
+     ]
+    },
+    {
+     "id": "pillow",
+     "label": "Support pillow",
+     "why": "Holds the position and protects skin.",
+     "color": "cartilage",
+     "views": [
+      "legs",
+      "lateral",
+      "sims"
+     ]
+    },
+    {
+     "id": "table",
+     "label": "Table to lean on",
+     "why": "Takes the weight of the arms off the chest.",
+     "color": "steel",
+     "views": [
+      "tripod"
+     ]
+    },
+    {
+     "id": "base",
+     "label": "Wide base of support",
+     "why": "Feet apart, one a little ahead, gives balance.",
+     "color": "site",
+     "views": [
+      "body"
+     ]
+    },
+    {
+     "id": "back",
+     "label": "Straight back",
+     "why": "Keeps the load off the lower spine.",
+     "color": "caution",
+     "views": [
+      "body"
+     ]
+    },
+    {
+     "id": "load",
+     "label": "Load held close",
+     "why": "A close load strains the back far less.",
+     "color": "peach",
+     "views": [
+      "body"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Flat on the back",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "supine"
+    },
+    {
+     "title": "When it helps",
+     "text": "Used to keep the spine straight and after some procedures.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "supine"
+    },
+    {
+     "title": "Take care",
+     "text": "Not good for breathing problems or a full stomach.",
+     "highlight": [
+      "head"
+     ],
+     "view": "supine"
+    },
+    {
+     "title": "Head of bed partly up",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk",
+      "bedhead"
+     ],
+     "view": "semi"
+    },
+    {
+     "title": "When it helps",
+     "text": "Helps breathing, tube feeding and raised pressure in the head.",
+     "highlight": [
+      "trunk",
+      "bedhead"
+     ],
+     "view": "semi"
+    },
+    {
+     "title": "Take care",
+     "text": "Keep the neck straight.",
+     "highlight": [
+      "head"
+     ],
+     "view": "semi"
+    },
+    {
+     "title": "Sitting upright",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk",
+      "bedhead"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "When it helps",
+     "text": "For trouble breathing, eating and placing a stomach tube.",
+     "highlight": [
+      "trunk",
+      "bedhead"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "Take care",
+     "text": "Check that the client does not slide down.",
+     "highlight": [
+      "head"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "Leaning forward on a table",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "tripod"
+    },
+    {
+     "title": "When it helps",
+     "text": "Opens the chest. Often chosen in COPD.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "tripod"
+    },
+    {
+     "title": "Take care",
+     "text": "Support the arms and stay close.",
+     "highlight": [
+      "table"
+     ],
+     "view": "tripod"
+    },
+    {
+     "title": "Lying on the front",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "prone"
+    },
+    {
+     "title": "When it helps",
+     "text": "Can improve oxygen in severe lung failure. Stretches the hips.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "prone"
+    },
+    {
+     "title": "Take care",
+     "text": "Watch the airway, tubes and pressure areas.",
+     "highlight": [
+      "head"
+     ],
+     "view": "prone"
+    },
+    {
+     "title": "Lying on one side",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "lateral"
+    },
+    {
+     "title": "When it helps",
+     "text": "Lets fluid drain from the mouth. Left side in pregnancy.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "lateral"
+    },
+    {
+     "title": "Take care",
+     "text": "Pad between the knees and turn often.",
+     "highlight": [
+      "pillow"
+     ],
+     "view": "lateral"
+    },
+    {
+     "title": "Half on the front",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "sims"
+    },
+    {
+     "title": "When it helps",
+     "text": "Used for enemas and some rectal care, usually on the left.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "sims"
+    },
+    {
+     "title": "Take care",
+     "text": "Protect the lower arm and shoulder.",
+     "highlight": [
+      "pillow"
+     ],
+     "view": "sims"
+    },
+    {
+     "title": "Flat with legs raised",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "legs"
+    },
+    {
+     "title": "When it helps",
+     "text": "Sends blood back to the heart. Reduces leg swelling.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "legs"
+    },
+    {
+     "title": "Take care",
+     "text": "Not with breathing trouble or head injury.",
+     "highlight": [
+      "pillow"
+     ],
+     "view": "legs"
+    },
+    {
+     "title": "Chest down, hips up",
+     "text": "Look at the trunk, head and knees.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "knee"
+    },
+    {
+     "title": "When it helps",
+     "text": "Takes pressure off a prolapsed cord until help acts.",
+     "highlight": [
+      "trunk"
+     ],
+     "view": "knee"
+    },
+    {
+     "title": "Take care",
+     "text": "An emergency. Stay and call for help.",
+     "highlight": [
+      "head"
+     ],
+     "view": "knee"
+    },
+    {
+     "title": "Plan first",
+     "text": "Check the client, the load and your helpers.",
+     "highlight": [
+      "load"
+     ],
+     "view": "body"
+    },
+    {
+     "title": "Feet and knees",
+     "text": "Feet apart, bend at hips and knees.",
+     "highlight": [
+      "base",
+      "knees"
+     ],
+     "view": "body"
+    },
+    {
+     "title": "Lift close",
+     "text": "Keep the back straight and the load near you. Do not twist.",
+     "highlight": [
+      "back",
+      "load"
+     ],
+     "view": "body"
+    },
+    {
+     "title": "Use equipment",
+     "text": "Use a lift or slide sheet. Never lift alone if unsafe.",
+     "highlight": [
+      "load"
+     ],
+     "view": "body"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap what you raise to help breathing.",
+     "partId": "bedhead",
+     "view": "semi"
+    },
+    {
+     "prompt": "Tap what the arms rest on.",
+     "partId": "table",
+     "view": "tripod"
+    },
+    {
+     "prompt": "Tap what holds the legs up.",
+     "partId": "pillow",
+     "view": "legs"
+    },
+    {
+     "prompt": "Tap what gives you balance.",
+     "partId": "base",
+     "view": "body"
+    },
+    {
+     "prompt": "Tap what should stay straight.",
+     "partId": "back",
+     "view": "body"
+    },
+    {
+     "prompt": "Tap what should stay close.",
+     "partId": "load",
+     "view": "body"
+    },
+    {
+     "prompt": "Tap the part to keep in line.",
+     "partId": "head",
+     "view": "supine"
+    },
+    {
+     "prompt": "Tap the support between the legs.",
+     "partId": "pillow",
+     "view": "lateral"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Simplified figures; check the position choices against local protocols."
+  },
+  {
+   "id": "vz-abdomen",
+   "title": "The abdomen",
+   "group": "care",
+   "kind": "diagram",
+   "topicIds": [
+    "health-promotion--techniques-of-physical-assessment",
+    "reduction-risk-potential--system-specific-assessments"
+   ],
+   "lessonIds": [
+    "les-health-promotion--techniques-of-physical-assessment",
+    "les-reduction-risk-potential--system-specific-assessments"
+   ],
+   "summary": "Four quadrants and nine regions with their organs, and the order for examining the abdomen.",
+   "views": [
+    {
+     "id": "quad",
+     "label": "Quadrants"
+    },
+    {
+     "id": "regions",
+     "label": "Nine regions"
+    },
+    {
+     "id": "assess",
+     "label": "Order of checks"
+    }
+   ],
+   "parts": [
+    {
+     "id": "ruq",
+     "label": "Right upper quadrant",
+     "why": "Liver and gallbladder. Also right kidney behind.",
+     "color": "muscle",
+     "views": [
+      "quad",
+      "assess"
+     ]
+    },
+    {
+     "id": "luq",
+     "label": "Left upper quadrant",
+     "why": "Stomach, spleen and pancreas. Also left kidney behind.",
+     "color": "peach",
+     "views": [
+      "quad",
+      "assess"
+     ]
+    },
+    {
+     "id": "rlq",
+     "label": "Right lower quadrant",
+     "why": "Appendix and start of colon. Pain here can mean appendicitis.",
+     "color": "caution",
+     "views": [
+      "quad",
+      "assess"
+     ]
+    },
+    {
+     "id": "llq",
+     "label": "Left lower quadrant",
+     "why": "Lower colon. Pain here can mean diverticulitis.",
+     "color": "rose",
+     "views": [
+      "quad",
+      "assess"
+     ]
+    },
+    {
+     "id": "r-hypo",
+     "label": "Right hypochondriac",
+     "why": "Liver and gallbladder.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "epi",
+     "label": "Epigastric",
+     "why": "Stomach and pancreas. Heartburn is felt here.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "l-hypo",
+     "label": "Left hypochondriac",
+     "why": "Spleen and part of the stomach.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "r-lumbar",
+     "label": "Right lumbar",
+     "why": "Right colon and kidney. Flank pain.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "umb",
+     "label": "Umbilical",
+     "why": "Small intestine. Early appendix pain.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "l-lumbar",
+     "label": "Left lumbar",
+     "why": "Left colon and kidney. Flank pain.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "r-iliac",
+     "label": "Right iliac",
+     "why": "Appendix and right ovary.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "supra",
+     "label": "Suprapubic",
+     "why": "Bladder and uterus. A full bladder is felt here.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    },
+    {
+     "id": "l-iliac",
+     "label": "Left iliac",
+     "why": "Lower colon and left ovary.",
+     "color": "steel",
+     "views": [
+      "regions"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Whose right?",
+     "text": "Right and left are always the client's own.",
+     "highlight": [
+      "ruq",
+      "rlq"
+     ],
+     "view": "quad"
+    },
+    {
+     "title": "Upper right",
+     "text": "Gallbladder pain often follows a fatty meal.",
+     "highlight": [
+      "ruq"
+     ],
+     "view": "quad"
+    },
+    {
+     "title": "Upper left",
+     "text": "Watch for spleen injury after a blow here.",
+     "highlight": [
+      "luq"
+     ],
+     "view": "quad"
+    },
+    {
+     "title": "Lower right",
+     "text": "Sudden relief of appendix pain can mean it burst.",
+     "highlight": [
+      "rlq"
+     ],
+     "view": "quad"
+    },
+    {
+     "title": "Lower left",
+     "text": "Stool can often be felt in the lower colon.",
+     "highlight": [
+      "llq"
+     ],
+     "view": "quad"
+    },
+    {
+     "title": "Upper row",
+     "text": "Two side regions and the stomach area between them.",
+     "highlight": [
+      "r-hypo",
+      "epi",
+      "l-hypo"
+     ],
+     "view": "regions"
+    },
+    {
+     "title": "Middle row",
+     "text": "The flanks, with the navel region between them.",
+     "highlight": [
+      "r-lumbar",
+      "umb",
+      "l-lumbar"
+     ],
+     "view": "regions"
+    },
+    {
+     "title": "Lower row",
+     "text": "The hip regions, with the bladder region between them.",
+     "highlight": [
+      "r-iliac",
+      "supra",
+      "l-iliac"
+     ],
+     "view": "regions"
+    },
+    {
+     "title": "Look",
+     "text": "Shape, swelling, scars and movement.",
+     "highlight": [
+      "ruq",
+      "luq",
+      "rlq",
+      "llq"
+     ],
+     "view": "assess"
+    },
+    {
+     "title": "Listen",
+     "text": "Listen before touching. Start at the lower right and follow the arrow.",
+     "highlight": [
+      "rlq"
+     ],
+     "view": "assess"
+    },
+    {
+     "title": "Tap",
+     "text": "Percuss gently to hear gas or fluid.",
+     "highlight": [
+      "ruq",
+      "luq"
+     ],
+     "view": "assess"
+    },
+    {
+     "title": "Feel",
+     "text": "Palpate last. Leave the painful area to the very end.",
+     "highlight": [
+      "llq"
+     ],
+     "view": "assess"
+    },
+    {
+     "title": "Stop if",
+     "text": "Do not palpate a pulsing mass. Report it at once.",
+     "highlight": [
+      "luq"
+     ],
+     "view": "assess"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap where the liver mostly sits.",
+     "partId": "ruq",
+     "view": "quad"
+    },
+    {
+     "prompt": "Tap where appendix pain settles.",
+     "partId": "rlq",
+     "view": "quad"
+    },
+    {
+     "prompt": "Tap where the spleen is.",
+     "partId": "luq",
+     "view": "quad"
+    },
+    {
+     "prompt": "Tap where heartburn is felt.",
+     "partId": "epi",
+     "view": "regions"
+    },
+    {
+     "prompt": "Tap where a full bladder is felt.",
+     "partId": "supra",
+     "view": "regions"
+    },
+    {
+     "prompt": "Tap the region around the navel.",
+     "partId": "umb",
+     "view": "regions"
+    },
+    {
+     "prompt": "Tap where listening starts.",
+     "partId": "rlq",
+     "view": "assess"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Organ positions are simplified; check the organ lists and the examination order."
+  },
+  {
+   "id": "vz-tubes",
+   "title": "Tubes and ostomies",
+   "group": "care",
+   "kind": "diagram",
+   "topicIds": [
+    "reduction-risk-potential--therapeutic-procedures",
+    "basic-care-comfort--elimination",
+    "basic-care-comfort--nutrition-and-oral-hydration"
+   ],
+   "lessonIds": [
+    "les-reduction-risk-potential--therapeutic-procedures",
+    "les-basic-care-comfort--elimination",
+    "les-basic-care-comfort--nutrition-and-oral-hydration"
+   ],
+   "summary": "A stomach tube, a urinary catheter, the parts of a tracheostomy and where bowel stomas sit.",
+   "views": [
+    {
+     "id": "ng",
+     "label": "Stomach tube"
+    },
+    {
+     "id": "cath",
+     "label": "Catheter"
+    },
+    {
+     "id": "trach",
+     "label": "Tracheostomy"
+    },
+    {
+     "id": "ostomy",
+     "label": "Ostomies"
+    }
+   ],
+   "parts": [
+    {
+     "id": "ngt",
+     "label": "Stomach tube",
+     "why": "Removes stomach contents or gives food and medicine.",
+     "color": "site",
+     "views": [
+      "ng"
+     ]
+    },
+    {
+     "id": "mark",
+     "label": "Exit mark",
+     "why": "If the mark has moved, the tube may have moved.",
+     "color": "hl",
+     "views": [
+      "ng"
+     ]
+    },
+    {
+     "id": "airway",
+     "label": "Airway",
+     "why": "A tube here can cause severe harm if used.",
+     "color": "blue",
+     "views": [
+      "ng"
+     ]
+    },
+    {
+     "id": "gullet",
+     "label": "Food pipe",
+     "why": "The correct path, behind the airway.",
+     "color": "muscle",
+     "views": [
+      "ng"
+     ]
+    },
+    {
+     "id": "stomach",
+     "label": "Stomach",
+     "why": "Where the tube tip should end.",
+     "color": "peach",
+     "views": [
+      "ng"
+     ]
+    },
+    {
+     "id": "bladder",
+     "label": "Bladder",
+     "why": "The catheter drains urine from here.",
+     "color": "fluid",
+     "views": [
+      "cath"
+     ]
+    },
+    {
+     "id": "balloon",
+     "label": "Balloon",
+     "why": "Holds the catheter in. Fill only when inside the bladder.",
+     "color": "glass",
+     "views": [
+      "cath"
+     ]
+    },
+    {
+     "id": "urethra",
+     "label": "Urethra",
+     "why": "Germs can travel up it. Use sterile technique.",
+     "color": "muscle",
+     "views": [
+      "cath"
+     ]
+    },
+    {
+     "id": "ctube",
+     "label": "Drainage tube",
+     "why": "Keep it free of kinks and loops.",
+     "color": "site",
+     "views": [
+      "cath"
+     ]
+    },
+    {
+     "id": "strap",
+     "label": "Securing strap",
+     "why": "Stops pulling on the urethra.",
+     "color": "violet",
+     "views": [
+      "cath"
+     ]
+    },
+    {
+     "id": "bag",
+     "label": "Drainage bag",
+     "why": "Keep below the bladder and off the floor.",
+     "color": "cartilage",
+     "views": [
+      "cath"
+     ]
+    },
+    {
+     "id": "windpipe",
+     "label": "Windpipe",
+     "why": "The opening in the neck leads straight here.",
+     "color": "blue",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "outer",
+     "label": "Outer cannula",
+     "why": "Keeps the opening open.",
+     "color": "steel",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "inner",
+     "label": "Inner cannula",
+     "why": "Comes out for cleaning, to clear mucus.",
+     "color": "cartilage",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "cuff",
+     "label": "Cuff",
+     "why": "Seals the windpipe. Let it down before a speaking valve.",
+     "color": "glass",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "pilot",
+     "label": "Pilot balloon",
+     "why": "Shows whether the cuff has air.",
+     "color": "glass",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "flange",
+     "label": "Neck plate",
+     "why": "Rests on the neck. Check the skin under it.",
+     "color": "violet",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "ties",
+     "label": "Neck ties",
+     "why": "Hold the tube. A finger should slip under them.",
+     "color": "site",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "obturator",
+     "label": "Obturator",
+     "why": "Guides a new tube in. Keep it at the bedside.",
+     "color": "caution",
+     "views": [
+      "trach"
+     ]
+    },
+    {
+     "id": "ileo",
+     "label": "Ileostomy",
+     "why": "Liquid output. Risk of fluid loss and sore skin.",
+     "color": "red",
+     "views": [
+      "ostomy"
+     ]
+    },
+    {
+     "id": "ascending",
+     "label": "Ascending colostomy",
+     "why": "Liquid or loose output.",
+     "color": "red",
+     "views": [
+      "ostomy"
+     ]
+    },
+    {
+     "id": "transverse",
+     "label": "Transverse colostomy",
+     "why": "Soft, paste-like output.",
+     "color": "red",
+     "views": [
+      "ostomy"
+     ]
+    },
+    {
+     "id": "sigmoid",
+     "label": "Sigmoid colostomy",
+     "why": "Formed stool, much like normal.",
+     "color": "red",
+     "views": [
+      "ostomy"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Sit up",
+     "text": "Sit the client upright, chin slightly down, swallowing.",
+     "highlight": [
+      "gullet"
+     ],
+     "view": "ng"
+    },
+    {
+     "title": "Confirm first",
+     "text": "An X-ray confirms the tip before the first use.",
+     "highlight": [
+      "stomach"
+     ],
+     "view": "ng"
+    },
+    {
+     "title": "Before each use",
+     "text": "Check the exit mark and the acidity of stomach fluid.",
+     "highlight": [
+      "mark"
+     ],
+     "view": "ng"
+    },
+    {
+     "title": "Do not trust sound",
+     "text": "Blowing air and listening does not prove placement.",
+     "highlight": [
+      "airway"
+     ],
+     "view": "ng"
+    },
+    {
+     "title": "Danger signs",
+     "text": "Coughing, cannot speak, blue colour: stop and withdraw.",
+     "highlight": [
+      "airway",
+      "ngt"
+     ],
+     "view": "ng"
+    },
+    {
+     "title": "Sterile insertion",
+     "text": "Use sterile gear and clean the opening.",
+     "highlight": [
+      "urethra"
+     ],
+     "view": "cath"
+    },
+    {
+     "title": "Balloon",
+     "text": "Advance until urine flows, then a bit more, then fill.",
+     "highlight": [
+      "balloon",
+      "bladder"
+     ],
+     "view": "cath"
+    },
+    {
+     "title": "Secure",
+     "text": "Fix it to the thigh so it cannot pull.",
+     "highlight": [
+      "strap"
+     ],
+     "view": "cath"
+    },
+    {
+     "title": "Closed system",
+     "text": "Bag below the bladder, tube without kinks.",
+     "highlight": [
+      "bag",
+      "ctube"
+     ],
+     "view": "cath"
+    },
+    {
+     "title": "Remove early",
+     "text": "Ask every day if it is still needed.",
+     "highlight": [
+      "ctube"
+     ],
+     "view": "cath"
+    },
+    {
+     "title": "Airway first",
+     "text": "Check breathing, noise and secretions.",
+     "highlight": [
+      "windpipe"
+     ],
+     "view": "trach"
+    },
+    {
+     "title": "Bedside kit",
+     "text": "A spare tube, the obturator and suction stay close.",
+     "highlight": [
+      "obturator"
+     ],
+     "view": "trach"
+    },
+    {
+     "title": "Cleaning",
+     "text": "Clean or change the inner cannula with sterile technique.",
+     "highlight": [
+      "inner"
+     ],
+     "view": "trach"
+    },
+    {
+     "title": "Cuff and voice",
+     "text": "A speaking valve needs the cuff fully down.",
+     "highlight": [
+      "cuff",
+      "pilot"
+     ],
+     "view": "trach"
+    },
+    {
+     "title": "Tube comes out",
+     "text": "Call for help at once and keep the airway open.",
+     "highlight": [
+      "outer",
+      "ties"
+     ],
+     "view": "trach"
+    },
+    {
+     "title": "Healthy stoma",
+     "text": "Pink or red and moist. Dark or pale is urgent.",
+     "highlight": [
+      "sigmoid"
+     ],
+     "view": "ostomy"
+    },
+    {
+     "title": "Higher means wetter",
+     "text": "The nearer the small bowel, the more liquid the output.",
+     "highlight": [
+      "ileo",
+      "ascending"
+     ],
+     "view": "ostomy"
+    },
+    {
+     "title": "Further along",
+     "text": "More water is taken back, so stool gets firmer.",
+     "highlight": [
+      "transverse",
+      "sigmoid"
+     ],
+     "view": "ostomy"
+    },
+    {
+     "title": "Protect the skin",
+     "text": "Cut the barrier to fit close around the stoma.",
+     "highlight": [
+      "ileo"
+     ],
+     "view": "ostomy"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap where the tip should end.",
+     "partId": "stomach",
+     "view": "ng"
+    },
+    {
+     "prompt": "Tap the dangerous path.",
+     "partId": "airway",
+     "view": "ng"
+    },
+    {
+     "prompt": "Tap what holds the catheter in.",
+     "partId": "balloon",
+     "view": "cath"
+    },
+    {
+     "prompt": "Tap what stays below the bladder.",
+     "partId": "bag",
+     "view": "cath"
+    },
+    {
+     "prompt": "Tap the part removed for cleaning.",
+     "partId": "inner",
+     "view": "trach"
+    },
+    {
+     "prompt": "Tap the part that seals the airway.",
+     "partId": "cuff",
+     "view": "trach"
+    },
+    {
+     "prompt": "Tap the spare guide to keep close.",
+     "partId": "obturator",
+     "view": "trach"
+    },
+    {
+     "prompt": "Tap the stoma with formed stool.",
+     "partId": "sigmoid",
+     "view": "ostomy"
+    },
+    {
+     "prompt": "Tap the stoma on the small intestine.",
+     "partId": "ileo",
+     "view": "ostomy"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Simplified cut-away drawings; check tube care steps against local policy."
+  },
+  {
+   "id": "vz-maps",
+   "title": "Growth and thinking maps",
+   "group": "think",
+   "kind": "diagram",
+   "topicIds": [
+    "health-promotion--developmental-stages-and-transitions",
+    "management-of-care--establishing-priorities"
+   ],
+   "lessonIds": [
+    "les-health-promotion--developmental-stages-and-transitions",
+    "les-management-of-care--establishing-priorities"
+   ],
+   "summary": "Erikson's and Piaget's stages, Maslow's needs, and the six clinical judgment steps with one example.",
+   "views": [
+    {
+     "id": "erikson",
+     "label": "Erikson",
+     "refTable": {
+      "title": "Typical ages",
+      "source": "keyNumbers",
+      "ids": [
+       "erikson-ages"
+      ],
+      "layout": "list"
+     }
+    },
+    {
+     "id": "piaget",
+     "label": "Piaget",
+     "refTable": {
+      "title": "Typical ages",
+      "source": "keyNumbers",
+      "ids": [
+       "piaget-ages"
+      ],
+      "layout": "list"
+     }
+    },
+    {
+     "id": "maslow",
+     "label": "Maslow"
+    },
+    {
+     "id": "judgment",
+     "label": "Judgment steps"
+    }
+   ],
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Trust or mistrust",
+     "why": "Infant. Needs met reliably build trust.",
+     "color": "site",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e2",
+     "label": "Autonomy or shame",
+     "why": "Toddler. Offer simple choices.",
+     "color": "blue",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e3",
+     "label": "Initiative or guilt",
+     "why": "Preschool. Allow play and questions.",
+     "color": "violet",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e4",
+     "label": "Industry or inferiority",
+     "why": "School age. Praise real tasks and skills.",
+     "color": "rose",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e5",
+     "label": "Identity or confusion",
+     "why": "Adolescent. Friends and self-image matter.",
+     "color": "caution",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e6",
+     "label": "Intimacy or isolation",
+     "why": "Young adult. Close relationships.",
+     "color": "green",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e7",
+     "label": "Generativity or stagnation",
+     "why": "Middle adult. Work, family, giving back.",
+     "color": "muscle",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "e8",
+     "label": "Integrity or despair",
+     "why": "Older adult. Looking back on life.",
+     "color": "steel",
+     "views": [
+      "erikson"
+     ]
+    },
+    {
+     "id": "p1",
+     "label": "Sensorimotor",
+     "why": "Learns by senses and movement. Out of sight starts to exist.",
+     "color": "site",
+     "views": [
+      "piaget"
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Preoperational",
+     "why": "Pretend play and magical thinking. Own point of view.",
+     "color": "blue",
+     "views": [
+      "piaget"
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Concrete operational",
+     "why": "Logical about real things. Use models and pictures.",
+     "color": "violet",
+     "views": [
+      "piaget"
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Formal operational",
+     "why": "Can think about ideas and what might happen.",
+     "color": "rose",
+     "views": [
+      "piaget"
+     ]
+    },
+    {
+     "id": "body",
+     "label": "Body needs",
+     "why": "Air, water, food, warmth, rest. Meet these first.",
+     "color": "rose",
+     "views": [
+      "maslow"
+     ]
+    },
+    {
+     "id": "safety",
+     "label": "Safety",
+     "why": "Protection from harm, falls and fear.",
+     "color": "caution",
+     "views": [
+      "maslow"
+     ]
+    },
+    {
+     "id": "love",
+     "label": "Love and belonging",
+     "why": "Family, friends and connection.",
+     "color": "green",
+     "views": [
+      "maslow"
+     ]
+    },
+    {
+     "id": "esteem",
+     "label": "Esteem",
+     "why": "Respect, confidence and independence.",
+     "color": "blue",
+     "views": [
+      "maslow"
+     ]
+    },
+    {
+     "id": "self",
+     "label": "Self-fulfilment",
+     "why": "Reaching personal goals.",
+     "color": "violet",
+     "views": [
+      "maslow"
+     ]
+    },
+    {
+     "id": "cj1",
+     "label": "Recognize cues",
+     "why": "Notice what is different.",
+     "color": "site",
+     "views": [
+      "judgment"
+     ]
+    },
+    {
+     "id": "cj2",
+     "label": "Analyze cues",
+     "why": "Decide what the findings mean together.",
+     "color": "blue",
+     "views": [
+      "judgment"
+     ]
+    },
+    {
+     "id": "cj3",
+     "label": "Prioritize hypotheses",
+     "why": "Pick the most urgent problem.",
+     "color": "violet",
+     "views": [
+      "judgment"
+     ]
+    },
+    {
+     "id": "cj4",
+     "label": "Generate solutions",
+     "why": "List safe actions and expected results.",
+     "color": "rose",
+     "views": [
+      "judgment"
+     ]
+    },
+    {
+     "id": "cj5",
+     "label": "Take action",
+     "why": "Do the most important actions first.",
+     "color": "caution",
+     "views": [
+      "judgment"
+     ]
+    },
+    {
+     "id": "cj6",
+     "label": "Evaluate outcomes",
+     "why": "Check whether it worked.",
+     "color": "green",
+     "views": [
+      "judgment"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Read from the top",
+     "text": "Each stage has one task with two outcomes.",
+     "highlight": [
+      "e1"
+     ],
+     "view": "erikson"
+    },
+    {
+     "title": "Early childhood",
+     "text": "Trust, then independence, then trying new things.",
+     "highlight": [
+      "e1",
+      "e2",
+      "e3"
+     ],
+     "view": "erikson"
+    },
+    {
+     "title": "School and teens",
+     "text": "Skills first, then a sense of self.",
+     "highlight": [
+      "e4",
+      "e5"
+     ],
+     "view": "erikson"
+    },
+    {
+     "title": "Adult life",
+     "text": "Closeness, then giving to others, then looking back.",
+     "highlight": [
+      "e6",
+      "e7",
+      "e8"
+     ],
+     "view": "erikson"
+    },
+    {
+     "title": "Senses first",
+     "text": "The baby learns by touching and moving.",
+     "highlight": [
+      "p1"
+     ],
+     "view": "piaget"
+    },
+    {
+     "title": "Pretend",
+     "text": "Words and play, but not yet logic.",
+     "highlight": [
+      "p2"
+     ],
+     "view": "piaget"
+    },
+    {
+     "title": "Real logic",
+     "text": "Sorting and cause and effect with real objects.",
+     "highlight": [
+      "p3"
+     ],
+     "view": "piaget"
+    },
+    {
+     "title": "Abstract ideas",
+     "text": "Can weigh options and future effects.",
+     "highlight": [
+      "p4"
+     ],
+     "view": "piaget"
+    },
+    {
+     "title": "Body first",
+     "text": "A client who cannot breathe comes before anything.",
+     "highlight": [
+      "body"
+     ],
+     "view": "maslow"
+    },
+    {
+     "title": "Then safety",
+     "text": "Next, a client who may fall or be harmed.",
+     "highlight": [
+      "safety"
+     ],
+     "view": "maslow"
+    },
+    {
+     "title": "Then connection",
+     "text": "Loneliness matters once the body is safe.",
+     "highlight": [
+      "love"
+     ],
+     "view": "maslow"
+    },
+    {
+     "title": "Higher needs",
+     "text": "Respect and goals come later.",
+     "highlight": [
+      "esteem",
+      "self"
+     ],
+     "view": "maslow"
+    },
+    {
+     "title": "A warning",
+     "text": "An airway, breathing or circulation problem still comes first.",
+     "highlight": [
+      "body"
+     ],
+     "view": "maslow"
+    },
+    {
+     "title": "Cues",
+     "text": "After surgery: restless, pale, fast pulse, wet dressing.",
+     "highlight": [
+      "cj1"
+     ],
+     "view": "judgment"
+    },
+    {
+     "title": "Meaning",
+     "text": "Together these findings suggest blood loss.",
+     "highlight": [
+      "cj2"
+     ],
+     "view": "judgment"
+    },
+    {
+     "title": "Priority",
+     "text": "Bleeding is the most urgent problem now.",
+     "highlight": [
+      "cj3"
+     ],
+     "view": "judgment"
+    },
+    {
+     "title": "Options",
+     "text": "Pressure, call the surgeon, fluids as ordered.",
+     "highlight": [
+      "cj4"
+     ],
+     "view": "judgment"
+    },
+    {
+     "title": "Act",
+     "text": "Press on the wound, stay and call for help.",
+     "highlight": [
+      "cj5"
+     ],
+     "view": "judgment"
+    },
+    {
+     "title": "Check",
+     "text": "Has bleeding slowed and the pulse settled?",
+     "highlight": [
+      "cj6"
+     ],
+     "view": "judgment"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap the task of a toddler.",
+     "partId": "e2",
+     "view": "erikson"
+    },
+    {
+     "prompt": "Tap the task of a teenager.",
+     "partId": "e5",
+     "view": "erikson"
+    },
+    {
+     "prompt": "Tap the task of an older adult.",
+     "partId": "e8",
+     "view": "erikson"
+    },
+    {
+     "prompt": "Tap the stage of pretend play.",
+     "partId": "p2",
+     "view": "piaget"
+    },
+    {
+     "prompt": "Tap the stage of abstract ideas.",
+     "partId": "p4",
+     "view": "piaget"
+    },
+    {
+     "prompt": "Tap the need to meet first.",
+     "partId": "body",
+     "view": "maslow"
+    },
+    {
+     "prompt": "Tap where a fall risk belongs.",
+     "partId": "safety",
+     "view": "maslow"
+    },
+    {
+     "prompt": "Tap the step that checks results.",
+     "partId": "cj6",
+     "view": "judgment"
+    },
+    {
+     "prompt": "Tap the step that picks the urgent problem.",
+     "partId": "cj3",
+     "view": "judgment"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the stage summaries and the worked example."
+  },
+  {
+   "id": "vz-meds",
+   "title": "Medicine in the body",
+   "group": "care",
+   "kind": "animation",
+   "topicIds": [
+    "pharmacological-parenteral--expected-actions-outcomes",
+    "pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "summary": "How a medicine is absorbed, spread, broken down and removed, what peak, trough and half-life mean, and why drugs build up.",
+   "views": [
+    {
+     "id": "route",
+     "label": "Through the body"
+    },
+    {
+     "id": "levels",
+     "label": "Levels over time"
+    },
+    {
+     "id": "builds",
+     "label": "Why it builds up"
+    }
+   ],
+   "parts": [
+    {
+     "id": "absorb",
+     "label": "Absorbed",
+     "why": "From the gut into the blood. A vein dose skips this.",
+     "color": "peach",
+     "views": [
+      "route"
+     ]
+    },
+    {
+     "id": "spread",
+     "label": "Distributed",
+     "why": "Blood carries it to tissues. Protein binding matters.",
+     "color": "red",
+     "views": [
+      "route"
+     ]
+    },
+    {
+     "id": "break",
+     "label": "Broken down",
+     "why": "Mostly by the liver. Liver disease slows this.",
+     "color": "muscle",
+     "views": [
+      "route"
+     ]
+    },
+    {
+     "id": "remove",
+     "label": "Removed",
+     "why": "Mostly by the kidneys, into urine.",
+     "color": "muscle",
+     "views": [
+      "route"
+     ]
+    },
+    {
+     "id": "curve",
+     "label": "Drug level",
+     "why": "Each dose lifts it, then the body lowers it.",
+     "color": "medicine",
+     "views": [
+      "levels"
+     ]
+    },
+    {
+     "id": "peak",
+     "label": "Peak",
+     "why": "Highest level. Watch for side effects.",
+     "color": "caution",
+     "views": [
+      "levels"
+     ]
+    },
+    {
+     "id": "trough",
+     "label": "Trough",
+     "why": "Lowest level, just before the next dose.",
+     "color": "blue",
+     "views": [
+      "levels"
+     ]
+    },
+    {
+     "id": "half",
+     "label": "Half-life",
+     "why": "Time for the level to fall by half.",
+     "color": "steel",
+     "views": [
+      "levels"
+     ]
+    },
+    {
+     "id": "window",
+     "label": "Safe and useful zone",
+     "why": "Above it can harm. Below it may not work.",
+     "color": "green",
+     "views": [
+      "levels"
+     ]
+    },
+    {
+     "id": "kidney",
+     "label": "Weak kidneys",
+     "why": "Less drug leaves in the urine.",
+     "color": "muscle",
+     "views": [
+      "builds"
+     ]
+    },
+    {
+     "id": "liver",
+     "label": "Weak liver",
+     "why": "Less drug is broken down.",
+     "color": "muscle",
+     "views": [
+      "builds"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Very young or old",
+     "why": "Organs that remove drugs work less well.",
+     "color": "peach",
+     "views": [
+      "builds"
+     ]
+    },
+    {
+     "id": "other",
+     "label": "Other drugs",
+     "why": "Some block the breakdown or removal of others.",
+     "color": "medicine",
+     "views": [
+      "builds"
+     ]
+    },
+    {
+     "id": "flow",
+     "label": "Weak blood flow",
+     "why": "Heart failure or shock slows delivery for removal.",
+     "color": "red",
+     "views": [
+      "builds"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Absorb",
+     "text": "A swallowed drug passes from the gut into blood.",
+     "highlight": [
+      "absorb"
+     ],
+     "view": "route"
+    },
+    {
+     "title": "First pass",
+     "text": "The liver breaks some down before it reaches the body.",
+     "highlight": [
+      "break"
+     ],
+     "view": "route"
+    },
+    {
+     "title": "Spread",
+     "text": "Blood carries the rest to the tissues.",
+     "highlight": [
+      "spread"
+     ],
+     "view": "route"
+    },
+    {
+     "title": "Break down",
+     "text": "The liver changes the drug so it can leave.",
+     "highlight": [
+      "break"
+     ],
+     "view": "route"
+    },
+    {
+     "title": "Remove",
+     "text": "Kidneys or bowel carry it out.",
+     "highlight": [
+      "remove"
+     ],
+     "view": "route"
+    },
+    {
+     "title": "First dose",
+     "text": "The level rises, then starts to fall.",
+     "highlight": [
+      "curve"
+     ],
+     "view": "levels"
+    },
+    {
+     "title": "Steady state",
+     "text": "After several doses, rise and fall balance out.",
+     "highlight": [
+      "curve",
+      "window"
+     ],
+     "view": "levels"
+    },
+    {
+     "title": "Peak",
+     "text": "Drawn shortly after a dose, as the order says.",
+     "highlight": [
+      "peak"
+     ],
+     "view": "levels"
+    },
+    {
+     "title": "Trough",
+     "text": "Drawn just before the next dose.",
+     "highlight": [
+      "trough"
+     ],
+     "view": "levels"
+    },
+    {
+     "title": "Half-life",
+     "text": "A long half-life means the drug stays longer.",
+     "highlight": [
+      "half"
+     ],
+     "view": "levels"
+    },
+    {
+     "title": "Check organs",
+     "text": "Look at kidney and liver results before giving.",
+     "highlight": [
+      "kidney",
+      "liver"
+     ],
+     "view": "builds"
+    },
+    {
+     "title": "Check the person",
+     "text": "Age changes how drugs are handled.",
+     "highlight": [
+      "age"
+     ],
+     "view": "builds"
+    },
+    {
+     "title": "Check the list",
+     "text": "Ask about all medicines and herbs.",
+     "highlight": [
+      "other"
+     ],
+     "view": "builds"
+    },
+    {
+     "title": "Check circulation",
+     "text": "Poor blood flow lets drugs linger.",
+     "highlight": [
+      "flow"
+     ],
+     "view": "builds"
+    },
+    {
+     "title": "Act",
+     "text": "Report signs of too much drug and ask about the dose.",
+     "highlight": [
+      "kidney",
+      "liver",
+      "age"
+     ],
+     "view": "builds"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap the organ that breaks most drugs down.",
+     "partId": "break",
+     "view": "route"
+    },
+    {
+     "prompt": "Tap the organ that removes into urine.",
+     "partId": "remove",
+     "view": "route"
+    },
+    {
+     "prompt": "Tap where a swallowed drug starts.",
+     "partId": "absorb",
+     "view": "route"
+    },
+    {
+     "prompt": "Tap the highest level.",
+     "partId": "peak",
+     "view": "levels"
+    },
+    {
+     "prompt": "Tap the level just before a dose.",
+     "partId": "trough",
+     "view": "levels"
+    },
+    {
+     "prompt": "Tap the time to fall by half.",
+     "partId": "half",
+     "view": "levels"
+    },
+    {
+     "prompt": "Tap the problem with urine removal.",
+     "partId": "kidney",
+     "view": "builds"
+    },
+    {
+     "prompt": "Tap the problem of mixing medicines.",
+     "partId": "other",
+     "view": "builds"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "A simplified model of drug handling; the curve is only a shape."
+  },
+  {
+   "id": "vz-burns",
+   "title": "Burns and wound healing",
+   "group": "safe",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--alterations-in-body-systems"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--alterations-in-body-systems"
+   ],
+   "summary": "How deep each burn goes in the skin, what it looks like, and the stages of wound healing.",
+   "views": [
+    {
+     "id": "superficial",
+     "label": "Superficial"
+    },
+    {
+     "id": "partial",
+     "label": "Partial"
+    },
+    {
+     "id": "deep",
+     "label": "Deep partial"
+    },
+    {
+     "id": "full",
+     "label": "Full"
+    },
+    {
+     "id": "healing",
+     "label": "Healing"
+    }
+   ],
+   "parts": [
+    {
+     "id": "epidermis",
+     "label": "Outer skin",
+     "why": "The barrier against germs and water loss.",
+     "color": "epidermis",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "dermis",
+     "label": "Inner skin",
+     "why": "Holds blood vessels, nerves and hair roots.",
+     "color": "dermis",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "fat",
+     "label": "Fat layer",
+     "why": "Cushions and keeps warmth.",
+     "color": "fat",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "muscle",
+     "label": "Muscle",
+     "why": "Very deep burns can reach muscle and bone.",
+     "color": "muscle",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "burn",
+     "label": "Burned area",
+     "why": "Depth decides pain, healing and need for grafts.",
+     "color": "blood",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "hair",
+     "label": "Hair root",
+     "why": "New skin can grow from roots that survive.",
+     "color": "steel",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "nerve",
+     "label": "Nerve ending",
+     "why": "If burned away, the spot may not hurt.",
+     "color": "signal",
+     "views": [
+      "superficial",
+      "partial",
+      "deep",
+      "full"
+     ]
+    },
+    {
+     "id": "clot",
+     "label": "Stop bleeding",
+     "why": "A clot seals the wound.",
+     "color": "blood",
+     "views": [
+      "healing"
+     ]
+    },
+    {
+     "id": "inflam",
+     "label": "Clean up",
+     "why": "Red, warm, swollen. White cells clear germs.",
+     "color": "rose",
+     "views": [
+      "healing"
+     ]
+    },
+    {
+     "id": "rebuild",
+     "label": "Rebuild",
+     "why": "New pink tissue and vessels fill the gap.",
+     "color": "pink",
+     "views": [
+      "healing"
+     ]
+    },
+    {
+     "id": "remodel",
+     "label": "Strengthen",
+     "why": "The scar matures and gets stronger over time.",
+     "color": "cartilage",
+     "views": [
+      "healing"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Only outer skin",
+     "text": "Red, dry and painful. No blisters.",
+     "highlight": [
+      "epidermis",
+      "burn"
+     ],
+     "view": "superficial"
+    },
+    {
+     "title": "Healing",
+     "text": "Heals on its own, usually without a scar.",
+     "highlight": [
+      "burn"
+     ],
+     "view": "superficial"
+    },
+    {
+     "title": "Into inner skin",
+     "text": "Blisters, moist, pink and very painful.",
+     "highlight": [
+      "dermis",
+      "burn"
+     ],
+     "view": "partial"
+    },
+    {
+     "title": "Healing",
+     "text": "Usually heals from the hair roots left alive.",
+     "highlight": [
+      "hair"
+     ],
+     "view": "partial"
+    },
+    {
+     "title": "Deep inner skin",
+     "text": "Patchy red and white, drier, less pain.",
+     "highlight": [
+      "dermis",
+      "burn"
+     ],
+     "view": "deep"
+    },
+    {
+     "title": "Healing",
+     "text": "Heals slowly and scars. It may need a graft.",
+     "highlight": [
+      "burn"
+     ],
+     "view": "deep"
+    },
+    {
+     "title": "All skin layers",
+     "text": "White, brown or black, leathery and dry.",
+     "highlight": [
+      "fat",
+      "burn"
+     ],
+     "view": "full"
+    },
+    {
+     "title": "Little pain",
+     "text": "The nerve endings are destroyed in the centre.",
+     "highlight": [
+      "nerve"
+     ],
+     "view": "full"
+    },
+    {
+     "title": "Healing",
+     "text": "Cannot regrow skin. It needs grafting.",
+     "highlight": [
+      "burn"
+     ],
+     "view": "full"
+    },
+    {
+     "title": "Watch",
+     "text": "A tight ring of burn can cut off blood flow.",
+     "highlight": [
+      "burn",
+      "muscle"
+     ],
+     "view": "full"
+    },
+    {
+     "title": "Stop bleeding",
+     "text": "Starts at once.",
+     "highlight": [
+      "clot"
+     ],
+     "view": "healing"
+    },
+    {
+     "title": "Inflammation",
+     "text": "Some redness and warmth are normal now.",
+     "highlight": [
+      "inflam"
+     ],
+     "view": "healing"
+    },
+    {
+     "title": "Rebuilding",
+     "text": "Pink, bumpy tissue is a good sign.",
+     "highlight": [
+      "rebuild"
+     ],
+     "view": "healing"
+    },
+    {
+     "title": "Remodelling",
+     "text": "The scar is never as strong as normal skin.",
+     "highlight": [
+      "remodel"
+     ],
+     "view": "healing"
+    },
+    {
+     "title": "Slow healing",
+     "text": "Poor food, diabetes, infection and pressure delay it.",
+     "highlight": [
+      "inflam",
+      "rebuild"
+     ],
+     "view": "healing"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap the only layer burned here.",
+     "partId": "epidermis",
+     "view": "superficial"
+    },
+    {
+     "prompt": "Tap the root that can regrow skin.",
+     "partId": "hair",
+     "view": "partial"
+    },
+    {
+     "prompt": "Tap what senses pain.",
+     "partId": "nerve",
+     "view": "full"
+    },
+    {
+     "prompt": "Tap the burned area.",
+     "partId": "burn",
+     "view": "full"
+    },
+    {
+     "prompt": "Tap the stage that seals the wound.",
+     "partId": "clot",
+     "view": "healing"
+    },
+    {
+     "prompt": "Tap the stage with new pink tissue.",
+     "partId": "rebuild",
+     "view": "healing"
+    },
+    {
+     "prompt": "Tap the normal red, warm stage.",
+     "partId": "inflam",
+     "view": "healing"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Burn depth descriptions and the drawing are simplified; names vary between sources."
+  },
+  {
+   "id": "vz-talk",
+   "title": "Calm words ladder",
+   "group": "think",
+   "kind": "diagram",
+   "topicIds": [
+    "psychosocial-integrity--therapeutic-communication",
+    "psychosocial-integrity--crisis-intervention"
+   ],
+   "lessonIds": [
+    "les-psychosocial-integrity--therapeutic-communication",
+    "les-psychosocial-integrity--crisis-intervention"
+   ],
+   "summary": "What to say and avoid, step by step, with someone who is upset or may not be safe.",
+   "views": [
+    {
+     "id": "upset",
+     "label": "Someone upset"
+    },
+    {
+     "id": "safety",
+     "label": "May not be safe"
+    }
+   ],
+   "parts": [
+    {
+     "id": "safe",
+     "label": "Stay safe",
+     "why": "Keep space, a clear exit and help nearby.",
+     "color": "green",
+     "views": [
+      "upset"
+     ]
+    },
+    {
+     "id": "listen",
+     "label": "Listen",
+     "why": "Let the person finish before you answer.",
+     "color": "site",
+     "views": [
+      "upset"
+     ]
+    },
+    {
+     "id": "name",
+     "label": "Name the feeling",
+     "why": "Being understood lowers tension.",
+     "color": "blue",
+     "views": [
+      "upset"
+     ]
+    },
+    {
+     "id": "choice",
+     "label": "Offer choices",
+     "why": "Gives back some control.",
+     "color": "violet",
+     "views": [
+      "upset"
+     ]
+    },
+    {
+     "id": "limit",
+     "label": "Set calm limits",
+     "why": "Clear and respectful rules keep everyone safe.",
+     "color": "caution",
+     "views": [
+      "upset"
+     ]
+    },
+    {
+     "id": "help",
+     "label": "Get help",
+     "why": "Call the team early, not at the last moment.",
+     "color": "rose",
+     "views": [
+      "upset"
+     ]
+    },
+    {
+     "id": "ask",
+     "label": "Ask directly",
+     "why": "Asking about suicide does not put the idea there.",
+     "color": "green",
+     "views": [
+      "safety"
+     ]
+    },
+    {
+     "id": "stay",
+     "label": "Stay with them",
+     "why": "Do not leave the person alone.",
+     "color": "site",
+     "views": [
+      "safety"
+     ]
+    },
+    {
+     "id": "remove",
+     "label": "Remove dangers",
+     "why": "Take away anything that could be used to hurt.",
+     "color": "blue",
+     "views": [
+      "safety"
+     ]
+    },
+    {
+     "id": "tell",
+     "label": "Tell the team",
+     "why": "Never promise to keep this secret.",
+     "color": "violet",
+     "views": [
+      "safety"
+     ]
+    },
+    {
+     "id": "document",
+     "label": "Record",
+     "why": "Write what was said, seen and done.",
+     "color": "caution",
+     "views": [
+      "safety"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Stay safe",
+     "text": "Say: \"I am here.\" Avoid standing over or blocking.",
+     "highlight": [
+      "safe"
+     ],
+     "view": "upset"
+    },
+    {
+     "title": "Listen",
+     "text": "Say: \"Tell me what happened.\" Avoid interrupting.",
+     "highlight": [
+      "listen"
+     ],
+     "view": "upset"
+    },
+    {
+     "title": "Name it",
+     "text": "Say: \"You seem very frustrated.\" Avoid \"Calm down.\"",
+     "highlight": [
+      "name"
+     ],
+     "view": "upset"
+    },
+    {
+     "title": "Choices",
+     "text": "Say: \"Sit here or walk with me?\" Avoid orders.",
+     "highlight": [
+      "choice"
+     ],
+     "view": "upset"
+    },
+    {
+     "title": "Limits",
+     "text": "Say: \"I will help. Please stop shouting.\" Avoid threats.",
+     "highlight": [
+      "limit"
+     ],
+     "view": "upset"
+    },
+    {
+     "title": "Get help",
+     "text": "If danger grows, step back and call the team.",
+     "highlight": [
+      "help"
+     ],
+     "view": "upset"
+    },
+    {
+     "title": "Ask",
+     "text": "Say: \"Are you thinking about suicide?\" Avoid hints or judging.",
+     "highlight": [
+      "ask"
+     ],
+     "view": "safety"
+    },
+    {
+     "title": "Stay",
+     "text": "Say: \"I will stay with you.\" Avoid \"Everything is fine.\"",
+     "highlight": [
+      "stay"
+     ],
+     "view": "safety"
+    },
+    {
+     "title": "Remove dangers",
+     "text": "Make the space safe, following unit policy.",
+     "highlight": [
+      "remove"
+     ],
+     "view": "safety"
+    },
+    {
+     "title": "Tell",
+     "text": "Say: \"I must tell the team so we can help.\"",
+     "highlight": [
+      "tell"
+     ],
+     "view": "safety"
+    },
+    {
+     "title": "Record",
+     "text": "Write the exact words and your actions.",
+     "highlight": [
+      "document"
+     ],
+     "view": "safety"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap what comes before anything else.",
+     "partId": "safe",
+     "view": "upset"
+    },
+    {
+     "prompt": "Tap the rung that gives back control.",
+     "partId": "choice",
+     "view": "upset"
+    },
+    {
+     "prompt": "Tap the rung that says the feeling.",
+     "partId": "name",
+     "view": "upset"
+    },
+    {
+     "prompt": "Tap the first thing to do.",
+     "partId": "ask",
+     "view": "safety"
+    },
+    {
+     "prompt": "Tap the rung where secrets are refused.",
+     "partId": "tell",
+     "view": "safety"
+    },
+    {
+     "prompt": "Tap the rung about the client being alone.",
+     "partId": "stay",
+     "view": "safety"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Example phrases are original; check the safety steps against unit policy."
   }
  ]
 }
