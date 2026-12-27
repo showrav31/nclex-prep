@@ -2134,7 +2134,18 @@ const V5 = {
     const colours = p => p.evaluate(() => { const c = document.querySelector("#vzStage canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data, set = new Set(); for (let i = 0; i < d.length; i += 4 * 97) if (d[i + 3] > 100) set.add((d[i] >> 4) + "," + (d[i + 1] >> 4) + "," + (d[i + 2] >> 4)); return set.size; });
     /* labels never cover each other and stay inside the picture */
     const badLabels = p => p.evaluate(() => {
-      const c = VIZ.current(); if (!c.engine) return "";
+      const c = VIZ.current();
+      if (!c.engine) { // a flat drawing: its label boxes and words must not cover each other or leave the picture
+        const svg = document.querySelector("#vzStage svg.vzflat"); if (!svg) return "";
+        const s = svg.getBoundingClientRect();
+        const bx = [...svg.querySelectorAll(".vzlab rect, text.vzt, text.vzon")].map(e => { const r = e.getBoundingClientRect(); return { p: e.closest("[data-part]")?.dataset.part || e.textContent, x: r.left - s.left, y: r.top - s.top, w: r.width, h: r.height }; }).filter(b => b.w > 0);
+        for (let i = 0; i < bx.length; i++) {
+          const a = bx[i];
+          if (a.x < -1 || a.y < -1 || a.x + a.w > s.width + 1 || a.y + a.h > s.height + 1) return "outside: " + a.p;
+          for (let j = i + 1; j < bx.length; j++) { const q = bx[j]; if (a.x < q.x + q.w - 1 && q.x < a.x + a.w - 1 && a.y < q.y + q.h - 1 && q.y < a.y + a.h - 1) return "overlap: " + a.p + " / " + q.p; }
+        }
+        return "";
+      }
       const bx = c.engine.boxes(), r = document.querySelector("#vzStage canvas").getBoundingClientRect();
       for (let i = 0; i < bx.length; i++) {
         const a = bx[i];
@@ -2179,7 +2190,7 @@ const V5 = {
     const problems = { open: [], blank: [], labels: [], side: [], drag: [], tap: [], steps: [], quiz: [], text: [] };
     for (const v of VD.visuals) {
       await open(p, v.id);
-      const views = (v.views || []).map(x => x.id); if (!views.length) views.push("");
+      let views = await p.$$eval("#vzViews [data-view]", els => els.map(e => e.dataset.view)); if (!views.length) views = [""];
       for (const view of views) {
         if (view) { await p.click(`#vzViews [data-view="${view}"]`); await p.waitForTimeout(80); }
         const is3d = !!(await p.$("#vzStage canvas"));

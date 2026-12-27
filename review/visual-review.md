@@ -4,7 +4,7 @@ Generated from `data/visuals.json` by `node tests/export-review-sheet.js`. Do no
 
 The pictures are drawn by code: please also **open each one in the app** (Learn > Visuals) and check the drawing itself (shapes, positions, routes and movements).
 
-6 visuals, 6 marked for review.
+14 visuals, 14 marked for review.
 
 ### vz-heart
 
@@ -338,6 +338,428 @@ The pictures are drawn by code: please also **open each one in the app** (Learn 
 > 2. Tap the back of the baby's head. -> Back of head
 > 3. What do you feel to check firmness? -> Fundus
 > 4. What can push the uterus sideways? -> Bladder
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-acidbase
+
+- **Title:** Acid-base balance
+- **Group:** Body systems and fluids
+- **Kind:** diagram
+- **Drawn by:** js/viz/acidbase.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check the see-saw directions, the causes listed for each disorder, the compensation steps and the nursing actions.
+
+**Description**
+
+> A see-saw with carbon dioxide on one side and bicarbonate on the other. See the four disorders and how the body compensates.
+> Table "Normal blood gas ranges", read from data/reference.json (labs: lab-ph, lab-paco2, lab-hco3)
+
+**Parts**
+
+> 1. Blood pH pointer: Shows the result: acid, normal or alkaline.
+> 2. Carbon dioxide: Acts as an acid. High means more acid in the blood.
+> 3. Bicarbonate: Acts as a base. Low means more acid in the blood.
+> 4. Lungs: Change carbon dioxide quickly by changing how you breathe.
+> 5. Kidneys: Keep or remove bicarbonate slowly, over days.
+> 6. The balance: Body chemistry works best when the two sides are balanced.
+
+**Steps**
+
+> 1. [In balance] Two sides: Lungs control the acid side. Kidneys control the base side.
+> 2. [In balance] Balance: When both sides fit each other, the pH stays normal.
+> 3. [Respiratory acidosis] Breathing is too little: Slow or shallow breathing keeps carbon dioxide in the body.
+> 4. [Respiratory acidosis] The blood turns acid: Examples: COPD flare, opioid overdose, weak breathing muscles.
+> 5. [Respiratory acidosis] Kidneys compensate: The kidneys keep more bicarbonate. The pH moves back towards normal.
+> 6. [Respiratory acidosis] What the nurse does: Help breathing: sit the client up, check the airway and report.
+> 7. [Respiratory alkalosis] Breathing is too much: Fast or deep breathing blows off carbon dioxide.
+> 8. [Respiratory alkalosis] The blood turns alkaline: Examples: anxiety, pain, fever, early low oxygen.
+> 9. [Respiratory alkalosis] Kidneys compensate: The kidneys let more bicarbonate go. This takes time.
+> 10. [Respiratory alkalosis] What the nurse does: Treat the cause, stay calm and coach slower breathing.
+> 11. [Metabolic acidosis] Base is lost or used: Bicarbonate falls, because it is lost or used up by extra acid.
+> 12. [Metabolic acidosis] The blood turns acid: Examples: diarrhea, kidney failure, diabetic ketoacidosis, shock.
+> 13. [Metabolic acidosis] Lungs compensate: Deep, fast breathing blows off carbon dioxide.
+> 14. [Metabolic acidosis] What the nurse does: Treat the cause. Watch potassium and the heart rhythm.
+> 15. [Metabolic alkalosis] Base builds up: Bicarbonate rises, or stomach acid is lost.
+> 16. [Metabolic alkalosis] The blood turns alkaline: Examples: vomiting, stomach suction, too much antacid, some water pills.
+> 17. [Metabolic alkalosis] Lungs compensate: Breathing slows to keep more carbon dioxide.
+> 18. [Metabolic alkalosis] What the nurse does: Treat the cause. Watch breathing and low potassium.
+
+**Quiz**
+
+> 1. Tap what acts as an acid and leaves through the lungs. -> Carbon dioxide
+> 2. Tap what the kidneys keep as a base. -> Bicarbonate
+> 3. Which organ can change the balance quickly? -> Lungs
+> 4. Which organ compensates slowly, over days? -> Kidneys
+> 5. Tap what shows acid or alkaline. -> Blood pH pointer
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-electrolytes
+
+- **Title:** Potassium, calcium, magnesium
+- **Group:** Body systems and fluids
+- **Kind:** diagram
+- **Drawn by:** js/viz/electrolytes.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check the effects listed for each high and low level, and which rhythm strip is shown for which electrolyte.
+
+**Description**
+
+> A body map of what high and low potassium, calcium and magnesium do to muscles, heart and nerves.
+> [High potassium] rhythm strip shown: vfib. Very high potassium can end in a deadly rhythm such as ventricular fibrillation.
+> [Low potassium] rhythm strip shown: pvc. Low potassium can cause early extra beats from the ventricles.
+> [High magnesium] rhythm strip shown: sinus-brady. High magnesium can slow the heart.
+> [Low magnesium] rhythm strip shown: pvc. Low magnesium can cause extra beats from the ventricles.
+> Table "Normal ranges", read from data/reference.json (labs: lab-potassium, lab-calcium, lab-magnesium)
+
+**Parts**
+
+> 1. Brain: Confusion, sleepiness or seizures can be the first warning.
+> 2. Breathing: Weak or tight breathing muscles are an emergency.
+> 3. Nerves: Tingling and numbness come from irritable nerves.
+> 4. Heart: Rhythm changes can kill. Put the client on a monitor.
+> 5. Muscles: Weakness, cramps or twitching point to an electrolyte problem.
+> 6. Kidneys: They remove electrolytes. Kidney failure lets them build up.
+> 7. Bowel: The bowel may speed up or slow down.
+> 8. Reflexes: Deep tendon reflexes get stronger or weaker.
+
+**Steps**
+
+> 1. [High potassium] Muscles: Weakness that can move towards paralysis.
+> 2. [High potassium] Nerves: Tingling and numbness.
+> 3. [High potassium] Bowel: Cramping and diarrhea.
+> 4. [High potassium] Heart: Tall peaked T waves, then a wide QRS and deadly rhythms. Act at once.
+> 5. [Low potassium] Muscles: Weakness and leg cramps.
+> 6. [Low potassium] Reflexes: Reflexes are weaker than usual.
+> 7. [Low potassium] Bowel: Slow bowel, constipation or a bowel that stops.
+> 8. [Low potassium] Heart: Flat T waves, U waves and extra beats. Digoxin toxicity becomes more likely.
+> 9. [High calcium] Brain: Confusion and sleepiness.
+> 10. [High calcium] Muscles: Weakness.
+> 11. [High calcium] Bowel and kidneys: Constipation, much urine and kidney stones.
+> 12. [High calcium] Heart: Short QT interval; rhythm and conduction problems.
+> 13. [Low calcium] Nerves: Tingling around the mouth and in the fingers.
+> 14. [Low calcium] Muscles: Cramps, twitching and tetany; face twitch and hand spasm signs.
+> 15. [Low calcium] Breathing: Spasm of the voice box can block the airway.
+> 16. [Low calcium] Heart: Long QT interval and irregular beats.
+> 17. [High magnesium] Reflexes: Reflexes become weak or disappear. This is an early warning.
+> 18. [High magnesium] Brain: Sleepiness and weakness.
+> 19. [High magnesium] Breathing: Slow, weak breathing.
+> 20. [High magnesium] Heart: Slow heart rate and low blood pressure.
+> 21. [Low magnesium] Reflexes: Reflexes are stronger than usual.
+> 22. [Low magnesium] Nerves: Tremor and twitching.
+> 23. [Low magnesium] Brain: Seizures can happen.
+> 24. [Low magnesium] Heart: Irregular beats. Low potassium and calcium often come with it.
+
+**Quiz**
+
+> 1. Where do you check deep tendon responses? -> Reflexes
+> 2. Which organ needs a monitor when potassium is wrong? -> Heart
+> 3. Which organs remove extra potassium from the body? -> Kidneys
+> 4. Where can seizures start? -> Brain
+> 5. Where do cramps and weakness show? -> Muscles
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-fluids
+
+- **Title:** Body fluids and IV fluids
+- **Group:** Body systems and fluids
+- **Kind:** animation
+- **Drawn by:** js/viz/fluids.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check which way water moves for each kind of fluid, the examples given and the things to watch for.
+
+**Description**
+
+> See where body water lives, and what isotonic, hypotonic and hypertonic fluids do to a cell.
+
+**Parts**
+
+> 1. Inside the cell: Most body water lives inside cells.
+> 2. Cell membrane: Water crosses it towards the side with more dissolved particles.
+> 3. Between the cells: Fluid that bathes cells. Too much shows as swelling.
+> 4. Blood vessel: IV fluid enters here first. Too much overloads the heart.
+> 5. Water movement: Water follows particles such as sodium.
+
+**Steps**
+
+> 1. [The spaces] Three places: Water is inside cells, between cells and inside blood vessels.
+> 2. [The spaces] Water moves: It crosses membranes until both sides are about equal.
+> 3. [Isotonic] What it is: About as strong as blood. Examples: normal saline, lactated Ringer's.
+> 4. [Isotonic] Where water goes: It stays outside the cells and fills the vessels. Cell size does not change.
+> 5. [Isotonic] Watch for: Fluid overload: crackles in the lungs, swelling, rising blood pressure.
+> 6. [Hypotonic] What it is: Weaker than blood. Example: half-strength saline.
+> 7. [Hypotonic] Where water goes: Water moves into the cells and they swell.
+> 8. [Hypotonic] Watch for: Brain swelling and low blood pressure. Avoid when pressure in the skull is high.
+> 9. [Hypertonic] What it is: Stronger than blood. Example: concentrated saline.
+> 10. [Hypertonic] Where water goes: Water is pulled out of the cells and they shrink.
+> 11. [Hypertonic] Watch for: Fluid overload and high sodium. Give slowly and check often.
+
+**Quiz**
+
+> 1. Tap where most body water lives. -> Inside the cell
+> 2. Tap where IV fluid goes first. -> Blood vessel
+> 3. Tap what swells with a hypotonic fluid. -> Inside the cell
+> 4. Tap the space around the cells. -> Between the cells
+> 5. Tap what water has to cross. -> Cell membrane
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-kidney
+
+- **Title:** Kidney and pressure hormones
+- **Group:** Body systems and fluids
+- **Kind:** diagram
+- **Drawn by:** js/viz/kidney.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check where each process and drug group is placed on the nephron, and the order of the hormone chain.
+
+**Description**
+
+> Follow urine being made in one nephron, then the hormone chain that raises blood pressure and saves water.
+
+**Parts**
+
+> 1. Glomerulus: Filters blood. Protein or blood in urine suggests damage.
+> 2. Bowman's capsule: Catches the fluid filtered from the blood.
+> 3. First tubule: Takes back most water, salt and all normal sugar.
+> 4. Loop of Henle: Loop water pills act here. Potassium is lost.
+> 5. Far tubule: Aldosterone and thiazide water pills act around here.
+> 6. Collecting duct: Antidiuretic hormone lets water be taken back here.
+> 7. Low blood pressure: Bleeding, dehydration and heart failure can start the chain.
+> 8. Kidney releases renin: The kidney notices low flow and starts the chain.
+> 9. Liver: angiotensinogen: Renin changes this protein into angiotensin one.
+> 10. Lungs: ACE enzyme: ACE inhibitor drugs block this step.
+> 11. Angiotensin II: Strongly raises pressure. ARB drugs block its action.
+> 12. Vessels narrow: Narrow vessels raise blood pressure.
+> 13. Adrenal: aldosterone: Keeps salt and water, and loses potassium.
+> 14. Pituitary: ADH: Keeps water. Too much lowers blood sodium.
+> 15. Pressure rises: More volume and narrow vessels push pressure up.
+
+**Steps**
+
+> 1. [Nephron] Filter: Blood pressure pushes water and small particles out of the glomerulus.
+> 2. [Nephron] Take back: The first tubule returns most of it to the blood.
+> 3. [Nephron] Concentrate: The loop moves salt and water to set up concentrated urine.
+> 4. [Nephron] Fine tune: The far tubule adjusts sodium, potassium and acid.
+> 5. [Nephron] Save water: With antidiuretic hormone, the duct takes back water and urine darkens.
+> 6. [Pressure hormones] Pressure falls: The kidneys sense less blood flow.
+> 7. [Pressure hormones] Renin: The kidneys release renin, which acts on a protein from the liver.
+> 8. [Pressure hormones] Angiotensin II: An enzyme, mainly in the lungs, makes angiotensin II.
+> 9. [Pressure hormones] Narrow and keep: Vessels narrow. Aldosterone keeps salt and water.
+> 10. [Pressure hormones] Water hormone: Antidiuretic hormone from the pituitary keeps more water.
+> 11. [Pressure hormones] Pressure rises: Blood pressure and volume go back up.
+
+**Quiz**
+
+> 1. Tap where blood is filtered. -> Glomerulus
+> 2. Where do loop water pills act? -> Loop of Henle
+> 3. Where does antidiuretic hormone save water? -> Collecting duct
+> 4. Which step do ACE inhibitors block? -> Lungs: ACE enzyme
+> 5. Which hormone keeps salt and loses potassium? -> Adrenal: aldosterone
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-glucose
+
+- **Title:** Blood sugar and insulin
+- **Group:** Body systems and fluids
+- **Kind:** diagram
+- **Drawn by:** js/viz/glucose.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check the signs and actions for low and high blood sugar and the difference between the two high-sugar emergencies.
+
+**Description**
+
+> See how insulin moves sugar into cells, then what to notice and do when sugar is too low or too high.
+
+**Parts**
+
+> 1. Usual range: The goal is to stay inside this band.
+> 2. Blood sugar: Rises after food and falls as cells use it.
+> 3. Pancreas: Makes insulin. In type one diabetes it makes little or none.
+> 4. Insulin: The key that lets sugar into cells.
+> 5. Body cell: Uses sugar for energy. Starved cells break down fat.
+> 6. Liver: Stores sugar and releases it when levels fall.
+
+**Steps**
+
+> 1. [How it works] Eating: Sugar from food enters the blood.
+> 2. [How it works] Insulin released: The pancreas releases insulin.
+> 3. [How it works] Sugar moves in: Cells take in sugar and the liver stores some.
+> 4. [How it works] Back in range: Blood sugar returns to the usual band.
+> 5. [Too low] Too much insulin: Too much insulin, too little food or extra activity.
+> 6. [Too low] Signs: Shaky, sweaty, fast heartbeat, hungry, confused or behaving oddly.
+> 7. [Too low] Awake and swallowing: Give fast sugar by mouth, then check the level again.
+> 8. [Too low] Cannot swallow: Give nothing by mouth. Give glucagon or IV dextrose for low sugar.
+> 9. [Too high] Not enough insulin: Missed insulin, illness or infection lets sugar build up.
+> 10. [Too high] Signs: Very thirsty, passing much urine, tired, blurred vision.
+> 11. [Too high] Ketoacidosis: Mostly type one: ketones, deep fast breathing, fruity breath.
+> 12. [Too high] Hyperosmolar state: Mostly type two: severe dryness and confusion, few or no ketones.
+> 13. [Too high] What the nurse does: Fluids first, then insulin as ordered. Watch potassium closely.
+
+**Quiz**
+
+> 1. Tap what makes insulin. -> Pancreas
+> 2. Tap the key that lets sugar into cells. -> Insulin
+> 3. Tap what stores sugar and releases it. -> Liver
+> 4. Tap the goal area for blood sugar. -> Usual range
+> 5. Tap what uses sugar for energy. -> Body cell
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-stroke
+
+- **Title:** Stroke: areas and signs
+- **Group:** Body systems and fluids
+- **Kind:** diagram
+- **Drawn by:** js/viz/stroke.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check the simplified supply areas on the side view and the signs linked with each artery.
+
+**Description**
+
+> See the main blood supply areas of the brain, the signs each can cause, and the quick check for stroke.
+
+**Parts**
+
+> 1. Front cerebral artery area: Weakness mostly of the opposite leg; changes in behaviour.
+> 2. Middle cerebral artery area: Common. Opposite face and arm weakness; speech or neglect problems.
+> 3. Back cerebral artery area: Mainly vision loss, often on the opposite side.
+> 4. Brainstem and cerebellum: Dizziness, poor balance, double vision, trouble swallowing.
+> 5. Face: Ask the client to smile. One side may droop.
+> 6. Arm: Ask them to raise both arms. One may drift down.
+> 7. Speech: Slurred, strange or missing words.
+> 8. Time: Call emergency help now and note when they were last well.
+
+**Steps**
+
+> 1. [Blood supply areas] Opposite side: Signs usually appear on the side opposite the damaged brain.
+> 2. [Blood supply areas] Front artery: Think leg weakness and behaviour change.
+> 3. [Blood supply areas] Middle artery: Think face, arm and language.
+> 4. [Blood supply areas] Back artery: Think vision.
+> 5. [Blood supply areas] Base of the brain: Think balance, swallowing and breathing. Protect the airway.
+> 6. [Act fast] Face: Look for one side drooping.
+> 7. [Act fast] Arm: Look for one arm drifting.
+> 8. [Act fast] Speech: Listen for slurred or wrong words.
+> 9. [Act fast] Time: Call for help, note the last well time and check blood sugar.
+> 10. [Act fast] Before treatment: Nothing by mouth until swallowing is checked. A brain scan rules out bleeding.
+
+**Quiz**
+
+> 1. Which area is linked with leg weakness? -> Front cerebral artery area
+> 2. Which area is linked with speech problems? -> Middle cerebral artery area
+> 3. Which area is linked with vision loss? -> Back cerebral artery area
+> 4. Where do balance problems point? -> Brainstem and cerebellum
+> 5. Which check asks the client to smile? -> Face
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-pressure
+
+- **Title:** Pressure injury stages
+- **Group:** Body systems and fluids
+- **Kind:** diagram
+- **Drawn by:** js/viz/pressure.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check that each drawing matches the stage wording shown under it.
+
+**Description**
+
+> A cut through the skin for each pressure injury stage, with the stage wording and its sources.
+
+**Parts**
+
+> 1. Epidermis: The outer barrier. Redness that does not fade is a warning.
+> 2. Dermis: Holds nerves and vessels. An open shallow wound shows it.
+> 3. Fat layer: Poorer blood supply, so deep wounds heal slowly.
+> 4. Fascia: A tough sheet over the muscle.
+> 5. Muscle: Damage can start here, under skin that looks whole.
+> 6. Bone: Bony points press tissue from inside.
+> 7. Damaged area: Describe what you see, measure it and report changes.
+
+**Quiz**
+
+> 1. Tap the outer layer. -> Epidermis
+> 2. Tap the layer under the outer skin. -> Dermis
+> 3. Tap the fat. -> Fat layer
+> 4. Tap the deepest hard tissue. -> Bone
+> 5. Tap the sheet that covers the muscle. -> Fascia
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### vz-cycle
+
+- **Title:** Heartbeat and blood pressure
+- **Group:** Body systems and fluids
+- **Kind:** animation
+- **Drawn by:** js/viz/cycle.js
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** Check the order of the valve movements, the heart sounds and where on the ECG beat each step is marked.
+
+**Description**
+
+> Watch one heartbeat fill and squeeze, see the valves open and close, and learn what the two blood pressure numbers mean.
+
+**Parts**
+
+> 1. Atria: Top up the ventricles just before they squeeze.
+> 2. Ventricles: The main pumps.
+> 3. Inlet valves: Between atria and ventricles. Closing makes the first sound.
+> 4. Outlet valves: Lead out of the heart. Closing makes the second sound.
+> 5. Large arteries: Blood pressure is measured in arteries.
+> 6. Top number: Systolic: pressure while the ventricles squeeze.
+> 7. Bottom number: Diastolic: pressure while the heart rests and fills.
+
+**Steps**
+
+> 1. Filling: The heart relaxes. Blood flows down into the ventricles. This is diastole.
+> 2. Atria squeeze: The atria push in a last top-up.
+> 3. First sound: The ventricles start to squeeze and the inlet valves shut: lub.
+> 4. Ejection: Outlet valves open and blood leaves. This is systole.
+> 5. Second sound: The ventricles relax and the outlet valves shut: dub.
+> 6. Reading a pressure: The top number is systole; the bottom number is diastole.
+
+**Quiz**
+
+> 1. Which valves make the first heart sound? -> Inlet valves
+> 2. Which valves make the second heart sound? -> Outlet valves
+> 3. Tap the number measured during the squeeze. -> Top number
+> 4. Tap the number measured during rest. -> Bottom number
+> 5. Tap the main pumps. -> Ventricles
 
 **Reviewer verdict:** 
 

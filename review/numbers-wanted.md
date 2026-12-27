@@ -85,3 +85,7 @@ The pictures teach these in words only. Each entry: visual id · the number · w
 - `vz-lungs` · the usual wet suction level for a chest drain; the amount of drainage per hour that should be reported · exact report limits. Regional (policy).
 - `vz-lines` · flush volumes and how often; dressing change interval · Regional (policy).
 - `vz-birth` · the station scale (distance above or below the spines); how much the fundus drops each day; when it can no longer be felt · commonly tested.
+- `vz-fluids` · the salt strength of each example fluid · the usual way IV fluids are named in questions.
+- `vz-glucose` · the blood sugar values that mean low and high, and the amount of fast sugar to give · commonly tested. Regional (units differ).
+- `vz-stroke` · the time window for clot-busting treatment · commonly tested. Regional (protocol).
+- `vz-cycle` · the blood pressure ranges for normal and high · Regional (Canadian targets differ from US).
