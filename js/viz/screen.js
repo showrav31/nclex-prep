@@ -55,13 +55,14 @@ const KIND_LABEL = { "3d": "3D model", diagram: "Diagram", animation: "Animation
 const row = v => `<button type="button" class="vzrow" data-id="${v.id}" onclick="openVisual('${v.id}')"><b>${esc(v.title)}</b>${isReported(v.id) ? ` <span class="pill kn kn-ask">⚑ reported</span>` : ""}<small>${esc(KIND_LABEL[v.kind])} · ${esc(v.summary)}</small></button>`;
 
 /* ---------- one visual ---------- */
-const viewsOf = v => v.views || [];
+/* the view chips: from the word file, unless the drawing makes them itself (names read from data/reference.json) */
+const viewsOf = v => (mods[v.id] && mods[v.id].views ? mods[v.id].views() : v.views) || [];
 const stepsIn = c => (c.v.steps || []).filter(s => !s.view || s.view === c.view);
 const partsIn = c => c.v.parts.filter(p => !p.views || p.views.includes(c.view));
 const partOf = (v, id) => v.parts.find(p => p.id === id);
 const stateOf = c => {
   const step = c.n >= 0 ? stepsIn(c)[c.n] : null;
-  return { view: c.view, step, n: c.n, hl: new Set(step && !c.quiz ? step.highlight : []), sel: c.sel, quiz: !!c.quiz, reduced: c.reduced, labels: c.labels && !c.quiz };
+  return { view: c.view, viewData: viewsOf(c.v).find(x => x.id === c.view), step, n: c.n, hl: new Set(step && !c.quiz ? step.highlight : []), sel: c.sel, quiz: !!c.quiz, reduced: c.reduced, labels: c.labels && !c.quiz };
 };
 const lookOf = c => {
   const s = stateOf(c);
@@ -76,7 +77,12 @@ function openVisual(id, opts = {}) {
     const c = { v, view: opts.view || (viewsOf(v)[0] || {}).id || "", n: -1, sel: null, labels: true, quiz: null, reduced: reducedMotion(), engine: null, ready: false };
     VZ.cur = c;
     openSheet(sheetHead(esc(v.title)) + shell(v), () => { if (c.engine) c.engine.destroy(); c.engine = null; if (c.stop) c.stop(); if (VZ.cur === c) VZ.cur = null; });
-    loadModule(v).then(() => { if (VZ.cur !== c) return; c.ready = true; mount(c); }, () => {
+    loadModule(v).then(() => {
+      if (VZ.cur !== c) return;
+      const views = viewsOf(v);
+      if (views.length && !views.some(x => x.id === c.view)) c.view = views[0].id;
+      c.ready = true; mount(c);
+    }, () => {
       if (VZ.cur !== c) return;
       document.getElementById("vzStage").innerHTML = `<p class="note vzwait">Couldn't load this picture. Check your internet connection, close this and try again. The parts are listed below.</p>`;
     });
@@ -97,6 +103,7 @@ function shell(v) {
     <div class="vzinfo" id="vzInfo" aria-live="polite"></div>
     <div id="vzQuizStart"></div>
     <div id="vzParts"></div>
+    ${v.refTable ? lessonRefTables(v) : ""}
     ${lessons.length ? `<h4 class="sub-h">Related lessons</h4>${lessons.map(t => `<button type="button" class="btn ghost small vzlink" onclick="readLesson('${t}')">📖 ${esc(TOPIC[t].name)}</button>`).join("")}` : ""}
     ${topics.length ? `<h4 class="sub-h">Related topics</h4>${topics.map(t => `<button type="button" class="btn ghost small vzlink" onclick="closeSheet(() => openTopic('${t}'))">${esc(TOPIC[t].name)}</button>`).join("")}` : ""}
     ${reportBar("v", v.id)}</div>`;
@@ -126,7 +133,11 @@ function draw(c, keepCam) {
     const scene = mod.scene(s);
     if (c.engine) c.engine.set(scene, lookOf(c), keepCam);
     else stage.innerHTML = VIZ.engine.svg(scene, lookOf(c));
-  } else if (VIZ.flat) c.stop = VIZ.flat.show(stage, mod, s, lookOf(c), c.stop);
+  } else if (VIZ.flat) {
+    c.stop = VIZ.flat.show(stage, mod, s, lookOf(c), c.stop);
+    const pic = stage.querySelector("svg");
+    if (pic) { pic.setAttribute("role", "img"); pic.setAttribute("aria-label", c.v.title + ". " + c.v.summary + " The parts are listed below."); }
+  }
   const below = document.getElementById("vzBelow");
   if (below) below.innerHTML = mod.below ? mod.below(s) : "";
 }

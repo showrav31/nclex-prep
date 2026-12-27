@@ -12,6 +12,7 @@ const ENGINE_MAX = 30 * 1024, MODULE_MAX = 40 * 1024;
 const NUMBER_WORDS = /\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|ninety|hundred|thousand|half|quarter)[- ](milligrams?|micrograms?|grams?|millilit(?:er|re)s?|litres?|liters?|units?|mg|mcg|ml|cm|mm|centimet\w+|millimet\w+|inch(?:es)?|degrees?|mmhg|beats|breaths|seconds?|minutes?|hours?|days?|weeks?|months?|years?|percent)\b/i;
 const SELF_HARM = /\b(hang(ing)?|noose|rope|firearms?|guns?|razor|jump(ing)?|bridge|poison(ing)?|lethal|how to (kill|harm|end))\b/i;
 const KINDS = ["3d", "diagram", "animation"];
+const ECG_RHYTHMS = ["nsr", "sinus-tach", "sinus-brady", "afib", "pvc", "vtach", "vfib", "asystole"];
 
 function checkVisuals(root) {
   const errors = [], read = f => fs.readFileSync(path.join(root, f), "utf8"), json = f => JSON.parse(read(f));
@@ -62,7 +63,20 @@ function checkVisuals(root) {
     (v.topicIds || []).forEach(t => { if (!topics.has(t)) E(`unknown topic ${t}`); });
     (v.lessonIds || []).forEach(l => { if (!lessons.has(l)) E(`unknown lesson ${l}`); });
     const views = new Set((v.views || []).map(x => x.id));
-    (v.views || []).forEach(x => text(E, `view ${x.id} label`, x.label, 6));
+    (v.views || []).forEach(x => {
+      text(E, `view ${x.id} label`, x.label, 6);
+      if (x.ecg) { // a rhythm strip under the picture: only rhythms the app already draws
+        if (!ECG_RHYTHMS.includes(x.ecg.rhythm) || !(x.ecg.rate >= 0)) E(`view ${x.id}: unknown rhythm strip`);
+        text(E, `view ${x.id} rhythm note`, x.ecg.note, 25);
+      }
+    });
+    [].concat(v.refTable || []).forEach(rt => { // a table read from data/reference.json; its numbers are never typed here
+      text(E, "table title", rt.title, 8);
+      const ref = json("data/reference.json"), pool = { labs: ref.labs, vitals: ref.vitals, keyNumbers: ref.keyNumbers.items }[rt.source];
+      if (!pool) return E(`table source "${rt.source}" is not in data/reference.json`);
+      (rt.ids || []).concat(rt.under || []).forEach(id => { if (!pool.some(x => x.id === id)) E(`table id ${id} is not in data/reference.json (${rt.source})`); });
+      if (rt.note) text(E, "table note", rt.note, 25);
+    });
     const parts = new Set();
     if (!Array.isArray(v.parts) || v.parts.length < 2) E("needs parts");
     (v.parts || []).forEach(p => {

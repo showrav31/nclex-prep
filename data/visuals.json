@@ -11,6 +11,10 @@
   {
    "id": "birth",
    "name": "Pregnancy and birth"
+  },
+  {
+   "id": "body",
+   "name": "Body systems and fluids"
   }
  ],
  "visuals": [
@@ -1650,6 +1654,1797 @@
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "The pelvis and baby are very simplified shapes; check station, position, the order of the birth movements and the fundus findings."
+  },
+  {
+   "id": "vz-acidbase",
+   "title": "Acid-base balance",
+   "group": "body",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances",
+    "reduction-risk-potential--laboratory-values"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "summary": "A see-saw with carbon dioxide on one side and bicarbonate on the other. See the four disorders and how the body compensates.",
+   "views": [
+    {
+     "id": "resp-acid",
+     "label": "Respiratory acidosis"
+    },
+    {
+     "id": "resp-alk",
+     "label": "Respiratory alkalosis"
+    },
+    {
+     "id": "met-acid",
+     "label": "Metabolic acidosis"
+    },
+    {
+     "id": "met-alk",
+     "label": "Metabolic alkalosis"
+    },
+    {
+     "id": "normal",
+     "label": "In balance"
+    }
+   ],
+   "parts": [
+    {
+     "id": "ph",
+     "label": "Blood pH pointer",
+     "why": "Shows the result: acid, normal or alkaline.",
+     "color": "hl"
+    },
+    {
+     "id": "co2",
+     "label": "Carbon dioxide",
+     "why": "Acts as an acid. High means more acid in the blood.",
+     "color": "blue"
+    },
+    {
+     "id": "hco3",
+     "label": "Bicarbonate",
+     "why": "Acts as a base. Low means more acid in the blood.",
+     "color": "green"
+    },
+    {
+     "id": "lungs",
+     "label": "Lungs",
+     "why": "Change carbon dioxide quickly by changing how you breathe.",
+     "color": "pink"
+    },
+    {
+     "id": "kidneys",
+     "label": "Kidneys",
+     "why": "Keep or remove bicarbonate slowly, over days.",
+     "color": "muscle"
+    },
+    {
+     "id": "beam",
+     "label": "The balance",
+     "why": "Body chemistry works best when the two sides are balanced.",
+     "color": "steel"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Two sides",
+     "text": "Lungs control the acid side. Kidneys control the base side.",
+     "highlight": [
+      "lungs",
+      "kidneys"
+     ],
+     "view": "normal"
+    },
+    {
+     "title": "Balance",
+     "text": "When both sides fit each other, the pH stays normal.",
+     "highlight": [
+      "ph",
+      "beam"
+     ],
+     "view": "normal"
+    },
+    {
+     "title": "Breathing is too little",
+     "text": "Slow or shallow breathing keeps carbon dioxide in the body.",
+     "highlight": [
+      "lungs",
+      "co2"
+     ],
+     "view": "resp-acid"
+    },
+    {
+     "title": "The blood turns acid",
+     "text": "Examples: COPD flare, opioid overdose, weak breathing muscles.",
+     "highlight": [
+      "ph",
+      "co2"
+     ],
+     "view": "resp-acid"
+    },
+    {
+     "title": "Kidneys compensate",
+     "text": "The kidneys keep more bicarbonate. The pH moves back towards normal.",
+     "highlight": [
+      "kidneys",
+      "hco3"
+     ],
+     "view": "resp-acid",
+     "comp": true
+    },
+    {
+     "title": "What the nurse does",
+     "text": "Help breathing: sit the client up, check the airway and report.",
+     "highlight": [
+      "lungs"
+     ],
+     "view": "resp-acid",
+     "comp": true
+    },
+    {
+     "title": "Breathing is too much",
+     "text": "Fast or deep breathing blows off carbon dioxide.",
+     "highlight": [
+      "lungs",
+      "co2"
+     ],
+     "view": "resp-alk"
+    },
+    {
+     "title": "The blood turns alkaline",
+     "text": "Examples: anxiety, pain, fever, early low oxygen.",
+     "highlight": [
+      "ph",
+      "co2"
+     ],
+     "view": "resp-alk"
+    },
+    {
+     "title": "Kidneys compensate",
+     "text": "The kidneys let more bicarbonate go. This takes time.",
+     "highlight": [
+      "kidneys",
+      "hco3"
+     ],
+     "view": "resp-alk",
+     "comp": true
+    },
+    {
+     "title": "What the nurse does",
+     "text": "Treat the cause, stay calm and coach slower breathing.",
+     "highlight": [
+      "lungs"
+     ],
+     "view": "resp-alk",
+     "comp": true
+    },
+    {
+     "title": "Base is lost or used",
+     "text": "Bicarbonate falls, because it is lost or used up by extra acid.",
+     "highlight": [
+      "hco3"
+     ],
+     "view": "met-acid"
+    },
+    {
+     "title": "The blood turns acid",
+     "text": "Examples: diarrhea, kidney failure, diabetic ketoacidosis, shock.",
+     "highlight": [
+      "ph",
+      "hco3"
+     ],
+     "view": "met-acid"
+    },
+    {
+     "title": "Lungs compensate",
+     "text": "Deep, fast breathing blows off carbon dioxide.",
+     "highlight": [
+      "lungs",
+      "co2"
+     ],
+     "view": "met-acid",
+     "comp": true
+    },
+    {
+     "title": "What the nurse does",
+     "text": "Treat the cause. Watch potassium and the heart rhythm.",
+     "highlight": [
+      "ph"
+     ],
+     "view": "met-acid",
+     "comp": true
+    },
+    {
+     "title": "Base builds up",
+     "text": "Bicarbonate rises, or stomach acid is lost.",
+     "highlight": [
+      "hco3"
+     ],
+     "view": "met-alk"
+    },
+    {
+     "title": "The blood turns alkaline",
+     "text": "Examples: vomiting, stomach suction, too much antacid, some water pills.",
+     "highlight": [
+      "ph",
+      "hco3"
+     ],
+     "view": "met-alk"
+    },
+    {
+     "title": "Lungs compensate",
+     "text": "Breathing slows to keep more carbon dioxide.",
+     "highlight": [
+      "lungs",
+      "co2"
+     ],
+     "view": "met-alk",
+     "comp": true
+    },
+    {
+     "title": "What the nurse does",
+     "text": "Treat the cause. Watch breathing and low potassium.",
+     "highlight": [
+      "ph"
+     ],
+     "view": "met-alk",
+     "comp": true
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap what acts as an acid and leaves through the lungs.",
+     "partId": "co2"
+    },
+    {
+     "prompt": "Tap what the kidneys keep as a base.",
+     "partId": "hco3"
+    },
+    {
+     "prompt": "Which organ can change the balance quickly?",
+     "partId": "lungs"
+    },
+    {
+     "prompt": "Which organ compensates slowly, over days?",
+     "partId": "kidneys"
+    },
+    {
+     "prompt": "Tap what shows acid or alkaline.",
+     "partId": "ph"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the see-saw directions, the causes listed for each disorder, the compensation steps and the nursing actions.",
+   "refTable": {
+    "title": "Normal blood gas ranges",
+    "source": "labs",
+    "ids": [
+     "lab-ph",
+     "lab-paco2",
+     "lab-hco3"
+    ]
+   }
+  },
+  {
+   "id": "vz-electrolytes",
+   "title": "Potassium, calcium, magnesium",
+   "group": "body",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances",
+    "reduction-risk-potential--laboratory-values"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "summary": "A body map of what high and low potassium, calcium and magnesium do to muscles, heart and nerves.",
+   "views": [
+    {
+     "id": "k-high",
+     "label": "High potassium",
+     "ecg": {
+      "rhythm": "vfib",
+      "rate": 0,
+      "note": "Very high potassium can end in a deadly rhythm such as ventricular fibrillation."
+     }
+    },
+    {
+     "id": "k-low",
+     "label": "Low potassium",
+     "ecg": {
+      "rhythm": "pvc",
+      "rate": 80,
+      "note": "Low potassium can cause early extra beats from the ventricles."
+     }
+    },
+    {
+     "id": "ca-high",
+     "label": "High calcium"
+    },
+    {
+     "id": "ca-low",
+     "label": "Low calcium"
+    },
+    {
+     "id": "mg-high",
+     "label": "High magnesium",
+     "ecg": {
+      "rhythm": "sinus-brady",
+      "rate": 45,
+      "note": "High magnesium can slow the heart."
+     }
+    },
+    {
+     "id": "mg-low",
+     "label": "Low magnesium",
+     "ecg": {
+      "rhythm": "pvc",
+      "rate": 80,
+      "note": "Low magnesium can cause extra beats from the ventricles."
+     }
+    }
+   ],
+   "parts": [
+    {
+     "id": "brain",
+     "label": "Brain",
+     "why": "Confusion, sleepiness or seizures can be the first warning.",
+     "color": "pink",
+     "views": [
+      "ca-high",
+      "mg-high",
+      "mg-low"
+     ]
+    },
+    {
+     "id": "airway",
+     "label": "Breathing",
+     "why": "Weak or tight breathing muscles are an emergency.",
+     "color": "blue",
+     "views": [
+      "ca-low",
+      "mg-high"
+     ]
+    },
+    {
+     "id": "nerves",
+     "label": "Nerves",
+     "why": "Tingling and numbness come from irritable nerves.",
+     "color": "signal",
+     "views": [
+      "k-high",
+      "ca-low",
+      "mg-low"
+     ]
+    },
+    {
+     "id": "heart",
+     "label": "Heart",
+     "why": "Rhythm changes can kill. Put the client on a monitor.",
+     "color": "red",
+     "views": [
+      "k-high",
+      "k-low",
+      "ca-high",
+      "ca-low",
+      "mg-high",
+      "mg-low"
+     ]
+    },
+    {
+     "id": "muscle",
+     "label": "Muscles",
+     "why": "Weakness, cramps or twitching point to an electrolyte problem.",
+     "color": "muscle",
+     "views": [
+      "k-high",
+      "k-low",
+      "ca-high",
+      "ca-low",
+      "mg-high"
+     ]
+    },
+    {
+     "id": "kidneys",
+     "label": "Kidneys",
+     "why": "They remove electrolytes. Kidney failure lets them build up.",
+     "color": "muscle",
+     "views": [
+      "k-high",
+      "k-low",
+      "ca-high"
+     ]
+    },
+    {
+     "id": "gut",
+     "label": "Bowel",
+     "why": "The bowel may speed up or slow down.",
+     "color": "peach",
+     "views": [
+      "k-high",
+      "k-low",
+      "ca-high"
+     ]
+    },
+    {
+     "id": "reflex",
+     "label": "Reflexes",
+     "why": "Deep tendon reflexes get stronger or weaker.",
+     "color": "violet",
+     "views": [
+      "k-low",
+      "mg-high",
+      "mg-low"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Muscles",
+     "text": "Weakness that can move towards paralysis.",
+     "highlight": [
+      "muscle"
+     ],
+     "view": "k-high"
+    },
+    {
+     "title": "Nerves",
+     "text": "Tingling and numbness.",
+     "highlight": [
+      "nerves"
+     ],
+     "view": "k-high"
+    },
+    {
+     "title": "Bowel",
+     "text": "Cramping and diarrhea.",
+     "highlight": [
+      "gut"
+     ],
+     "view": "k-high"
+    },
+    {
+     "title": "Heart",
+     "text": "Tall peaked T waves, then a wide QRS and deadly rhythms. Act at once.",
+     "highlight": [
+      "heart"
+     ],
+     "view": "k-high"
+    },
+    {
+     "title": "Muscles",
+     "text": "Weakness and leg cramps.",
+     "highlight": [
+      "muscle"
+     ],
+     "view": "k-low"
+    },
+    {
+     "title": "Reflexes",
+     "text": "Reflexes are weaker than usual.",
+     "highlight": [
+      "reflex"
+     ],
+     "view": "k-low"
+    },
+    {
+     "title": "Bowel",
+     "text": "Slow bowel, constipation or a bowel that stops.",
+     "highlight": [
+      "gut"
+     ],
+     "view": "k-low"
+    },
+    {
+     "title": "Heart",
+     "text": "Flat T waves, U waves and extra beats. Digoxin toxicity becomes more likely.",
+     "highlight": [
+      "heart"
+     ],
+     "view": "k-low"
+    },
+    {
+     "title": "Brain",
+     "text": "Confusion and sleepiness.",
+     "highlight": [
+      "brain"
+     ],
+     "view": "ca-high"
+    },
+    {
+     "title": "Muscles",
+     "text": "Weakness.",
+     "highlight": [
+      "muscle"
+     ],
+     "view": "ca-high"
+    },
+    {
+     "title": "Bowel and kidneys",
+     "text": "Constipation, much urine and kidney stones.",
+     "highlight": [
+      "gut",
+      "kidneys"
+     ],
+     "view": "ca-high"
+    },
+    {
+     "title": "Heart",
+     "text": "Short QT interval; rhythm and conduction problems.",
+     "highlight": [
+      "heart"
+     ],
+     "view": "ca-high"
+    },
+    {
+     "title": "Nerves",
+     "text": "Tingling around the mouth and in the fingers.",
+     "highlight": [
+      "nerves"
+     ],
+     "view": "ca-low"
+    },
+    {
+     "title": "Muscles",
+     "text": "Cramps, twitching and tetany; face twitch and hand spasm signs.",
+     "highlight": [
+      "muscle"
+     ],
+     "view": "ca-low"
+    },
+    {
+     "title": "Breathing",
+     "text": "Spasm of the voice box can block the airway.",
+     "highlight": [
+      "airway"
+     ],
+     "view": "ca-low"
+    },
+    {
+     "title": "Heart",
+     "text": "Long QT interval and irregular beats.",
+     "highlight": [
+      "heart"
+     ],
+     "view": "ca-low"
+    },
+    {
+     "title": "Reflexes",
+     "text": "Reflexes become weak or disappear. This is an early warning.",
+     "highlight": [
+      "reflex"
+     ],
+     "view": "mg-high"
+    },
+    {
+     "title": "Brain",
+     "text": "Sleepiness and weakness.",
+     "highlight": [
+      "brain"
+     ],
+     "view": "mg-high"
+    },
+    {
+     "title": "Breathing",
+     "text": "Slow, weak breathing.",
+     "highlight": [
+      "airway"
+     ],
+     "view": "mg-high"
+    },
+    {
+     "title": "Heart",
+     "text": "Slow heart rate and low blood pressure.",
+     "highlight": [
+      "heart"
+     ],
+     "view": "mg-high"
+    },
+    {
+     "title": "Reflexes",
+     "text": "Reflexes are stronger than usual.",
+     "highlight": [
+      "reflex"
+     ],
+     "view": "mg-low"
+    },
+    {
+     "title": "Nerves",
+     "text": "Tremor and twitching.",
+     "highlight": [
+      "nerves"
+     ],
+     "view": "mg-low"
+    },
+    {
+     "title": "Brain",
+     "text": "Seizures can happen.",
+     "highlight": [
+      "brain"
+     ],
+     "view": "mg-low"
+    },
+    {
+     "title": "Heart",
+     "text": "Irregular beats. Low potassium and calcium often come with it.",
+     "highlight": [
+      "heart"
+     ],
+     "view": "mg-low"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Where do you check deep tendon responses?",
+     "partId": "reflex",
+     "view": "mg-high"
+    },
+    {
+     "prompt": "Which organ needs a monitor when potassium is wrong?",
+     "partId": "heart",
+     "view": "k-high"
+    },
+    {
+     "prompt": "Which organs remove extra potassium from the body?",
+     "partId": "kidneys",
+     "view": "k-high"
+    },
+    {
+     "prompt": "Where can seizures start?",
+     "partId": "brain",
+     "view": "mg-low"
+    },
+    {
+     "prompt": "Where do cramps and weakness show?",
+     "partId": "muscle",
+     "view": "k-low"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the effects listed for each high and low level, and which rhythm strip is shown for which electrolyte.",
+   "refTable": {
+    "title": "Normal ranges",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-calcium",
+     "lab-magnesium"
+    ]
+   }
+  },
+  {
+   "id": "vz-fluids",
+   "title": "Body fluids and IV fluids",
+   "group": "body",
+   "kind": "animation",
+   "topicIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances",
+    "pharmacological-parenteral--parenteral-intravenous-therapies"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances",
+    "les-pharmacological-parenteral--parenteral-intravenous-therapies"
+   ],
+   "summary": "See where body water lives, and what isotonic, hypotonic and hypertonic fluids do to a cell.",
+   "views": [
+    {
+     "id": "parts",
+     "label": "The spaces"
+    },
+    {
+     "id": "iso",
+     "label": "Isotonic"
+    },
+    {
+     "id": "hypo",
+     "label": "Hypotonic"
+    },
+    {
+     "id": "hyper",
+     "label": "Hypertonic"
+    }
+   ],
+   "parts": [
+    {
+     "id": "cell",
+     "label": "Inside the cell",
+     "why": "Most body water lives inside cells.",
+     "color": "peach"
+    },
+    {
+     "id": "membrane",
+     "label": "Cell membrane",
+     "why": "Water crosses it towards the side with more dissolved particles.",
+     "color": "rose"
+    },
+    {
+     "id": "between",
+     "label": "Between the cells",
+     "why": "Fluid that bathes cells. Too much shows as swelling.",
+     "color": "water"
+    },
+    {
+     "id": "vessel",
+     "label": "Blood vessel",
+     "why": "IV fluid enters here first. Too much overloads the heart.",
+     "color": "red"
+    },
+    {
+     "id": "water",
+     "label": "Water movement",
+     "why": "Water follows particles such as sodium.",
+     "color": "water"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Three places",
+     "text": "Water is inside cells, between cells and inside blood vessels.",
+     "highlight": [
+      "cell",
+      "between",
+      "vessel"
+     ],
+     "view": "parts"
+    },
+    {
+     "title": "Water moves",
+     "text": "It crosses membranes until both sides are about equal.",
+     "highlight": [
+      "membrane",
+      "water"
+     ],
+     "view": "parts"
+    },
+    {
+     "title": "What it is",
+     "text": "About as strong as blood. Examples: normal saline, lactated Ringer's.",
+     "highlight": [
+      "vessel"
+     ],
+     "view": "iso"
+    },
+    {
+     "title": "Where water goes",
+     "text": "It stays outside the cells and fills the vessels. Cell size does not change.",
+     "highlight": [
+      "vessel",
+      "between",
+      "cell"
+     ],
+     "view": "iso"
+    },
+    {
+     "title": "Watch for",
+     "text": "Fluid overload: crackles in the lungs, swelling, rising blood pressure.",
+     "highlight": [
+      "vessel"
+     ],
+     "view": "iso"
+    },
+    {
+     "title": "What it is",
+     "text": "Weaker than blood. Example: half-strength saline.",
+     "highlight": [
+      "vessel"
+     ],
+     "view": "hypo"
+    },
+    {
+     "title": "Where water goes",
+     "text": "Water moves into the cells and they swell.",
+     "highlight": [
+      "cell",
+      "water"
+     ],
+     "view": "hypo"
+    },
+    {
+     "title": "Watch for",
+     "text": "Brain swelling and low blood pressure. Avoid when pressure in the skull is high.",
+     "highlight": [
+      "cell"
+     ],
+     "view": "hypo"
+    },
+    {
+     "title": "What it is",
+     "text": "Stronger than blood. Example: concentrated saline.",
+     "highlight": [
+      "vessel"
+     ],
+     "view": "hyper"
+    },
+    {
+     "title": "Where water goes",
+     "text": "Water is pulled out of the cells and they shrink.",
+     "highlight": [
+      "cell",
+      "water",
+      "vessel"
+     ],
+     "view": "hyper"
+    },
+    {
+     "title": "Watch for",
+     "text": "Fluid overload and high sodium. Give slowly and check often.",
+     "highlight": [
+      "vessel"
+     ],
+     "view": "hyper"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap where most body water lives.",
+     "partId": "cell",
+     "view": "parts"
+    },
+    {
+     "prompt": "Tap where IV fluid goes first.",
+     "partId": "vessel",
+     "view": "parts"
+    },
+    {
+     "prompt": "Tap what swells with a hypotonic fluid.",
+     "partId": "cell",
+     "view": "hypo"
+    },
+    {
+     "prompt": "Tap the space around the cells.",
+     "partId": "between",
+     "view": "parts"
+    },
+    {
+     "prompt": "Tap what water has to cross.",
+     "partId": "membrane",
+     "view": "parts"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check which way water moves for each kind of fluid, the examples given and the things to watch for."
+  },
+  {
+   "id": "vz-kidney",
+   "title": "Kidney and pressure hormones",
+   "group": "body",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--alterations-in-body-systems",
+    "physiological-adaptation--hemodynamics",
+    "physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--alterations-in-body-systems",
+    "les-physiological-adaptation--hemodynamics",
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "summary": "Follow urine being made in one nephron, then the hormone chain that raises blood pressure and saves water.",
+   "views": [
+    {
+     "id": "nephron",
+     "label": "Nephron"
+    },
+    {
+     "id": "hormones",
+     "label": "Pressure hormones"
+    }
+   ],
+   "parts": [
+    {
+     "id": "glomerulus",
+     "label": "Glomerulus",
+     "why": "Filters blood. Protein or blood in urine suggests damage.",
+     "color": "red",
+     "views": [
+      "nephron"
+     ]
+    },
+    {
+     "id": "capsule",
+     "label": "Bowman's capsule",
+     "why": "Catches the fluid filtered from the blood.",
+     "color": "fat",
+     "views": [
+      "nephron"
+     ]
+    },
+    {
+     "id": "proximal",
+     "label": "First tubule",
+     "why": "Takes back most water, salt and all normal sugar.",
+     "color": "peach",
+     "views": [
+      "nephron"
+     ]
+    },
+    {
+     "id": "loop",
+     "label": "Loop of Henle",
+     "why": "Loop water pills act here. Potassium is lost.",
+     "color": "violet",
+     "views": [
+      "nephron"
+     ]
+    },
+    {
+     "id": "distal",
+     "label": "Far tubule",
+     "why": "Aldosterone and thiazide water pills act around here.",
+     "color": "green",
+     "views": [
+      "nephron"
+     ]
+    },
+    {
+     "id": "duct",
+     "label": "Collecting duct",
+     "why": "Antidiuretic hormone lets water be taken back here.",
+     "color": "blue",
+     "views": [
+      "nephron"
+     ]
+    },
+    {
+     "id": "low",
+     "label": "Low blood pressure",
+     "why": "Bleeding, dehydration and heart failure can start the chain.",
+     "color": "rose",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "renin",
+     "label": "Kidney releases renin",
+     "why": "The kidney notices low flow and starts the chain.",
+     "color": "muscle",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "liver",
+     "label": "Liver: angiotensinogen",
+     "why": "Renin changes this protein into angiotensin one.",
+     "color": "peach",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "ace",
+     "label": "Lungs: ACE enzyme",
+     "why": "ACE inhibitor drugs block this step.",
+     "color": "pink",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "angio2",
+     "label": "Angiotensin II",
+     "why": "Strongly raises pressure. ARB drugs block its action.",
+     "color": "violet",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "vessels",
+     "label": "Vessels narrow",
+     "why": "Narrow vessels raise blood pressure.",
+     "color": "red",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "aldosterone",
+     "label": "Adrenal: aldosterone",
+     "why": "Keeps salt and water, and loses potassium.",
+     "color": "green",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "adh",
+     "label": "Pituitary: ADH",
+     "why": "Keeps water. Too much lowers blood sodium.",
+     "color": "blue",
+     "views": [
+      "hormones"
+     ]
+    },
+    {
+     "id": "up",
+     "label": "Pressure rises",
+     "why": "More volume and narrow vessels push pressure up.",
+     "color": "green",
+     "views": [
+      "hormones"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Filter",
+     "text": "Blood pressure pushes water and small particles out of the glomerulus.",
+     "highlight": [
+      "glomerulus",
+      "capsule"
+     ],
+     "view": "nephron"
+    },
+    {
+     "title": "Take back",
+     "text": "The first tubule returns most of it to the blood.",
+     "highlight": [
+      "proximal"
+     ],
+     "view": "nephron"
+    },
+    {
+     "title": "Concentrate",
+     "text": "The loop moves salt and water to set up concentrated urine.",
+     "highlight": [
+      "loop"
+     ],
+     "view": "nephron"
+    },
+    {
+     "title": "Fine tune",
+     "text": "The far tubule adjusts sodium, potassium and acid.",
+     "highlight": [
+      "distal"
+     ],
+     "view": "nephron"
+    },
+    {
+     "title": "Save water",
+     "text": "With antidiuretic hormone, the duct takes back water and urine darkens.",
+     "highlight": [
+      "duct"
+     ],
+     "view": "nephron"
+    },
+    {
+     "title": "Pressure falls",
+     "text": "The kidneys sense less blood flow.",
+     "highlight": [
+      "low"
+     ],
+     "view": "hormones"
+    },
+    {
+     "title": "Renin",
+     "text": "The kidneys release renin, which acts on a protein from the liver.",
+     "highlight": [
+      "renin",
+      "liver"
+     ],
+     "view": "hormones"
+    },
+    {
+     "title": "Angiotensin II",
+     "text": "An enzyme, mainly in the lungs, makes angiotensin II.",
+     "highlight": [
+      "ace",
+      "angio2"
+     ],
+     "view": "hormones"
+    },
+    {
+     "title": "Narrow and keep",
+     "text": "Vessels narrow. Aldosterone keeps salt and water.",
+     "highlight": [
+      "vessels",
+      "aldosterone"
+     ],
+     "view": "hormones"
+    },
+    {
+     "title": "Water hormone",
+     "text": "Antidiuretic hormone from the pituitary keeps more water.",
+     "highlight": [
+      "adh"
+     ],
+     "view": "hormones"
+    },
+    {
+     "title": "Pressure rises",
+     "text": "Blood pressure and volume go back up.",
+     "highlight": [
+      "up"
+     ],
+     "view": "hormones"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap where blood is filtered.",
+     "partId": "glomerulus",
+     "view": "nephron"
+    },
+    {
+     "prompt": "Where do loop water pills act?",
+     "partId": "loop",
+     "view": "nephron"
+    },
+    {
+     "prompt": "Where does antidiuretic hormone save water?",
+     "partId": "duct",
+     "view": "nephron"
+    },
+    {
+     "prompt": "Which step do ACE inhibitors block?",
+     "partId": "ace",
+     "view": "hormones"
+    },
+    {
+     "prompt": "Which hormone keeps salt and loses potassium?",
+     "partId": "aldosterone",
+     "view": "hormones"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check where each process and drug group is placed on the nephron, and the order of the hormone chain."
+  },
+  {
+   "id": "vz-glucose",
+   "title": "Blood sugar and insulin",
+   "group": "body",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--medical-emergencies",
+    "physiological-adaptation--illness-management",
+    "pharmacological-parenteral--expected-actions-outcomes"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--medical-emergencies",
+    "les-physiological-adaptation--illness-management"
+   ],
+   "summary": "See how insulin moves sugar into cells, then what to notice and do when sugar is too low or too high.",
+   "views": [
+    {
+     "id": "how",
+     "label": "How it works"
+    },
+    {
+     "id": "low",
+     "label": "Too low"
+    },
+    {
+     "id": "high",
+     "label": "Too high"
+    }
+   ],
+   "parts": [
+    {
+     "id": "band",
+     "label": "Usual range",
+     "why": "The goal is to stay inside this band.",
+     "color": "green"
+    },
+    {
+     "id": "curve",
+     "label": "Blood sugar",
+     "why": "Rises after food and falls as cells use it.",
+     "color": "caution"
+    },
+    {
+     "id": "pancreas",
+     "label": "Pancreas",
+     "why": "Makes insulin. In type one diabetes it makes little or none.",
+     "color": "fat"
+    },
+    {
+     "id": "insulin",
+     "label": "Insulin",
+     "why": "The key that lets sugar into cells.",
+     "color": "violet"
+    },
+    {
+     "id": "cell",
+     "label": "Body cell",
+     "why": "Uses sugar for energy. Starved cells break down fat.",
+     "color": "peach"
+    },
+    {
+     "id": "liver",
+     "label": "Liver",
+     "why": "Stores sugar and releases it when levels fall.",
+     "color": "muscle"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Eating",
+     "text": "Sugar from food enters the blood.",
+     "highlight": [
+      "curve"
+     ],
+     "view": "how"
+    },
+    {
+     "title": "Insulin released",
+     "text": "The pancreas releases insulin.",
+     "highlight": [
+      "pancreas",
+      "insulin"
+     ],
+     "view": "how"
+    },
+    {
+     "title": "Sugar moves in",
+     "text": "Cells take in sugar and the liver stores some.",
+     "highlight": [
+      "cell",
+      "liver"
+     ],
+     "view": "how"
+    },
+    {
+     "title": "Back in range",
+     "text": "Blood sugar returns to the usual band.",
+     "highlight": [
+      "band",
+      "curve"
+     ],
+     "view": "how"
+    },
+    {
+     "title": "Too much insulin",
+     "text": "Too much insulin, too little food or extra activity.",
+     "highlight": [
+      "insulin",
+      "curve"
+     ],
+     "view": "low"
+    },
+    {
+     "title": "Signs",
+     "text": "Shaky, sweaty, fast heartbeat, hungry, confused or behaving oddly.",
+     "highlight": [
+      "curve"
+     ],
+     "view": "low"
+    },
+    {
+     "title": "Awake and swallowing",
+     "text": "Give fast sugar by mouth, then check the level again.",
+     "highlight": [
+      "band",
+      "curve"
+     ],
+     "view": "low"
+    },
+    {
+     "title": "Cannot swallow",
+     "text": "Give nothing by mouth. Give glucagon or IV dextrose for low sugar.",
+     "highlight": [
+      "liver",
+      "curve"
+     ],
+     "view": "low"
+    },
+    {
+     "title": "Not enough insulin",
+     "text": "Missed insulin, illness or infection lets sugar build up.",
+     "highlight": [
+      "insulin",
+      "curve"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "Signs",
+     "text": "Very thirsty, passing much urine, tired, blurred vision.",
+     "highlight": [
+      "curve"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "Ketoacidosis",
+     "text": "Mostly type one: ketones, deep fast breathing, fruity breath.",
+     "highlight": [
+      "cell"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "Hyperosmolar state",
+     "text": "Mostly type two: severe dryness and confusion, few or no ketones.",
+     "highlight": [
+      "curve"
+     ],
+     "view": "high"
+    },
+    {
+     "title": "What the nurse does",
+     "text": "Fluids first, then insulin as ordered. Watch potassium closely.",
+     "highlight": [
+      "insulin"
+     ],
+     "view": "high"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Tap what makes insulin.",
+     "partId": "pancreas"
+    },
+    {
+     "prompt": "Tap the key that lets sugar into cells.",
+     "partId": "insulin"
+    },
+    {
+     "prompt": "Tap what stores sugar and releases it.",
+     "partId": "liver"
+    },
+    {
+     "prompt": "Tap the goal area for blood sugar.",
+     "partId": "band"
+    },
+    {
+     "prompt": "Tap what uses sugar for energy.",
+     "partId": "cell"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the signs and actions for low and high blood sugar and the difference between the two high-sugar emergencies."
+  },
+  {
+   "id": "vz-stroke",
+   "title": "Stroke: areas and signs",
+   "group": "body",
+   "kind": "diagram",
+   "topicIds": [
+    "physiological-adaptation--medical-emergencies",
+    "physiological-adaptation--alterations-in-body-systems"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--medical-emergencies",
+    "les-physiological-adaptation--alterations-in-body-systems"
+   ],
+   "summary": "See the main blood supply areas of the brain, the signs each can cause, and the quick check for stroke.",
+   "views": [
+    {
+     "id": "areas",
+     "label": "Blood supply areas"
+    },
+    {
+     "id": "fast",
+     "label": "Act fast"
+    }
+   ],
+   "parts": [
+    {
+     "id": "aca",
+     "label": "Front cerebral artery area",
+     "why": "Weakness mostly of the opposite leg; changes in behaviour.",
+     "color": "blue",
+     "views": [
+      "areas"
+     ]
+    },
+    {
+     "id": "mca",
+     "label": "Middle cerebral artery area",
+     "why": "Common. Opposite face and arm weakness; speech or neglect problems.",
+     "color": "rose",
+     "views": [
+      "areas"
+     ]
+    },
+    {
+     "id": "pca",
+     "label": "Back cerebral artery area",
+     "why": "Mainly vision loss, often on the opposite side.",
+     "color": "green",
+     "views": [
+      "areas"
+     ]
+    },
+    {
+     "id": "bstem",
+     "label": "Brainstem and cerebellum",
+     "why": "Dizziness, poor balance, double vision, trouble swallowing.",
+     "color": "violet",
+     "views": [
+      "areas"
+     ]
+    },
+    {
+     "id": "face",
+     "label": "Face",
+     "why": "Ask the client to smile. One side may droop.",
+     "color": "skin",
+     "views": [
+      "fast"
+     ]
+    },
+    {
+     "id": "arm",
+     "label": "Arm",
+     "why": "Ask them to raise both arms. One may drift down.",
+     "color": "skin",
+     "views": [
+      "fast"
+     ]
+    },
+    {
+     "id": "speech",
+     "label": "Speech",
+     "why": "Slurred, strange or missing words.",
+     "color": "glass",
+     "views": [
+      "fast"
+     ]
+    },
+    {
+     "id": "time",
+     "label": "Time",
+     "why": "Call emergency help now and note when they were last well.",
+     "color": "caution",
+     "views": [
+      "fast"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "title": "Opposite side",
+     "text": "Signs usually appear on the side opposite the damaged brain.",
+     "highlight": [
+      "aca",
+      "mca",
+      "pca"
+     ],
+     "view": "areas"
+    },
+    {
+     "title": "Front artery",
+     "text": "Think leg weakness and behaviour change.",
+     "highlight": [
+      "aca"
+     ],
+     "view": "areas"
+    },
+    {
+     "title": "Middle artery",
+     "text": "Think face, arm and language.",
+     "highlight": [
+      "mca"
+     ],
+     "view": "areas"
+    },
+    {
+     "title": "Back artery",
+     "text": "Think vision.",
+     "highlight": [
+      "pca"
+     ],
+     "view": "areas"
+    },
+    {
+     "title": "Base of the brain",
+     "text": "Think balance, swallowing and breathing. Protect the airway.",
+     "highlight": [
+      "bstem"
+     ],
+     "view": "areas"
+    },
+    {
+     "title": "Face",
+     "text": "Look for one side drooping.",
+     "highlight": [
+      "face"
+     ],
+     "view": "fast"
+    },
+    {
+     "title": "Arm",
+     "text": "Look for one arm drifting.",
+     "highlight": [
+      "arm"
+     ],
+     "view": "fast"
+    },
+    {
+     "title": "Speech",
+     "text": "Listen for slurred or wrong words.",
+     "highlight": [
+      "speech"
+     ],
+     "view": "fast"
+    },
+    {
+     "title": "Time",
+     "text": "Call for help, note the last well time and check blood sugar.",
+     "highlight": [
+      "time"
+     ],
+     "view": "fast"
+    },
+    {
+     "title": "Before treatment",
+     "text": "Nothing by mouth until swallowing is checked. A brain scan rules out bleeding.",
+     "highlight": [
+      "time"
+     ],
+     "view": "fast"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Which area is linked with leg weakness?",
+     "partId": "aca",
+     "view": "areas"
+    },
+    {
+     "prompt": "Which area is linked with speech problems?",
+     "partId": "mca",
+     "view": "areas"
+    },
+    {
+     "prompt": "Which area is linked with vision loss?",
+     "partId": "pca",
+     "view": "areas"
+    },
+    {
+     "prompt": "Where do balance problems point?",
+     "partId": "bstem",
+     "view": "areas"
+    },
+    {
+     "prompt": "Which check asks the client to smile?",
+     "partId": "face",
+     "view": "fast"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the simplified supply areas on the side view and the signs linked with each artery."
+  },
+  {
+   "id": "vz-pressure",
+   "title": "Pressure injury stages",
+   "group": "body",
+   "kind": "diagram",
+   "topicIds": [
+    "basic-care-comfort--mobility-immobility",
+    "reduction-risk-potential--potential-for-alterations-in-body-systems"
+   ],
+   "lessonIds": [
+    "les-basic-care-comfort--mobility-immobility",
+    "les-reduction-risk-potential--potential-for-alterations-in-body-systems"
+   ],
+   "summary": "A cut through the skin for each pressure injury stage, with the stage wording and its sources.",
+   "parts": [
+    {
+     "id": "epidermis",
+     "label": "Epidermis",
+     "why": "The outer barrier. Redness that does not fade is a warning.",
+     "color": "epidermis"
+    },
+    {
+     "id": "dermis",
+     "label": "Dermis",
+     "why": "Holds nerves and vessels. An open shallow wound shows it.",
+     "color": "dermis"
+    },
+    {
+     "id": "fat",
+     "label": "Fat layer",
+     "why": "Poorer blood supply, so deep wounds heal slowly.",
+     "color": "fat"
+    },
+    {
+     "id": "fascia",
+     "label": "Fascia",
+     "why": "A tough sheet over the muscle.",
+     "color": "cartilage"
+    },
+    {
+     "id": "muscle",
+     "label": "Muscle",
+     "why": "Damage can start here, under skin that looks whole.",
+     "color": "muscle"
+    },
+    {
+     "id": "bone",
+     "label": "Bone",
+     "why": "Bony points press tissue from inside.",
+     "color": "bone"
+    },
+    {
+     "id": "wound",
+     "label": "Damaged area",
+     "why": "Describe what you see, measure it and report changes.",
+     "color": "blood"
+    }
+   ],
+   "steps": [],
+   "quiz": [
+    {
+     "prompt": "Tap the outer layer.",
+     "partId": "epidermis"
+    },
+    {
+     "prompt": "Tap the layer under the outer skin.",
+     "partId": "dermis"
+    },
+    {
+     "prompt": "Tap the fat.",
+     "partId": "fat"
+    },
+    {
+     "prompt": "Tap the deepest hard tissue.",
+     "partId": "bone"
+    },
+    {
+     "prompt": "Tap the sheet that covers the muscle.",
+     "partId": "fascia"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check that each drawing matches the stage wording shown under it."
+  },
+  {
+   "id": "vz-cycle",
+   "title": "Heartbeat and blood pressure",
+   "group": "body",
+   "kind": "animation",
+   "topicIds": [
+    "physiological-adaptation--hemodynamics",
+    "reduction-risk-potential--changes-abnormalities-in-vital-signs"
+   ],
+   "lessonIds": [
+    "les-physiological-adaptation--hemodynamics",
+    "les-reduction-risk-potential--changes-abnormalities-in-vital-signs"
+   ],
+   "summary": "Watch one heartbeat fill and squeeze, see the valves open and close, and learn what the two blood pressure numbers mean.",
+   "parts": [
+    {
+     "id": "atria",
+     "label": "Atria",
+     "why": "Top up the ventricles just before they squeeze.",
+     "color": "blue"
+    },
+    {
+     "id": "ventricles",
+     "label": "Ventricles",
+     "why": "The main pumps.",
+     "color": "red"
+    },
+    {
+     "id": "av",
+     "label": "Inlet valves",
+     "why": "Between atria and ventricles. Closing makes the first sound.",
+     "color": "valve"
+    },
+    {
+     "id": "outlet",
+     "label": "Outlet valves",
+     "why": "Lead out of the heart. Closing makes the second sound.",
+     "color": "valve"
+    },
+    {
+     "id": "artery",
+     "label": "Large arteries",
+     "why": "Blood pressure is measured in arteries.",
+     "color": "red"
+    },
+    {
+     "id": "systolic",
+     "label": "Top number",
+     "why": "Systolic: pressure while the ventricles squeeze.",
+     "color": "rose"
+    },
+    {
+     "id": "diastolic",
+     "label": "Bottom number",
+     "why": "Diastolic: pressure while the heart rests and fills.",
+     "color": "blue"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Filling",
+     "text": "The heart relaxes. Blood flows down into the ventricles. This is diastole.",
+     "highlight": [
+      "ventricles",
+      "av",
+      "diastolic"
+     ],
+     "phase": "fill"
+    },
+    {
+     "title": "Atria squeeze",
+     "text": "The atria push in a last top-up.",
+     "highlight": [
+      "atria",
+      "av"
+     ],
+     "phase": "atria"
+    },
+    {
+     "title": "First sound",
+     "text": "The ventricles start to squeeze and the inlet valves shut: lub.",
+     "highlight": [
+      "ventricles",
+      "av"
+     ],
+     "phase": "close"
+    },
+    {
+     "title": "Ejection",
+     "text": "Outlet valves open and blood leaves. This is systole.",
+     "highlight": [
+      "ventricles",
+      "outlet",
+      "artery",
+      "systolic"
+     ],
+     "phase": "eject"
+    },
+    {
+     "title": "Second sound",
+     "text": "The ventricles relax and the outlet valves shut: dub.",
+     "highlight": [
+      "outlet",
+      "av"
+     ],
+     "phase": "relax"
+    },
+    {
+     "title": "Reading a pressure",
+     "text": "The top number is systole; the bottom number is diastole.",
+     "highlight": [
+      "systolic",
+      "diastolic",
+      "artery"
+     ],
+     "phase": "bp"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": "Which valves make the first heart sound?",
+     "partId": "av"
+    },
+    {
+     "prompt": "Which valves make the second heart sound?",
+     "partId": "outlet"
+    },
+    {
+     "prompt": "Tap the number measured during the squeeze.",
+     "partId": "systolic"
+    },
+    {
+     "prompt": "Tap the number measured during rest.",
+     "partId": "diastolic"
+    },
+    {
+     "prompt": "Tap the main pumps.",
+     "partId": "ventricles"
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "Check the order of the valve movements, the heart sounds and where on the ECG beat each step is marked."
   }
  ]
 }

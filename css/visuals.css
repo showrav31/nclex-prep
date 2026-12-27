@@ -51,3 +51,18 @@
 .vzwave text{font-size:11px;fill:var(--ink)}
 .seeit{display:flex;flex-wrap:wrap;gap:6px}
 .seeit:not(:empty){margin:8px 0}
+.vzflat{user-select:none;-webkit-user-select:none;color:var(--ink)}
+.vzflat [data-part]{cursor:pointer}
+.vzflat .vzp.dim{opacity:.28}
+.vzflat .vzp.sel{filter:drop-shadow(0 0 2px var(--vz-hl)) drop-shadow(0 0 3px var(--vz-hl))}
+.vzflat text{fill:var(--ink);font-size:12px;font-weight:600;font-family:inherit}
+.vzflat text.vzon{fill:var(--vz-flow);font-size:13px;pointer-events:none}
+.vzflat .vzt{pointer-events:none}
+.vzlab rect{fill:var(--card);stroke:var(--line);opacity:.94}
+.vzlab.sel rect{stroke:var(--teal);stroke-width:2.5}
+.vzlab.dim{opacity:.45}
+.vzlead{stroke:var(--muted);stroke-width:1;fill:none;pointer-events:none}
+.vzdot{pointer-events:none}
+.vzfact{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.vzfact p{margin:2px 0}
+.vzecgbox p{margin:0 0 6px}

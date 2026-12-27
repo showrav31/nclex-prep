@@ -11,11 +11,11 @@
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
 const VERSION = "v36";
-const DATA_VERSION = "d27";
-const VIZ_VERSION = "z3";
+const DATA_VERSION = "d28";
+const VIZ_VERSION = "z4";
 const SHELL_HASH = "dab145d2207f4fd6"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
-const DATA_HASH = "9423129d2d8a5686";  // hash of the data files in DATA (the same for DATA_VERSION)
-const VIZ_HASH = "9d9b00da1961af61";  // hash of the files in VIZ (the same for VIZ_VERSION)
+const DATA_HASH = "8feb6c2486e64bd4";  // hash of the data files in DATA (the same for DATA_VERSION)
+const VIZ_HASH = "73d323bed4a1f280";  // hash of the files in VIZ (the same for VIZ_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
 const VIZ_CACHE = "nclex-viz-" + VIZ_VERSION;
@@ -85,7 +85,7 @@ const VIZ = [
   "js/viz/listen.js",
   "js/viz/injections.js",
   "js/viz/lines.js",
-  "js/viz/birth.js"
+  "js/viz/birth.js", "js/viz/flat.js", "js/viz/acidbase.js", "js/viz/electrolytes.js", "js/viz/fluids.js", "js/viz/kidney.js", "js/viz/glucose.js", "js/viz/stroke.js", "js/viz/pressure.js", "js/viz/cycle.js"
 ];
 const BASE = new URL("./", self.location).pathname; // e.g. /nclex-prep/
 const rel = url => url.pathname.startsWith(BASE) ? url.pathname.slice(BASE.length) : null;
