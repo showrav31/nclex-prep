@@ -253,6 +253,14 @@
       "infant-birth-weight"
      ],
      "layout": "list"
+    },
+    {
+     "title": "Stages of labour",
+     "source": "keyNumbers",
+     "ids": [
+      "labour-stages"
+     ],
+     "layout": "list"
     }
    ],
    "canadaNote": {
@@ -808,6 +816,14 @@
     "Palpating the abdomen before listening to it.",
     "Using one size of equipment for every client."
    ],
+   "refTable": {
+    "title": "Children: normal heart and breathing rates",
+    "source": "keyNumbers",
+    "ids": [
+     "peds-vitals"
+    ],
+    "layout": "ranges"
+   },
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson: please check the facts and the wording. No numbers are typed; the numbers wanted are listed in review/numbers-wanted.md."

@@ -54,10 +54,20 @@
    "needsReview": true,
    "reviewKind": "clinical",
    "reviewNote": "New lesson on risk reduction: please check the facts and the wording.",
-   "refTable": {
-    "title": "Normal heart rate and breathing rate by age (from the reference data)",
-    "source": "vitals"
-   }
+   "refTable": [
+    {
+     "title": "Normal heart rate and breathing rate by age (from the reference data)",
+     "source": "vitals"
+    },
+    {
+     "title": "Children: awake and asleep rates (another chart)",
+     "source": "keyNumbers",
+     "ids": [
+      "peds-vitals"
+     ],
+     "layout": "ranges"
+    }
+   ]
   },
   {
    "id": "les-reduction-risk-potential--diagnostic-tests",

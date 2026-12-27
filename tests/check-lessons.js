@@ -169,12 +169,13 @@ function checkLessons(root) {
         [].concat(l.refTable).forEach(rt => {
           const list = rt && (rt.source === "keyNumbers" ? (refData.keyNumbers || {}).items : refData[rt.source]);
           if (!rt || !rt.title || !Array.isArray(list)) { errors.push(`${tag}: refTable needs a title and a source that exists in data/reference.json (labs, vitals or keyNumbers)`); return; }
-          Object.keys(rt).forEach(k => { if (!["title", "source", "ids", "under", "layout"].includes(k)) errors.push(`${tag}: refTable has an unknown field ${k}`); });
+          Object.keys(rt).forEach(k => { if (!["title", "source", "ids", "under", "layout", "note"].includes(k)) errors.push(`${tag}: refTable has an unknown field ${k}`); });
           const shownIds = (rt.ids || []).concat(rt.under || []); // "under": items shown below the table
           shownIds.forEach(id => { if (!list.some(x => x.id === id)) errors.push(`${tag}: refTable names ${id}, which is not in data/reference.json`); });
           if ((rt.source === "labs" || rt.source === "keyNumbers") && (!rt.ids || !rt.ids.length)) errors.push(`${tag}: a ${rt.source} refTable must list what it shows (ids)`);
           if (rt.source !== "keyNumbers" && (rt.under !== undefined || rt.layout !== undefined)) errors.push(`${tag}: under and layout belong to keyNumbers tables only`);
-          if (rt.layout !== undefined && !["schedule", "list"].includes(rt.layout)) errors.push(`${tag}: refTable layout must be "schedule" or "list"`);
+          if (rt.layout !== undefined && !["schedule", "list", "ranges"].includes(rt.layout)) errors.push(`${tag}: refTable layout must be "schedule", "list" or "ranges"`);
+          if (rt.note !== undefined && (typeof rt.note !== "string" || !rt.note.trim() || words(rt.note).length > 20 || /\d/.test(rt.note) || rt.source !== "keyNumbers")) errors.push(`${tag}: a refTable note is one plain line (20 words at most, no digits) on a keyNumbers table`);
           if (rt.source === "keyNumbers") {
             const topic = l.topicId.split("--")[1];
             shownIds.forEach(id => { const it = list.find(x => x.id === id); if (it && !(it.lessonIds || []).includes(topic)) errors.push(`${tag}: key number ${id} is not meant for this lesson (its lessonIds are ${(it.lessonIds || []).join(", ")})`); keyShown[id] = (keyShown[id] || new Set()).add(topic); });
@@ -224,18 +225,19 @@ function checkLessons(root) {
       if (!Array.isArray(it.sourceIds) || !it.sourceIds.length) errors.push(`keyNumbers: ${it.id} has no source`);
       (it.sourceIds || []).forEach(sid => { if (!srcIds.has(sid)) errors.push(`keyNumbers: ${it.id} names the unknown source ${sid}`); });
       if (!(it.lessonIds || []).length) errors.push(`keyNumbers: ${it.id} names no lesson`);
-      // every lesson an item is meant for shows it, and no other lesson does
+      // every lesson an item is meant for shows it, and no other lesson does (set 3 lessonIds are suggestions: the ones deliberately not used are listed here)
+      const NOT_USED = { "transfusion-timing": ["medication-administration"] };
       const shown = keyShown[it.id] || new Set();
-      (it.lessonIds || []).forEach(t => { if (!shown.has(t)) errors.push(`keyNumbers: ${it.id} is meant for the lesson ${t}, which does not show it`); });
+      (it.lessonIds || []).forEach(t => { if (!shown.has(t) && !(NOT_USED[it.id] || []).includes(t)) errors.push(`keyNumbers: ${it.id} is meant for the lesson ${t}, which does not show it`); });
       shown.forEach(t => { if (!(it.lessonIds || []).includes(t)) errors.push(`keyNumbers: ${it.id} is shown in ${t}, which is not in its lessonIds`); });
     });
     ["pendingVerification", "teachInWordsOnly_followPolicy"].forEach(k => { if (refData[k] || kn[k]) errors.push(`data/reference.json: ${k} must not be in the data (those items are not verified; see review/numbers-pending.md)`); });
-    // exact copy of the source files (set 1, then set 2): no id, value, wording or note is changed; a source in both files is kept once
-    const sets = [["source/key-numbers-set1.json", 22], ["source/key-numbers-set2.json", 6]].map(([f, n]) => { const p = path.join(root, f); if (!fs.existsSync(p)) return null;
+    // exact copy of the source files (set 1, then 2, then 3): no id, value, wording or note is changed; a source in both files is kept once
+    const sets = [["source/key-numbers-set1.json", 22], ["source/key-numbers-set2.json", 6], ["source/key-numbers-set3.json", 5]].map(([f, n]) => { const p = path.join(root, f); if (!fs.existsSync(p)) return null;
       const sf = JSON.parse(fs.readFileSync(p, "utf8")); if (sf.items.length !== n) errors.push(`${f} should hold ${n} items`); return sf; }).filter(Boolean);
-    if (sets.length === 2) {
+    if (sets.length === 3) {
       const items = sets.flatMap(x => x.items), sources = new Map();
-      sets.flatMap(x => x.sources).forEach(x => { if (sources.has(x.id) && JSON.stringify(sources.get(x.id)) !== JSON.stringify(x)) errors.push(`the two source files give different sources for the id ${x.id}`); sources.set(x.id, x); });
+      sets.flatMap(x => x.sources).forEach(x => { if (sources.has(x.id) && JSON.stringify(sources.get(x.id)) !== JSON.stringify(x)) errors.push(`two source files give different sources for the id ${x.id}`); sources.set(x.id, x); });
       if (JSON.stringify(items) !== JSON.stringify(kn.items)) errors.push("data/reference.json keyNumbers.items differ from the files in source/ (copy them exactly)");
       if (JSON.stringify([...sources.values()]) !== JSON.stringify(kn.sources)) errors.push("data/reference.json keyNumbers.sources differ from the files in source/");
     }
@@ -243,7 +245,8 @@ function checkLessons(root) {
     const shownData = Object.assign({}, refData); delete shownData.keyNumbers;
     const texts = [["data/reference.json", JSON.stringify(shownData)], ["data/exam-guide.json", fs.readFileSync(path.join(root, "data/exam-guide.json"), "utf8")],
       ["the key numbers that are shown", JSON.stringify(kn.items.map(it => [it.label, it.value, it.region, it.studentNote]))]]
-      .concat(fs.readdirSync(path.join(root, "data/lessons")).map(f => [`data/lessons/${f}`, fs.readFileSync(path.join(root, "data/lessons", f), "utf8")]));
+      .concat(fs.readdirSync(path.join(root, "data/lessons")).map(f => [`data/lessons/${f}`, fs.readFileSync(path.join(root, "data/lessons", f), "utf8")]))
+      .concat(fs.readdirSync(path.join(root, "review")).map(f => [`review/${f}`, fs.readFileSync(path.join(root, "review", f), "utf8")]));
     devPhrases(kn.items).forEach(ph => texts.forEach(([where, t]) => { if (plainText(t).includes(ph)) errors.push(`${where}: contains devNote text ("${ph.slice(0, 60)}…"), which must never be shown`); }));
     fs.readdirSync(path.join(root, "js")).forEach(f => { if (fs.readFileSync(path.join(root, "js", f), "utf8").includes("devNote")) errors.push(`js/${f}: app code must not read devNote`); });
     // the Piaget ages in tests/reference-ranges.js agree with the key numbers
