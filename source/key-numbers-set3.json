@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "title": "Key numbers for NCLEX-RN lessons: verified set 3",
+  "lastVerified": "2026-12-26",
+  "revision": 1,
+  "fields": "studentNote is shown to students under the value. devNote is for developers and must never be shown in the app.",
+  "confidenceKey": {
+   "verified": "confirmed on official sources",
+   "verified-with-variation": "confirmed, but sources differ; teach the stated version"
+  },
+  "disclaimer": "Instructor must review. Lesson ids are suggestions: find the best matching lesson by topic."
+ },
+ "items": [
+  {
+   "id": "labour-stages",
+   "lessonIds": [
+    "ante-intra-postpartum-and-newborn-care"
+   ],
+   "label": "Stages of labour",
+   "value": "First stage: from the start of regular contractions with cervical change until full dilation (10 cm). It has a latent phase (under 6 cm) and an active phase (from 6 cm to full dilation). Second stage: from full dilation until the baby is born. Third stage: from the birth of the baby until the placenta is delivered, usually about 5 to 30 minutes.",
+   "region": "General (ACOG)",
+   "sourceIds": [
+    "labor-openstax",
+    "labor-openstax-lt",
+    "labor-afp-acog",
+    "labor-pubmed"
+   ],
+   "confidence": "verified-with-variation",
+   "studentNote": "Older books call 4 cm the start of active labour. Current ACOG guidance uses 6 cm.",
+   "devNote": "Second-stage and latent-phase duration limits differ by source, parity and epidural use, so they are left out. Verify before adding."
+  },
+  {
+   "id": "ab-car-seat-law",
+   "lessonIds": [
+    "accident-error-injury-prevention",
+    "home-safety"
+   ],
+   "label": "Child car seats in Alberta",
+   "value": "By law in Alberta, a driver must make sure every passenger under 16 is properly buckled up. Children under 6 years who weigh 18 kg (40 lb) or less must be in a child safety seat. The law does not say which type. Booster seats are not required by law, but they are recommended until the seat belt fits. Alberta recommends keeping a child rear-facing until at least 2 years, or until the seat's height or weight limit.",
+   "region": "Alberta",
+   "sourceIds": [
+    "car-ab-seats",
+    "car-ab-consult",
+    "car-ab-myhealth",
+    "car-ahs-booster"
+   ],
+   "confidence": "verified",
+   "studentNote": "Recommendations are safer practice, not always the law. Check alberta.ca for changes.",
+   "devNote": "The 2 year rear-facing and booster advice are recommendations, not law. Do not teach them as legal limits."
+  },
+  {
+   "id": "transfusion-timing",
+   "lessonIds": [
+    "blood-and-blood-products",
+    "medication-administration"
+   ],
+   "label": "Blood transfusion timing rules",
+   "value": "Start a red cell unit within 30 minutes of taking it out of controlled storage. Finish the transfusion within 4 hours of the unit leaving controlled storage. If the transfusion cannot be started within 30 minutes, return the unit to the blood bank instead of keeping it on the unit.",
+   "region": "Canada (Canadian Blood Services guidance); similar elsewhere",
+   "sourceIds": [
+    "blood-pubmed",
+    "blood-bccampus",
+    "blood-nsw"
+   ],
+   "confidence": "verified-with-variation",
+   "studentNote": "Your hospital's policy sets the exact rule, including how vital signs are checked.",
+   "devNote": "I did not open the current Canadian Blood Services guide itself. BCcampus cites it for the 4 hour limit. The NSW policy counts the 4 hours from the start of the transfusion, so some facilities differ. Platelet timing and vital-sign check times are not verified and are left out."
+  },
+  {
+   "id": "peds-vitals",
+   "lessonIds": [
+    "changes-abnormalities-in-vital-signs",
+    "techniques-of-physical-assessment"
+   ],
+   "label": "Normal heart and breathing rates in children",
+   "value": "Heart rate awake / asleep (beats per minute): newborn under 28 days 100-205 / 90-160; infant 1 month to 1 year 100-190 / 90-160; toddler 1-2 years 98-140 / 80-120; preschool 3-5 years 80-120 / 65-100; school age 6-11 years 75-118 / 58-90; adolescent 12-15 years 60-100 / 50-90. Breathing rate (breaths per minute): infant under 1 year 30-53; toddler 1-2 years 22-37; preschool 3-5 years 20-28; school age 6-11 years 18-25; adolescent 12-15 years 12-20.",
+   "region": "General (PALS 2015, Fleming 2011)",
+   "sourceIds": [
+    "vs-ucalgary",
+    "vs-pedscases",
+    "vs-healthlinkbc"
+   ],
+   "confidence": "verified-with-variation",
+   "studentNote": "Charts differ. Older charts give wider ranges, for example 30 to 60 breaths per minute for infants. Use your instructor's chart and look at how the child is doing, not only the number.",
+   "devNote": "Newer ranges from the 2011 Lancet review are narrower than older PALS charts. Blood pressure, temperature and fever cut-offs are not included."
+  },
+  {
+   "id": "restraint-alberta",
+   "lessonIds": [
+    "use-of-restraints-safety-devices"
+   ],
+   "label": "Restraints in Alberta Health Services",
+   "value": "Restraint is a last resort, used at the lowest level for the shortest time. AHS describes four types: pharmacological, mechanical, physical and environmental. A physician or nurse practitioner order is needed before any non-emergency restraint, and before pharmacological restraint even in an emergency. Orders are time limited, with no standing 'just in case' orders. In continuing care settings the order must be obtained within 72 hours of starting a restraint. Tell the client and family and get informed consent whenever possible.",
+   "region": "Alberta",
+   "sourceIds": [
+    "restraint-ahs-changes",
+    "restraint-ahs-older",
+    "restraint-ahs-toolkit",
+    "restraint-cchss"
+   ],
+   "confidence": "verified-with-variation",
+   "studentNote": "Rules and time limits differ between provinces, hospitals and the United States. Follow your facility's policy.",
+   "devNote": "72 hours is from Alberta continuing care standards, not acute care. Check intervals in the AHS prescriber page are examples (for example every 15 minutes), not rules. US NCLEX rules such as one-hour face-to-face evaluation were not verified, so they stay out."
+  }
+ ],
+ "pendingVerification": [
+  {
+   "lessonIds": [
+    "changes-abnormalities-in-vital-signs"
+   ],
+   "items": [
+    "fever cut-off",
+    "oxygen saturation action level",
+    "adult bradycardia and tachycardia limits",
+    "pediatric blood pressure"
+   ],
+   "plan": "Verify from Canadian and PALS sources."
+  },
+  {
+   "lessonIds": [
+    "pharmacological-therapies",
+    "medication-administration"
+   ],
+   "items": [
+    "digoxin and beta-blocker hold parameters",
+    "IV potassium rate and concentration limits"
+   ],
+   "plan": "Mostly protocol-specific; teach 'follow facility policy' unless an official source is found."
+  },
+  {
+   "lessonIds": [
+    "ante-intra-postpartum-and-newborn-care"
+   ],
+   "items": [
+    "fetal heart rate baseline range",
+    "postpartum fundus position and bleeding limits",
+    "labour stage duration limits",
+    "Apgar colour, tone and reflex rows"
+   ],
+   "plan": "Verify from SOGC and ACOG."
+  },
+  {
+   "lessonIds": [
+    "use-of-restraints-safety-devices"
+   ],
+   "items": [
+    "US NCLEX restraint rules (order duration, face-to-face evaluation)"
+   ],
+   "plan": "Verify from CMS and Joint Commission."
+  },
+  {
+   "lessonIds": [
+    "blood-and-blood-products"
+   ],
+   "items": [
+    "platelet timing",
+    "vital-sign check times during transfusion"
+   ],
+   "plan": "Verify from Canadian Blood Services."
+  }
+ ],
+ "sources": [
+  {
+   "id": "labor-openstax",
+   "title": "OpenStax Maternal-Newborn Nursing: stages of labor",
+   "url": "https://openstax.org/books/maternal-newborn-nursing/pages/15-2-stages-of-labor",
+   "type": "textbook"
+  },
+  {
+   "id": "labor-openstax-lt",
+   "title": "OpenStax (LibreTexts copy): stages of labor, third stage time frame",
+   "url": "https://med.libretexts.org/Bookshelves/Nursing/Maternal-Newborn_Nursing_(OpenStax)/15%3A_Process_of_Labor_and_Birth/15.03%3A_Stages_of_Labor",
+   "type": "textbook"
+  },
+  {
+   "id": "labor-afp-acog",
+   "title": "AAFP summary of the ACOG labor management guideline (2025)",
+   "url": "https://www.aafp.org/afp/2025/0400/practice-guidelines-labor-management",
+   "type": "guideline-summary"
+  },
+  {
+   "id": "labor-pubmed",
+   "title": "PubMed: normal labor progression review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29083834/",
+   "type": "journal"
+  },
+  {
+   "id": "car-ab-seats",
+   "title": "Government of Alberta: choosing a child safety seat",
+   "url": "https://alberta.ca/child-seats",
+   "type": "official-alberta"
+  },
+  {
+   "id": "car-ab-consult",
+   "title": "Government of Alberta: child safety seat consultation",
+   "url": "https://www.alberta.ca/child-safety-seat-consultation",
+   "type": "official-alberta"
+  },
+  {
+   "id": "car-ab-myhealth",
+   "title": "MyHealth.Alberta.ca: car seat guidelines in Alberta",
+   "url": "https://myhealth.alberta.ca/Alberta/Pages/alberta-child-safety-seat-guidelines.aspx",
+   "type": "official-alberta"
+  },
+  {
+   "id": "car-ahs-booster",
+   "title": "Alberta Health Services: booster seats",
+   "url": "https://www.albertahealthservices.ca/injprev/Page4856.aspx",
+   "type": "official-alberta"
+  },
+  {
+   "id": "blood-pubmed",
+   "title": "Systematic review of the 30-minute and 4-hour rules (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22119493/",
+   "type": "journal"
+  },
+  {
+   "id": "blood-bccampus",
+   "title": "BCcampus clinical procedures: IV therapy (cites Canadian Blood Services and AHS)",
+   "url": "https://pressbooks.bccampus.ca/facultyancillaryresourceforclinicalproceduresforsaferpatient/?p=290",
+   "type": "textbook-canadian"
+  },
+  {
+   "id": "blood-nsw",
+   "title": "Sydney Children's Hospitals Network transfusion policy (Australia, for comparison)",
+   "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2007-8092.pdf",
+   "type": "institutional"
+  },
+  {
+   "id": "vs-ucalgary",
+   "title": "University of Calgary Paediatrics: normal pediatric vital signs (PALS 2015)",
+   "url": "https://papers.ucalgary.ca/paediatrics//assets/normal-pediatric-vital-signs.pdf",
+   "type": "university-canadian"
+  },
+  {
+   "id": "vs-pedscases",
+   "title": "PedsCases: pediatric vital signs chart",
+   "url": "https://www.pedscases.com/sites/default/files/VitalSignsChart3.pdf",
+   "type": "educational"
+  },
+  {
+   "id": "vs-healthlinkbc",
+   "title": "HealthLink BC: vital signs in children (cites Fleming 2011, Lancet)",
+   "url": "https://www.healthlinkbc.ca/health-topics/vital-signs-children",
+   "type": "official-canadian"
+  },
+  {
+   "id": "restraint-ahs-changes",
+   "title": "Alberta Health Services: Restraint as a Last Resort, what changed",
+   "url": "https://www.albertahealthservices.ca/assets/info/hp/hpsp/if-hp-hpsp-prov-restraint-acute-changed.pdf",
+   "type": "official-alberta"
+  },
+  {
+   "id": "restraint-ahs-older",
+   "title": "Alberta Health Services: restraint information for prescribers, older adults",
+   "url": "https://www.albertahealthservices.ca/assets/info/hp/hpsp/if-hp-hpsp-prov-restraint-info-for-prescribing-practitioners-older-adults.pdf",
+   "type": "official-alberta"
+  },
+  {
+   "id": "restraint-ahs-toolkit",
+   "title": "Alberta Health Services: Restraint as a Last Resort toolkit",
+   "url": "https://www.albertahealthservices.ca/info/Page15702.aspx",
+   "type": "official-alberta"
+  },
+  {
+   "id": "restraint-cchss",
+   "title": "Alberta continuing care health service standards (2018)",
+   "url": "https://open.alberta.ca/dataset/c3e8d212-d348-42e0-b29c-5a264c8cb568/resource/8c9af77e-ca21-4f73-b3ee-a63c6b980073/download/continuing-care-health-service-standards-2018.pdf",
+   "type": "official-alberta"
+  }
+ ]
+}

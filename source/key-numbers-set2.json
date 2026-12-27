@@ -2,7 +2,7 @@
  "meta": {
   "title": "Key numbers for NCLEX-RN lessons: verified set 2",
   "lastVerified": "2026-12-26",
-  "revision": 2,
+  "revision": 3,
   "fields": "studentNote is shown to students under the value. devNote is for developers and must never be shown in the app.",
   "confidenceKey": {
    "verified": "confirmed on official or well-established sources",
@@ -55,10 +55,13 @@
    "value": "Early term: 37 weeks to 38 weeks 6 days. Full term: 39 weeks to 40 weeks 6 days. Late term: 41 weeks to 41 weeks 6 days. Postterm: 42 weeks 0 days or later.",
    "region": "General",
    "sourceIds": [
-    "term-cedars"
+    "term-acog579",
+    "term-nichd",
+    "term-cedars",
+    "term-medhome"
    ],
-   "confidence": "verified-with-variation",
-   "devNote": "Cedars-Sinai says 'after 42 weeks', which leaves 42w0d unnamed; ACOG counts 42w0d onward as postterm, so the value uses that. Preterm (before 37 weeks) is standard teaching but was not in the fetched source: confirm.",
+   "confidence": "verified",
+   "devNote": "Early, full, late and postterm limits match ACOG/SMFM Committee Opinion 579 and NICHD. Preterm (before 37 weeks) is from the Nevada Medical Home Portal. Cedars-Sinai says 'after 42 weeks' for postterm, which leaves 42w0d unnamed; ACOG says 42 0/7 and beyond.",
    "studentNote": "Preterm means born before 37 weeks."
   },
   {
@@ -68,7 +71,7 @@
     "ante-intra-postpartum-and-newborn-care"
    ],
    "label": "Infant weight pattern",
-   "value": "Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight, and most regain it by about 10 to 14 days. Weight loss of more than 10 percent, or birth weight not regained by day 10, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months.",
+   "value": "Newborns lose weight in the first few days, usually about 5 to 8 percent of birth weight. Most healthy babies are back to birth weight by about 10 to 14 days. A loss of more than 10 percent, or not being back to birth weight by about 2 weeks, needs assessment. Healthy full-term babies roughly double birth weight between 4 and 6 months and triple it by about 12 months.",
    "region": "General; Canadian sources agree",
    "sourceIds": [
     "weight-aboutkids",
@@ -80,7 +83,7 @@
    ],
    "confidence": "verified-with-variation",
    "studentNote": "Sources give slightly different normal ranges for early weight loss (some say up to 7 percent, others up to 10). Babies grow at their own pace.",
-   "devNote": "Sources: MSD 5-8%; Stanford up to 7%; Toronto avg 7-8% breastfed with concern above 10%; NHS 5-7% breastfed; one blog 7-10%. Question q-hp-ante-07 teaches up to about 7-10%, which sits inside the spread, so the question is left as is."
+   "devNote": "Sources: MSD 5-8%; Stanford up to 7%; Toronto avg 7-8% breastfed with concern above 10%; NHS 5-7% breastfed; one blog 7-10%. Question q-hp-ante-07 teaches up to about 7-10%, which sits inside the spread, so the question is left as is. Day 10 vs 14: Toronto Public Health says concern if not regained by day 10 while also saying regain by 10-14 days; MSD and UMaryland say within 2 weeks. The value uses about 2 weeks."
   },
   {
    "id": "aptt-heparin",
@@ -297,6 +300,24 @@
    "title": "Stanford Newborn Nursery: infant with loss of 10% birth weight",
    "url": "https://med.stanford.edu/newborns/professional-education/breastfeeding/babies-at-risk/infant-with-loss-of-10--birth-weight.html",
    "type": "university"
+  },
+  {
+   "id": "term-acog579",
+   "title": "ACOG Committee Opinion 579: definition of term pregnancy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24150030/",
+   "type": "guideline"
+  },
+  {
+   "id": "term-nichd",
+   "title": "NICHD: know your terms, information for health care providers",
+   "url": "https://www.nichd.nih.gov/ncmhep/initiatives/know-your-terms/health-care-providers",
+   "type": "official"
+  },
+  {
+   "id": "term-medhome",
+   "title": "Nevada Medical Home Portal: premature infant and low birthweight (preterm definition)",
+   "url": "https://nv.medicalhomeportal.org/clinical-practice/feeding-and-nutrition/premature-infant-and-low-birthweight",
+   "type": "reference"
   }
  ]
 }
