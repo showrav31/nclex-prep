@@ -1,16 +1,16 @@
 {
  "categoryId": "safety-infection-control",
  "quotas": {
-  "safety-infection-control--accident-error-injury-prevention": 8,
-  "safety-infection-control--emergency-response-plan": 4,
-  "safety-infection-control--ergonomic-principles": 3,
-  "safety-infection-control--handling-hazardous-and-infectious-materials": 3,
-  "safety-infection-control--home-safety": 3,
-  "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance": 3,
-  "safety-infection-control--safe-use-of-equipment": 3,
-  "safety-infection-control--security-plan": 2,
-  "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis": 8,
-  "safety-infection-control--use-of-restraints-safety-devices": 2
+  "safety-infection-control--accident-error-injury-prevention": 14,
+  "safety-infection-control--emergency-response-plan": 7,
+  "safety-infection-control--ergonomic-principles": 5,
+  "safety-infection-control--handling-hazardous-and-infectious-materials": 7,
+  "safety-infection-control--home-safety": 6,
+  "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance": 6,
+  "safety-infection-control--safe-use-of-equipment": 7,
+  "safety-infection-control--security-plan": 4,
+  "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis": 14,
+  "safety-infection-control--use-of-restraints-safety-devices": 4
  },
  "questions": [
   {
@@ -1781,6 +1781,1274 @@
    ],
    "rationale": "Repetitive strain injuries come from the same movement being repeated or the same position being held. Teaching includes neutral wrists, a good work height, supported forearms and regular short breaks. The client reports pain that does not go away, or numbness that gets worse, to the provider.",
    "needsReview": false
+  },
+  {
+   "id": "q2-sic-asp-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each illness by the precautions usually added to standard precautions.",
+   "mode": "sort",
+   "bins": [
+    "Airborne",
+    "Droplet",
+    "Contact"
+   ],
+   "items": [
+    {
+     "text": "Measles",
+     "key": 0,
+     "why": "Measles spreads through the air over distance."
+    },
+    {
+     "text": "Pertussis",
+     "key": 1,
+     "why": "Whooping cough spreads by droplets."
+    },
+    {
+     "text": "Clostridioides difficile diarrhea",
+     "key": 2,
+     "why": "It spreads by touch, and spores survive on surfaces."
+    },
+    {
+     "text": "Influenza",
+     "key": 1,
+     "why": "Influenza spreads mainly by large droplets."
+    },
+    {
+     "text": "Scabies",
+     "key": 2,
+     "why": "Mites spread by skin contact."
+    }
+   ],
+   "rationale": "Match the precaution to the way the germ travels. Some illnesses need more than one.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-asp-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the steps in order for preparing to open a sterile pack on a clean table.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Open the nearest flap last, pulling it towards you",
+     "why": "The arm never crosses the open field."
+    },
+    {
+     "text": "Clean your hands and check the pack is dry, intact and in date",
+     "why": "A damaged or wet pack is not sterile."
+    },
+    {
+     "text": "Open the flap furthest from your body first",
+     "why": "This avoids reaching over the sterile area."
+    },
+    {
+     "text": "Open each side flap without touching the inside",
+     "why": "The inside must stay sterile."
+    }
+   ],
+   "key": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "rationale": "A sterile field is kept dry, in view, above waist level and never crossed with unsterile items.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-asp-04",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p09"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "The nurse watches a student set up a sterile field. Which actions break asepsis? Select all that apply.",
+   "options": [
+    "The student turns their back on the field to answer a question",
+    "Sterile solution splashes and soaks through the drape",
+    "The student adds gauze by dropping it from its open wrapper without touching the field",
+    "The student reaches across the field with a bare arm",
+    "The student holds gloved hands above waist level"
+   ],
+   "optionRationales": [
+    "Correct. A field out of view is no longer considered sterile.",
+    "Correct. Moisture lets germs move through the drape.",
+    "Incorrect. This is correct technique.",
+    "Correct. Germs can fall onto the field.",
+    "Incorrect. This is correct technique."
+   ],
+   "key": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Out of sight, wet or crossed means contaminated.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-asp-05",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p06"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client has a very low white blood cell count. Which measure helps protect this client from infection?",
+   "options": [
+    "Fresh flowers in the room to lift the client's mood",
+    "Sharing a room to watch the client more closely",
+    "Raw salads and unwashed fruit with every meal",
+    "Careful hand hygiene by everyone and no visitors who are unwell"
+   ],
+   "optionRationales": [
+    "Incorrect. Flowers and water can carry germs.",
+    "Incorrect. A roommate adds infection risk.",
+    "Incorrect. Raw food may carry germs.",
+    "Correct. This lowers exposure to germs."
+   ],
+   "key": 3,
+   "rationale": "Protect immunocompromised clients by limiting contact with sources of infection.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-asp-07",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "dropdown",
+   "difficulty": 3,
+   "stem": "A client is found to have a reportable communicable disease.",
+   "template": "The nurse should {1} and continue {2}.",
+   "blanks": [
+    {
+     "options": [
+      "tell the client's neighbours so that they can protect themselves",
+      "follow facility policy to notify the infection control and public health staff",
+      "wait until discharge before mentioning the diagnosis to anyone"
+     ],
+     "key": 1,
+     "why": "Reporting follows law and facility policy."
+    },
+    {
+     "options": [
+      "the precautions that match how the disease spreads",
+      "normal care with no extra protection",
+      "care only when the client asks for it"
+     ],
+     "key": 0,
+     "why": "Precautions continue while the report is made."
+    }
+   ],
+   "rationale": "Reporting protects the public, and precautions protect people now.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-acc-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--accident-error-injury-prevention--p12"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which items should be ready for a client on seizure precautions? Select all that apply.",
+   "options": [
+    "Soft restraints tied to hold the limbs still",
+    "A padded tongue blade to put between the teeth",
+    "Working suction at the bedside",
+    "Oxygen equipment",
+    "Padded side rails and the bed in a low position"
+   ],
+   "optionRationales": [
+    "Incorrect. Holding a person can cause injury.",
+    "Incorrect. Nothing is put in the mouth.",
+    "Correct. It clears secretions from the airway.",
+    "Correct. Breathing may need support.",
+    "Correct. These reduce injury."
+   ],
+   "key": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "Protect the airway and prevent injury. Never force anything into the mouth.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-acc-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--accident-error-injury-prevention--p06",
+    "safety-infection-control--accident-error-injury-prevention--p15"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A new order lists a medicine that the client's record shows as an allergy. What should the nurse do?",
+   "options": [
+    "Give it slowly and watch for a reaction",
+    "Change it to a similar medicine without an order",
+    "Hold the medicine and contact the prescriber to clarify the order",
+    "Remove the allergy from the client's record so that the record and the new order match each other"
+   ],
+   "optionRationales": [
+    "Incorrect. This risks a serious allergic reaction.",
+    "Incorrect. Nurses do not change prescriptions this way.",
+    "Correct. The order must be checked before anything is given.",
+    "Incorrect. The record must not be altered."
+   ],
+   "key": 2,
+   "rationale": "Verify orders that could cause harm, and document the discussion.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-acc-04",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--accident-error-injury-prevention--p05"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with poor vision is admitted. Which measure best lowers the risk of a fall?",
+   "options": [
+    "Keep the room dark at night so the client sleeps better",
+    "Show the layout, keep items in the same place and put the call bell in reach",
+    "Rearrange the furniture often to keep the client alert",
+    "Raise all side rails and tell the client not to get up"
+   ],
+   "optionRationales": [
+    "Incorrect. Darkness increases the risk.",
+    "Correct. A predictable room and a way to call for help prevent falls.",
+    "Incorrect. Changes cause trips.",
+    "Incorrect. This may lead to climbing and injury."
+   ],
+   "key": 1,
+   "rationale": "Adapt the environment to the deficit.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-acc-05",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--accident-error-injury-prevention--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each client factor, select whether it raises or lowers the risk of falls.",
+   "cols": [
+    "Raises the risk",
+    "Lowers the risk"
+   ],
+   "rows": [
+    {
+     "text": "Needing to rush to the toilet at night",
+     "key": 0,
+     "why": "Urgency and darkness together raise risk."
+    },
+    {
+     "text": "A clear path with good lighting",
+     "key": 1,
+     "why": "The client can see and avoid hazards."
+    },
+    {
+     "text": "Well-fitting shoes with grip soles",
+     "key": 1,
+     "why": "Good footwear improves balance."
+    },
+    {
+     "text": "Getting up quickly after a new blood pressure medicine",
+     "key": 0,
+     "why": "Blood pressure may drop on standing."
+    }
+   ],
+   "rationale": "Risk comes from the person, medicines and the environment.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-acc-06",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--accident-error-injury-prevention--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A parent is leaving hospital with a newborn in a car. What advice is correct?",
+   "options": [
+    "Use a rear-facing infant seat in the back and follow its fitting instructions",
+    "Hold the baby in your arms in the front seat",
+    "Place the infant seat facing forward in the front so that you can see the baby while you drive",
+    "Lay the baby flat on the back seat with a blanket"
+   ],
+   "optionRationales": [
+    "Correct. This protects the head and neck best.",
+    "Incorrect. Arms cannot hold a baby in a crash.",
+    "Incorrect. Forward-facing is unsafe for a young infant.",
+    "Incorrect. The baby is not secured."
+   ],
+   "key": 0,
+   "rationale": "Car seat rules vary by province. Check the current Transport Canada advice with the family.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-erp-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--emergency-response-plan",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--emergency-response-plan--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A disaster brings many casualties and beds are needed. Which current client is the best one to recommend for discharge?",
+   "options": [
+    "A stable client awaiting a routine test that can be done as an outpatient",
+    "A client with new chest pain waiting for results",
+    "A client who had surgery an hour ago",
+    "A client with a new and unexplained fever and confusion"
+   ],
+   "optionRationales": [
+    "Correct. This client is safe to leave.",
+    "Incorrect. This client is unstable.",
+    "Incorrect. Close monitoring is still needed.",
+    "Incorrect. The cause is unknown and may be serious."
+   ],
+   "key": 0,
+   "rationale": "Discharge only stable clients whose care can safely continue at home.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-erp-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--emergency-response-plan",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--emergency-response-plan--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "During a disaster response, what should a nurse who is unsure of their role do?",
+   "options": [
+    "Choose any client who looks unwell and start care straight away without telling anyone else",
+    "Report to the assigned supervisor and follow the emergency plan",
+    "Leave the unit to help at the scene",
+    "Wait in the break room until called"
+   ],
+   "optionRationales": [
+    "Incorrect. Effort gets duplicated and people are missed.",
+    "Correct. A clear chain of command keeps care organised.",
+    "Incorrect. Clients on the unit need care.",
+    "Incorrect. Staff should report for duty."
+   ],
+   "key": 1,
+   "rationale": "Know your role in the plan and follow it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-erp-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--emergency-response-plan",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--emergency-response-plan--p05"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which activities help a unit prepare for emergencies? Select all that apply.",
+   "options": [
+    "Keep an up-to-date way to contact staff",
+    "Block a fire door with spare equipment to save space",
+    "Take part in drills and review what went wrong",
+    "Skip drills when the unit is busy every time",
+    "Know where exits, alarms and extinguishers are"
+   ],
+   "optionRationales": [
+    "Correct. Extra help can be called.",
+    "Incorrect. Exits must stay clear.",
+    "Correct. Practice exposes gaps.",
+    "Incorrect. Staff would not be ready.",
+    "Correct. Seconds matter."
+   ],
+   "key": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "Preparation is planned, practised and reviewed.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-erg-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--ergonomic-principles",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--ergonomic-principles--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Before planning how to move a client from bed to chair, what should the nurse do first?",
+   "options": [
+    "Lift the client quickly to avoid tiring them",
+    "Use the same method as for the last client",
+    "Assess the client's strength, balance and ability to follow directions",
+    "Ask the client to hold firmly around the nurse's neck and pull themself up as the nurse stands"
+   ],
+   "optionRationales": [
+    "Incorrect. This risks injury to both.",
+    "Incorrect. Each client differs.",
+    "Correct. The method depends on what the client can do.",
+    "Incorrect. This can injure the nurse."
+   ],
+   "key": 2,
+   "rationale": "Assess first, then choose the aid and the number of helpers.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-erg-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--ergonomic-principles",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--ergonomic-principles--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client who sits for long periods has lower back ache. What advice helps?",
+   "options": [
+    "Lean forward with rounded shoulders while sitting",
+    "Sit on the edge of the chair without support",
+    "Stay still until the ache settles",
+    "Support the lower back, keep feet flat and change position often"
+   ],
+   "optionRationales": [
+    "Incorrect. This increases strain.",
+    "Incorrect. Muscles tire quickly.",
+    "Incorrect. Stillness adds stiffness.",
+    "Correct. Support and movement ease strain."
+   ],
+   "key": 3,
+   "rationale": "Teach positions that reduce strain and regular movement.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-haz-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--handling-hazardous-and-infectious-materials",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--handling-hazardous-and-infectious-materials--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A nurse has just used a needle for an injection. What should the nurse do with it?",
+   "options": [
+    "Activate the safety device and put it straight into a sharps container",
+    "Recap it carefully with both hands and carry it to the desk where the sharps box is kept",
+    "Leave it on the tray until the round is finished",
+    "Put it in the regular waste bag with the gauze"
+   ],
+   "optionRationales": [
+    "Correct. This prevents needlestick injuries.",
+    "Incorrect. Recapping is a common cause of injury.",
+    "Incorrect. Others may be hurt.",
+    "Incorrect. Bags can be pierced."
+   ],
+   "key": 0,
+   "rationale": "Dispose of sharps at the point of use.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-haz-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--handling-hazardous-and-infectious-materials",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--handling-hazardous-and-infectious-materials--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is receiving internal radiation therapy. Which rule protects staff and visitors?",
+   "options": [
+    "Allow long visits from anyone to cheer the client up",
+    "Limit time near the client, keep distance and use shielding",
+    "Pick up a dislodged source quickly with two pairs of gloves and put it in the waste bin",
+    "Put the client in a shared room to save private rooms"
+   ],
+   "optionRationales": [
+    "Incorrect. This raises exposure.",
+    "Correct. Time, distance and shielding reduce exposure.",
+    "Incorrect. Sources are handled with long tongs and special containers.",
+    "Incorrect. Others would be exposed."
+   ],
+   "key": 1,
+   "rationale": "Follow the radiation safety plan of the facility.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-haz-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--handling-hazardous-and-infectious-materials",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--handling-hazardous-and-infectious-materials--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 2,
+   "stem": "Sort each item by the main kind of hazard.",
+   "mode": "sort",
+   "bins": [
+    "Infectious",
+    "Flammable",
+    "Chemical"
+   ],
+   "items": [
+    {
+     "text": "Blood-soaked dressings",
+     "key": 0,
+     "why": "Blood can carry germs."
+    },
+    {
+     "text": "Used sputum containers",
+     "key": 0,
+     "why": "Sputum can carry germs."
+    },
+    {
+     "text": "An oxygen supply near an open flame",
+     "key": 1,
+     "why": "Oxygen makes fire burn fiercely."
+    },
+    {
+     "text": "A spilled strong disinfectant",
+     "key": 2,
+     "why": "It can harm skin and lungs."
+    }
+   ],
+   "rationale": "Know the hazard, then follow the safety data sheet and policy.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-hom-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--home-safety",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--home-safety--p01",
+    "safety-infection-control--home-safety--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with weakness on one side after a stroke is going home. Which change most helps in the bathroom?",
+   "options": [
+    "A small loose rug beside the bath",
+    "A higher shelf for soap and towels",
+    "Grab bars and a non-slip mat where they transfer",
+    "A sturdy lock on the bathroom door that can only be opened by the person inside"
+   ],
+   "optionRationales": [
+    "Incorrect. Loose rugs cause falls.",
+    "Incorrect. Reaching upsets balance.",
+    "Correct. These give support on a wet floor.",
+    "Incorrect. Help may be needed quickly."
+   ],
+   "key": 2,
+   "rationale": "Match the home change to the client's deficit.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-hom-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--home-safety",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--home-safety--p03",
+    "safety-infection-control--home-safety--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which home fire safety advice is correct? Select all that apply.",
+   "options": [
+    "Keep heaters away from curtains and bedding",
+    "Smoke in bed if you are careful",
+    "Plan and practise two ways out",
+    "Test smoke alarms regularly",
+    "Use water on a pan of burning oil"
+   ],
+   "optionRationales": [
+    "Correct. This prevents ignition.",
+    "Incorrect. Smoking in bed is a common cause of fire.",
+    "Correct. One route may be blocked.",
+    "Correct. A working alarm gives early warning.",
+    "Incorrect. Water spreads an oil fire."
+   ],
+   "key": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Prevent fires, have early warning and know how to get out.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-hom-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--home-safety",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--home-safety--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client will use a power lawn trimmer at home after discharge. What should the nurse encourage?",
+   "options": [
+    "Remove the guard so the tool cuts faster",
+    "Use it in the rain to keep cool",
+    "Clear jams while the tool is running",
+    "Wear eye protection and closed footwear"
+   ],
+   "optionRationales": [
+    "Incorrect. The guard protects the user.",
+    "Incorrect. Water and electricity are dangerous.",
+    "Incorrect. This causes severe injury.",
+    "Correct. Protective equipment reduces injury."
+   ],
+   "key": 3,
+   "rationale": "Encourage protective equipment with any device that can injure.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-inc-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p02",
+    "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p01"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A nurse catches a wrong dose just before it reaches the client. What should the nurse do?",
+   "options": [
+    "Say nothing, since the client was not harmed",
+    "Report it as a near miss so the system can be improved",
+    "Write the pharmacist's name in the client chart as blame",
+    "Fix it quietly and tell only a friend on the unit"
+   ],
+   "optionRationales": [
+    "Incorrect. The same error may harm someone later.",
+    "Correct. Near misses show weak points before harm.",
+    "Incorrect. Charts are not for blame.",
+    "Incorrect. This loses the chance to learn."
+   ],
+   "key": 1,
+   "rationale": "Report errors and near misses honestly.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-inc-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which events usually need an incident report? Select all that apply.",
+   "options": [
+    "A planned dressing change is done on time",
+    "A medicine is given at the wrong time, outside policy",
+    "A client is found on the floor",
+    "A client chooses a different meal",
+    "A visitor slips in the corridor"
+   ],
+   "optionRationales": [
+    "Incorrect. Nothing unexpected happened.",
+    "Correct. This is a medication variance.",
+    "Correct. Falls are reportable events.",
+    "Incorrect. This is an ordinary choice.",
+    "Correct. Events involving visitors are reported."
+   ],
+   "key": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Report unexpected events that harm or could harm.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-inc-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--reporting-of-incident-event-irregular-occurrence-variance--p03"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After a client's fall, what shows that the response to the event was complete?",
+   "options": [
+    "An incident report was filed and nothing else was done",
+    "The chart says an incident report was completed, with no assessment",
+    "Staff agreed it was the client's own fault",
+    "The client was assessed and monitored, the provider told and the plan changed"
+   ],
+   "optionRationales": [
+    "Incorrect. The client also needs assessment and follow-up.",
+    "Incorrect. The chart records facts about care, not the report.",
+    "Incorrect. Blame prevents nothing.",
+    "Correct. This covers the person and prevention."
+   ],
+   "key": 3,
+   "rationale": "Care for the client first, then report and prevent a repeat.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-equ-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--safe-use-of-equipment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--safe-use-of-equipment--p01",
+    "safety-infection-control--safe-use-of-equipment--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "The nurse finds a frayed cord on an infusion pump. What should the nurse do?",
+   "options": [
+    "Wrap tape around the cord and keep using it",
+    "Keep using it only for stable clients and mention the cord at the next scheduled equipment check",
+    "Take the pump out of use, label it and send it for repair",
+    "Move it further from the bed so no one touches it"
+   ],
+   "optionRationales": [
+    "Incorrect. A temporary patch is unsafe.",
+    "Incorrect. The hazard is the same for anyone.",
+    "Correct. Damaged electrical equipment can shock or fail.",
+    "Incorrect. It can still fail or cause fire."
+   ],
+   "key": 2,
+   "rationale": "Remove faulty equipment and report it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-equ-02",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--safe-use-of-equipment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--safe-use-of-equipment--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client will use home oxygen. Which teaching is essential?",
+   "options": [
+    "Keep the oxygen away from flames and do not smoke near it",
+    "Change the flow rate whenever you feel tired",
+    "Store the spare cylinder lying loose on its side behind the heater where it is out of the way",
+    "Use petroleum jelly inside the nose"
+   ],
+   "optionRationales": [
+    "Correct. Oxygen feeds fire.",
+    "Incorrect. The flow is set by the prescriber.",
+    "Incorrect. Heat and falls are dangerous.",
+    "Incorrect. Oil-based products can burn near oxygen."
+   ],
+   "key": 0,
+   "rationale": "Teach fire safety and use of the prescribed flow.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-equ-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--safe-use-of-equipment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--safe-use-of-equipment--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which actions support safe use of equipment on a ward? Select all that apply.",
+   "options": [
+    "Use equipment only after learning how it works",
+    "Silence a repeating alarm and leave it off",
+    "Run cables across the walkway",
+    "Lock bed and wheelchair brakes before a transfer",
+    "Check that alarms are on and set for the client"
+   ],
+   "optionRationales": [
+    "Correct. Untrained use leads to errors.",
+    "Incorrect. The cause must be found.",
+    "Incorrect. This creates a trip hazard.",
+    "Correct. This stops sudden movement.",
+    "Correct. Silenced alarms miss emergencies."
+   ],
+   "key": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Check, set, secure and respond.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-sec-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--security-plan",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--security-plan--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Someone without a staff badge asks to take a newborn from the mother's room for a test. What should the nurse do first?",
+   "options": [
+    "Let them go if they know the baby's name",
+    "Ask the mother to decide for herself whether the person looks trustworthy enough to take the baby",
+    "Stop the person, keep the baby with the parent and alert security",
+    "Finish other tasks, then check the person's story"
+   ],
+   "optionRationales": [
+    "Incorrect. Names are easy to overhear.",
+    "Incorrect. Staff must verify identity.",
+    "Correct. Only identified staff may move a newborn.",
+    "Incorrect. The baby could be gone."
+   ],
+   "key": 2,
+   "rationale": "Follow the nursery security plan: check identity bands and staff badges.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-sec-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--security-plan",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--security-plan--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each situation, select the best first response.",
+   "cols": [
+    "Get help and keep a safe distance",
+    "Talk calmly and listen"
+   ],
+   "rows": [
+    {
+     "text": "A relative is upset about a long wait but has not threatened anyone",
+     "key": 1,
+     "why": "Listening may calm the situation."
+    },
+    {
+     "text": "A visitor is waving a weapon in the corridor",
+     "key": 0,
+     "why": "Personal safety and the security team come first."
+    },
+    {
+     "text": "A person is damaging equipment and shouting threats",
+     "key": 0,
+     "why": "Violence needs trained help."
+    }
+   ],
+   "rationale": "Judge the danger: de-escalate when safe, call for help when not.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-res-01",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--use-of-restraints-safety-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--use-of-restraints-safety-devices--p01"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A confused client keeps trying to stand without help. Which should the nurse try before considering a restraint?",
+   "options": [
+    "A vest restraint as soon as the client moves",
+    "Frequent checks, help to the toilet and a low bed with an alarm",
+    "A sedative given without an order",
+    "Closing the door so the noise does not disturb others"
+   ],
+   "optionRationales": [
+    "Incorrect. Restraints are a last resort.",
+    "Correct. Less restrictive measures come first.",
+    "Incorrect. This is a chemical restraint and needs authority.",
+    "Incorrect. The client could fall unseen."
+   ],
+   "key": 1,
+   "rationale": "Use the least restrictive safe option.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-res-03",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--use-of-restraints-safety-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--use-of-restraints-safety-devices--p03"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which finding in a restrained limb should the nurse act on at once?",
+   "options": [
+    "Warm skin with a normal colour",
+    "The client asking what time it is",
+    "Fingers that move freely when asked",
+    "Cold, pale or numb fingers"
+   ],
+   "optionRationales": [
+    "Incorrect. This is expected.",
+    "Incorrect. This is not a circulation problem.",
+    "Incorrect. This is reassuring.",
+    "Correct. Circulation is being cut off."
+   ],
+   "key": 3,
+   "rationale": "Loosen the restraint and assess when circulation is poor.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-asp-08",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the usual order for removing protective equipment after contact care.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Leave the room with clean hands",
+     "why": "This protects the next area."
+    },
+    {
+     "text": "Remove gloves",
+     "why": "Gloves are usually the most contaminated item."
+    },
+    {
+     "text": "Clean your hands",
+     "why": "Hands may have been contaminated during removal."
+    },
+    {
+     "text": "Remove the gown, turning it inside out",
+     "why": "This keeps the dirty side in."
+    }
+   ],
+   "key": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "rationale": "Remove the dirtiest items first without touching your face, and follow facility policy.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-acc-07",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--accident-error-injury-prevention",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--accident-error-injury-prevention--p02",
+    "safety-infection-control--accident-error-injury-prevention--p10"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "The nurse checks a client's room. Select the items that create a risk of injury.",
+   "segments": [
+    {
+     "text": "The client is sitting up and reading. "
+    },
+    {
+     "text": "The bed has been left in its highest position.",
+     "key": true,
+     "why": "A fall from a high bed causes more harm."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Water is spilled on the floor.",
+     "key": true,
+     "why": "A wet floor causes slips."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The call bell is in the client's hand.",
+     "key": false,
+     "why": "This is safe and helps the client."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client's glasses are on.",
+     "key": false,
+     "why": "This helps the client see."
+    }
+   ],
+   "rationale": "Fix hazards as soon as you see them.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-equ-04",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--safe-use-of-equipment",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--safe-use-of-equipment--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "The nurse checks equipment on the ward. Sort each finding.",
+   "mode": "sort",
+   "bins": [
+    "Safe to use",
+    "Remove and report"
+   ],
+   "items": [
+    {
+     "text": "A pump that passed its check and works normally",
+     "key": 0,
+     "why": "It is in order."
+    },
+    {
+     "text": "A wheelchair with brakes that hold",
+     "key": 0,
+     "why": "Working brakes are safe."
+    },
+    {
+     "text": "A bed rail that wobbles loose",
+     "key": 1,
+     "why": "Loose parts can trap or injure."
+    },
+    {
+     "text": "A plug with a bent or missing pin",
+     "key": 1,
+     "why": "It may not earth the device."
+    }
+   ],
+   "rationale": "Faulty items are removed, labelled and reported.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-sic-haz-04",
+   "categoryId": "safety-infection-control",
+   "topicId": "safety-infection-control--handling-hazardous-and-infectious-materials",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "safety-infection-control--handling-hazardous-and-infectious-materials--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the steps for a small blood spill on the floor in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Warn others and keep them away",
+     "why": "This prevents contact and slips."
+    },
+    {
+     "text": "Disinfect the area as policy sets, then clean your hands",
+     "why": "This finishes safely."
+    },
+    {
+     "text": "Soak up the spill and discard into the biohazard bag",
+     "why": "Remove the material."
+    },
+    {
+     "text": "Put on gloves and other protection",
+     "why": "Protect yourself before touching it."
+    }
+   ],
+   "key": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "rationale": "Follow the facility spill procedure.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
- ]
+ ],
+ "minFirstPoints": {
+  "safety-infection-control--accident-error-injury-prevention": 8,
+  "safety-infection-control--handling-hazardous-and-infectious-materials": 3,
+  "safety-infection-control--home-safety": 3,
+  "safety-infection-control--use-of-restraints-safety-devices": 2
+ }
 }

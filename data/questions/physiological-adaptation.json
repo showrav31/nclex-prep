@@ -3003,6 +3003,861 @@
    ],
    "rationale": "A fall in platelets of more than half, with new skin lesions, after several days of heparin suggests heparin-induced thrombocytopenia, which paradoxically causes clots. The nurse reports it at once, expects heparin to be stopped and another anticoagulant to be used, and watches for signs of new clots.",
    "needsReview": false
+  },
+  {
+   "id": "q2-pa-fl-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--fluid-and-electrolyte-imbalances",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client taking a loop diuretic has muscle weakness and an irregular pulse. What should the nurse suspect?",
+   "options": [
+    "High calcium from the diuretic",
+    "Too much fluid",
+    "Low potassium",
+    "A normal effect to ignore"
+   ],
+   "optionRationales": [
+    "Incorrect. Loop diuretics tend to lose calcium.",
+    "Incorrect. This does not explain the signs.",
+    "Correct. These diuretics lose potassium, which affects muscle and heart.",
+    "Incorrect. A new irregular pulse is never ignored."
+   ],
+   "key": 2,
+   "rationale": "Check the level, place on a heart monitor as ordered and report.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-fl-02",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--fluid-and-electrolyte-imbalances",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "sata",
+   "difficulty": 3,
+   "stem": "Which are signs of fluid overload? Select all that apply.",
+   "options": [
+    "Crackles in the lungs",
+    "Sunken eyes",
+    "Very dry tongue",
+    "Swollen ankles",
+    "Sudden weight gain",
+    "Full neck veins"
+   ],
+   "optionRationales": [
+    "Correct. Fluid collects there.",
+    "Incorrect. This suggests fluid loss.",
+    "Incorrect. This suggests dehydration.",
+    "Correct. Fluid moves into tissue.",
+    "Correct. Fluid weighs a lot.",
+    "Correct. Volume is high."
+   ],
+   "key": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "rationale": "Weigh daily at the same time and watch breathing.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-fl-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--fluid-and-electrolyte-imbalances",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances--p04"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client treated for dehydration is improving. Which finding shows this?",
+   "options": [
+    "Urine output increases and dizziness on standing settles",
+    "Mouth becomes drier",
+    "Pulse races on standing",
+    "Urine becomes darker"
+   ],
+   "optionRationales": [
+    "Correct. Volume is returning.",
+    "Incorrect. This is worsening.",
+    "Incorrect. Volume is still low.",
+    "Incorrect. This shows ongoing loss."
+   ],
+   "key": 0,
+   "rationale": "Compare output, pulse, pressure and weight.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-em-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--medical-emergencies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--medical-emergencies--p05"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is found unresponsive and not breathing normally. What should the nurse do first?",
+   "options": [
+    "Take a full set of observations",
+    "Call for help and start CPR",
+    "Look up the medical history",
+    "Wait for the doctor before touching the client"
+   ],
+   "optionRationales": [
+    "Incorrect. This delays CPR.",
+    "Correct. Circulation must be supported at once.",
+    "Incorrect. This wastes time.",
+    "Incorrect. Delay reduces survival."
+   ],
+   "key": 1,
+   "rationale": "Follow current resuscitation guidance and the client's code status.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-em-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--medical-emergencies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--medical-emergencies--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is having a seizure in bed. What should the nurse do?",
+   "options": [
+    "Hold the limbs still firmly",
+    "Put a spoon between the teeth",
+    "Give them sips of a sweet drink as soon as the jaw relaxes, while they are still on their back",
+    "Protect from injury, turn to the side and time the seizure"
+   ],
+   "optionRationales": [
+    "Incorrect. This can cause injury.",
+    "Incorrect. Nothing goes in the mouth.",
+    "Incorrect. Aspiration risk is high.",
+    "Correct. This keeps the airway and record."
+   ],
+   "key": 3,
+   "rationale": "Stay, protect, time and assess afterwards.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-hem-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--hemodynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--hemodynamics--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which findings suggest the heart is not pumping enough blood?",
+   "options": [
+    "Warm pink skin and clear thinking",
+    "Strong pulses, warm skin, a clear mind and a good urine output",
+    "Weak pulses, cool skin, confusion and low urine output",
+    "A good appetite and energy"
+   ],
+   "optionRationales": [
+    "Incorrect. This suggests good flow.",
+    "Incorrect. This suggests good flow.",
+    "Correct. Organs are under-supplied.",
+    "Incorrect. This does not suggest low output."
+   ],
+   "key": 2,
+   "rationale": "Low output shows in the brain, kidneys and skin.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-hem-02",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--hemodynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--hemodynamics--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with a new pacemaker has hiccups and dizziness, and the pulse is slow. What should the nurse do?",
+   "options": [
+    "Assess, check the monitor and report a possible pacing fault",
+    "Tell them to raise the arm on the side of the device high above the head",
+    "Wait, because new pacemakers often do this",
+    "Remove the dressing and press on the device"
+   ],
+   "optionRationales": [
+    "Correct. The device may not be capturing.",
+    "Incorrect. This can dislodge leads.",
+    "Incorrect. These are warning signs.",
+    "Incorrect. This could harm."
+   ],
+   "key": 0,
+   "rationale": "Monitor, protect the site and call.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-hem-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--hemodynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--hemodynamics--p09"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is due for hemodialysis. What should the nurse check on the fistula?",
+   "options": [
+    "That blood pressure can safely be taken on that arm",
+    "A buzzing feel and a whooshing sound over it",
+    "That an IV drip is running in it",
+    "That the arm is tightly wrapped"
+   ],
+   "optionRationales": [
+    "Incorrect. Pressure cuffs are avoided there.",
+    "Correct. These show blood is flowing.",
+    "Incorrect. The fistula is only for dialysis.",
+    "Incorrect. Tight wrapping can stop flow."
+   ],
+   "key": 1,
+   "rationale": "Protect the fistula: no cuffs, needles or tight items.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-ill-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--illness-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--illness-management--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with a long-term lung disease reports new confusion and more sleepiness. What should the nurse do?",
+   "options": [
+    "Let them rest without checking",
+    "Turn the oxygen up as high as it will go without an order and then let them sleep",
+    "Record it as usual tiredness",
+    "Assess breathing and oxygen level and report at once"
+   ],
+   "optionRationales": [
+    "Incorrect. Sleepiness may be dangerous.",
+    "Incorrect. Oxygen is given carefully.",
+    "Incorrect. A change from normal needs action.",
+    "Correct. This can mean carbon dioxide is building up."
+   ],
+   "key": 3,
+   "rationale": "A change in alertness is urgent.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-ill-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--illness-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--illness-management--p08"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with pneumonia has thick sputum. Which plan helps clear it?",
+   "options": [
+    "Keep them lying flat and very still in bed so that they save their energy for breathing",
+    "Restrict all fluids",
+    "Suppress every cough",
+    "Encourage fluids if allowed, deep breathing and moving about"
+   ],
+   "optionRationales": [
+    "Incorrect. Secretions pool.",
+    "Incorrect. Sputum thickens.",
+    "Incorrect. Coughing clears the airway.",
+    "Correct. These loosen and move secretions."
+   ],
+   "key": 3,
+   "rationale": "Support the airway and watch oxygen levels.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-abs-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--alterations-in-body-systems--p17"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "While suctioning a tracheostomy, the client's heart rate drops and they look dusky. What should the nurse do?",
+   "options": [
+    "Suction longer to finish clearing",
+    "Stop suctioning and give oxygen",
+    "Push the catheter deeper",
+    "Leave to find the family"
+   ],
+   "optionRationales": [
+    "Incorrect. This makes it worse.",
+    "Correct. Suctioning can cause low oxygen and a slow heart.",
+    "Incorrect. This adds injury.",
+    "Incorrect. The client is unstable."
+   ],
+   "key": 1,
+   "rationale": "Keep each pass short and give oxygen between passes.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-abs-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--alterations-in-body-systems--p09"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A newborn is under phototherapy lights. Which care is correct?",
+   "options": [
+    "Shield the eyes, turn the baby and watch temperature and fluids",
+    "Cover the whole body with a thick warm blanket so that the newborn does not lose any heat",
+    "Apply oily lotion to the skin",
+    "Stop all feeding during treatment"
+   ],
+   "optionRationales": [
+    "Correct. This protects and keeps the treatment working.",
+    "Incorrect. Light must reach the skin.",
+    "Incorrect. Oil can cause burns.",
+    "Incorrect. Fluids help clear bilirubin."
+   ],
+   "key": 0,
+   "rationale": "Protect eyes, hydrate and monitor.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-abs-04",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--alterations-in-body-systems--p25"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which change in a client with a head injury suggests rising pressure in the skull?",
+   "options": [
+    "A request for a sandwich",
+    "Mild soreness at the scalp",
+    "Increasing drowsiness with vomiting and unequal pupils",
+    "Normal restful sleep from which the client wakes up easily when spoken to"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not a warning sign.",
+    "Incorrect. This is expected.",
+    "Correct. These are warning signs.",
+    "Incorrect. This alone is not alarming."
+   ],
+   "key": 2,
+   "rationale": "Report neurological changes at once and keep the head raised as ordered.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-abs-05",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--alterations-in-body-systems--p16"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client on peritoneal dialysis has cloudy drainage and belly pain. What should the nurse do?",
+   "options": [
+    "Carry on as usual since this is normal",
+    "Add water to the bag to clear it",
+    "Report possible infection and send a sample as ordered",
+    "Lay the client on their front over the catheter to help the fluid drain out"
+   ],
+   "optionRationales": [
+    "Incorrect. Clear fluid is expected.",
+    "Incorrect. Never alter the fluid.",
+    "Correct. Cloudy fluid suggests peritonitis.",
+    "Incorrect. This is unsafe."
+   ],
+   "key": 2,
+   "rationale": "Peritonitis is the key risk with this treatment.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-unx-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--unexpected-response-to-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--unexpected-response-to-therapies--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Shortly after a new medicine for blood pressure, a client's face and tongue swell. What should the nurse do first?",
+   "options": [
+    "Apply ice and wait an hour",
+    "Call for emergency help and watch the airway",
+    "Give the next dose later on to confirm that the medicine was the cause",
+    "Record it as a mild side effect"
+   ],
+   "optionRationales": [
+    "Incorrect. The airway may close.",
+    "Correct. Swelling can block breathing.",
+    "Incorrect. This is dangerous.",
+    "Incorrect. It is an emergency."
+   ],
+   "key": 1,
+   "rationale": "Airway swelling is an emergency.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-unx-02",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--unexpected-response-to-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--unexpected-response-to-therapies--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with a urinary catheter develops fever and cloudy, strong-smelling urine. What is the likely problem?",
+   "options": [
+    "An expected effect of having a catheter",
+    "Too much fibre in the diet",
+    "A normal response to bed rest",
+    "A catheter-related urinary infection"
+   ],
+   "optionRationales": [
+    "Incorrect. Infection is not expected.",
+    "Incorrect. Unrelated.",
+    "Incorrect. Unrelated.",
+    "Correct. These are typical signs."
+   ],
+   "key": 3,
+   "rationale": "Report, obtain a sample as ordered and ask whether the catheter is still needed.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-unx-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--unexpected-response-to-therapies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--unexpected-response-to-therapies--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "After an unexpected reaction, which plan supports recovery?",
+   "options": [
+    "Stop the cause as ordered, monitor closely and record the reaction",
+    "Carry on with the same therapy, watch for a few more days and hope that it settles down",
+    "Say nothing to avoid worry",
+    "Remove the allergy note afterwards"
+   ],
+   "optionRationales": [
+    "Correct. This treats and prevents repeats.",
+    "Incorrect. Harm may continue.",
+    "Incorrect. The client must be informed.",
+    "Incorrect. The warning must stay."
+   ],
+   "key": 0,
+   "rationale": "Treat, monitor, document and inform.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-pat-01",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--pathophysiology",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--pathophysiology--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Why does an injured area become red and warm?",
+   "options": [
+    "The blood flow in the area slows down and stops",
+    "The nerves stop working",
+    "Blood flow to the area increases during inflammation",
+    "Germs are always present"
+   ],
+   "optionRationales": [
+    "Incorrect. That would make it pale and cool.",
+    "Incorrect. This does not cause warmth.",
+    "Correct. This brings repair cells.",
+    "Incorrect. Inflammation can occur without infection."
+   ],
+   "key": 2,
+   "rationale": "Inflammation is the body's first response to injury.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-pat-02",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--pathophysiology",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--pathophysiology--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Why do clients with poorly controlled diabetes get infections more easily?",
+   "options": [
+    "High glucose weakens immune cells and blood flow",
+    "Insulin treatment slowly destroys the white blood cells that fight germs",
+    "Diabetes stops fever for good",
+    "They drink too much water"
+   ],
+   "optionRationales": [
+    "Correct. Defence and healing are slower.",
+    "Incorrect. Insulin does not do this.",
+    "Incorrect. This is not the reason.",
+    "Incorrect. Thirst is a result, not the cause."
+   ],
+   "key": 0,
+   "rationale": "Link the disease process to the risk.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-pat-03",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--pathophysiology",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--pathophysiology--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Why can a client with kidney failure develop anaemia?",
+   "options": [
+    "The kidneys remove all iron from the body at once",
+    "Urine carries away healthy red cells normally",
+    "The liver stops working in all kidney disease",
+    "The kidneys make less of the hormone that drives red cell production"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not the main cause.",
+    "Incorrect. Not expected.",
+    "Incorrect. This is untrue.",
+    "Correct. Fewer red cells are made."
+   ],
+   "key": 3,
+   "rationale": "Kidneys also have hormone roles.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-em-04",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--medical-emergencies",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--medical-emergencies--p01",
+    "physiological-adaptation--medical-emergencies--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the first actions for a choking adult who cannot speak or cough in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Repeat until the object comes out or they collapse",
+     "why": "Keep trying while conscious."
+    },
+    {
+     "text": "If they become unresponsive, start CPR",
+     "why": "Circulation must be supported."
+    },
+    {
+     "text": "Give back blows or abdominal thrusts as trained",
+     "why": "These can clear the object."
+    },
+    {
+     "text": "Confirm they are choking and call for help",
+     "why": "A silent person has a blocked airway."
+    }
+   ],
+   "key": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "rationale": "Follow current first aid and resuscitation training.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-hem-04",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--hemodynamics",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--hemodynamics--p01",
+    "physiological-adaptation--hemodynamics--p03"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "The nurse reassesses a client after a heart attack. Select the findings that suggest worsening.",
+   "segments": [
+    {
+     "text": "The client is sitting in a chair. "
+    },
+    {
+     "text": "New crackles are heard at the lung bases.",
+     "key": true,
+     "why": "Fluid may be backing up."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The skin has become cold and clammy.",
+     "key": true,
+     "why": "Blood flow is poor."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client asks for a newspaper.",
+     "key": false,
+     "why": "Not a warning sign."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "Urine output has fallen.",
+     "key": true,
+     "why": "The kidneys are getting less blood."
+    }
+   ],
+   "rationale": "These point to the heart failing as a pump. Act at once.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-fl-04",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--fluid-and-electrolyte-imbalances",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--fluid-and-electrolyte-imbalances--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "The nurse assesses the fluid balance of several clients. Sort each finding.",
+   "mode": "sort",
+   "bins": [
+    "Fluid deficit",
+    "Fluid excess"
+   ],
+   "items": [
+    {
+     "text": "Puffy ankles that pit when pressed",
+     "key": 1,
+     "why": "Fluid in the tissues."
+    },
+    {
+     "text": "Dizzy when standing",
+     "key": 0,
+     "why": "Low circulating volume."
+    },
+    {
+     "text": "Full neck veins while sitting up",
+     "key": 1,
+     "why": "High volume."
+    },
+    {
+     "text": "Dry, sticky mouth",
+     "key": 0,
+     "why": "Too little fluid."
+    }
+   ],
+   "rationale": "Trends in weight are the best daily clue.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-ill-04",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--illness-management",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--illness-management--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each change in a client with diabetes, select the more likely direction.",
+   "cols": [
+    "Low glucose",
+    "High glucose"
+   ],
+   "rows": [
+    {
+     "text": "Great thirst and frequent urine",
+     "key": 1,
+     "why": "Typical of high glucose."
+    },
+    {
+     "text": "Sweating, shaking and sudden hunger",
+     "key": 0,
+     "why": "Typical of low glucose."
+    },
+    {
+     "text": "Fast, deep breathing with a fruity smell",
+     "key": 1,
+     "why": "Suggests ketones with high glucose."
+    }
+   ],
+   "rationale": "Check the glucose before treating.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-pa-abs-06",
+   "categoryId": "physiological-adaptation",
+   "topicId": "physiological-adaptation--alterations-in-body-systems",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "physiological-adaptation--alterations-in-body-systems--p13"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "The nurse looks at a surgical wound. Sort each finding.",
+   "mode": "sort",
+   "bins": [
+    "Expected healing",
+    "Possible infection"
+   ],
+   "items": [
+    {
+     "text": "Spreading redness and heat",
+     "key": 1,
+     "why": "Infection may be spreading."
+    },
+    {
+     "text": "Pink new tissue at the edges",
+     "key": 0,
+     "why": "Healing tissue."
+    },
+    {
+     "text": "Edges drawing together",
+     "key": 0,
+     "why": "Normal closure."
+    },
+    {
+     "text": "Thick yellow-green discharge with smell",
+     "key": 1,
+     "why": "Suggests infection."
+    }
+   ],
+   "rationale": "Report spreading signs and take a sample if ordered.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
  ]
 }

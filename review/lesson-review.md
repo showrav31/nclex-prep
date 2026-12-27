@@ -2188,9 +2188,11 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 > 2. For constipation, encourage fluids, fiber if allowed, activity, and a regular time. Give laxatives only as ordered. (covers p01)
 > 3. To help a client void, give privacy, a natural position, running water and a drink. Check bladder fullness before a catheter is considered. (covers p04, p01)
 > 4. Bladder irrigation: use sterile solution and a gentle flow, let it drain, and record fluid in and out. (covers p02)
-> 5. Eye: wash from the inner corner outward, away from the other eye. Ear: use warm solution, straighten the canal, never force it. (covers p02)
-> 6. For incontinence, wash the skin often with a gentle cleanser, dry it well, and use a barrier cream. Change soiled items quickly. (covers p03)
-> 7. Check if normal function is back: passing urine and stool as usual, skin intact, and the client comfortable. Change the plan if not. (covers p05)
+> 5. For incontinence, wash the skin often with a gentle cleanser, dry it well, and use a barrier cream. Change soiled items quickly. (covers p03)
+> 6. Check if normal function is back: passing urine and stool as usual, skin intact, and the client comfortable. Change the plan if not. (covers p05)
+>
+> Section 1: Eye and ear irrigation
+> 1. Eye: wash from the inner corner outward, away from the other eye. Ear: use warm solution, straighten the canal, never force it. (covers p02)
 
 **What comes first**
 

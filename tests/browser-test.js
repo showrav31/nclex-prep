@@ -644,7 +644,7 @@ const V5 = {
     const { ctx, p } = await page({ v: LATEST, setup: true, name: "Cases", exam: "2028-07-01" });
     await p.waitForSelector("#home.on");
     await p.goto(U + "#practice/cases"); await p.waitForSelector("#cases.on #caseList .item");
-    check((await p.$$("#caseList .item")).length === 12 && CASEFILE.length === 12, "the Cases list shows all 12 case studies");
+    check((await p.$$("#caseList .item")).length === 24 && CASEFILE.length === 24, "the Cases list shows all 24 case studies");
     check(await noSideScroll(p), "the case list has no sideways scroll at 360px");
     check(CASEFILE.every(c => c.questions.length === 6 && c.questions.every((q, i) => q.cjStep === STEP_IDS[i])), "every case has 6 questions, one per clinical judgment step, in order");
     check(CASEFILE.filter(c => ["Pediatric", "Maternity", "Older adult"].includes(c.group)).length >= 2, "at least 2 cases are pediatric, maternity or older adult");
@@ -699,7 +699,7 @@ const V5 = {
       if (!new RegExp(`^${max} / ${max} points \\(100%\\)`).test(head.trim())) { allTapOk = false; check(false, `${c.id}: result shows "${head.trim()}"`); }
       if ((await p.$$("#quiz details.whyall")).length !== 6 || (await p.$$("#quiz table.exh tr")).length !== 7) { allTapOk = false; check(false, `${c.id}: the result needs 6 step rows and 6 rationales`); }
     }
-    check(allTapOk, "all 12 cases: every question draws without sideways scroll, in every tab, and the right answers give Correct and a 100% result");
+    check(allTapOk, "all 24 cases: every question draws without sideways scroll, in every tab, and the right answers give Correct and a 100% result");
     const st1 = await state(p);
     check(CASEFILE.every(c => st1.cases[c.id] && st1.cases[c.id].last.steps.length === 6 && st1.cases[c.id].best.got === st1.cases[c.id].last.got), "results are saved by case id (tries, last result with 6 steps, best)");
     check(Object.keys(st1.mistakes).every(k => !CASEFILE.some(c => c.questions.some(q => q.id === k))), "right answers do not go to My mistakes");
@@ -1299,7 +1299,7 @@ const V5 = {
     await p.waitForFunction(() => LOADED.ready, null, { timeout: 15000 });
     check(await p.$eval("#offlinePill", e => !e.hidden) && (await p.textContent("#offlinePill")).includes("offline"), "offline: a small 'You're offline' pill shows");
     check(await p.$eval("#offlinePill", e => getComputedStyle(e).pointerEvents === "none"), "the offline pill does not block taps");
-    check((await p.textContent("#hTask")).includes("Today's plan") && (await p.$$("#hFocus .focusrow")).length === 5 && Object.keys(await p.evaluate(() => ({ n: Q.length }))).length === 1 && await p.evaluate(() => Q.length >= 399 && CASES.length === 12), "offline: Home shows Today's plan and Focus next, and all 399 questions and 12 case studies loaded from the phone");
+    check((await p.textContent("#hTask")).includes("Today's plan") && (await p.$$("#hFocus .focusrow")).length === 5 && Object.keys(await p.evaluate(() => ({ n: Q.length }))).length === 1 && await p.evaluate(() => Q.length >= 399 && CASES.length === 24), "offline: Home shows Today's plan and Focus next, and all 399 questions and 24 case studies loaded from the phone");
     await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#syllabus.on #cats .card");
     check((await p.$$("#cats > .card")).length === 8, "offline: the Syllabus opens (8 categories)");
     await p.click("#c-management-of-care .head");
@@ -1309,7 +1309,7 @@ const V5 = {
     tapRight.root = "#quiz"; await tapRight(p, q0); await p.click('#quiz button:has-text("Submit")');
     check((await p.textContent("#quiz .rat b")).includes("Correct"), "offline: a practice question works (answer, Submit, rationale)");
     await p.goto(U + "#practice/cases"); await p.waitForSelector("#caseList .item");
-    check((await p.$$("#caseList .item")).length === 12, "offline: the 12 case studies are listed");
+    check((await p.$$("#caseList .item")).length === 24, "offline: the 24 case studies are listed");
     await p.evaluate(() => { QZ = null; $("quiz").hidden = true; });
     await p.click("#caseList .item:nth-child(1) button"); await p.waitForSelector("#drill.on #quiz #caseWrap");
     check((await p.$$("#caseWrap .ctab")).length === 5, "offline: a case study opens with its 5 exhibit tabs");
@@ -1367,7 +1367,7 @@ const V5 = {
     await ctx.setOffline(true);
     await Promise.all([p.waitForEvent("load", { timeout: 20000 }), p.evaluate(() => applyUpdate())]);
     await p.waitForSelector("#home.on", { timeout: 15000 }); await p.waitForFunction(() => LOADED.ready, null, { timeout: 15000 });
-    check(await p.evaluate(() => Q.length >= 399 && CASES.length === 12), "offline right after a data update: the old saved data still runs the app");
+    check(await p.evaluate(() => Q.length >= 399 && CASES.length === 24), "offline right after a data update: the old saved data still runs the app");
     await ctx.setOffline(false);
     await p.waitForFunction(() => OFF.dl.state === "ready", null, { timeout: 40000 });
     await p.waitForFunction(async v => { const k = await caches.keys(); return !k.includes("nclex-data-" + v); }, DVER, { timeout: 15000 });
@@ -1865,6 +1865,14 @@ const V5 = {
         await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
       }
       check(SEC.length >= 6 && bad.length === 0, "every lesson with sections opens at 360px: all sections, all key points, no sideways scroll (" + SEC.length + " lessons)" + (bad.length ? ": " + bad.join(", ") : ""));
+      // Elimination keeps its own key points and adds one short section for eye and ear irrigation
+      { const eli = LES_ALL.find(l => l.topicId === "basic-care-comfort--elimination");
+        await p.evaluate(t => openTopic(t), eli.topicId); await p.waitForSelector("#tpLesson"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .lsec");
+        const main = await p.$$eval("#lessonBody > .lkp li", els => els.map(e => e.textContent)), head = await p.textContent("#lessonBody .lsec > summary");
+        await p.click("#lessonBody .lsec > summary");
+        const side = await p.$$eval("#lessonBody .lsec .lkp li", els => els.map(e => e.textContent));
+        check(main.length === eli.keyPoints.length && !main.some(t => t.startsWith("Eye:")) && head.includes("Eye and ear irrigation") && side.length === 1 && side[0].startsWith("Eye: wash") && await noSideScroll(p) && !(await p.textContent("#lessonBody")).includes("undefined"), "the Elimination lesson has its key points and a separate eye and ear irrigation section");
+        await p.evaluate(() => closeSheet()); }
       const BCC = LES_ALL.filter(l => l.categoryId === "basic-care-comfort");
       check((await p.textContent("#c-basic-care-comfort")).includes("Lessons read: ") && BCC.length === 7, "the Basic Care and Comfort card shows its lesson count (7 lessons)");
       const PSY = LES_ALL.filter(l => l.categoryId === "psychosocial-integrity");

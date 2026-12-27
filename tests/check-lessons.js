@@ -127,22 +127,30 @@ function checkLessons(root) {
         else if ([...t.columns, ...t.rows.flat()].some(c => words(c).length > 14)) errors.push(`${tag}${where}: a table cell is too long (14 words at most, so it fits a phone)`);
         if (t.regional !== undefined && t.regional !== true) errors.push(`${tag}${where}: compareTable.regional can only be true`);
       };
+      // side sections: a lesson that keeps its own list of key points may add one or two short sections (a title and key points), e.g. to set irrigation apart
+      const side = sections !== undefined && l.keyPoints !== undefined;
+      if (side) checkKps(l.keyPoints, "", 4, 7);
       if (sections !== undefined) {
-        if (l.keyPoints !== undefined) errors.push(`${tag}: a lesson with sections has no top-level keyPoints (each section has its own)`);
-        if (!Array.isArray(sections) || sections.length < 3 || sections.length > 12) errors.push(`${tag}: needs 3 to 12 sections`);
+        if (side && (!Array.isArray(sections) || sections.length < 1 || sections.length > 2)) errors.push(`${tag}: a lesson with its own key points may add 1 or 2 short sections`);
+        if (!side && (!Array.isArray(sections) || sections.length < 3 || sections.length > 12)) errors.push(`${tag}: needs 3 to 12 sections`);
         const sids = new Set();
         (Array.isArray(sections) ? sections : []).forEach((x, n) => {
           const w = ` section ${n + 1}`;
           if (!/^sec-[a-z0-9-]+$/.test(x.id || "") || sids.has(x.id)) errors.push(`${tag}${w}: needs a unique id like "sec-breathing"`); sids.add(x.id);
           if (!x.title || words(x.title).length > 8) errors.push(`${tag}${w}: needs a short title`);
+          if (side) {
+            checkKps(x.keyPoints || [], w, 1, 5);
+            Object.keys(x).forEach(k => { if (!["id", "title", "keyPoints"].includes(k)) errors.push(`${tag}${w}: a short side section has only id, title and keyPoints`); });
+          } else {
           const xs = sentences(x.summary || ""); if (!x.summary || words(x.summary).length >= 45 || xs.length < 2 || xs.length > 3) errors.push(`${tag}${w}: the summary needs 2 or 3 sentences and under 45 words`);
           xs.forEach(q => { if (words(q).length > 16) errors.push(`${tag}${w}: a summary sentence is too long ("${q}")`); });
           checkKps(x.keyPoints || [], w, 3, 5);
           if (typeof x.priorityRule !== "string" || !x.priorityRule.trim() || words(x.priorityRule).length > 30) errors.push(`${tag}${w}: needs a priorityRule of one short line (30 words at most)`);
           if (typeof x.trap !== "string" || !x.trap.trim() || words(x.trap).length >= 30) errors.push(`${tag}${w}: needs one trap (under 30 words)`);
           if (x.compareTable !== undefined) checkTable(x.compareTable, w);
+          }
           if (sectionMinutes(x) > 2) errors.push(`${tag}${w}: reading time ${sectionMinutes(x).toFixed(1)} minutes (the limit is 2 minutes for each section)`);
-          if (new Set((x.keyPoints || []).flatMap(k => k.points || [])).size < 2) errors.push(`${tag}${w}: covers fewer than 2 learning points`);
+          if (!side && new Set((x.keyPoints || []).flatMap(k => k.points || [])).size < 2) errors.push(`${tag}${w}: covers fewer than 2 learning points`);
           stats.sections = (stats.sections || 0) + 1; stats.maxSection = Math.max(stats.maxSection || 0, sectionMinutes(x));
         });
         if (readingMinutes(l) > MAX_SECTIONS_MIN) errors.push(`${tag}: the whole lesson reads in ${readingMinutes(l).toFixed(1)} minutes (the limit is ${MAX_SECTIONS_MIN})`);
@@ -150,7 +158,7 @@ function checkLessons(root) {
       topics[l.topicId].lps.forEach(p => { if (!covered.has(p.id)) uncovered.push({ lesson: l.id, point: p.id, text: p.text }); });
       // optional parts
       if (l.priorityRule !== undefined && (typeof l.priorityRule !== "string" || !l.priorityRule.trim() || words(l.priorityRule).length > 30)) errors.push(`${tag}: priorityRule must be one short line (30 words at most)`);
-      if (sections === undefined ? (!Array.isArray(l.traps) || l.traps.length < 1 || l.traps.length > 3) : (l.traps !== undefined && (!Array.isArray(l.traps) || l.traps.length > 3))) errors.push(`${tag}: needs 1 to 3 traps (a lesson with sections may have none, because each section has its own)`);
+      if (sections === undefined || side ? (!Array.isArray(l.traps) || l.traps.length < 1 || l.traps.length > 3) : (l.traps !== undefined && (!Array.isArray(l.traps) || l.traps.length > 3))) errors.push(`${tag}: needs 1 to 3 traps (a lesson with sections may have none, because each section has its own)`);
       (l.traps || []).forEach((t, i) => { if (words(t).length >= 30) errors.push(`${tag}: trap ${i + 1} is too long`); });
       if (l.mnemonic !== undefined) {
         const ok = ["SBAR", "ABC", "PDSA", "RACE"]; // the well-known, widely taught ones; a new mnemonic must be added here on purpose, after it was checked
@@ -183,8 +191,8 @@ function checkLessons(root) {
       if (l.reviewKind === "regional" && !l.canadaNote) errors.push(`${tag}: a regional lesson needs a canadaNote saying what differs`);
       // length and reading time
       const all = lessonText(l), wc = words(all.join(" ")).length, min = readingMinutes(l);
-      stats.maxWords = Math.max(stats.maxWords, wc); stats.maxMinutes = Math.max(stats.maxMinutes, sections === undefined ? min : (stats.maxSection || 0));
-      if (sections === undefined && min > 2) errors.push(`${tag}: reading time ${min.toFixed(1)} minutes (${wc} words; the limit is 2 minutes)`);
+      stats.maxWords = Math.max(stats.maxWords, wc); stats.maxMinutes = Math.max(stats.maxMinutes, sections === undefined || side ? min : (stats.maxSection || 0));
+      if ((sections === undefined || side) && min > 2) errors.push(`${tag}: reading time ${min.toFixed(1)} minutes (${wc} words; the limit is 2 minutes)`);
       // safe messaging (mental health): a lesson never names a way to self-harm, and a self-harm lesson never promises secrecy
       if (l.categoryId === "psychosocial-integrity") {
         const m = lessonText(l).join(" ").match(/\b(hang(ing)?|noose|rope|firearms?|guns?|razor|jump(ing)?|bridge|poison(ing)?|lethal|how to (kill|harm|end))\b/i);

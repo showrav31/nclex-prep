@@ -8,17 +8,313 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 | Category | Questions | Marked for review |
 | --- | ---: | ---: |
-| Management of Care | 69 | 3 |
-| Safety and Infection Prevention and Control | 46 | 13 |
-| Health Promotion and Maintenance | 51 | 8 |
-| Psychosocial Integrity | 69 | 11 |
-| Basic Care and Comfort | 42 | 4 |
-| Pharmacological and Parenteral Therapies | 48 | 3 |
-| Reduction of Risk Potential | 50 | 2 |
-| Physiological Adaptation | 96 | 9 |
-| **All categories** | **471** | **53** |
+| Management of Care | 139 | 73 |
+| Safety and Infection Prevention and Control | 91 | 58 |
+| Health Promotion and Maintenance | 98 | 55 |
+| Psychosocial Integrity | 127 | 69 |
+| Basic Care and Comfort | 89 | 51 |
+| Pharmacological and Parenteral Therapies | 102 | 57 |
+| Reduction of Risk Potential | 89 | 41 |
+| Physiological Adaptation | 130 | 43 |
+| **All categories** | **865** | **447** |
 
-## Marked for review (53)
+## Marked for review (447)
+
+### q2-moc-adv-01
+
+- **Category:** Management of Care
+- **Topic:** Advance Directives/Self-Determination/Life Planning
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client says, 'I have a living will.' What should the nurse do first?
+
+**Options**
+
+> A. Tell the client it applies only after they leave hospital
+> B. Ask the family whether they support what it says
+> C. Ask for a copy, place it in the record and check the client still agrees with it
+> D. Note in the chart that the client mentioned it and wait until the document is actually needed
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Find, record and confirm the directive early, while the client can still explain it.
+
+**Why each choice**
+
+> A. Incorrect. Advance directives apply to care decisions, including in hospital.
+> B. Incorrect. The document records the client's wishes, not the family's.
+> C. Correct. The team needs the current document and the client's current wishes.
+> D. Incorrect. In an emergency there may be no time to find it.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-adv-02
+
+- **Category:** Management of Care
+- **Topic:** Advance Directives/Self-Determination/Life Planning
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client asks, 'If I name someone to decide for me, do I lose the right to decide now?' Which answer is correct?
+
+**Options**
+
+> A. No, that person speaks for you only when you cannot decide for yourself
+> B. Yes, from today they must agree to every treatment you are offered
+> C. Yes, but only for treatments that carry a serious risk
+> D. No, but the doctor can overrule both of you whenever it seems more convenient for the team
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Self-determination stays with a capable client. Rules about substitute decision-makers differ by province.
+
+**Why each choice**
+
+> A. Correct. A substitute acts only when the client lacks capacity.
+> B. Incorrect. Naming someone does not remove the client's own rights.
+> C. Incorrect. Capable clients keep all their choices.
+> D. Incorrect. Convenience never overrides a client's choice.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-adv-03
+
+- **Category:** Management of Care
+- **Topic:** Advance Directives/Self-Determination/Life Planning
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's record shows a wish for no attempt at resuscitation, with a matching order. Which actions fit the plan of care? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Visit the client less often because little can be done
+> 2. Stop offering food, fluids and mouth care
+> 3. Keep giving comfort measures and ordered treatments
+> 4. Make sure the wish is clear in handover and the record
+> 5. Allow the client to change their mind and report it
+
+**Key (right answer)**
+
+> 1 → B; 2 → B; 3 → A; 4 → A; 5 → A
+
+**Rationale**
+
+> A do-not-resuscitate order is not a do-not-care order.
+
+**Why each choice**
+
+> 1. Comfort and company remain important.
+> 2. Basic care continues.
+> 3. The order covers resuscitation, not all care.
+> 4. Everyone must know it in an emergency.
+> 5. A capable client can change the decision at any time.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-consent-interpreter-04
+
+- **Category:** Management of Care
+- **Topic:** Advocacy
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Consent, language and a change of mind. Mrs. A. (Adult, Surgical unit, the day before an operation). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Later: With a phone interpreter she says she thought the operation was only a small test.
+> [Nurses' notes] Before the surgeon arrives: Her son says, 'Do not tell her the risks, she will be frightened. I will sign.'
+> [Question] Which actions show the nurse acting as her advocate? Select all that apply.
+
+**Options**
+
+> A. Ask her to sign quickly to keep the operating list on time
+> B. Record that she consented because her son agreed
+> C. Arrange an interpreter before anyone asks her to sign
+> D. Tell the surgeon she believed it was only a small test
+> E. Ask her privately what she wants
+
+**Key (right answer)**
+
+> C, D, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Advocacy means making sure the client understands and chooses.
+
+**Why each choice**
+
+> A. Incorrect. Schedules never override consent.
+> B. Incorrect. This is false and unlawful.
+> C. Correct. This lets her voice be heard.
+> D. Correct. The surgeon needs to correct the misunderstanding.
+> E. Correct. She may speak more freely without family present.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-voc-01
+
+- **Category:** Management of Care
+- **Topic:** Advocacy
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client tells the nurse they are afraid to say no to a planned treatment. What is the best response?
+
+**Options**
+
+> A. Tell the client that the provider knows what is best
+> B. Offer to be with them while they tell the provider their concern
+> C. Decide for the client that they should not have it and cancel the treatment in the record
+> D. Suggest they agree now and complain later if unhappy
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Advocacy means helping the client be heard and respected.
+
+**Why each choice**
+
+> A. Incorrect. This discourages the client's choice.
+> B. Correct. This supports the client's own voice.
+> C. Incorrect. The nurse does not decide for the client.
+> D. Incorrect. Consent should reflect what they want now.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-voc-02
+
+- **Category:** Management of Care
+- **Topic:** Advocacy
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse has raised a serious concern about a client's care with the provider, but nothing has changed and the client is at risk. What next?
+
+**Options**
+
+> A. Document the first conversation and take no further action
+> B. Take the concern up the chain of command, such as the charge nurse
+> C. Tell the family to argue with the provider on the nurse's behalf until something changes
+> D. Post about the problem on social media to get attention
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Use the chain of command when a safety concern is not resolved.
+
+**Why each choice**
+
+> A. Incorrect. The risk to the client remains.
+> B. Correct. The nurse keeps going until the client is safe.
+> C. Incorrect. Advocacy is the nurse's own duty.
+> D. Incorrect. This breaks confidentiality.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-voc-03
+
+- **Category:** Management of Care
+- **Topic:** Advocacy
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions help clients get fair and equal care? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Use an interpreter for clients who need one
+> 2. Give less explanation to clients who rarely ask questions
+> 3. Notice if one group's pain reports are taken less seriously and raise it
+> 4. Ask each client how they would like to be addressed
+> 5. Assume beliefs from a client's surname
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → A; 5 → B
+
+**Rationale**
+
+> Equal access means meeting each client's needs without bias.
+
+**Why each choice**
+
+> 1. Language should not limit care.
+> 2. Quiet clients need information too.
+> 3. Challenging bias protects clients.
+> 4. Respect starts with the person's own preference.
+> 5. Assumptions lead to unfair care.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
 
 ### q-moc-delegation-03
 
@@ -65,6 +361,1865 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-moc-del-01
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which task is most appropriate for the registered nurse to give to an unregulated care provider?
+
+**Options**
+
+> A. Deciding whether a new pressure area is getting worse
+> B. Explaining to a client how to use a new inhaler
+> C. Helping a stable client wash and get dressed for the day
+> D. Checking how a client feels after the first dose of a new medicine
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Delegate routine tasks with predictable results. Keep assessment, teaching and evaluation.
+
+**Why each choice**
+
+> A. Incorrect. Judging a change is assessment and stays with the nurse.
+> B. Incorrect. First-time teaching stays with the nurse.
+> C. Correct. Basic care for a stable client is within this worker's role.
+> D. Incorrect. Evaluating a response is nursing judgement.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-del-02
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which points are among the rights of delegation that the nurse checks before giving away a task? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. The person has the training to do the task
+> 2. The task is one that can safely be delegated
+> 3. The client is stable and the result is predictable
+> 4. The nurse no longer needs to check the result
+> 5. The worker is the one who has the fewest tasks today
+> 6. Clear instructions and what to report are given
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B; 5 → B; 6 → A
+
+**Rationale**
+
+> Right task, circumstance, person, direction and supervision keep delegation safe.
+
+**Why each choice**
+
+> 1. This is the right person.
+> 2. This is the right task.
+> 3. This is the right circumstance.
+> 4. The nurse stays responsible and follows up.
+> 5. Workload alone does not make someone suitable.
+> 6. This is the right direction.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-del-03
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse asks a care provider to take a client for a short walk. Which instruction is the clearest?
+
+**Options**
+
+> A. Take the client for a little walk when you have a spare moment, see how it goes and use your own judgement
+> B. Get the client moving today, you know what to do with older clients
+> C. Help them walk, and let me know at the end of the shift if anything happened
+> D. Walk with them to the door and back using the frame, and tell me at once if they feel dizzy
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Good direction is specific: what, how, when and what to report immediately.
+
+**Why each choice**
+
+> A. Incorrect. The distance, timing and warning signs are missing.
+> B. Incorrect. This assumes knowledge and gives no limits.
+> C. Incorrect. Problems must be reported at once, not at the end.
+> D. Correct. It states the task, the equipment, the limit and what to report.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-del-04
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A care provider reports that they have finished recording the fluid intake and output for a client. What should the nurse do next?
+
+**Options**
+
+> A. Accept it, because the care provider is responsible for the result now
+> B. Ask another care provider to repeat all of the measurements
+> C. File the record for the next shift to review
+> D. Look at the record and compare it with the client's condition
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Delegation ends with evaluation: was the task done, done well, and what does it show?
+
+**Why each choice**
+
+> A. Incorrect. Accountability stays with the nurse.
+> B. Incorrect. Routine duplication wastes time without a reason.
+> C. Incorrect. A problem could be missed for hours.
+> D. Correct. The nurse checks the task was done correctly and acts on the results.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-del-05
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each task, select who should normally do it.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Registered nurse | B. Care provider may do it
+> Rows:
+> 1. Assessing a client newly arrived from surgery
+> 2. Deciding if a client's pain plan is working
+> 3. Planning discharge teaching
+> 4. Making an empty bed
+> 5. Restocking supplies at the bedside
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B; 5 → B
+
+**Rationale**
+
+> Judgement, planning, teaching and evaluation stay with the registered nurse.
+
+**Why each choice**
+
+> 1. A new and unstable client needs nursing assessment.
+> 2. Evaluation stays with the nurse.
+> 3. Planning and teaching are nursing work.
+> 4. This is routine support work.
+> 5. No clinical judgement is needed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-del-06
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse has several tasks waiting. Which approach helps manage time well?
+
+**Options**
+
+> A. List the tasks, do urgent ones first and group care for the same client
+> B. Do all of the quickest tasks first so that the list of jobs becomes short as early as possible
+> C. Work through rooms in number order so nothing is forgotten
+> D. Wait until each task is requested before starting anything
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Plan the shift by urgency, then cluster tasks, and leave room for the unexpected.
+
+**Why each choice**
+
+> A. Correct. Ordering by urgency and grouping visits saves time safely.
+> B. Incorrect. Quick is not the same as important.
+> C. Incorrect. Room order ignores urgency.
+> D. Incorrect. Reacting only leads to delays and missed care.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-del-07
+
+- **Category:** Management of Care
+- **Topic:** Assignment, Delegation and Supervision
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each task by who it should go to on a busy shift.
+
+**Options**
+
+> Groups: A. Keep as the registered nurse | B. Give to a care provider
+> Items:
+> 1. Helping a stable client to eat
+> 2. First assessment of a client who has just arrived
+> 3. Teaching a client about a new medicine
+> 4. Emptying and recording a urine bag for a stable client
+> 5. Deciding what a change in breathing means
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Keep assessment, teaching and judgement. Delegate routine, predictable work.
+
+**Why each choice**
+
+> 1. Routine help with daily living can be delegated.
+> 2. Assessment is nursing work.
+> 3. Teaching stays with the nurse.
+> 4. A routine task with clear reporting.
+> 5. Judgement stays with the nurse.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-discharge-stroke-01
+
+- **Category:** Management of Care
+- **Topic:** Case Management
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Planning a safe discharge after a stroke. Mr. D. (Older adult, Medical unit, preparing for discharge). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Admission to discharge planning: Weakness of the left arm and leg is slowly improving. He walks with a walker and one person nearby. He coughs sometimes when drinking thin fluids. His wife says, 'I am not sure I can manage him at home.' He wants to go home.
+> [History and physical] History: Stroke on this admission. Long-standing high blood pressure. Lives with his wife in a house with stairs. No known allergies.
+> [Question] The nurse starts discharge planning. Select the findings that show a need to plan extra support.
+
+**Options**
+
+> Findings: [1] he wants to go home ; [2] his wife says she is not sure she can manage ; [3] he has no known allergies ; [4] he walks with a walker and one person nearby ; [5] he coughs sometimes when drinking thin fluids .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 2, 4, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Discharge planning begins early by finding what the client cannot yet do and who can help.
+
+**Why each choice**
+
+> 1. (do not select) This is his goal. It guides the plan but is not itself a need for extra support.
+> 2. (select) Relevant. Caregiver strain affects whether the plan will work.
+> 3. (do not select) This is important to record but does not call for extra support.
+> 4. (select) Relevant. He needs help and equipment to move safely at home.
+> 5. (select) Relevant. This is a swallowing risk that must be managed at home.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-discharge-stroke-02
+
+- **Category:** Management of Care
+- **Topic:** Case Management
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Planning a safe discharge after a stroke. Mr. D. (Older adult, Medical unit, preparing for discharge). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Admission to discharge planning: Weakness of the left arm and leg is slowly improving. He walks with a walker and one person nearby. He coughs sometimes when drinking thin fluids. His wife says, 'I am not sure I can manage him at home.' He wants to go home.
+> [Nurses' notes] Afternoon: He could not get on and off the toilet without help. His wife says the bathroom is up a flight of stairs and the hall is narrow.
+> [History and physical] History: Stroke on this admission. Long-standing high blood pressure. Lives with his wife in a house with stairs. No known allergies.
+> [Question] For each finding, select the main need it points to.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Home equipment | B. Swallowing support | C. Caregiver support
+> Rows:
+> 1. He needs a walker to move
+> 2. The bathroom is up a flight of stairs and he cannot use the toilet alone
+> 3. He coughs when drinking thin fluids
+> 4. His wife says she cannot manage
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → C
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Match each need to the service or item that meets it.
+
+**Why each choice**
+
+> 1. A walker and clear paths are needed at home.
+> 2. A commode or other equipment is needed where he spends the day.
+> 3. He needs swallowing assessment and safe fluid texture.
+> 4. She needs teaching, help and breaks.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-cas-01
+
+- **Category:** Management of Care
+- **Topic:** Case Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client will go home needing oxygen. What should the nurse check before discharge?
+
+**Options**
+
+> A. That the client has bought the equipment after arriving home
+> B. That a relative can return the client to hospital each evening
+> C. That the equipment and supplies are arranged and the client can use them
+> D. That the client will wait for the first clinic visit to ask about it
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Assess needs for equipment early and confirm delivery and teaching before discharge.
+
+**Why each choice**
+
+> A. Incorrect. A gap without oxygen is unsafe.
+> B. Incorrect. This is not a discharge plan.
+> C. Correct. Care must be possible at home from the first day.
+> D. Incorrect. Questions and supplies cannot wait.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-cas-02
+
+- **Category:** Management of Care
+- **Topic:** Case Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> An older client who lives alone wants to stay independent after a hip operation. Which plan best supports this?
+
+**Options**
+
+> A. Recommend a move to long-term care to prevent any falls
+> B. Ask a neighbour to make all the client's daily decisions
+> C. Advise the client to stay in bed until fully healed
+> D. Assess daily tasks and arrange aids and home support to match
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Case management builds an individual plan around the client's goals and abilities.
+
+**Why each choice**
+
+> A. Incorrect. This removes independence without assessment.
+> B. Incorrect. The client decides for themself.
+> C. Incorrect. Bed rest causes complications and loss of strength.
+> D. Correct. Support matched to needs keeps independence.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-cas-03
+
+- **Category:** Management of Care
+- **Topic:** Case Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which practice gives care that is both good quality and careful with cost?
+
+**Options**
+
+> A. Following an agreed care pathway and reviewing if the client is not progressing
+> B. Choosing the cheapest dressing for every wound
+> C. Ordering every available test on admission
+> D. Keeping each client in hospital for as long as possible so that nothing at all is missed after discharge
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Cost-effective care uses what the client needs, and checks that it works.
+
+**Why each choice**
+
+> A. Correct. Pathways reduce waste while review keeps care individual.
+> B. Incorrect. A poor match can delay healing and cost more.
+> C. Incorrect. Unneeded tests add cost and risk.
+> D. Incorrect. Longer stays add cost and infection risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-consent-interpreter-05
+
+- **Category:** Management of Care
+- **Topic:** Client Rights
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Consent, language and a change of mind. Mrs. A. (Adult, Surgical unit, the day before an operation). Question 5 of 6: take-action.
+> [Nurses' notes] After the surgeon's visit: The surgeon explained the operation with the interpreter. Mrs. A. says she wants one more night to think.
+> [Orders and medications] Orders: Prepare for surgery tomorrow. Consent to be obtained by the surgeon.
+> [Question] Put these actions in order after she says she wants more time.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Record what was said and what happens next
+> 2. Accept her wish and reassure her that she may take time
+> 3. Offer the interpreter again for any new questions
+> 4. Tell the surgeon that she has not yet consented
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Accept her wish and reassure her that she may take time
+> 2. Tell the surgeon that she has not yet consented
+> 3. Offer the interpreter again for any new questions
+> 4. Record what was said and what happens next
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Respect the decision, inform the team, support understanding, record.
+
+**Why each choice**
+
+> 1. Her choice comes first.
+> 2. The team must know before the plan goes on.
+> 3. Understanding is checked before the decision.
+> 4. Clear records keep everyone informed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-rig-01
+
+- **Category:** Management of Care
+- **Topic:** Client Rights
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A capable client refuses a morning injection. What should the nurse do first?
+
+**Options**
+
+> A. Give the injection quickly while the client is looking away, then explain what it was for
+> B. Ask two colleagues to hold the client still
+> C. Ask about the reason and explain the purpose and risks of refusing
+> D. Record that the client is difficult and skip any discussion
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> A capable client may refuse. Listen, inform, document and tell the provider.
+
+**Why each choice**
+
+> A. Incorrect. This is treatment without consent.
+> B. Incorrect. Forcing treatment violates rights.
+> C. Correct. The client can then make an informed choice.
+> D. Incorrect. The reason may reveal a fixable problem.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-rig-02
+
+- **Category:** Management of Care
+- **Topic:** Client Rights
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which are rights a client normally has during care? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. To ask for another opinion
+> 2. To read other clients' records
+> 3. To have their privacy respected
+> 4. To have any treatment they demand, even if it is unsafe
+> 5. To be told about their condition in a way they can understand
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Rights come with responsibilities, such as giving accurate information and respecting others.
+
+**Why each choice**
+
+> 1. Clients may seek further advice.
+> 2. Others have a right to privacy.
+> 3. Privacy is a basic right.
+> 4. Staff need not give unsafe treatment.
+> 5. Information supports choice.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-rig-03
+
+- **Category:** Management of Care
+- **Topic:** Client Rights
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After explaining a client's right to choose between two treatments, how can the nurse best check understanding?
+
+**Options**
+
+> A. Ask if they have understood and accept a yes
+> B. Give them a leaflet and record that teaching is complete
+> C. Watch whether the client smiles while the nurse talks
+> D. Ask the client to describe the choices in their own words
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Teach-back shows what needs to be explained again.
+
+**Why each choice**
+
+> A. Incorrect. People often say yes when unsure.
+> B. Incorrect. A leaflet alone does not show understanding.
+> C. Incorrect. Facial expression is not evidence of understanding.
+> D. Correct. Teaching back shows real understanding.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-rig-04
+
+- **Category:** Management of Care
+- **Topic:** Client Rights
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each action, select whether it respects the client's rights.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Respects rights | B. Does not respect rights
+> Rows:
+> 1. Explaining options before asking for a decision
+> 2. Discussing results loudly in a shared room
+> 3. Giving a medicine hidden in food to a capable client who refused
+> 4. Knocking and asking before entering behind the curtain
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A
+
+**Rationale**
+
+> Rights include information, choice and privacy.
+
+**Why each choice**
+
+> 1. Information supports choice.
+> 2. Privacy is breached.
+> 3. This overrides refusal.
+> 4. Privacy is respected.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-discharge-stroke-04
+
+- **Category:** Management of Care
+- **Topic:** Collaboration with Multidisciplinary Team
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Planning a safe discharge after a stroke. Mr. D. (Older adult, Medical unit, preparing for discharge). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Admission to discharge planning: Weakness of the left arm and leg is slowly improving. He walks with a walker and one person nearby. He coughs sometimes when drinking thin fluids. His wife says, 'I am not sure I can manage him at home.' He wants to go home.
+> [Nurses' notes] Afternoon: He could not get on and off the toilet without help. His wife says the bathroom is up a flight of stairs and the hall is narrow.
+> [Nurses' notes] Team meeting: The physiotherapist, occupational therapist, speech-language pathologist, social worker and provider met. His wife says she sleeps badly and has no one to take over.
+> [Question] Which actions should be part of the plan? Select all that apply.
+
+**Options**
+
+> A. Ask the occupational therapist about bathroom and daily-living aids
+> B. Talk with the social worker about respite for his wife
+> C. Tell his wife that looking after him is simply her job
+> D. Send him home today and arrange services after he arrives
+> E. Ask the speech-language pathologist to review his swallowing
+
+**Key (right answer)**
+
+> A, B, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> A safe discharge uses the whole team and supports the caregiver.
+
+**Why each choice**
+
+> A. Correct. This supports independence at home.
+> B. Correct. Respite gives the caregiver a break.
+> C. Incorrect. This ignores her strain and endangers both of them.
+> D. Incorrect. Services and equipment must be in place first.
+> E. Correct. This team member sets safe food and fluid textures.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-col-01
+
+- **Category:** Management of Care
+- **Topic:** Collaboration with Multidisciplinary Team
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is coughing while drinking after a stroke. Which team member should the nurse involve for a swallowing assessment?
+
+**Options**
+
+> A. A social worker
+> B. A speech-language pathologist
+> C. A pharmacy technician
+> D. A recreation and leisure activities therapist
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Match the problem to the discipline. Keep the client safe from aspiration while waiting.
+
+**Why each choice**
+
+> A. Incorrect. They help with home, money and support needs.
+> B. Correct. They assess swallowing and advise on safe textures.
+> C. Incorrect. They prepare and supply medicines.
+> D. Incorrect. They plan activities.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-col-02
+
+- **Category:** Management of Care
+- **Topic:** Collaboration with Multidisciplinary Team
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before calling a provider about a client who is worse, what helps the nurse report clearly?
+
+**Options**
+
+> A. Gather the situation, background, assessment and recommendation
+> B. Read the whole admission note aloud from the start
+> C. Say the client looks unwell and wait for the provider to ask
+> D. Ask a care provider to make the call instead
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> A short structured report (SBAR) improves safety.
+
+**Why each choice**
+
+> A. Correct. This structure gives the key facts in order.
+> B. Incorrect. Important changes get lost.
+> C. Incorrect. The provider needs facts to decide.
+> D. Incorrect. The nurse has assessed the client and should report.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-col-03
+
+- **Category:** Management of Care
+- **Topic:** Collaboration with Multidisciplinary Team
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which situations suggest a team conference would help? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Several disciplines are giving the client conflicting advice
+> 2. Discharge is difficult because of complex home needs
+> 3. The unit is short of clean linen
+> 4. The client is not reaching goals despite care
+> 5. A stable client needs one routine vaccine
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → A; 5 → B
+
+**Rationale**
+
+> Hold conferences when problems cross several disciplines.
+
+**Why each choice**
+
+> 1. A meeting aligns the plan.
+> 2. Many skills are needed.
+> 3. This is a supply problem.
+> 4. The team can review the plan together.
+> 5. This needs no conference.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-mgt-02
+
+- **Category:** Management of Care
+- **Topic:** Concepts of Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A family says they have heard different things from different staff. What is the nurse's best role?
+
+**Options**
+
+> A. Ask the family to speak only to whoever is nearest
+> B. Tell the family that opinions always differ in hospital
+> C. Stop giving the family any information
+> D. Coordinate the information and arrange one clear update with the team
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Nurses link the client, family and team so messages are consistent.
+
+**Why each choice**
+
+> A. Incorrect. This keeps the confusion.
+> B. Incorrect. This does not solve the problem.
+> C. Incorrect. With the client's consent, they should be informed.
+> D. Correct. The nurse acts as liaison.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-mgt-03
+
+- **Category:** Management of Care
+- **Topic:** Concepts of Management
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each activity by the team member who most often leads it.
+
+**Options**
+
+> Groups: A. Registered nurse | B. Social worker | C. Physiotherapist
+> Items:
+> 1. Assessing a new client and writing the nursing plan
+> 2. Planning a graded exercise programme
+> 3. Checking the response to a pain medicine
+> 4. Arranging financial help and housing support
+> 5. Teaching safe walking and strength exercises
+
+**Key (right answer)**
+
+> 1 → A; 2 → C; 3 → A; 4 → B; 5 → C
+
+**Rationale**
+
+> Knowing roles helps the nurse refer correctly.
+
+**Why each choice**
+
+> 1. This is nursing practice.
+> 2. This is a physiotherapy skill.
+> 3. Monitoring medicines is nursing work.
+> 4. Social work covers these needs.
+> 5. Physiotherapy covers movement.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-mgt-04
+
+- **Category:** Management of Care
+- **Topic:** Concepts of Management
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps for solving a repeated unit problem in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Choose a plan with the team
+> 2. Describe the problem with facts
+> 3. Check whether the problem improved
+> 4. Carry out the plan
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Describe the problem with facts
+> 2. Choose a plan with the team
+> 3. Carry out the plan
+> 4. Check whether the problem improved
+
+**Rationale**
+
+> Manage problems step by step and check the result.
+
+**Why each choice**
+
+> 1. A clear problem comes first.
+> 2. Planning follows understanding.
+> 3. Action follows the plan.
+> 4. Evaluation closes the loop.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-cnf-01
+
+- **Category:** Management of Care
+- **Topic:** Confidentiality/Information Security
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A person on the phone says they are a client's cousin and asks for the latest test results. What should the nurse do?
+
+**Options**
+
+> A. Give no information and check what the client allows to be shared
+> B. Share only the results that are good news
+> C. Confirm the diagnosis if the caller sounds worried
+> D. Read out the results if the caller can give the client's full name and date of birth correctly
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Share health information only with those the client agrees to, or as law allows.
+
+**Why each choice**
+
+> A. Correct. The client controls who is told.
+> B. Incorrect. Any result is private.
+> C. Incorrect. Concern does not prove identity or permission.
+> D. Incorrect. Such facts are easy to learn.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-cnf-02
+
+- **Category:** Management of Care
+- **Topic:** Confidentiality/Information Security
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse sees a colleague reading the record of a neighbour who is not their client. What is the right action?
+
+**Options**
+
+> A. Say nothing because the colleague is also a nurse
+> B. Ask to see the same record too, so that you can check nothing serious was read or copied
+> C. Stop the access by speaking up and report it according to policy
+> D. Tell the neighbour privately at the weekend
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Records are read only for care or an approved purpose.
+
+**Why each choice**
+
+> A. Incorrect. Being a nurse does not give a right to read any record.
+> B. Incorrect. This adds a second breach.
+> C. Correct. This is a breach that must be addressed.
+> D. Incorrect. Reporting goes through policy.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-cnf-03
+
+- **Category:** Management of Care
+- **Topic:** Confidentiality/Information Security
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions protect client information? Select all that apply.
+
+**Options**
+
+> A. Lock or log off the computer when stepping away
+> B. Photograph a wound on a personal phone
+> C. Put papers with names into confidential waste
+> D. Lend a password to a student for one shift
+> E. Discuss clients where visitors cannot hear
+
+**Key (right answer)**
+
+> A, C, E
+
+**Rationale**
+
+> Protect screens, speech, paper and devices.
+
+**Why each choice**
+
+> A. Correct. Others cannot see or change records.
+> B. Incorrect. Use only approved devices and consent.
+> C. Correct. Secure disposal prevents access.
+> D. Incorrect. Passwords are never shared.
+> E. Correct. Speech can breach privacy too.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-discharge-stroke-05
+
+- **Category:** Management of Care
+- **Topic:** Continuity of Care
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Planning a safe discharge after a stroke. Mr. D. (Older adult, Medical unit, preparing for discharge). Question 5 of 6: take-action.
+> [Nurses' notes] Team meeting: The physiotherapist, occupational therapist, speech-language pathologist, social worker and provider met. His wife says she sleeps badly and has no one to take over.
+> [Orders and medications] Current orders: Soft diet with thickened fluids. Walking with a walker and help. Blood pressure medicine and a blood thinner as prescribed. Referral to the rehabilitation team.
+> [Orders and medications] Discharge orders: Home care nursing visit. Walker and bathroom equipment. Outpatient rehabilitation. Follow-up with the family provider.
+> [Question] Put the steps for the day of discharge in a safe order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Send the summary to the home care team and record the discharge
+> 2. Review medicines with the client and his wife
+> 3. Have them teach back the warning signs and the fluid plan
+> 4. Check the discharge orders and that equipment and home care are confirmed
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Check the discharge orders and that equipment and home care are confirmed
+> 2. Review medicines with the client and his wife
+> 3. Have them teach back the warning signs and the fluid plan
+> 4. Send the summary to the home care team and record the discharge
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Confirm, teach, check understanding, then hand over.
+
+**Why each choice**
+
+> 1. Nothing else is safe if services are not in place.
+> 2. They need to know what to take and why.
+> 3. This shows what still needs teaching.
+> 4. The next team needs the information.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-discharge-stroke-06
+
+- **Category:** Management of Care
+- **Topic:** Continuity of Care
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Planning a safe discharge after a stroke. Mr. D. (Older adult, Medical unit, preparing for discharge). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Next morning: Equipment and a home care visit are being arranged. He asks, 'Will I be able to manage my pills?'
+> [Nurses' notes] Day of discharge: He uses the walker correctly. His wife shows how to thicken his drinks and names the warning signs of another stroke. The home care nurse is booked and respite is arranged.
+> [Question] For each finding on the day of discharge, select whether it shows the plan is ready.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Shows readiness | B. Needs more work
+> Rows:
+> 1. A home care visit and respite are booked
+> 2. He is still unsure how to take his pills
+> 3. His wife shows how to thicken drinks
+> 4. He uses the walker correctly
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Evaluate by watching skills and checking what is still unclear.
+
+**Why each choice**
+
+> 1. Follow-up support is in place.
+> 2. Medicine teaching is not yet complete.
+> 3. She can manage the swallowing plan.
+> 4. He can move as safely as planned.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-coc-01
+
+- **Category:** Management of Care
+- **Topic:** Continuity of Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which handover item is most important to pass to the next nurse?
+
+**Options**
+
+> A. The television programmes the client likes to watch and the time of day they usually watch them
+> B. A recent change in the client's condition and what still needs follow-up
+> C. The visitor's opinion about hospital food
+> D. The number of times the call bell rang
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Good handover covers condition, changes, risks and unfinished tasks.
+
+**Why each choice**
+
+> A. Incorrect. Pleasant, but not safety information.
+> B. Correct. The next nurse must know what is changing and pending.
+> C. Incorrect. This does not affect immediate care.
+> D. Incorrect. The reason matters more than the count.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-coc-02
+
+- **Category:** Management of Care
+- **Topic:** Continuity of Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Why should the nurse use only approved abbreviations and terms when documenting?
+
+**Options**
+
+> A. Long notes are not allowed in any health record
+> B. Only approved terms can be read by computers
+> C. It lets staff finish documenting without thinking
+> D. Unclear short forms can be misread and cause errors
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Approved terminology keeps the meaning the same for every reader.
+
+**Why each choice**
+
+> A. Incorrect. Notes may be long when needed.
+> B. Incorrect. The reason is safety between people.
+> C. Incorrect. Accurate thinking is still required.
+> D. Correct. Standard terms reduce mistakes.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-coc-03
+
+- **Category:** Management of Care
+- **Topic:** Continuity of Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A blood test ordered in the morning has no result by late afternoon. What should the nurse do?
+
+**Options**
+
+> A. Assume no news means the result is normal
+> B. Order a new test without checking what happened
+> C. Follow up with the laboratory and include it in handover if still pending
+> D. Leave a sticky note and wait for the provider to notice the missing result on their next visit
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Nurses track pending items until someone responsible has them.
+
+**Why each choice**
+
+> A. Incorrect. A missing result is not a normal result.
+> B. Incorrect. This repeats a needle without reason.
+> C. Correct. Unresolved items must not be lost.
+> D. Incorrect. A dangerous value could be missed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-coc-05
+
+- **Category:** Management of Care
+- **Topic:** Continuity of Care
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each documentation habit.
+
+**Options**
+
+> Groups: A. Good practice | B. Poor practice
+> Items:
+> 1. Write 'client is difficult' without details
+> 2. Record facts that you saw or measured
+> 3. Note the time and your response to a change
+> 4. Chart care for a colleague that you did not see
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → B
+
+**Rationale**
+
+> Good records are factual, timely and your own.
+
+**Why each choice**
+
+> 1. A judgement with no facts helps no one.
+> 2. Objective facts are reliable.
+> 3. This shows the sequence of care.
+> 4. Only record what you did or observed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-discharge-stroke-03
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Planning a safe discharge after a stroke. Mr. D. (Older adult, Medical unit, preparing for discharge). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Admission to discharge planning: Weakness of the left arm and leg is slowly improving. He walks with a walker and one person nearby. He coughs sometimes when drinking thin fluids. His wife says, 'I am not sure I can manage him at home.' He wants to go home.
+> [Nurses' notes] Afternoon: He could not get on and off the toilet without help. His wife says the bathroom is up a flight of stairs and the hall is narrow.
+> [Question] Which problem should the nurse address first in the discharge plan?
+
+**Options**
+
+> A. The risk of choking when he drinks
+> B. The colour of the walker he would like
+> C. The date of his next dental visit
+> D. The wish to watch his usual television show
+
+**Key (right answer)**
+
+> A
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Airway and safety problems are addressed before other needs.
+
+**Why each choice**
+
+> A. Correct. A swallowing problem threatens the airway, so it comes before comfort and convenience.
+> B. Incorrect. His preference matters but does not affect safety.
+> C. Incorrect. This can be planned after the safety problems are solved.
+> D. Incorrect. This is comfort, not a safety priority.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-pri-01
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After receiving handover on a surgical unit, the nurse has four clients. Who needs to be assessed first?
+
+**Options**
+
+> A. A client after abdominal surgery who has become restless and whose pulse is rising
+> B. A client with long-standing arthritis who says the joints ache and asks for the next dose of pain relief
+> C. A client due for discharge who wants the teaching leaflet explained again
+> D. A client with diabetes whose breakfast tray has not yet arrived
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Unstable or changing clients come before stable ones. New restlessness with a rising pulse after surgery may be the first sign of shock.
+
+**Why each choice**
+
+> A. Correct. Restlessness with a rising pulse can be an early sign of bleeding or low oxygen.
+> B. Incorrect. Chronic pain matters but is expected and stable.
+> C. Incorrect. Teaching can wait until unstable clients are seen.
+> D. Incorrect. Arrange the meal, but nothing shows the client is unwell now.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-pri-02
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each client report, select whether the nurse should see the client now or can see the client later.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. See now | B. Can see later
+> Rows:
+> 1. A request for help to choose meals for tomorrow
+> 2. A healing leg ulcer dressing that is due to be changed
+> 3. New noisy breathing and drooling in a client who had neck surgery
+> 4. Chest pain with sweating in a client admitted for observation
+> 5. Sudden weakness of one arm and slurred speech
+
+**Key (right answer)**
+
+> 1 → B; 2 → B; 3 → A; 4 → A; 5 → A
+
+**Rationale**
+
+> Sort by airway, breathing and circulation and by sudden change. New, unstable problems are seen before planned or comfort tasks.
+
+**Why each choice**
+
+> 1. This is a comfort and planning need.
+> 2. A planned dressing change is stable work.
+> 3. A threatened airway comes before everything else.
+> 4. Possible heart damage needs assessment at once.
+> 5. These are signs of stroke and time matters.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-pri-03
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Halfway through the shift, a client who was stable becomes short of breath and anxious. What should the nurse do with the plan for the shift?
+
+**Options**
+
+> A. Finish the planned medication round for the other clients first, then come back to assess this one
+> B. Reorder the work so this client is assessed now and hand over routine tasks
+> C. Keep the original plan because changing it may confuse the team
+> D. Ask the client to rest and check again at the next planned observation
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> A care plan for several clients is not fixed. The nurse reassesses and moves the unstable client to the top.
+
+**Why each choice**
+
+> A. Incorrect. A new breathing problem cannot wait for routine work.
+> B. Correct. Priorities must change when a client's condition changes.
+> C. Incorrect. A plan that no longer fits the clients is unsafe.
+> D. Incorrect. Waiting can allow the client to deteriorate.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-pri-04
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each client finding by how urgent it is.
+
+**Options**
+
+> Groups: A. Urgent: act now | B. Routine: plan for later
+> Items:
+> 1. A large, fresh patch of blood under a client after birth
+> 2. Sudden confusion in a client with diabetes
+> 3. Blue lips and struggling to breathe
+> 4. A new rash that is not spreading, with no breathing trouble
+> 5. Dry skin on the heels
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B; 5 → B
+
+**Rationale**
+
+> Threats to airway, breathing, circulation and the brain are urgent. Other needs are planned.
+
+**Why each choice**
+
+> 1. Heavy bleeding threatens circulation.
+> 2. It may be low glucose, which harms the brain quickly.
+> 3. Poor oxygenation is an immediate threat.
+> 4. It should be assessed but is not an emergency now.
+> 5. This is a comfort and prevention task.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-pri-05
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** dropdown
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with heart failure says they cannot lie flat and have a new wet cough.
+
+**Options**
+
+> Sentence: The nurse recognises that fluid may be collecting in the {1}, so the first action is to {2}.
+> Box 1: A. lungs | B. bladder | C. joints
+> Box 2: A. offer a salty snack to help the client feel stronger | B. sit the client upright and check breathing and oxygen level | C. lay the client flat so that the legs can rest
+
+**Key (right answer)**
+
+> Box 1 → A; Box 2 → B
+
+**Rationale**
+
+> Knowing how heart failure works helps the nurse see that this is a breathing priority.
+
+**Why each choice**
+
+> Box 1: Orthopnoea and a wet cough point to fluid in the lungs.
+> Box 2: Sitting up eases breathing and the check shows how serious it is.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-pri-06
+
+- **Category:** Management of Care
+- **Topic:** Establishing Priorities
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse reads a report on a client after surgery. Select the findings that need action now.
+
+**Options**
+
+> The client is resting in bed. [1] The dressing is soaked with fresh blood. [2] The client asked about visiting hours. [3] The client is now confused and very restless. [4] The drinking water was refilled.
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 3
+
+**Rationale**
+
+> New bleeding and new confusion point to a client who is getting worse.
+
+**Why each choice**
+
+> 1. (select) Fresh bleeding needs action.
+> 2. (do not select) A routine question.
+> 3. (select) A sudden change may mean low oxygen or blood loss.
+> 4. (do not select) A routine comfort task.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-consent-interpreter-03
+
+- **Category:** Management of Care
+- **Topic:** Ethical Practice
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Consent, language and a change of mind. Mrs. A. (Adult, Surgical unit, the day before an operation). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Later: With a phone interpreter she says she thought the operation was only a small test.
+> [Nurses' notes] Before the surgeon arrives: Her son says, 'Do not tell her the risks, she will be frightened. I will sign.'
+> [Question] Her son asks the nurse not to tell her the risks. Which response is best?
+
+**Options**
+
+> A. Agree with the son, because close family members usually know best what a relative can cope with
+> B. Explain that she has the right to know and ask her how much she wants to hear
+> C. Let the son sign the form so that surgery is not delayed
+> D. Tell the son that he must leave the hospital now
+
+**Key (right answer)**
+
+> B
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Respect the client's own right to information while listening to the family.
+
+**Why each choice**
+
+> A. Incorrect. A capable adult decides what she hears and signs.
+> B. Correct. This respects her choice and the family's concern.
+> C. Incorrect. He cannot consent for a capable adult.
+> D. Incorrect. This is unnecessary and damages trust.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-eth-01
+
+- **Category:** Management of Care
+- **Topic:** Ethical Practice
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A family asks the nurse not to tell an alert client the diagnosis. The client then asks, 'What is wrong with me?' What is the nurse facing?
+
+**Options**
+
+> A. An ethical dilemma between honesty to the client and the family's wish
+> B. A simple task, because families always decide what is told
+> C. A legal matter that only the security team can handle
+> D. No issue at all, as long as the nurse politely changes the subject each time it comes up
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Raise it with the provider and ethics resources. Find out what the client wants to know.
+
+**Why each choice**
+
+> A. Correct. Two duties appear to conflict, so seek support.
+> B. Incorrect. A capable client has a right to know.
+> C. Incorrect. This is a care and ethics issue.
+> D. Incorrect. Avoiding the question fails the client.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-eth-02
+
+- **Category:** Management of Care
+- **Topic:** Ethical Practice
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which action best shows respect for the nurses' code of ethics?
+
+**Options**
+
+> A. Hiding a mistake that caused no harm
+> B. Admitting a mistake and acting to keep the client safe
+> C. Giving better care to clients who say thank you
+> D. Sharing a client's unusual story at a party while leaving out their name
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Ethical practice includes honesty, fairness, respect and accountability.
+
+**Why each choice**
+
+> A. Incorrect. Near misses and errors must be reported.
+> B. Correct. Honesty and accountability protect clients.
+> C. Incorrect. Care should not depend on gratitude.
+> D. Incorrect. Details can still identify someone.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-eth-03
+
+- **Category:** Management of Care
+- **Topic:** Ethical Practice
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each action, select the ethical principle it best shows.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Autonomy | B. Beneficence | C. Justice
+> Rows:
+> 1. Repositioning a client to keep them comfortable
+> 2. Letting a capable client choose between two treatments
+> 3. Sharing nursing time according to need, not popularity
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → C
+
+**Rationale**
+
+> Naming the principle helps explain an ethical choice.
+
+**Why each choice**
+
+> 1. This actively does good.
+> 2. The client's own choice is respected.
+> 3. Fair distribution is justice.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-moc-consent-01
 
 - **Category:** Management of Care
@@ -98,6 +2253,472 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Correct. When a client cannot consent, the legally authorized substitute decision-maker gives consent for the client.
 > C. Incorrect. Nurses do not consent on behalf of clients.
 > D. Incorrect. The provider explains the procedure and obtains consent, but cannot consent on the client's behalf.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-consent-interpreter-01
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Consent, language and a change of mind. Mrs. A. (Adult, Surgical unit, the day before an operation). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Admission: Mrs. A. speaks little English. Her adult son answers for her. She nods often and smiles. A consent form is on the chart, not yet signed. She looks worried.
+> [History and physical] History: Gallbladder disease. No previous operations. No known allergies. Prefers to speak her first language.
+> [Question] Select the findings that mean consent cannot safely go ahead yet.
+
+**Options**
+
+> Findings: [1] she nods often and smiles ; [2] she has not had an operation before ; [3] she has no known allergies ; [4] her son answers for her ; [5] she speaks little English .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 4, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Consent needs understanding through a language the client can follow.
+
+**Why each choice**
+
+> 1. (select) Relevant. Nodding can hide that she does not understand.
+> 2. (do not select) This is background and does not block consent by itself.
+> 3. (do not select) This matters for safety but not for consent.
+> 4. (select) Relevant. Her own understanding and wishes are not being heard.
+> 5. (select) Relevant. She may not understand the explanation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-consent-interpreter-02
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Consent, language and a change of mind. Mrs. A. (Adult, Surgical unit, the day before an operation). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Admission: Mrs. A. speaks little English. Her adult son answers for her. She nods often and smiles. A consent form is on the chart, not yet signed. She looks worried.
+> [Nurses' notes] Later: With a phone interpreter she says she thought the operation was only a small test.
+> [Question] For each action, select whether it supports informed consent.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Supports it | B. Does not support it
+> Rows:
+> 1. Asking her son to translate the risks
+> 2. Using a trained interpreter for the surgeon's explanation
+> 3. Taking her nod as agreement
+> 4. Giving written information in her language when possible
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Trained interpreters and translated material protect understanding.
+
+**Why each choice**
+
+> 1. Family members may filter information and lose privacy.
+> 2. She can ask and understand in her own language.
+> 3. A nod is not proof of understanding.
+> 4. She can read it again later.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-consent-interpreter-06
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Consent, language and a change of mind. Mrs. A. (Adult, Surgical unit, the day before an operation). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Next morning: She describes the operation, its main risks and her other choices in her own words, and signs. She asks for her son to stay with her.
+> [Question] For each finding the next morning, select whether it shows informed consent.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Shows informed consent | B. Does not show it
+> Rows:
+> 1. The form is signed only because the son asked
+> 2. She signs after having her questions answered
+> 3. She names other choices
+> 4. She describes the operation and main risks in her own words
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Informed consent is understanding plus a free choice.
+
+**Why each choice**
+
+> 1. Consent must be her own and free.
+> 2. This is voluntary and informed.
+> 3. She knows she could choose differently.
+> 4. Teach-back shows understanding.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-con-01
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client signing a surgery consent form says, 'I still do not understand what the surgeon will remove.' What should the nurse do?
+
+**Options**
+
+> A. Explain the whole operation in detail and then witness the signature
+> B. Ask the client to sign now and write their questions down for later
+> C. Stop the signing and ask the surgeon to explain the procedure again
+> D. Reassure the client that the surgeon does this often and it will be fine
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> The provider who does the procedure explains it. The nurse checks understanding, witnesses and speaks up.
+
+**Why each choice**
+
+> A. Incorrect. Giving the surgical explanation is not the nurse's role.
+> B. Incorrect. A signature without understanding is not informed consent.
+> C. Correct. Consent needs understanding, and explaining the procedure is the surgeon's duty.
+> D. Incorrect. Reassurance does not answer the question.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-con-02
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which parts are needed for consent to be informed? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Permission from a friend who prefers the treatment
+> 2. Other choices, including having no treatment
+> 3. An explanation of what will be done and why
+> 4. Agreement given freely, without pressure
+> 5. The main risks and benefits
+> 6. A promise that the treatment will work
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A; 5 → A; 6 → B
+
+**Rationale**
+
+> Informed consent means knowledge, capacity and free choice.
+
+**Why each choice**
+
+> 1. A capable adult decides for themself.
+> 2. A real choice needs alternatives.
+> 3. The person must know the treatment proposed.
+> 4. Pressure makes consent invalid.
+> 5. The person weighs these before deciding.
+> 6. No one can promise an outcome.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-con-03
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> An adult client who is alert and able to understand needs a procedure. A relative asks to sign the form instead. What should the nurse say?
+
+**Options**
+
+> A. The closest relative may sign to spare the client the worry
+> B. The client makes this decision because they are able to understand it
+> C. Either of them may sign as long as both agree with the plan
+> D. The relative should sign the form now and the client can be told about it afterwards
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> A substitute decision-maker is only used when the client cannot decide. Local law sets who that is.
+
+**Why each choice**
+
+> A. Incorrect. Relatives do not decide for a capable adult.
+> B. Correct. A capable adult gives their own consent.
+> C. Incorrect. Only the client can consent here.
+> D. Incorrect. This takes away the client's right to choose.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-con-04
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client speaks little English and needs to consent to a test. What is the best plan?
+
+**Options**
+
+> A. Ask the client's young child to translate the explanation
+> B. Use gestures and ask the client to nod when they agree
+> C. Give the client the English form and let them take it home to think about and sign when ready
+> D. Arrange a trained interpreter and provide written material in the client's language
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Use trained interpreters and translated material so consent is real.
+
+**Why each choice**
+
+> A. Incorrect. Children should not carry medical information or decisions.
+> B. Incorrect. A nod does not show understanding.
+> C. Incorrect. The client may not understand it.
+> D. Correct. This protects understanding and privacy.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-con-05
+
+- **Category:** Management of Care
+- **Topic:** Informed Consent
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each situation, select whether consent can go ahead as it is.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Can go ahead | B. Stop and get help first
+> Rows:
+> 1. A client says they are signing only because a relative insists
+> 2. A client has asked all their questions, had answers and wishes to proceed
+> 3. A client who has just had a sedating medicine is asked to sign
+> 4. An alert client explains the procedure in their own words and agrees
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+
+**Rationale**
+
+> Consent needs capacity, information and free choice.
+
+**Why each choice**
+
+> 1. Consent must be free of pressure.
+> 2. Informed and voluntary.
+> 3. Judgement may be impaired.
+> 4. Understanding and free agreement are shown.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-it-01
+
+- **Category:** Management of Care
+- **Topic:** Information Technology
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A provider's telephone order sounds unclear to the nurse. What should the nurse do?
+
+**Options**
+
+> A. Write down the most likely meaning of the order, give it and check again at the next round
+> B. Read the order back and ask the provider to confirm each part
+> C. Ask another nurse to guess and compare answers
+> D. Wait for the next round and ask then
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Verify before implementing any unclear or unusual order.
+
+**Why each choice**
+
+> A. Incorrect. Guessing can harm.
+> B. Correct. Read-back catches mistakes before they reach the client.
+> C. Incorrect. Only the prescriber can confirm.
+> D. Incorrect. Delay and memory add risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-it-02
+
+- **Category:** Management of Care
+- **Topic:** Information Technology
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> When is the best time to document care?
+
+**Options**
+
+> A. As soon as possible after giving the care
+> B. Before the care, so that it is not forgotten
+> C. At the end of the week when the unit is quiet
+> D. Only when something goes wrong
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Document after the action, completely and in time.
+
+**Why each choice**
+
+> A. Correct. Fresh notes are accurate and useful to others.
+> B. Incorrect. Charting in advance records things that may not happen.
+> C. Incorrect. Details are lost.
+> D. Incorrect. Routine care must also be recorded.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-it-03
+
+- **Category:** Management of Care
+- **Topic:** Information Technology
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse is curious about a well-known person admitted to another unit. Opening that record would be what?
+
+**Options**
+
+> A. Acceptable, because the nurse works in the same hospital
+> B. Acceptable if the nurse does not tell anyone what was read
+> C. A breach, because the nurse has no care reason to read it
+> D. Acceptable if the computer allows the file to open
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Follow facility rules: need to know is the test.
+
+**Why each choice**
+
+> A. Incorrect. Employment does not give open access.
+> B. Incorrect. Reading is already a breach.
+> C. Correct. Access is only for those who need it.
+> D. Incorrect. Technical access is not permission.
 
 **Reviewer verdict:** 
 
@@ -150,6 +2771,712 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-moc-leg-01
+
+- **Category:** Management of Care
+- **Topic:** Legal Rights and Responsibilities
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse is asked to do a procedure they have never been trained to do. What should they do?
+
+**Options**
+
+> A. Try the procedure very carefully after first watching a short video about it on the internet
+> B. Ask a care provider to do it instead
+> C. Record it as done and leave it for the next shift
+> D. Say they are not trained and arrange help from someone who is
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Nurses work within their legal scope and competence, and ask for help.
+
+**Why each choice**
+
+> A. Incorrect. This is not enough to practise safely.
+> B. Incorrect. It may be outside that person's role too.
+> C. Incorrect. False records are illegal.
+> D. Correct. Recognising limits protects the client.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-leg-03
+
+- **Category:** Management of Care
+- **Topic:** Legal Rights and Responsibilities
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which of these is a nurse commonly required by law to report? Select all that apply.
+
+**Options**
+
+> A. Certain communicable diseases
+> B. Suspected abuse or neglect in a care home
+> C. A disagreement between a client and a visitor about food
+> D. Suspected abuse of a child
+> E. A client's choice to stop smoking
+
+**Key (right answer)**
+
+> A, B, D
+
+**Rationale**
+
+> Reporting duties differ by province and territory, so follow local law and policy.
+
+**Why each choice**
+
+> A. Correct. Public health laws require reporting.
+> B. Correct. Vulnerable people are protected by law.
+> C. Incorrect. This is not a reportable condition.
+> D. Correct. Protection laws require reporting.
+> E. Incorrect. This is private health behaviour.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-leg-04
+
+- **Category:** Management of Care
+- **Topic:** Legal Rights and Responsibilities
+- **Type:** dropdown
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A capable client wants to leave hospital against medical advice.
+
+**Options**
+
+> Sentence: The nurse should {1} and then {2}.
+> Box 1: A. lock the unit doors to keep the client inside | B. hide the client's clothes until they agree to stay | C. inform the provider and explain the risks of leaving
+> Box 2: A. record the discussion and follow facility policy | B. delete the admission record | C. tell the client they can never come back
+
+**Key (right answer)**
+
+> Box 1 → C; Box 2 → A
+
+**Rationale**
+
+> A capable client may leave. Inform, document and keep the door to care open.
+
+**Why each choice**
+
+> Box 1: The client needs information. Holding a capable client is unlawful.
+> Box 2: Documentation shows what was explained and decided.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-qi-01
+
+- **Category:** Management of Care
+- **Topic:** Performance Improvement (Quality Improvement)
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Nurses notice that several falls happen at night near the same toilet. What is the best first step?
+
+**Options**
+
+> A. Report the pattern and join a review of what is causing the falls
+> B. Blame the night staff and ask them to try harder
+> C. Tell every client on the unit not to use that toilet at night and make no other change
+> D. Wait for a serious injury before raising it
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Quality improvement looks for system causes and tests changes.
+
+**Why each choice**
+
+> A. Correct. Data and reporting start improvement.
+> B. Incorrect. Blame hides system problems.
+> C. Incorrect. The cause remains unknown.
+> D. Incorrect. Prevention should come before harm.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-qi-03
+
+- **Category:** Management of Care
+- **Topic:** Performance Improvement (Quality Improvement)
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A unit introduces a new skin care routine. How can the team best judge its effect?
+
+**Options**
+
+> A. Ask whether staff like the new cream
+> B. Compare pressure injury records before and after the change
+> C. Count how many tubes of the new cream were used on the unit and compare the cost with before
+> D. Assume it works because it is new
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Evaluate with the outcome the change was meant to improve.
+
+**Why each choice**
+
+> A. Incorrect. Liking it does not show clients benefit.
+> B. Correct. Measured outcomes show whether it helped.
+> C. Incorrect. Use is not the outcome.
+> D. Incorrect. Changes need evidence.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-qi-04
+
+- **Category:** Management of Care
+- **Topic:** Performance Improvement (Quality Improvement)
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A unit wants to improve care. Sort each activity.
+
+**Options**
+
+> Groups: A. Quality improvement | B. Not quality improvement
+> Items:
+> 1. Reading current evidence before changing a unit routine
+> 2. Keeping an old routine because it has always been done
+> 3. Auditing how often hand hygiene is done, then testing a change
+> 4. Blaming one nurse privately for a system problem
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B
+
+**Rationale**
+
+> Improvement uses data, evidence and testing.
+
+**Why each choice**
+
+> 1. Evidence guides improvement.
+> 2. Habit is not improvement.
+> 3. It measures and improves care.
+> 4. This does not improve the system.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-ref-01
+
+- **Category:** Management of Care
+- **Topic:** Referrals
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A caregiver for a person with dementia says, 'I am exhausted and have no break.' Which referral is most helpful?
+
+**Options**
+
+> A. A dietitian
+> B. A wound care nurse
+> C. A hearing clinic
+> D. Respite care
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Listen for the problem, then match it to a community resource.
+
+**Why each choice**
+
+> A. Incorrect. Nothing suggests a nutrition problem.
+> B. Incorrect. No wound is described.
+> C. Incorrect. This does not address the caregiver's need.
+> D. Correct. It gives the caregiver planned time off.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-moc-ref-03
+
+- **Category:** Management of Care
+- **Topic:** Referrals
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse thinks a client would benefit from physiotherapy, but the facility requires an order. What should the nurse do?
+
+**Options**
+
+> A. Book the service and write the order in the provider's name
+> B. Tell the client to find a physiotherapist alone
+> C. Describe the need to the provider and request the order
+> D. Skip the referral because orders take time
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Assess, communicate, get any required order, then follow up.
+
+**Why each choice**
+
+> A. Incorrect. This is outside the nurse's authority.
+> B. Incorrect. This leaves the client without support.
+> C. Correct. The nurse identifies the need and follows the process.
+> D. Incorrect. The need remains.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-fall-confusion-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] New confusion and a pulled line. Mrs. G. (Older adult, Medical unit at night). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Start of night shift: Admitted with a urine infection. She was calm and oriented earlier. Now she does not know where she is, tries to climb out of bed and pulls at the IV line. Her glasses are on the windowsill.
+> [Nurses' notes] Soon after: She says she needs to get to her baby. She has not passed urine for many hours and the lower belly feels full.
+> [History and physical] History: Mild memory trouble, lives with her daughter. Wears glasses and a hearing aid. Had one fall last year.
+> [Question] For each factor, select whether it raises her risk of falling now.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Raises the risk | B. Does not raise it
+> Rows:
+> 1. Sudden confusion
+> 2. Glasses out of reach
+> 3. A full bladder and urgency
+> 4. A daughter who visits
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Find and remove every risk you can.
+
+**Why each choice**
+
+> 1. She may try to get up without help.
+> 2. Poor vision adds to the risk.
+> 3. She may rush to get to the toilet.
+> 4. A familiar person usually helps.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-fall-confusion-04
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] New confusion and a pulled line. Mrs. G. (Older adult, Medical unit at night). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Soon after: She says she needs to get to her baby. She has not passed urine for many hours and the lower belly feels full.
+> [Nurses' notes] Later: After help to the toilet she passed a large amount of urine and settled a little. She still tries to get up.
+> [Question] Which measures help keep her safe without a restraint? Select all that apply.
+
+**Options**
+
+> A. Tie her gown to the bed
+> B. Put her glasses and hearing aid on
+> C. Keep the bed low with brakes locked
+> D. Check her often and offer the toilet regularly
+> E. Turn off the call bell so she is not disturbed
+
+**Key (right answer)**
+
+> B, C, D
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Least restrictive measures and frequent checks are the first choice.
+
+**Why each choice**
+
+> A. Incorrect. This is a restraint and can harm.
+> B. Correct. Seeing and hearing reduce confusion.
+> C. Correct. This reduces harm from a fall.
+> D. Correct. This meets needs before she tries alone.
+> E. Incorrect. She must be able to call for help.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-fall-confusion-06
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] New confusion and a pulled line. Mrs. G. (Older adult, Medical unit at night). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Morning: She sleeps some, then knows where she is. The IV line is intact. No falls.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Morning | Normal | Normal for her | Easy | Normal on room air | Near normal
+> [Question] For each finding in the morning, select whether it shows the plan worked.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Shows it worked | B. Does not show it
+> Rows:
+> 1. No falls overnight
+> 2. She knows where she is
+> 3. The IV line is intact
+> 4. She is still pulling at the line every few minutes
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Judge the plan against safety and the client's thinking.
+
+**Why each choice**
+
+> 1. Safety was kept.
+> 2. The delirium is improving.
+> 3. The line was protected without restraint.
+> 4. This would mean the plan needs change.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-acc-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which items should be ready for a client on seizure precautions? Select all that apply.
+
+**Options**
+
+> A. Soft restraints tied to hold the limbs still
+> B. A padded tongue blade to put between the teeth
+> C. Working suction at the bedside
+> D. Oxygen equipment
+> E. Padded side rails and the bed in a low position
+
+**Key (right answer)**
+
+> C, D, E
+
+**Rationale**
+
+> Protect the airway and prevent injury. Never force anything into the mouth.
+
+**Why each choice**
+
+> A. Incorrect. Holding a person can cause injury.
+> B. Incorrect. Nothing is put in the mouth.
+> C. Correct. It clears secretions from the airway.
+> D. Correct. Breathing may need support.
+> E. Correct. These reduce injury.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-acc-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A new order lists a medicine that the client's record shows as an allergy. What should the nurse do?
+
+**Options**
+
+> A. Give it slowly and watch for a reaction
+> B. Change it to a similar medicine without an order
+> C. Hold the medicine and contact the prescriber to clarify the order
+> D. Remove the allergy from the client's record so that the record and the new order match each other
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Verify orders that could cause harm, and document the discussion.
+
+**Why each choice**
+
+> A. Incorrect. This risks a serious allergic reaction.
+> B. Incorrect. Nurses do not change prescriptions this way.
+> C. Correct. The order must be checked before anything is given.
+> D. Incorrect. The record must not be altered.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-acc-04
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with poor vision is admitted. Which measure best lowers the risk of a fall?
+
+**Options**
+
+> A. Keep the room dark at night so the client sleeps better
+> B. Show the layout, keep items in the same place and put the call bell in reach
+> C. Rearrange the furniture often to keep the client alert
+> D. Raise all side rails and tell the client not to get up
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Adapt the environment to the deficit.
+
+**Why each choice**
+
+> A. Incorrect. Darkness increases the risk.
+> B. Correct. A predictable room and a way to call for help prevent falls.
+> C. Incorrect. Changes cause trips.
+> D. Incorrect. This may lead to climbing and injury.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-acc-05
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each client factor, select whether it raises or lowers the risk of falls.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Raises the risk | B. Lowers the risk
+> Rows:
+> 1. Needing to rush to the toilet at night
+> 2. A clear path with good lighting
+> 3. Well-fitting shoes with grip soles
+> 4. Getting up quickly after a new blood pressure medicine
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A
+
+**Rationale**
+
+> Risk comes from the person, medicines and the environment.
+
+**Why each choice**
+
+> 1. Urgency and darkness together raise risk.
+> 2. The client can see and avoid hazards.
+> 3. Good footwear improves balance.
+> 4. Blood pressure may drop on standing.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-acc-06
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A parent is leaving hospital with a newborn in a car. What advice is correct?
+
+**Options**
+
+> A. Use a rear-facing infant seat in the back and follow its fitting instructions
+> B. Hold the baby in your arms in the front seat
+> C. Place the infant seat facing forward in the front so that you can see the baby while you drive
+> D. Lay the baby flat on the back seat with a blanket
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Car seat rules vary by province. Check the current Transport Canada advice with the family.
+
+**Why each choice**
+
+> A. Correct. This protects the head and neck best.
+> B. Incorrect. Arms cannot hold a baby in a crash.
+> C. Incorrect. Forward-facing is unsafe for a young infant.
+> D. Incorrect. The baby is not secured.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-acc-07
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Accident/Error/Injury Prevention
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse checks a client's room. Select the items that create a risk of injury.
+
+**Options**
+
+> The client is sitting up and reading. [1] The bed has been left in its highest position. [2] Water is spilled on the floor. [3] The call bell is in the client's hand. [4] The client's glasses are on.
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2
+
+**Rationale**
+
+> Fix hazards as soon as you see them.
+
+**Why each choice**
+
+> 1. (select) A fall from a high bed causes more harm.
+> 2. (select) A wet floor causes slips.
+> 3. (do not select) This is safe and helps the client.
+> 4. (do not select) This helps the client see.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-safe-emer-03
 
 - **Category:** Safety and Infection Prevention and Control
@@ -194,6 +3521,208 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-sic-erp-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Emergency Response Plan
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A disaster brings many casualties and beds are needed. Which current client is the best one to recommend for discharge?
+
+**Options**
+
+> A. A stable client awaiting a routine test that can be done as an outpatient
+> B. A client with new chest pain waiting for results
+> C. A client who had surgery an hour ago
+> D. A client with a new and unexplained fever and confusion
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Discharge only stable clients whose care can safely continue at home.
+
+**Why each choice**
+
+> A. Correct. This client is safe to leave.
+> B. Incorrect. This client is unstable.
+> C. Incorrect. Close monitoring is still needed.
+> D. Incorrect. The cause is unknown and may be serious.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-erp-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Emergency Response Plan
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> During a disaster response, what should a nurse who is unsure of their role do?
+
+**Options**
+
+> A. Choose any client who looks unwell and start care straight away without telling anyone else
+> B. Report to the assigned supervisor and follow the emergency plan
+> C. Leave the unit to help at the scene
+> D. Wait in the break room until called
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Know your role in the plan and follow it.
+
+**Why each choice**
+
+> A. Incorrect. Effort gets duplicated and people are missed.
+> B. Correct. A clear chain of command keeps care organised.
+> C. Incorrect. Clients on the unit need care.
+> D. Incorrect. Staff should report for duty.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-erp-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Emergency Response Plan
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which activities help a unit prepare for emergencies? Select all that apply.
+
+**Options**
+
+> A. Keep an up-to-date way to contact staff
+> B. Block a fire door with spare equipment to save space
+> C. Take part in drills and review what went wrong
+> D. Skip drills when the unit is busy every time
+> E. Know where exits, alarms and extinguishers are
+
+**Key (right answer)**
+
+> A, C, E
+
+**Rationale**
+
+> Preparation is planned, practised and reviewed.
+
+**Why each choice**
+
+> A. Correct. Extra help can be called.
+> B. Incorrect. Exits must stay clear.
+> C. Correct. Practice exposes gaps.
+> D. Incorrect. Staff would not be ready.
+> E. Correct. Seconds matter.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-erg-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Ergonomic Principles
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before planning how to move a client from bed to chair, what should the nurse do first?
+
+**Options**
+
+> A. Lift the client quickly to avoid tiring them
+> B. Use the same method as for the last client
+> C. Assess the client's strength, balance and ability to follow directions
+> D. Ask the client to hold firmly around the nurse's neck and pull themself up as the nurse stands
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Assess first, then choose the aid and the number of helpers.
+
+**Why each choice**
+
+> A. Incorrect. This risks injury to both.
+> B. Incorrect. Each client differs.
+> C. Correct. The method depends on what the client can do.
+> D. Incorrect. This can injure the nurse.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-erg-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Ergonomic Principles
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client who sits for long periods has lower back ache. What advice helps?
+
+**Options**
+
+> A. Lean forward with rounded shoulders while sitting
+> B. Sit on the edge of the chair without support
+> C. Stay still until the ache settles
+> D. Support the lower back, keep feet flat and change position often
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Teach positions that reduce strain and regular movement.
+
+**Why each choice**
+
+> A. Incorrect. This increases strain.
+> B. Incorrect. Muscles tire quickly.
+> C. Incorrect. Stillness adds stiffness.
+> D. Correct. Support and movement ease strain.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-safe-haz-03
 
 - **Category:** Safety and Infection Prevention and Control
@@ -227,6 +3756,295 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. Fumes can be toxic or irritating. Hazardous materials are never identified by smell or by touch.
 > C. Incorrect. An unknown liquid could be a corrosive, a flammable or a toxic product and could harm the nurse or the client.
 > D. Incorrect. Some products react dangerously with water or other chemicals, and some must be disposed of as hazardous waste.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-haz-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Handling Hazardous and Infectious Materials
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse has just used a needle for an injection. What should the nurse do with it?
+
+**Options**
+
+> A. Activate the safety device and put it straight into a sharps container
+> B. Recap it carefully with both hands and carry it to the desk where the sharps box is kept
+> C. Leave it on the tray until the round is finished
+> D. Put it in the regular waste bag with the gauze
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Dispose of sharps at the point of use.
+
+**Why each choice**
+
+> A. Correct. This prevents needlestick injuries.
+> B. Incorrect. Recapping is a common cause of injury.
+> C. Incorrect. Others may be hurt.
+> D. Incorrect. Bags can be pierced.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-haz-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Handling Hazardous and Infectious Materials
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is receiving internal radiation therapy. Which rule protects staff and visitors?
+
+**Options**
+
+> A. Allow long visits from anyone to cheer the client up
+> B. Limit time near the client, keep distance and use shielding
+> C. Pick up a dislodged source quickly with two pairs of gloves and put it in the waste bin
+> D. Put the client in a shared room to save private rooms
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Follow the radiation safety plan of the facility.
+
+**Why each choice**
+
+> A. Incorrect. This raises exposure.
+> B. Correct. Time, distance and shielding reduce exposure.
+> C. Incorrect. Sources are handled with long tongs and special containers.
+> D. Incorrect. Others would be exposed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-haz-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Handling Hazardous and Infectious Materials
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each item by the main kind of hazard.
+
+**Options**
+
+> Groups: A. Infectious | B. Flammable | C. Chemical
+> Items:
+> 1. Blood-soaked dressings
+> 2. Used sputum containers
+> 3. An oxygen supply near an open flame
+> 4. A spilled strong disinfectant
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → C
+
+**Rationale**
+
+> Know the hazard, then follow the safety data sheet and policy.
+
+**Why each choice**
+
+> 1. Blood can carry germs.
+> 2. Sputum can carry germs.
+> 3. Oxygen makes fire burn fiercely.
+> 4. It can harm skin and lungs.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-haz-04
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Handling Hazardous and Infectious Materials
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps for a small blood spill on the floor in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Warn others and keep them away
+> 2. Disinfect the area as policy sets, then clean your hands
+> 3. Soak up the spill and discard into the biohazard bag
+> 4. Put on gloves and other protection
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Warn others and keep them away
+> 2. Put on gloves and other protection
+> 3. Soak up the spill and discard into the biohazard bag
+> 4. Disinfect the area as policy sets, then clean your hands
+
+**Rationale**
+
+> Follow the facility spill procedure.
+
+**Why each choice**
+
+> 1. This prevents contact and slips.
+> 2. Protect yourself before touching it.
+> 3. Remove the material.
+> 4. This finishes safely.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-hom-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Home Safety
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with weakness on one side after a stroke is going home. Which change most helps in the bathroom?
+
+**Options**
+
+> A. A small loose rug beside the bath
+> B. A higher shelf for soap and towels
+> C. Grab bars and a non-slip mat where they transfer
+> D. A sturdy lock on the bathroom door that can only be opened by the person inside
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Match the home change to the client's deficit.
+
+**Why each choice**
+
+> A. Incorrect. Loose rugs cause falls.
+> B. Incorrect. Reaching upsets balance.
+> C. Correct. These give support on a wet floor.
+> D. Incorrect. Help may be needed quickly.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-hom-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Home Safety
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which home fire safety advice is correct? Select all that apply.
+
+**Options**
+
+> A. Keep heaters away from curtains and bedding
+> B. Smoke in bed if you are careful
+> C. Plan and practise two ways out
+> D. Test smoke alarms regularly
+> E. Use water on a pan of burning oil
+
+**Key (right answer)**
+
+> A, C, D
+
+**Rationale**
+
+> Prevent fires, have early warning and know how to get out.
+
+**Why each choice**
+
+> A. Correct. This prevents ignition.
+> B. Incorrect. Smoking in bed is a common cause of fire.
+> C. Correct. One route may be blocked.
+> D. Correct. A working alarm gives early warning.
+> E. Incorrect. Water spreads an oil fire.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-hom-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Home Safety
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client will use a power lawn trimmer at home after discharge. What should the nurse encourage?
+
+**Options**
+
+> A. Remove the guard so the tool cuts faster
+> B. Use it in the rain to keep cool
+> C. Clear jams while the tool is running
+> D. Wear eye protection and closed footwear
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Encourage protective equipment with any device that can injure.
+
+**Why each choice**
+
+> A. Incorrect. The guard protects the user.
+> B. Incorrect. Water and electricity are dangerous.
+> C. Incorrect. This causes severe injury.
+> D. Correct. Protective equipment reduces injury.
 
 **Reviewer verdict:** 
 
@@ -437,6 +4255,292 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-sic-inc-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Reporting of Incident/Event/Irregular Occurrence/Variance
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A nurse catches a wrong dose just before it reaches the client. What should the nurse do?
+
+**Options**
+
+> A. Say nothing, since the client was not harmed
+> B. Report it as a near miss so the system can be improved
+> C. Write the pharmacist's name in the client chart as blame
+> D. Fix it quietly and tell only a friend on the unit
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Report errors and near misses honestly.
+
+**Why each choice**
+
+> A. Incorrect. The same error may harm someone later.
+> B. Correct. Near misses show weak points before harm.
+> C. Incorrect. Charts are not for blame.
+> D. Incorrect. This loses the chance to learn.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-inc-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Reporting of Incident/Event/Irregular Occurrence/Variance
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which events usually need an incident report? Select all that apply.
+
+**Options**
+
+> A. A planned dressing change is done on time
+> B. A medicine is given at the wrong time, outside policy
+> C. A client is found on the floor
+> D. A client chooses a different meal
+> E. A visitor slips in the corridor
+
+**Key (right answer)**
+
+> B, C, E
+
+**Rationale**
+
+> Report unexpected events that harm or could harm.
+
+**Why each choice**
+
+> A. Incorrect. Nothing unexpected happened.
+> B. Correct. This is a medication variance.
+> C. Correct. Falls are reportable events.
+> D. Incorrect. This is an ordinary choice.
+> E. Correct. Events involving visitors are reported.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-inc-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Reporting of Incident/Event/Irregular Occurrence/Variance
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After a client's fall, what shows that the response to the event was complete?
+
+**Options**
+
+> A. An incident report was filed and nothing else was done
+> B. The chart says an incident report was completed, with no assessment
+> C. Staff agreed it was the client's own fault
+> D. The client was assessed and monitored, the provider told and the plan changed
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Care for the client first, then report and prevent a repeat.
+
+**Why each choice**
+
+> A. Incorrect. The client also needs assessment and follow-up.
+> B. Incorrect. The chart records facts about care, not the report.
+> C. Incorrect. Blame prevents nothing.
+> D. Correct. This covers the person and prevention.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-equ-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Safe Use of Equipment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse finds a frayed cord on an infusion pump. What should the nurse do?
+
+**Options**
+
+> A. Wrap tape around the cord and keep using it
+> B. Keep using it only for stable clients and mention the cord at the next scheduled equipment check
+> C. Take the pump out of use, label it and send it for repair
+> D. Move it further from the bed so no one touches it
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Remove faulty equipment and report it.
+
+**Why each choice**
+
+> A. Incorrect. A temporary patch is unsafe.
+> B. Incorrect. The hazard is the same for anyone.
+> C. Correct. Damaged electrical equipment can shock or fail.
+> D. Incorrect. It can still fail or cause fire.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-equ-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Safe Use of Equipment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client will use home oxygen. Which teaching is essential?
+
+**Options**
+
+> A. Keep the oxygen away from flames and do not smoke near it
+> B. Change the flow rate whenever you feel tired
+> C. Store the spare cylinder lying loose on its side behind the heater where it is out of the way
+> D. Use petroleum jelly inside the nose
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Teach fire safety and use of the prescribed flow.
+
+**Why each choice**
+
+> A. Correct. Oxygen feeds fire.
+> B. Incorrect. The flow is set by the prescriber.
+> C. Incorrect. Heat and falls are dangerous.
+> D. Incorrect. Oil-based products can burn near oxygen.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-equ-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Safe Use of Equipment
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions support safe use of equipment on a ward? Select all that apply.
+
+**Options**
+
+> A. Use equipment only after learning how it works
+> B. Silence a repeating alarm and leave it off
+> C. Run cables across the walkway
+> D. Lock bed and wheelchair brakes before a transfer
+> E. Check that alarms are on and set for the client
+
+**Key (right answer)**
+
+> A, D, E
+
+**Rationale**
+
+> Check, set, secure and respond.
+
+**Why each choice**
+
+> A. Correct. Untrained use leads to errors.
+> B. Incorrect. The cause must be found.
+> C. Incorrect. This creates a trip hazard.
+> D. Correct. This stops sudden movement.
+> E. Correct. Silenced alarms miss emergencies.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-equ-04
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Safe Use of Equipment
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse checks equipment on the ward. Sort each finding.
+
+**Options**
+
+> Groups: A. Safe to use | B. Remove and report
+> Items:
+> 1. A pump that passed its check and works normally
+> 2. A wheelchair with brakes that hold
+> 3. A bed rail that wobbles loose
+> 4. A plug with a bent or missing pin
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → B
+
+**Rationale**
+
+> Faulty items are removed, labelled and reported.
+
+**Why each choice**
+
+> 1. It is in order.
+> 2. Working brakes are safe.
+> 3. Loose parts can trap or injure.
+> 4. It may not earth the device.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-safe-sec-01
 
 - **Category:** Safety and Infection Prevention and Control
@@ -516,6 +4620,87 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > 4. This client needs stand-by help, so is moved after those who can walk themselves.
 > 5. Clients who must be moved in the bed, on a sheet or on an evacuation device need the most staff and time, so are moved last.
 > 6. The client must be carried or moved in a bed and needs the most staff and equipment, so is moved last.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-sec-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Security Plan
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Someone without a staff badge asks to take a newborn from the mother's room for a test. What should the nurse do first?
+
+**Options**
+
+> A. Let them go if they know the baby's name
+> B. Ask the mother to decide for herself whether the person looks trustworthy enough to take the baby
+> C. Stop the person, keep the baby with the parent and alert security
+> D. Finish other tasks, then check the person's story
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Follow the nursery security plan: check identity bands and staff badges.
+
+**Why each choice**
+
+> A. Incorrect. Names are easy to overhear.
+> B. Incorrect. Staff must verify identity.
+> C. Correct. Only identified staff may move a newborn.
+> D. Incorrect. The baby could be gone.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-sec-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Security Plan
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each situation, select the best first response.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Get help and keep a safe distance | B. Talk calmly and listen
+> Rows:
+> 1. A relative is upset about a long wait but has not threatened anyone
+> 2. A visitor is waving a weapon in the corridor
+> 3. A person is damaging equipment and shouting threats
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A
+
+**Rationale**
+
+> Judge the danger: de-escalate when safe, call for help when not.
+
+**Why each choice**
+
+> 1. Listening may calm the situation.
+> 2. Personal safety and the security team come first.
+> 3. Violence needs trained help.
 
 **Reviewer verdict:** 
 
@@ -691,6 +4876,537 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-cs2-cdiff-isolation-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Diarrhea that spreads. Mr. T. (Older adult, Medical ward, shared room). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Morning: Watery stool several times since last night. Cramping belly pain. He has been taking antibiotics for a chest infection. He shares a room with another client.
+> [History and physical] History: Chest infection, admitted recently. Lives alone. No known allergies.
+> [Question] Select the findings that should make the nurse suspect a spreading gut infection.
+
+**Options**
+
+> Findings: [1] he has no known allergies ; [2] he lives alone ; [3] he has been taking antibiotics ; [4] watery stool several times since last night ; [5] cramping belly pain .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 3, 4, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Diarrhea after antibiotics should raise concern and precautions straight away.
+
+**Why each choice**
+
+> 1. (do not select) This is not related to the diarrhea.
+> 2. (do not select) This affects discharge planning, not the cause of diarrhea.
+> 3. (select) Relevant. Antibiotics can allow this germ to grow.
+> 4. (select) Relevant. Sudden frequent watery stool may be infectious.
+> 5. (select) Relevant. This often goes with the infection.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cdiff-isolation-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Diarrhea that spreads. Mr. T. (Older adult, Medical ward, shared room). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Late morning: A care provider was seen using alcohol hand rub after helping him and then going to the next bed without changing the gown.
+> [Question] For each thing the nurse sees, select whether it breaks infection control.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Breaks precautions | B. Correct
+> Rows:
+> 1. Going to the next bed in the same gown
+> 2. Using only alcohol hand rub after his care
+> 3. Cleaning shared equipment before use on another client
+> 4. Washing hands with soap and water after removing gloves
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Contact precautions plus soap and water hand washing stop spore spread.
+
+**Why each choice**
+
+> 1. The gown carries germs to another client.
+> 2. This germ's spores need washing with soap and water.
+> 3. This stops spread.
+> 4. This is correct.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cdiff-isolation-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Diarrhea that spreads. Mr. T. (Older adult, Medical ward, shared room). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Morning: Watery stool several times since last night. Cramping belly pain. He has been taking antibiotics for a chest infection. He shares a room with another client.
+> [Nurses' notes] Midday: Stool has a strong smell. He feels weak and dizzy when standing. His mouth is dry.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Morning | Slightly fast | A little low for him | Easy | Normal on room air | Low fever
+> [Question] Watery stool keeps coming and he is weak. What should the nurse do first?
+
+**Options**
+
+> A. Carry on with standard care and wait for the stool result before doing anything at all differently
+> B. Give a medicine to stop the diarrhea and carry on
+> C. Start contact precautions, ask for a single room and tell the provider
+> D. Ask the roommate to leave the hospital
+
+**Key (right answer)**
+
+> C
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Protect others early and report.
+
+**Why each choice**
+
+> A. Incorrect. Waiting lets the germ spread.
+> B. Incorrect. Stopping the gut can make this infection worse.
+> C. Correct. Precautions start on suspicion and protect others.
+> D. Incorrect. This is not the right action.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cdiff-isolation-04
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Diarrhea that spreads. Mr. T. (Older adult, Medical ward, shared room). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Late morning: A care provider was seen using alcohol hand rub after helping him and then going to the next bed without changing the gown.
+> [Nurses' notes] Midday: Stool has a strong smell. He feels weak and dizzy when standing. His mouth is dry.
+> [Question] Which measures belong in his care? Select all that apply.
+
+**Options**
+
+> A. Soap and water hand washing after care
+> B. Sharing his commode with the roommate
+> C. Equipment kept for his use only when possible
+> D. A fitted respirator for every visit
+> E. Gown and gloves for every entry that involves contact
+
+**Key (right answer)**
+
+> A, C, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Choose precautions by how the germ spreads.
+
+**Why each choice**
+
+> A. Correct. Washing removes spores.
+> B. Incorrect. This spreads the germ.
+> C. Correct. This avoids carrying germs.
+> D. Incorrect. This germ is spread by contact, not through the air.
+> E. Correct. This is contact precautions.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cdiff-isolation-05
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Diarrhea that spreads. Mr. T. (Older adult, Medical ward, shared room). Question 5 of 6: take-action.
+> [Nurses' notes] Midday: Stool has a strong smell. He feels weak and dizzy when standing. His mouth is dry.
+> [Nurses' notes] Evening: He has been moved to a single room. The test for the germ is positive.
+> [Question] After helping him, put the steps for leaving the room in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Leave the room and close the door
+> 2. Remove gloves
+> 3. Wash hands with soap and water
+> 4. Remove the gown, turning it inward
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Remove gloves
+> 2. Remove the gown, turning it inward
+> 3. Wash hands with soap and water
+> 4. Leave the room and close the door
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Take off the dirty items first, then wash.
+
+**Why each choice**
+
+> 1. The most contaminated item goes first.
+> 2. This keeps the dirty side inside.
+> 3. Spores are removed by washing.
+> 4. This keeps the area contained.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cdiff-isolation-06
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Diarrhea that spreads. Mr. T. (Older adult, Medical ward, shared room). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Two days later: Stools are fewer and formed. He drinks well and stands without dizziness. No new cases on the ward.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Two days later | Normal | Back to his usual | Easy | Normal on room air | Normal
+> [Question] For each finding two days later, select whether it shows improvement.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Shows improvement | B. Does not show improvement
+> Rows:
+> 1. Stools are fewer and formed
+> 2. He stands without dizziness
+> 3. He still has a low appetite for one meal
+> 4. No new cases on the ward
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Improvement is seen in the client and in the absence of spread.
+
+**Why each choice**
+
+> 1. The gut is settling.
+> 2. His fluid balance has improved.
+> 3. This does not show recovery by itself.
+> 4. Spread has been contained.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-asp-02
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each illness by the precautions usually added to standard precautions.
+
+**Options**
+
+> Groups: A. Airborne | B. Droplet | C. Contact
+> Items:
+> 1. Measles
+> 2. Pertussis
+> 3. Clostridioides difficile diarrhea
+> 4. Influenza
+> 5. Scabies
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → C; 4 → B; 5 → C
+
+**Rationale**
+
+> Match the precaution to the way the germ travels. Some illnesses need more than one.
+
+**Why each choice**
+
+> 1. Measles spreads through the air over distance.
+> 2. Whooping cough spreads by droplets.
+> 3. It spreads by touch, and spores survive on surfaces.
+> 4. Influenza spreads mainly by large droplets.
+> 5. Mites spread by skin contact.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-asp-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps in order for preparing to open a sterile pack on a clean table.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Open the nearest flap last, pulling it towards you
+> 2. Clean your hands and check the pack is dry, intact and in date
+> 3. Open the flap furthest from your body first
+> 4. Open each side flap without touching the inside
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Clean your hands and check the pack is dry, intact and in date
+> 2. Open the flap furthest from your body first
+> 3. Open each side flap without touching the inside
+> 4. Open the nearest flap last, pulling it towards you
+
+**Rationale**
+
+> A sterile field is kept dry, in view, above waist level and never crossed with unsterile items.
+
+**Why each choice**
+
+> 1. A damaged or wet pack is not sterile.
+> 2. This avoids reaching over the sterile area.
+> 3. The inside must stay sterile.
+> 4. The arm never crosses the open field.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-asp-04
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse watches a student set up a sterile field. Which actions break asepsis? Select all that apply.
+
+**Options**
+
+> A. The student turns their back on the field to answer a question
+> B. Sterile solution splashes and soaks through the drape
+> C. The student adds gauze by dropping it from its open wrapper without touching the field
+> D. The student reaches across the field with a bare arm
+> E. The student holds gloved hands above waist level
+
+**Key (right answer)**
+
+> A, B, D
+
+**Rationale**
+
+> Out of sight, wet or crossed means contaminated.
+
+**Why each choice**
+
+> A. Correct. A field out of view is no longer considered sterile.
+> B. Correct. Moisture lets germs move through the drape.
+> C. Incorrect. This is correct technique.
+> D. Correct. Germs can fall onto the field.
+> E. Incorrect. This is correct technique.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-asp-05
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has a very low white blood cell count. Which measure helps protect this client from infection?
+
+**Options**
+
+> A. Fresh flowers in the room to lift the client's mood
+> B. Sharing a room to watch the client more closely
+> C. Raw salads and unwashed fruit with every meal
+> D. Careful hand hygiene by everyone and no visitors who are unwell
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Protect immunocompromised clients by limiting contact with sources of infection.
+
+**Why each choice**
+
+> A. Incorrect. Flowers and water can carry germs.
+> B. Incorrect. A roommate adds infection risk.
+> C. Incorrect. Raw food may carry germs.
+> D. Correct. This lowers exposure to germs.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-asp-07
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** dropdown
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is found to have a reportable communicable disease.
+
+**Options**
+
+> Sentence: The nurse should {1} and continue {2}.
+> Box 1: A. tell the client's neighbours so that they can protect themselves | B. follow facility policy to notify the infection control and public health staff | C. wait until discharge before mentioning the diagnosis to anyone
+> Box 2: A. the precautions that match how the disease spreads | B. normal care with no extra protection | C. care only when the client asks for it
+
+**Key (right answer)**
+
+> Box 1 → B; Box 2 → A
+
+**Rationale**
+
+> Reporting protects the public, and precautions protect people now.
+
+**Why each choice**
+
+> Box 1: Reporting follows law and facility policy.
+> Box 2: Precautions continue while the report is made.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-asp-08
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Standard Precautions/Transmission-Based Precautions/Surgical Asepsis
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the usual order for removing protective equipment after contact care.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Leave the room with clean hands
+> 2. Remove gloves
+> 3. Clean your hands
+> 4. Remove the gown, turning it inside out
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Remove gloves
+> 2. Remove the gown, turning it inside out
+> 3. Clean your hands
+> 4. Leave the room with clean hands
+
+**Rationale**
+
+> Remove the dirtiest items first without touching your face, and follow facility policy.
+
+**Why each choice**
+
+> 1. Gloves are usually the most contaminated item.
+> 2. This keeps the dirty side in.
+> 3. Hands may have been contaminated during removal.
+> 4. This protects the next area.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-safe-restr-01
 
 - **Category:** Safety and Infection Prevention and Control
@@ -721,6 +5437,130 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 > Box 1: A restraint limits freedom and can injure the client, so less restrictive measures are always tried first. A sedative is not used to manage behaviour for the convenience of staff, and a restraint is not the first step.
 > Box 2: A restraint needs a clinical reason, a plan, the authorisation required by law and policy, and regular reassessment, so that it is removed as soon as it is no longer needed. Convenience is never a reason, and it is reviewed regularly.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-fall-confusion-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Use of Restraints/Safety Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] New confusion and a pulled line. Mrs. G. (Older adult, Medical unit at night). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Start of night shift: Admitted with a urine infection. She was calm and oriented earlier. Now she does not know where she is, tries to climb out of bed and pulls at the IV line. Her glasses are on the windowsill.
+> [Nurses' notes] Soon after: She says she needs to get to her baby. She has not passed urine for many hours and the lower belly feels full.
+> [Question] She keeps trying to get out of bed. What should the nurse do first?
+
+**Options**
+
+> A. Apply soft wrist restraints straight away so that she cannot pull the line or climb out of the bed
+> B. Leave her and go to get the next shift's opinion
+> C. Raise all side rails and close the door
+> D. Stay with her, check for pain and a full bladder and help her to the toilet
+
+**Key (right answer)**
+
+> D
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Look for the cause and try the least restrictive measure first.
+
+**Why each choice**
+
+> A. Incorrect. Restraints are a last resort and need an order.
+> B. Incorrect. She could fall while alone.
+> C. Incorrect. She may climb over them and fall further.
+> D. Correct. Meeting a basic need may settle the behaviour.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-res-01
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Use of Restraints/Safety Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A confused client keeps trying to stand without help. Which should the nurse try before considering a restraint?
+
+**Options**
+
+> A. A vest restraint as soon as the client moves
+> B. Frequent checks, help to the toilet and a low bed with an alarm
+> C. A sedative given without an order
+> D. Closing the door so the noise does not disturb others
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Use the least restrictive safe option.
+
+**Why each choice**
+
+> A. Incorrect. Restraints are a last resort.
+> B. Correct. Less restrictive measures come first.
+> C. Incorrect. This is a chemical restraint and needs authority.
+> D. Incorrect. The client could fall unseen.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-sic-res-03
+
+- **Category:** Safety and Infection Prevention and Control
+- **Topic:** Use of Restraints/Safety Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which finding in a restrained limb should the nurse act on at once?
+
+**Options**
+
+> A. Warm skin with a normal colour
+> B. The client asking what time it is
+> C. Fingers that move freely when asked
+> D. Cold, pale or numb fingers
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Loosen the restraint and assess when circulation is poor.
+
+**Why each choice**
+
+> A. Incorrect. This is expected.
+> B. Incorrect. This is not a circulation problem.
+> C. Incorrect. This is reassuring.
+> D. Correct. Circulation is being cut off.
 
 **Reviewer verdict:** 
 
@@ -766,6 +5606,207 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > 3. Glyburide is a long-acting sulfonylurea that has a high risk of prolonged hypoglycemia in older adults. Safer choices are available.
 > 4. Acetaminophen is a first-choice drug for mild to moderate pain in older adults when the daily limit is respected, and it is not on the list.
 > 5. Replacement of a hormone that the body lacks is appropriate, as long as the dose is checked with blood tests.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-age-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Aging Process
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which change is expected with normal ageing?
+
+**Options**
+
+> A. Sudden confusion over one day
+> B. Losing control of the bladder for good
+> C. Fainting when standing
+> D. Needing more light to read
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Separate slow expected changes from sudden or disabling ones.
+
+**Why each choice**
+
+> A. Incorrect. This is never normal and needs urgent checks.
+> B. Incorrect. This is a problem to assess, not an expected change.
+> C. Incorrect. This needs investigation.
+> D. Correct. Eyes change with age.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-age-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Aging Process
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Parents ask about safe sleep for their young baby. What should the nurse advise?
+
+**Options**
+
+> A. Lay the baby on their stomach with a pillow
+> B. Let the baby sleep beside a parent on a soft sofa so that any change is noticed at once
+> C. Put the baby on their back on a firm flat surface with no soft items
+> D. Cover the baby's head to keep warm
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Follow current Canadian safe sleep advice.
+
+**Why each choice**
+
+> A. Incorrect. This raises the risk.
+> B. Incorrect. Sofas can trap a baby.
+> C. Correct. This lowers the risk of sudden infant death.
+> D. Incorrect. This can block breathing.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-age-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Aging Process
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> An older client says, 'I am useless now that I cannot garden.' What is the best response?
+
+**Options**
+
+> A. Ask what gardening meant to them and explore other ways to enjoy it
+> B. Say that everyone slows down eventually
+> C. Change the subject to lunch
+> D. Tell them to stop thinking about the past and find something completely different to do
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Listen, then adapt activities to keep meaning.
+
+**Why each choice**
+
+> A. Correct. This respects the loss and supports purpose.
+> B. Incorrect. This dismisses their feelings.
+> C. Incorrect. Avoidance ignores distress.
+> D. Incorrect. This shuts the conversation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-age-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Aging Process
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each health topic, select the group it fits best.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Children and adolescents | B. Adults
+> Rows:
+> 1. Using a car seat or booster correctly
+> 2. Managing work stress and long sitting
+> 3. Safe use of screens alongside homework and sleep
+> 4. Planning care for ageing parents while working
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B
+
+**Rationale**
+
+> Teach what matches the stage of life.
+
+**Why each choice**
+
+> 1. This is a child safety topic.
+> 2. This is a common adult concern.
+> 3. This concerns growing children.
+> 4. This is an adult role.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-age-05
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Aging Process
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse hears from the family of an older client. Select the changes that are not part of normal ageing.
+
+**Options**
+
+> The client now wears reading glasses. [1] Yesterday the client suddenly did not know where they were. [2] The client takes longer to recall a name. [3] The client has fallen twice this week. [4] The client prefers an earlier bedtime.
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 3
+
+**Rationale**
+
+> Sudden or repeated problems need a cause to be found.
+
+**Why each choice**
+
+> 1. (select) Sudden confusion is never expected.
+> 2. (do not select) Mild slowing can be normal.
+> 3. (select) Repeated falls need assessment.
+> 4. (do not select) Sleep patterns often shift.
 
 **Reviewer verdict:** 
 
@@ -875,6 +5916,813 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-cs2-postpartum-bleeding-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Heavy bleeding after birth. Ms. K. (Maternity, Birth unit, soon after delivery). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Soon after birth: Gave birth to a large baby after a long labour. The pad is soaked. The uterus feels soft and high. She says she feels a bit faint.
+> [History and physical] History: Several previous births. No known allergies. Labour lasted a long time.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Soon after birth | Fast | Near her usual | Slightly fast | Normal on room air | Normal
+> [Question] Select the findings that suggest a dangerous amount of bleeding.
+
+**Options**
+
+> Findings: [1] she feels faint ; [2] the pad is soaked soon after birth ; [3] the uterus feels soft and high ; [4] she has no known allergies ; [5] she has given birth several times before .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2, 3
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> A soft uterus with heavy bleeding needs action at once.
+
+**Why each choice**
+
+> 1. (select) Relevant. This may mean falling blood volume.
+> 2. (select) Relevant. Heavy bleeding is a warning sign.
+> 3. (select) Relevant. A soft uterus cannot clamp the vessels.
+> 4. (do not select) This does not show bleeding.
+> 5. (do not select) This is a risk factor but not itself a sign of current bleeding.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-postpartum-bleeding-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Heavy bleeding after birth. Ms. K. (Maternity, Birth unit, soon after delivery). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Soon after birth: Gave birth to a large baby after a long labour. The pad is soaked. The uterus feels soft and high. She says she feels a bit faint.
+> [Nurses' notes] A few minutes later: The uterus firms with massage and then softens again. The bladder feels full above the pubic bone.
+> [History and physical] History: Several previous births. No known allergies. Labour lasted a long time.
+> [Question] For each finding, select what it most likely contributes to.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Soft uterus that will not contract | B. Injury to the birth canal
+> Rows:
+> 1. A full bladder
+> 2. Steady bright bleeding when the uterus is firm
+> 3. The uterus softens again after massage
+> 4. A large baby and a long labour
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Find the cause: tone first, then trauma and other causes.
+
+**Why each choice**
+
+> 1. A full bladder pushes the uterus up and stops it contracting.
+> 2. A firm uterus with bleeding points to a tear.
+> 3. The muscle is not staying contracted.
+> 4. These tire and overstretch the uterus.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-postpartum-bleeding-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Heavy bleeding after birth. Ms. K. (Maternity, Birth unit, soon after delivery). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Soon after birth: Gave birth to a large baby after a long labour. The pad is soaked. The uterus feels soft and high. She says she feels a bit faint.
+> [Nurses' notes] A few minutes later: The uterus firms with massage and then softens again. The bladder feels full above the pubic bone.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Soon after birth | Fast | Near her usual | Slightly fast | Normal on room air | Normal
+> [Question] The pad is soaked and the uterus is soft. What should the nurse do first?
+
+**Options**
+
+> A. Finish the baby's first bath
+> B. Give her a warm drink and a blanket and recheck the pad later
+> C. Massage the uterus firmly and call for help
+> D. Let her walk to the toilet on her own
+
+**Key (right answer)**
+
+> C
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Massage the uterus and get help straight away.
+
+**Why each choice**
+
+> A. Incorrect. Her bleeding cannot wait.
+> B. Incorrect. Delay risks shock.
+> C. Correct. This helps the uterus contract while help arrives.
+> D. Incorrect. She may faint and bleed more.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-postpartum-bleeding-05
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Heavy bleeding after birth. Ms. K. (Maternity, Birth unit, soon after delivery). Question 5 of 6: take-action.
+> [Nurses' notes] Soon after: She looks pale and sweaty.
+> [Orders and medications] Urgent orders: IV fluids, a medicine to contract the uterus and repeat blood tests.
+> [Question] Put these actions in a sensible order for this emergency.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Call for help and massage the uterus
+> 2. Record times, amounts and her response
+> 3. Start the ordered IV fluids and medicine
+> 4. Check breathing and circulation and give oxygen if needed
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Call for help and massage the uterus
+> 2. Check breathing and circulation and give oxygen if needed
+> 3. Start the ordered IV fluids and medicine
+> 4. Record times, amounts and her response
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Help, support, treat, record. Check facility policy and the orders.
+
+**Why each choice**
+
+> 1. Help and uterine tone come first.
+> 2. Support her while help arrives.
+> 3. Treatment follows the order.
+> 4. The record guides further care.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-postpartum-bleeding-06
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Heavy bleeding after birth. Ms. K. (Maternity, Birth unit, soon after delivery). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Later: The uterus stays firm at the level of the navel. Bleeding is light. She is warm and alert and holds the baby.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> After treatment | Normal | Back to her usual | Easy | Normal on room air | Normal
+> [Question] For each finding later, select whether it shows she is stable.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Stable | B. Not stable
+> Rows:
+> 1. A racing pulse and clammy skin would return
+> 2. Bleeding is light
+> 3. The uterus stays firm at the level of the navel
+> 4. Warm skin and alert
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Keep checking tone, bleeding and vital signs.
+
+**Why each choice**
+
+> 1. This would show ongoing loss.
+> 2. Loss has slowed.
+> 3. Good tone controls bleeding.
+> 4. Blood flow is adequate.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client soaks a perineal pad very quickly an hour after giving birth. What should the nurse do first?
+
+**Options**
+
+> A. Offer a warm drink and check again later
+> B. Feel the uterus and massage it if it is soft
+> C. Encourage the client to walk to the toilet alone
+> D. Record the number of pads at the end of the shift
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Check tone first, call for help and watch for signs of shock.
+
+**Why each choice**
+
+> A. Incorrect. Heavy bleeding cannot wait.
+> B. Correct. A soft uterus is a common cause of heavy bleeding and massage helps it contract.
+> C. Incorrect. They may faint and bleeding is not controlled.
+> D. Incorrect. Action is needed now.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which signs should a new parent report urgently after going home? Select all that apply.
+
+**Options**
+
+> A. A severe headache with changes in vision
+> B. A painful, warm, swollen calf
+> C. Feeling tired after a night of feeding
+> D. Thoughts of harming themself or the baby
+> E. Fever with foul-smelling discharge
+> F. Mild cramping while breastfeeding
+
+**Key (right answer)**
+
+> A, B, D, E
+
+**Rationale**
+
+> Teach warning signs before discharge and how to get help.
+
+**Why each choice**
+
+> A. Correct. This may signal raised blood pressure.
+> B. Correct. This may be a clot.
+> C. Incorrect. This is expected, though support helps.
+> D. Correct. This is an emergency needing immediate help.
+> E. Correct. These suggest infection.
+> F. Incorrect. This is common as the uterus shrinks.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse listens to the fetal heart at a prenatal visit. What should the nurse do to be sure it is not the parent's heartbeat?
+
+**Options**
+
+> A. Press harder with the device until the sound is louder
+> B. Ask the parent to hold their breath for a long time
+> C. Record the first sound heard without any check
+> D. Check the parent's pulse at the same time and compare
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Compare with the parent's pulse and follow facility practice.
+
+**Why each choice**
+
+> A. Incorrect. This is uncomfortable and does not identify it.
+> B. Incorrect. This does not separate the two.
+> C. Incorrect. This can miss a problem.
+> D. Correct. Matching rates suggest the wrong heartbeat is being heard.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A parent asks how to care for the baby's umbilical cord stump. What should the nurse teach?
+
+**Options**
+
+> A. Keep it clean and dry and report redness, smell or discharge
+> B. Pull it off gently when it starts to loosen
+> C. Cover it tightly with a plastic dressing so that it stays moist until it falls off
+> D. Put powder on it after every bath
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Follow current facility advice for cord care.
+
+**Why each choice**
+
+> A. Correct. Dryness helps it separate and these signs suggest infection.
+> B. Incorrect. It should fall off on its own.
+> C. Incorrect. Moisture invites infection.
+> D. Incorrect. Powder can trap germs and be inhaled.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-05
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A breastfeeding parent has sore nipples. Which advice helps most?
+
+**Options**
+
+> A. Stop breastfeeding until the soreness is gone
+> B. Scrub the nipples with soap before each feed
+> C. Watch a feed and help the baby take a deep latch
+> D. Feed for a very short time on one side only
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Assess the latch and position before giving other advice.
+
+**Why each choice**
+
+> A. Incorrect. This lowers milk supply.
+> B. Incorrect. Soap dries the skin.
+> C. Correct. A shallow latch is the usual cause.
+> D. Incorrect. This does not fix the latch.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-06
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A new parent says, 'I feel nothing for my baby and cry all day.' What is the nurse's best response?
+
+**Options**
+
+> A. Ask more about their mood and safety and arrange prompt follow-up
+> B. Say all parents feel this and it will pass
+> C. Suggest they smile more so the baby bonds
+> D. Take the baby away to the nursery for the rest of the stay so the parent can sleep properly
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Screen for postpartum depression and act on any risk.
+
+**Why each choice**
+
+> A. Correct. This may be more than passing sadness.
+> B. Incorrect. This dismisses a possible depression.
+> C. Incorrect. This adds guilt.
+> D. Incorrect. This harms bonding and ignores the cause.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-07
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each finding in labour.
+
+**Options**
+
+> Groups: A. Expected | B. Needs prompt action
+> Items:
+> 1. The umbilical cord seen at the vaginal opening
+> 2. Clear fluid when the waters break
+> 3. Heavy bright red bleeding
+> 4. Contractions that grow stronger and closer
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+
+**Rationale**
+
+> Act at once for cord, bleeding or a worrying fetal heart pattern.
+
+**Why each choice**
+
+> 1. A prolapsed cord cuts off the baby's oxygen.
+> 2. Clear fluid is usual, though the heart rate is checked.
+> 3. This may mean a placenta problem.
+> 4. This shows labour progressing.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-08
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which best shows that parents are ready to care for their newborn at home?
+
+**Options**
+
+> A. They say they have seen videos about babies
+> B. A grandparent says they will do everything
+> C. They feed, change and settle the baby safely while the nurse watches
+> D. They signed the discharge form
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Evaluate by watching and asking them to explain warning signs.
+
+**Why each choice**
+
+> A. Incorrect. Seeing is not doing.
+> B. Incorrect. The parents still need the skills.
+> C. Correct. Demonstrated skill shows readiness.
+> D. Incorrect. A signature does not show ability.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-mat-09
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Ante-/Intra-/Postpartum and Newborn Care
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each finding after birth, select whether it is expected or needs prompt care.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Expected | B. Needs prompt care
+> Rows:
+> 1. Cramping that increases during breastfeeding
+> 2. A hot, red, painful area on one breast with fever
+> 3. Heavy bleeding with large clots
+> 4. Sweating more than usual at night
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A
+
+**Rationale**
+
+> Know normal recovery so that warning signs stand out.
+
+**Why each choice**
+
+> 1. Feeding helps the uterus contract.
+> 2. This suggests infection.
+> 3. This may be a haemorrhage.
+> 4. The body is shedding extra fluid.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-dev-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Developmental Stages and Transitions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A toddler is afraid of having their temperature taken. Which approach fits their stage?
+
+**Options**
+
+> A. Explain in detail how body heat is made and measured before going anywhere near them
+> B. Hold them down quickly without a word
+> C. Tell them big children never cry
+> D. Let them touch the thermometer and keep the parent close
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Match words and methods to development.
+
+**Why each choice**
+
+> A. Incorrect. This is too abstract.
+> B. Incorrect. This increases fear.
+> C. Incorrect. Shame does not help.
+> D. Correct. Familiarity and a trusted person lower fear.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-dev-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Developmental Stages and Transitions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> An older child is jealous after a new baby comes home. What advice should the nurse give the parents?
+
+**Options**
+
+> A. Ignore the older child until the jealousy stops
+> B. Give the older child some one-to-one time and small helping jobs
+> C. Punish the child for asking for attention
+> D. Keep the child away from the baby all the time
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Expect some regression and support the child.
+
+**Why each choice**
+
+> A. Incorrect. Ignoring increases distress.
+> B. Correct. This keeps them feeling included.
+> C. Incorrect. The behaviour is a sign of worry.
+> D. Incorrect. This blocks bonding.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-dev-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Developmental Stages and Transitions
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has had a limb amputated. Which responses support adjustment to the new body image? Select all that apply.
+
+**Options**
+
+> A. Listen to feelings of loss
+> B. Say they should be grateful to be alive
+> C. Cover the limb and never mention it
+> D. Let the client look and ask questions when ready
+> E. Offer a peer support group
+
+**Key (right answer)**
+
+> A, D, E
+
+**Rationale**
+
+> Accept feelings and support each step.
+
+**Why each choice**
+
+> A. Correct. Grief is a normal reaction.
+> B. Incorrect. This dismisses the loss.
+> C. Incorrect. Avoidance delays adjustment.
+> D. Correct. Their pace matters.
+> E. Correct. Others who have been through it help.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-dev-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Developmental Stages and Transitions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A parent says their child has stopped using words they used to say. What should the nurse do?
+
+**Options**
+
+> A. Report it for further assessment
+> B. Reassure them that children often go backwards for good
+> C. Advise waiting until the child starts school
+> D. Suggest talking louder to the child
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> A loss of skills, at any age, needs assessment.
+
+**Why each choice**
+
+> A. Correct. Loss of skills is never expected.
+> B. Incorrect. Lasting loss needs review.
+> C. Incorrect. Early help matters.
+> D. Incorrect. This does not address the cause.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-dev-05
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Developmental Stages and Transitions
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each approach by the child it suits best.
+
+**Options**
+
+> Groups: A. Toddler | B. School-age child | C. Adolescent
+> Items:
+> 1. Ask to speak with them alone about private concerns
+> 2. Offer a simple choice between two cups
+> 3. Explain with a picture how the lungs work
+
+**Key (right answer)**
+
+> 1 → C; 2 → A; 3 → B
+
+**Rationale**
+
+> Fit the approach to the stage of development.
+
+**Why each choice**
+
+> 1. Privacy and independence matter to teens.
+> 2. Toddlers want control through small choices.
+> 3. School-age children like facts and pictures.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-hp-prev-02
 
 - **Category:** Health Promotion and Maintenance
@@ -908,6 +6756,213 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. Catch-up schedules follow minimum ages and minimum intervals between doses, and are planned from what the child has already had.
 > C. Incorrect. A child of this age still needs the vaccines of the schedule that have not been given.
 > D. Correct. Written records with dates and the names of the vaccines are generally accepted. A catch-up plan is made from the record and is based on the provincial or territorial schedule.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-prv-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Promotion/Disease Prevention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before teaching a client about diet, what should the nurse assess first?
+
+**Options**
+
+> A. How many leaflets the unit has
+> B. What the nurse had for lunch
+> C. Whether the client is ready and able to learn right now
+> D. Whether every member of the family agrees with what is going to be taught about food
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Assess readiness, preferred way of learning and barriers.
+
+**Why each choice**
+
+> A. Incorrect. This does not show readiness.
+> B. Incorrect. Irrelevant.
+> C. Correct. Pain, fear or fatigue block learning.
+> D. Incorrect. The client's own readiness comes first.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-prv-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Promotion/Disease Prevention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with hearing loss is to receive teaching. What is the best approach?
+
+**Options**
+
+> A. Shout into one ear from behind
+> B. Face the client, reduce noise and use written or visual aids
+> C. Teach a relative instead and skip the client, since the relative can pass it on later at home
+> D. Speak very fast to finish sooner
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Remove communication barriers before teaching.
+
+**Why each choice**
+
+> A. Incorrect. Shouting distorts speech.
+> B. Correct. This lets them lip-read and review.
+> C. Incorrect. The client has the right to learn.
+> D. Incorrect. This makes it harder to follow.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-prv-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Promotion/Disease Prevention
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps for planning a community health class in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Plan content and materials that suit the group
+> 2. Find out what the community needs
+> 3. Set clear goals for the class
+> 4. Run the class and check what people learned
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Find out what the community needs
+> 2. Set clear goals for the class
+> 3. Plan content and materials that suit the group
+> 4. Run the class and check what people learned
+
+**Rationale**
+
+> Assess, plan, carry out, evaluate.
+
+**Why each choice**
+
+> 1. Teaching should answer a real need.
+> 2. Goals guide content.
+> 3. This follows the goals.
+> 4. Evaluation improves the next class.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-prv-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Promotion/Disease Prevention
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions help prevent disease? Select all that apply.
+
+**Options**
+
+> A. Wash hands before eating
+> B. Keep physically active
+> C. Share personal razors with family
+> D. Stop smoking
+> E. Skip all check-ups while feeling well
+
+**Key (right answer)**
+
+> A, B, D
+
+**Rationale**
+
+> Teach simple habits that lower risk.
+
+**Why each choice**
+
+> A. Correct. This stops many infections.
+> B. Correct. Activity protects the heart and mood.
+> C. Incorrect. This can spread blood infections.
+> D. Correct. It lowers the risk of heart and lung disease.
+> E. Incorrect. Some problems are silent.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-prv-05
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Promotion/Disease Prevention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How can the nurse best check that a client understood advice on stopping smoking?
+
+**Options**
+
+> A. Ask 'Do you understand?' and accept a nod
+> B. Count the leaflets given
+> C. Assume that they understood everything because they listened quietly and did not interrupt
+> D. Ask the client to explain their own plan and triggers
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Evaluate with teach-back and follow-up.
+
+**Why each choice**
+
+> A. Incorrect. A nod proves little.
+> B. Incorrect. Handing out leaflets is not learning.
+> C. Incorrect. Silence may mean confusion.
+> D. Correct. Teach-back shows understanding.
 
 **Reviewer verdict:** 
 
@@ -955,6 +7010,168 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-hp-scr-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Screening
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which question helps the nurse get an accurate health history?
+
+**Options**
+
+> A. 'You do not smoke, do you?'
+> B. 'You feel fine today, right?'
+> C. 'Why would you let your health get into a state like this?'
+> D. 'Can you tell me what has been bothering you?'
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Start open, then ask focused questions in private.
+
+**Why each choice**
+
+> A. Incorrect. A leading question invites a 'no'.
+> B. Incorrect. This discourages reporting problems.
+> C. Incorrect. Blame stops people talking.
+> D. Correct. An open question lets the client describe it in their words.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-scr-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Screening
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which items belong in a risk assessment during a health history? Select all that apply.
+
+**Options**
+
+> A. The colour of the client's house
+> B. Tobacco and alcohol use
+> C. Illnesses that run in the family
+> D. The client's work and exposures
+> E. The client's favourite television show
+
+**Key (right answer)**
+
+> B, C, D
+
+**Rationale**
+
+> Risk comes from family, habits and environment.
+
+**Why each choice**
+
+> A. Incorrect. This is irrelevant.
+> B. Correct. Lifestyle affects risk.
+> C. Correct. Family history raises some risks.
+> D. Correct. Some jobs carry hazards.
+> E. Incorrect. This is not a health risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-scr-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Screening
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A screening result is outside the expected range. What should the nurse tell the client?
+
+**Options**
+
+> A. It means that they definitely have the disease and should begin treatment for it today
+> B. It needs further testing and does not by itself prove a disease
+> C. It can be ignored if they feel well
+> D. Repeating it next year is always enough
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Explain clearly and arrange follow-up.
+
+**Why each choice**
+
+> A. Incorrect. Screening tests can be wrong.
+> B. Correct. Screening finds who needs a closer look.
+> C. Incorrect. Many conditions have no early signs.
+> D. Incorrect. Follow-up depends on the finding.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-scr-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Health Screening
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has high blood pressure and diabetes. Why is kidney screening important?
+
+**Options**
+
+> A. Diabetes slowly stops the body from making any urine, so the kidneys must be checked
+> B. Blood pressure has no effect on the kidneys
+> C. Both conditions can damage the small blood vessels of the kidneys
+> D. Screening is needed only after pain starts
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Link the condition to the organs it can harm.
+
+**Why each choice**
+
+> A. Incorrect. This is not the usual effect.
+> B. Incorrect. It is a major cause of kidney disease.
+> C. Correct. Early damage is often silent.
+> D. Incorrect. Kidney damage is often painless.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-hp-risk-02
 
 - **Category:** Health Promotion and Maintenance
@@ -988,6 +7205,128 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. The Canadian guidance says that no amount of alcohol is risk-free, and that the risk rises with the number of drinks.
 > C. Incorrect. A limit of this kind belongs to earlier guidelines. The 2023 Canadian guidance describes 1 to 2 drinks a week as low risk.
 > D. Incorrect. This level of drinking is not described as very high risk, and there is no sign of dependence in this history.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-hrb-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** High-Risk Behaviors
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which client statement shows a high-risk behaviour that needs teaching?
+
+**Options**
+
+> A. 'I drive home after drinking because it is only a short way.'
+> B. 'I always put on sunscreen and a wide hat before I go out for long walks.'
+> C. 'I wear a helmet when I cycle.'
+> D. 'I stretch before I exercise.'
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Identify the risk without judging, then offer help.
+
+**Why each choice**
+
+> A. Correct. Drinking and driving risks lives.
+> B. Incorrect. This lowers risk.
+> C. Incorrect. This is protective.
+> D. Incorrect. This is a healthy habit.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-hrb-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** High-Risk Behaviors
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client says, 'I know vaping is bad, but I am not ready to stop.' What is the best response?
+
+**Options**
+
+> A. Tell them they will be sorry one day
+> B. Ask what they like about it and what worries them
+> C. Say there is nothing to discuss until they are ready
+> D. Insist they stop today or leave the clinic
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Meet the client where they are and keep the door open.
+
+**Why each choice**
+
+> A. Incorrect. Fear and blame shut the talk down.
+> B. Correct. This explores their own reasons for change.
+> C. Incorrect. The nurse can still help them think.
+> D. Incorrect. Force does not build change.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-hrb-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** High-Risk Behaviors
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which advice lowers the risk of harm from sun exposure? Select all that apply.
+
+**Options**
+
+> A. Seek shade when the sun is strongest
+> B. Check the skin for new or changing marks
+> C. Skip protection on cloudy days
+> D. Wear covering clothes and a wide hat
+> E. Use a tanning bed to build a safe base
+
+**Key (right answer)**
+
+> A, B, D
+
+**Rationale**
+
+> Protect skin and report changing marks.
+
+**Why each choice**
+
+> A. Correct. Less direct light means less damage.
+> B. Correct. Early changes can be treated.
+> C. Incorrect. Rays pass through cloud.
+> D. Correct. Physical barriers protect skin.
+> E. Incorrect. Tanning beds damage skin.
 
 **Reviewer verdict:** 
 
@@ -1069,6 +7408,453 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. Cutting down does not remove the risk, and she is still at risk of clots and of cardiovascular disease.
 > C. Incorrect. Several safe and effective methods are available, and she should be offered options.
 > D. Correct. This protects the client and respects her wish for contraception. A copper IUD, a levonorgestrel intrauterine system or progestin-only methods do not carry the same risk, and the nurse supports smoking cessation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-lif-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Lifestyle Choices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How should the nurse begin a conversation about sexual health?
+
+**Options**
+
+> A. Ask in the waiting room so it is quick
+> B. Ask in private, in neutral words, and say these questions are routine
+> C. Guess the client's partner and habits from how they look, then ask only about what seems to fit
+> D. Avoid the topic unless the client looks young
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Privacy and neutral language open the talk.
+
+**Why each choice**
+
+> A. Incorrect. This breaks privacy.
+> B. Correct. This helps the client feel safe.
+> C. Incorrect. Assumptions block honesty.
+> D. Incorrect. Sexual health matters at any age.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-lif-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Lifestyle Choices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which client is most at risk of social isolation and needs follow-up?
+
+**Options**
+
+> A. An older widow who lives alone, cannot drive and has stopped going out
+> B. A student who studies alone on some evenings
+> C. A parent with a busy family and regular friends
+> D. A retired adult who volunteers each week
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Look for loss of contact and barriers, then link to resources.
+
+**Why each choice**
+
+> A. Correct. Several factors cut off contact.
+> B. Incorrect. Chosen quiet time is not isolation.
+> C. Incorrect. Support is present.
+> D. Incorrect. They have regular contact.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-lif-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Lifestyle Choices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client uses an herbal product and a prescribed blood thinner. What should the nurse do?
+
+**Options**
+
+> A. Tell the client that natural products are always safe
+> B. Throw the product away without asking
+> C. Ignore it because it is not a prescription
+> D. Record the product and ask the pharmacist or prescriber to check it
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Ask about all products in a respectful way.
+
+**Why each choice**
+
+> A. Incorrect. This is false.
+> B. Incorrect. This breaks trust and rights.
+> C. Incorrect. It can still interact.
+> D. Correct. Some herbs change bleeding risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-lif-05
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Lifestyle Choices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which statement about condoms shows correct understanding?
+
+**Options**
+
+> A. 'Two together give double protection.'
+> B. 'Any oil works well as a lubricant with latex.'
+> C. 'A new one is needed every time, and it helps lower infection risk.'
+> D. 'They are not needed at all if the other partner is already using another method.'
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Teach correct use and infection protection.
+
+**Why each choice**
+
+> A. Incorrect. Friction can tear them.
+> B. Incorrect. Oil weakens latex.
+> C. Correct. This is correct use.
+> D. Incorrect. Other methods do not stop infections.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-slf-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Self-Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before planning home care, what should the nurse find out?
+
+**Options**
+
+> A. Only the client's diagnosis
+> B. What the client can do for themself and what help is at home
+> C. What the nurse personally would want and be able to do in the same situation at home
+> D. The cost of the client's furniture
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Assess ability, environment and helpers.
+
+**Why each choice**
+
+> A. Incorrect. Diagnosis alone does not show ability.
+> B. Correct. The plan must fit real abilities and support.
+> C. Incorrect. The client's needs differ.
+> D. Incorrect. Not relevant.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-slf-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Self-Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with painful hands struggles to dress. Which plan supports self-care?
+
+**Options**
+
+> A. Dress the client every time to save minutes
+> B. Tell the client to stay in pyjamas
+> C. Suggest aids such as a button hook and allow extra time
+> D. Wait until the pain has gone for good
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Adapt the task, do not take it over.
+
+**Why each choice**
+
+> A. Incorrect. This removes independence.
+> B. Incorrect. This lowers dignity.
+> C. Correct. Tools keep the client independent.
+> D. Incorrect. It may not.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-slf-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Self-Care
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions help a family caregiver meet care goals? Select all that apply.
+
+**Options**
+
+> A. Ask how they are coping
+> B. Assume they need no help because they are family
+> C. Give all instructions once, very fast, at the door
+> D. Give contacts for respite and support
+> E. Show the skill and watch them practise
+
+**Key (right answer)**
+
+> A, D, E
+
+**Rationale**
+
+> Support the caregiver as well as the client.
+
+**Why each choice**
+
+> A. Correct. Caregiver strain affects care.
+> B. Incorrect. Family can struggle too.
+> C. Incorrect. They will not retain it.
+> D. Correct. Help prevents burnout.
+> E. Correct. Practice builds confidence.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-pha-01
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Techniques of Physical Assessment
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the usual order of techniques for examining the abdomen.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Look at the abdomen
+> 2. Feel the abdomen, leaving tender areas to last
+> 3. Tap gently over the areas
+> 4. Listen for bowel sounds
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Look at the abdomen
+> 2. Listen for bowel sounds
+> 3. Tap gently over the areas
+> 4. Feel the abdomen, leaving tender areas to last
+
+**Rationale**
+
+> For the abdomen, listen before you touch.
+
+**Why each choice**
+
+> 1. Inspection comes first and disturbs nothing.
+> 2. Listening before touching avoids changing the sounds.
+> 3. Percussion follows listening.
+> 4. Pain could stop further examination.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-pha-02
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Techniques of Physical Assessment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which part of the stethoscope is usually best for low-pitched sounds?
+
+**Options**
+
+> A. The bell, placed lightly
+> B. The diaphragm, pressed very hard
+> C. The earpieces held away from the ears
+> D. The tubing laid on the skin
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Choose the tool and pressure to suit the sound.
+
+**Why each choice**
+
+> A. Correct. Light contact with the bell picks up low sounds.
+> B. Incorrect. This is for higher sounds.
+> C. Incorrect. Nothing would be heard.
+> D. Incorrect. Tubing does not collect sound.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-pha-03
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Techniques of Physical Assessment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> While listening to the lungs, what helps the nurse spot a difference?
+
+**Options**
+
+> A. Listen to one whole side, then the other side much later
+> B. Listen through thick clothing
+> C. Ask the client to talk throughout
+> D. Compare the same spot on the left and right before moving down
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Compare side to side, moving in order.
+
+**Why each choice**
+
+> A. Incorrect. Differences are easy to miss.
+> B. Incorrect. Cloth adds noise.
+> C. Incorrect. Speech covers breath sounds.
+> D. Correct. Each side is the other's reference.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-hp-pha-04
+
+- **Category:** Health Promotion and Maintenance
+- **Topic:** Techniques of Physical Assessment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse is about to examine a client with pain in one knee. Which approach is best?
+
+**Options**
+
+> A. Examine the comfortable knee first, then the painful one gently
+> B. Move the painful joint through its full range first and only then ask whether it hurt
+> C. Skip the knee because it hurts
+> D. Move the joint fully before asking about pain
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Do painful parts last and compare with the other side.
+
+**Why each choice**
+
+> A. Correct. This gives a baseline and builds trust.
+> B. Incorrect. Pain will limit the rest of the exam.
+> C. Incorrect. Assessment is needed.
+> D. Incorrect. This could cause harm.
 
 **Reviewer verdict:** 
 
@@ -1201,6 +7987,405 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-cs2-elder-neglect-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Signs of neglect at home. Mrs. P. (Older adult, Home care visit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Visit: Clothes are soiled and she smells of urine. A sore area on her tailbone. Her daughter's partner answers every question for her. She looks away.
+> [History and physical] History: Uses a walker. Mild memory trouble. Lives with her daughter's partner and grandchild.
+> [Question] Select the findings that raise concern about neglect or abuse.
+
+**Options**
+
+> Findings: [1] her clothes are soiled and she smells of urine ; [2] she uses a walker ; [3] she has a sore area on her tailbone ; [4] she lives with a grandchild ; [5] another person answers every question for her .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 3, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Look for unmet needs, unexplained harm and control.
+
+**Why each choice**
+
+> 1. (select) Relevant. Basic care may be missed.
+> 2. (do not select) This is a mobility need, not a sign of abuse.
+> 3. (select) Relevant. This may be from long pressure and moisture.
+> 4. (do not select) Living arrangements alone are not a warning.
+> 5. (select) Relevant. Control over her voice is a warning sign.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-elder-neglect-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Signs of neglect at home. Mrs. P. (Older adult, Home care visit). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Visit: Clothes are soiled and she smells of urine. A sore area on her tailbone. Her daughter's partner answers every question for her. She looks away.
+> [Nurses' notes] Alone with her: She whispers that meals are sometimes missed and that she is told not to bother people. There is little fresh food and several medicine bottles are unopened.
+> [Question] For each finding, select the concern it most supports.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Neglect | B. Emotional abuse
+> Rows:
+> 1. She looks away when another person speaks
+> 2. Meals are sometimes missed
+> 3. She is told not to bother people
+> 4. Medicine bottles are unopened
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Different signs point to different kinds of harm.
+
+**Why each choice**
+
+> 1. Fear may be present.
+> 2. Food needs are not met.
+> 3. This silences and isolates her.
+> 4. Care needs are not met.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-elder-neglect-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Signs of neglect at home. Mrs. P. (Older adult, Home care visit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Alone with her: She whispers that meals are sometimes missed and that she is told not to bother people. There is little fresh food and several medicine bottles are unopened.
+> [History and physical] History: Uses a walker. Mild memory trouble. Lives with her daughter's partner and grandchild.
+> [Question] After hearing what she whispered, what should the nurse do first?
+
+**Options**
+
+> A. Confront the relative in front of her
+> B. Promise to tell no one so she will talk
+> C. Check she is safe now and speak with her privately
+> D. Wait several visits to be certain
+
+**Key (right answer)**
+
+> C
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Protect first, then report as the law requires.
+
+**Why each choice**
+
+> A. Incorrect. This may put her in more danger.
+> B. Incorrect. The nurse may have a duty to report.
+> C. Correct. Safety and her own account come first.
+> D. Incorrect. Delay leaves her at risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-elder-neglect-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Signs of neglect at home. Mrs. P. (Older adult, Home care visit). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Phone call: Her daughter calls and says she did not know that meals were being missed.
+> [Nurses' notes] Alone with her: She whispers that meals are sometimes missed and that she is told not to bother people. There is little fresh food and several medicine bottles are unopened.
+> [Question] Which actions are appropriate? Select all that apply.
+
+**Options**
+
+> A. Investigate alone by searching the home
+> B. Report the concern as local law and policy require
+> C. Arrange help with food, medicines and hygiene
+> D. Tell the relative exactly what she said about them
+> E. Record what was seen and said in her words
+
+**Key (right answer)**
+
+> B, C, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Document, report, meet needs, keep her safe.
+
+**Why each choice**
+
+> A. Incorrect. This is not the nurse's role.
+> B. Correct. Reporting duties differ by province and territory.
+> C. Correct. Unmet needs are addressed now.
+> D. Incorrect. This could increase danger.
+> E. Correct. Facts support later action.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-elder-neglect-05
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Signs of neglect at home. Mrs. P. (Older adult, Home care visit). Question 5 of 6: take-action.
+> [Nurses' notes] Alone with her: She whispers that meals are sometimes missed and that she is told not to bother people. There is little fresh food and several medicine bottles are unopened.
+> [Nurses' notes] After a call: The nurse reports to the adult protection service as local law requires, and arranges a doctor review.
+> [Question] Put the nursing actions in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Speak with her alone and listen
+> 2. Record objective findings
+> 3. Report and arrange support
+> 4. Make sure she is safe now
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Make sure she is safe now
+> 2. Speak with her alone and listen
+> 3. Record objective findings
+> 4. Report and arrange support
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Safety, listen, record, report.
+
+**Why each choice**
+
+> 1. Immediate safety first.
+> 2. Her account matters.
+> 3. Facts before opinions.
+> 4. Follow law and plan care.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-elder-neglect-06
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Signs of neglect at home. Mrs. P. (Older adult, Home care visit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Two weeks later: Home support visits daily. The sore is healing and she has gained energy. Her daughter is now involved.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Two weeks later | Normal | Near her usual | Easy | Normal | Normal
+> [Question] For each finding two weeks later, select whether it shows the plan is helping.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Helping | B. Not helping
+> Rows:
+> 1. She is told again not to speak to staff
+> 2. She has gained energy
+> 3. Daily support is in place
+> 4. The sore is healing
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Evaluate safety, skin, nutrition and her voice.
+
+**Why each choice**
+
+> 1. This would show continued risk.
+> 2. Food and care have improved.
+> 3. Care needs are being met.
+> 4. Skin care is working.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-abu-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A child has injuries in several stages of healing and the story does not fit them. What should the nurse do?
+
+**Options**
+
+> A. Keep the child safe and report the concern as the law requires
+> B. Accuse the parent loudly at once
+> C. Wait for proof before telling anyone
+> D. Ask the child to tell the whole story again and to promise to keep this talk a secret
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Report suspicion, document facts and do not investigate alone.
+
+**Why each choice**
+
+> A. Correct. Suspected abuse must be reported.
+> B. Incorrect. This may endanger the child.
+> C. Incorrect. Reporting is based on reasonable suspicion.
+> D. Incorrect. Secrecy cannot be promised.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-abu-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client discloses that their partner hurts them and they are afraid to go home. What should the nurse say?
+
+**Options**
+
+> A. 'Why do you not simply leave?'
+> B. 'You do not deserve this. Let us talk about how to keep you safe.'
+> C. 'Are you quite sure that you are not making this sound worse than it really was at home?'
+> D. 'I will tell your partner to stop.'
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Believe, support, plan safety and share resources.
+
+**Why each choice**
+
+> A. Incorrect. This blames and ignores danger.
+> B. Correct. This supports and moves to safety.
+> C. Incorrect. Doubt silences the client.
+> D. Incorrect. This could increase danger.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-abu-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Abuse or Neglect
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which may be risk factors for elder abuse or neglect? Select all that apply.
+
+**Options**
+
+> A. The older person has many regular visitors who check in
+> B. Caregiving is shared with regular breaks
+> C. A caregiver under heavy strain
+> D. The older person is cut off from others
+> E. The older person depends on others for daily care
+
+**Key (right answer)**
+
+> C, D, E
+
+**Rationale**
+
+> Know the risks and screen in private.
+
+**Why each choice**
+
+> A. Incorrect. This is protective.
+> B. Incorrect. This lowers strain.
+> C. Correct. Strain raises risk.
+> D. Correct. Isolation hides abuse.
+> E. Correct. Dependence increases vulnerability.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-psy-behav-02
 
 - **Category:** Psychosocial Integrity
@@ -1242,6 +8427,172 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > 3. If the behaviour is not settling, a voluntary medication is the next measure, and the client's agreement is sought.
 > 4. More staff in view may help the client to regain control. A single leader avoids confusion.
 > 5. This is the last resort, used only for as long as the danger lasts, with continuous observation and a documented, regular review.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-beh-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Behavioral Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client feels panic rising before a procedure. Which action helps most right now?
+
+**Options**
+
+> A. Explain the whole procedure in great detail
+> B. Leave them alone to calm down
+> C. Tell them to stop being silly
+> D. Stay with them and guide slow breathing in short, calm phrases
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Short, calm guidance works best during panic.
+
+**Why each choice**
+
+> A. Incorrect. A panicking person cannot take it in.
+> B. Incorrect. Being alone increases fear.
+> C. Incorrect. Shame worsens anxiety.
+> D. Correct. Presence and breathing lower arousal.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-beh-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Behavioral Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with dementia insists on going to a job they left long ago. What is the best response?
+
+**Options**
+
+> A. Argue firmly until they admit they are retired
+> B. Tell them the workplace has closed down for good and then walk away to other work
+> C. Acknowledge the wish, ask about the job and gently redirect
+> D. Lock them in their room until they forget
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Validate and redirect. Orient gently when it helps.
+
+**Why each choice**
+
+> A. Incorrect. Arguing causes distress.
+> B. Incorrect. This may upset and leaves them unsupervised.
+> C. Correct. This avoids distress and keeps them safe.
+> D. Incorrect. This is unsafe and unlawful.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-beh-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Behavioral Interventions
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions help a client gain self-control of behaviour? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Change the rules with each staff member
+> 2. Offer acceptable choices
+> 3. Use threats when limits are pushed
+> 4. Agree clear, simple limits together
+> 5. Praise the behaviour you want to see
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A; 5 → A
+
+**Rationale**
+
+> Be consistent, calm and positive.
+
+**Why each choice**
+
+> 1. Inconsistency invites testing.
+> 2. Choice gives a sense of control.
+> 3. Threats harm trust.
+> 4. Known limits feel safe.
+> 5. This reinforces it.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-beh-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Behavioral Interventions
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each observation, select the part of the assessment it belongs to.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Appearance | B. Mood | C. Movement
+> Rows:
+> 1. Clothes are unwashed and hair is matted
+> 2. Paces the corridor and cannot sit still
+> 3. Says they feel flat and empty
+
+**Key (right answer)**
+
+> 1 → A; 2 → C; 3 → B
+
+**Rationale**
+
+> Describe what you see and hear, without labels.
+
+**Why each choice**
+
+> 1. This describes appearance.
+> 2. This is psychomotor behaviour.
+> 3. This is the client's mood.
 
 **Reviewer verdict:** 
 
@@ -1382,6 +8733,494 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-psy-sub-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Chemical and Other Dependencies/Substance Use Disorder
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client who drinks heavily every day is admitted. A day later they are shaky, sweating and confused. What should the nurse do?
+
+**Options**
+
+> A. Offer strong coffee and a quiet chair and wait several hours to see whether it passes
+> B. Report it promptly and start the withdrawal protocol as ordered
+> C. Assume the client is being difficult
+> D. Encourage a long walk alone
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Watch for withdrawal, keep the client safe and treat early.
+
+**Why each choice**
+
+> A. Incorrect. Stimulants can worsen symptoms.
+> B. Correct. Alcohol withdrawal can be life-threatening.
+> C. Incorrect. This misses an emergency.
+> D. Incorrect. Falls and seizures are risks.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sub-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Chemical and Other Dependencies/Substance Use Disorder
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client says, 'I am not like those people who have a drinking problem.' What is the best reply?
+
+**Options**
+
+> A. 'You clearly are, so stop pretending.'
+> B. 'You are right, there is nothing to worry about.'
+> C. 'Let us not talk about it.'
+> D. 'What has drinking been like for you lately?'
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Stay non-judging and help them look at effects.
+
+**Why each choice**
+
+> A. Incorrect. Confrontation raises defences.
+> B. Incorrect. This supports denial.
+> C. Incorrect. Avoidance loses a chance to help.
+> D. Correct. This invites honest talk without a label.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sub-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Chemical and Other Dependencies/Substance Use Disorder
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> What is useful to tell a client about mutual support groups? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Trying more than one group is fine
+> 2. Others share experience of recovery
+> 3. Groups can be used alongside treatment
+> 4. Attending once cures the problem
+> 5. A relapse means they can never return
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B; 5 → B
+
+**Rationale**
+
+> Offer options and respect choice.
+
+**Why each choice**
+
+> 1. Different groups suit different people.
+> 2. Peer support reduces isolation.
+> 3. They add to other care.
+> 4. Recovery is ongoing.
+> 5. They are welcome back.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sub-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Chemical and Other Dependencies/Substance Use Disorder
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client took a prescribed opioid and other pills. Select the findings that suggest toxicity.
+
+**Options**
+
+> The client came in with a relative. [1] Breathing is slow and shallow. [2] Pupils are very small. [3] The client says they had toast. [4] It is very hard to wake them.
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2, 4
+
+**Rationale**
+
+> Support breathing and give the reversal medicine as ordered.
+
+**Why each choice**
+
+> 1. (select) Opioid toxicity depresses breathing.
+> 2. (select) A typical opioid sign.
+> 3. (do not select) Not a sign of toxicity.
+> 4. (select) Deep sedation is dangerous.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cop-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Coping Mechanisms
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client faces a long recovery. What should the nurse assess first about coping?
+
+**Options**
+
+> A. Which television channels they prefer
+> B. How tall the client is
+> C. Whether the client tends to agree with what every nurse and doctor tells them
+> D. Who and what the client relies on for support
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Identify support and past ways of coping.
+
+**Why each choice**
+
+> A. Incorrect. This says little.
+> B. Incorrect. Irrelevant.
+> C. Incorrect. Agreement is not coping.
+> D. Correct. Support shapes coping.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cop-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Coping Mechanisms
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with hair loss from treatment will not let visitors in. What is the best response?
+
+**Options**
+
+> A. Invite them to talk about it and offer options such as head coverings
+> B. Say that hair usually grows back after treatment, so it really does not matter much for now
+> C. Bring visitors in without asking
+> D. Avoid looking at the client
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Support adjustment to a changed body image.
+
+**Why each choice**
+
+> A. Correct. This accepts feelings and gives choice.
+> B. Incorrect. This dismisses the loss.
+> C. Incorrect. This ignores their wishes.
+> D. Incorrect. Avoidance suggests shame.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cop-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Coping Mechanisms
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which shows a client is using a coping method in a helpful way?
+
+**Options**
+
+> A. They refuse all talk about the illness for good
+> B. They use alcohol each night to forget
+> C. They use humour and then discuss their plan
+> D. They blame staff for the diagnosis
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Helpful coping lowers distress and still allows action.
+
+**Why each choice**
+
+> A. Incorrect. This blocks care.
+> B. Incorrect. This adds harm.
+> C. Correct. This eases tension while facing the issue.
+> D. Incorrect. This strains support.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cri-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Crisis Intervention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is pacing, clenching their fists and shouting. What should the nurse do first?
+
+**Options**
+
+> A. Stand very close and hold their arm firmly so that the pacing stops quickly
+> B. Argue until they agree to sit down
+> C. Close the door and stay alone with them
+> D. Keep a safe distance, speak calmly and get help if needed
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Watch for early signs and de-escalate before it worsens.
+
+**Why each choice**
+
+> A. Incorrect. Touch can trigger violence.
+> B. Incorrect. Arguing raises tension.
+> C. Incorrect. Keep a way out.
+> D. Correct. Safety comes first while you try to calm.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cri-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Crisis Intervention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client whose house burned down says, 'I cannot think at all.' What is the best first help?
+
+**Options**
+
+> A. Help them focus on the most urgent need, one step at a time
+> B. Give a long list of every service available
+> C. Tell them others have had worse
+> D. Wait until they calm down before speaking
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Crisis care is short, focused and safety first.
+
+**Why each choice**
+
+> A. Correct. People in crisis need structure.
+> B. Incorrect. Too much at once overwhelms.
+> C. Incorrect. This dismisses their loss.
+> D. Incorrect. Support is needed now.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cri-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Crisis Intervention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which shows that a client is beginning to recover from a crisis?
+
+**Options**
+
+> A. They refuse all contact with anyone
+> B. They say nothing matters now
+> C. They name one person to call and a next step to take
+> D. They sleep all day and skip meals
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Recovery shows as using resources and making plans.
+
+**Why each choice**
+
+> A. Incorrect. Isolation raises risk.
+> B. Incorrect. Hopelessness needs urgent follow-up.
+> C. Correct. They are using support and planning.
+> D. Incorrect. This suggests ongoing distress.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cri-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Crisis Intervention
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which statement most suggests a client is in crisis and needs immediate assessment?
+
+**Options**
+
+> A. 'I am worried about my test next week.'
+> B. 'I wish visiting hours were longer.'
+> C. 'I cannot go on and I see no way out.'
+> D. 'I did not sleep well last night.'
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Ask directly about safety and do not leave a client at risk alone.
+
+**Why each choice**
+
+> A. Incorrect. This is ordinary worry.
+> B. Incorrect. This is a routine comment.
+> C. Correct. This may signal a risk to life.
+> D. Incorrect. One poor night is not a crisis.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cri-05
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Crisis Intervention
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps of helping a person in crisis in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Agree a short plan and who will help next
+> 2. Build contact by listening calmly
+> 3. Find the main problem together
+> 4. Make the setting safe
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Make the setting safe
+> 2. Build contact by listening calmly
+> 3. Find the main problem together
+> 4. Agree a short plan and who will help next
+
+**Rationale**
+
+> Make it safe, make contact, find the focus, then plan.
+
+**Why each choice**
+
+> 1. Safety comes before talking.
+> 2. Trust allows work.
+> 3. Focus reduces overwhelm.
+> 4. This supports recovery.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-psy-cult-01
 
 - **Category:** Psychosocial Integrity
@@ -1462,6 +9301,126 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-psy-cul-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Cultural Awareness/Cultural Influences on Health
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client wants to follow a food tradition that does not clash with their diet order. What should the nurse do?
+
+**Options**
+
+> A. Refuse because hospital food is enough
+> B. Ignore the diet order completely
+> C. Support it and arrange it with the dietitian
+> D. Explain to the client that the tradition has no health value in hospital
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Ask, respect and fit practices into the plan safely.
+
+**Why each choice**
+
+> A. Incorrect. This ignores the client's values.
+> B. Incorrect. Safety still matters.
+> C. Correct. Care includes safe cultural practices.
+> D. Incorrect. This is disrespectful.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cul-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Cultural Awareness/Cultural Influences on Health
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How should the nurse learn what a client's culture means for their care?
+
+**Options**
+
+> A. Assume it from the client's appearance
+> B. Rely on what another client from the same country wants
+> C. Skip the question to avoid offence
+> D. Ask the client about their own beliefs and preferences
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Use self-reported culture, not assumptions.
+
+**Why each choice**
+
+> A. Incorrect. This stereotypes.
+> B. Incorrect. People differ.
+> C. Incorrect. Respectful questions are welcome.
+> D. Correct. Each person is different.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-cul-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Cultural Awareness/Cultural Influences on Health
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After using an interpreter, what should the nurse record?
+
+**Options**
+
+> A. Only that the client was quiet
+> B. That an interpreter was used, how, and that needs were understood
+> C. Nothing, because interpreting is not care
+> D. The interpreter's private opinions
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Document language needs and how they were met.
+
+**Why each choice**
+
+> A. Incorrect. This says nothing about language.
+> B. Correct. This shows how language needs were met.
+> C. Incorrect. It is part of care.
+> D. Incorrect. These do not belong in the record.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-psy-eol-01
 
 - **Category:** Psychosocial Integrity
@@ -1495,6 +9454,1111 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. A nurse may have a conscientious objection but must not abandon the client or refuse to pass on the request. The client is entitled to information.
 > C. Correct. The nurse listens without judging, explores the fears and passes on the request so that a provider and the MAID assessment team can give the information and assess the client. The client is not left alone.
 > D. Incorrect. Eligibility is decided by independent assessments by qualified practitioners, and not by the nurse. This promises something that the nurse cannot decide.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-eol-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** End-of-Life Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client near death has noisy, wet breathing that upsets the family. What can the nurse do first?
+
+**Options**
+
+> A. Turn the client on their side and explain what the sound means
+> B. Suction deeply and often
+> C. Tell the family the client is choking
+> D. Ask the whole family to step outside and wait in the corridor until the sound has stopped
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Comfort care includes position, mouth care, ordered medicines and support.
+
+**Why each choice**
+
+> A. Correct. Position eases it and information lowers fear.
+> B. Incorrect. This causes distress and helps little.
+> C. Incorrect. This adds fear and is usually untrue.
+> D. Incorrect. They may miss precious time.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-eol-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** End-of-Life Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A dying client says, 'I am worried about who will look after my dog.' What should the nurse do?
+
+**Options**
+
+> A. Say not to worry about small things
+> B. Talk about pain medicine instead
+> C. Promise to take the dog home yourself so that the client stops worrying about it
+> D. Take the worry seriously and help make a plan
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Listen for practical as well as physical needs.
+
+**Why each choice**
+
+> A. Incorrect. It is not small to them.
+> B. Incorrect. This avoids the need expressed.
+> C. Incorrect. False promises harm trust.
+> D. Correct. Unfinished concerns matter at the end of life.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-eol-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** End-of-Life Care
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A relative at the bedside says, 'I do not know what to do.' What is most helpful?
+
+**Options**
+
+> A. Show simple ways to help, like holding a hand or moistening lips
+> B. Say there is nothing anyone can do
+> C. Suggest that they go home now to rest and wait there for the staff to telephone them
+> D. Give them a textbook about dying
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Support the family as part of care.
+
+**Why each choice**
+
+> A. Correct. This gives a role and comfort.
+> B. Incorrect. This increases helplessness.
+> C. Incorrect. They may wish to stay.
+> D. Incorrect. This is not support.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-eol-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** End-of-Life Care
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which needs might a client have near the end of life? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Relief from pain and breathlessness
+> 2. To be left without any information
+> 3. Spiritual or cultural practices
+> 4. To stop all mouth care
+> 5. A sense of some control over decisions
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Ask what the client needs rather than assuming it.
+
+**Why each choice**
+
+> 1. Comfort is central.
+> 2. Most clients want honest information at their pace.
+> 3. These can bring peace.
+> 4. Mouth care adds comfort.
+> 5. Choice preserves dignity.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-fam-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Family Dynamics
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A family member who is also the main caregiver seems short-tempered and exhausted. What should the nurse explore?
+
+**Options**
+
+> A. Whether the caregiver is simply a rude person
+> B. Only the client's medicine list
+> C. The caregiver's opinion of the hospital car park
+> D. Stressors and what help the caregiver has
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Assess the family's load and offer support.
+
+**Why each choice**
+
+> A. Incorrect. Labelling stops assessment.
+> B. Incorrect. The family's needs matter too.
+> C. Incorrect. Not relevant.
+> D. Correct. Strain affects the whole family.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-fam-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Family Dynamics
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A parent says they shout and hit when their child misbehaves. What is the best response?
+
+**Options**
+
+> A. Agree that hitting teaches respect
+> B. Explore the stress and teach calm, safe ways to set limits, and report if a child is at risk
+> C. Say that discipline is a private family matter and move on to the next part of the assessment without comment
+> D. Tell the parent they are a bad parent
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Assess discipline, teach alternatives and protect the child.
+
+**Why each choice**
+
+> A. Incorrect. Hitting can harm children.
+> B. Correct. Safety and skills both matter.
+> C. Incorrect. A child may be at risk.
+> D. Incorrect. Shame stops them seeking help.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-gri-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Grief and Loss
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A recently widowed client says, 'I keep hearing my partner's voice. Am I going mad?' What should the nurse say first?
+
+**Options**
+
+> A. 'Yes, that is not usual at all, so you need to see a psychiatrist today.'
+> B. 'Many grieving people notice this. Tell me what it is like for you.'
+> C. 'Try not to think about your partner.'
+> D. 'That is impossible, so ignore it.'
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Explain common grief reactions and watch for signs of risk.
+
+**Why each choice**
+
+> A. Incorrect. This alarms without assessment.
+> B. Correct. This normalises and keeps assessing.
+> C. Incorrect. Suppressing grief does not help.
+> D. Incorrect. This dismisses the experience.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-gri-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Grief and Loss
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A family grieves while their relative is still alive but very ill. What is this called?
+
+**Options**
+
+> A. Delirium
+> B. Projection of feelings
+> C. Anticipatory grieving
+> D. Phobia
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Support the family and let them talk.
+
+**Why each choice**
+
+> A. Incorrect. This is sudden confusion.
+> B. Incorrect. This is putting one's feelings on others.
+> C. Correct. Grief can begin before a loss.
+> D. Incorrect. This is an intense specific fear.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-gri-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Grief and Loss
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which finding suggests that grief needs extra help?
+
+**Options**
+
+> A. The client cries when looking at photographs
+> B. The client talks about happy memories
+> C. The client still has some hard days around birthdays and anniversaries but manages daily life afterwards
+> D. The client cannot manage daily care long after the loss and feels life is pointless
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Refer for counselling and check safety.
+
+**Why each choice**
+
+> A. Incorrect. This is normal grief.
+> B. Incorrect. This is healthy.
+> C. Incorrect. This is expected.
+> D. Correct. This suggests complicated grief and risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-fall-confusion-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Mental Health Concepts
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] New confusion and a pulled line. Mrs. G. (Older adult, Medical unit at night). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Start of night shift: Admitted with a urine infection. She was calm and oriented earlier. Now she does not know where she is, tries to climb out of bed and pulls at the IV line. Her glasses are on the windowsill.
+> [History and physical] History: Mild memory trouble, lives with her daughter. Wears glasses and a hearing aid. Had one fall last year.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Start of shift | Fast | Normal for her | Slightly fast | Normal on room air | Raised
+> [Question] Select the findings that suggest this confusion is new and needs a cause found.
+
+**Options**
+
+> Findings: [1] she does not know where she is now ; [2] her temperature is raised ; [3] she wears glasses ; [4] she lives with her daughter ; [5] she was calm and oriented earlier today .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Sudden confusion is delirium until another cause is shown.
+
+**Why each choice**
+
+> 1. (select) Relevant. This is a new change in thinking.
+> 2. (select) Relevant. Infection is a common cause of delirium.
+> 3. (do not select) Glasses help, but wearing them does not explain the confusion.
+> 4. (do not select) This is background and does not explain the change.
+> 5. (select) Relevant. A sudden change suggests delirium.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-mhc-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Mental Health Concepts
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each behaviour by the defence mechanism it shows.
+
+**Options**
+
+> Groups: A. Denial | B. Projection | C. Displacement
+> Items:
+> 1. After a hard appointment, a client snaps at a relative
+> 2. A client who is angry says that the nurse is the angry one
+> 3. A client with a new diagnosis says the results must belong to someone else
+
+**Key (right answer)**
+
+> 1 → C; 2 → B; 3 → A
+
+**Rationale**
+
+> Defences protect from stress but can block care.
+
+**Why each choice**
+
+> 1. Moving anger to a safer target is displacement.
+> 2. Putting one's feeling on another is projection.
+> 3. Refusing to accept reality is denial.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-mhc-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Mental Health Concepts
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has stopped taking a mood medicine. What should the nurse ask first?
+
+**Options**
+
+> A. What made it hard to keep taking it
+> B. Why they want to be unwell again
+> C. Whether they know they are being difficult
+> D. If a relative can give it secretly
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Explore barriers without blame and tell the prescriber.
+
+**Why each choice**
+
+> A. Correct. Side effects, cost or beliefs may be the reason.
+> B. Incorrect. This blames the client.
+> C. Incorrect. Judgement ends honesty.
+> D. Incorrect. Hidden medicine breaks consent and trust.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-mhc-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Mental Health Concepts
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which change in an older client most needs prompt assessment for a medical cause?
+
+**Options**
+
+> A. Forgetting a name now and then for years
+> B. Confusion that came on over a few hours
+> C. Preferring the same chair each day
+> D. Telling old stories often
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Delirium is sudden and reversible if the cause is found.
+
+**Why each choice**
+
+> A. Incorrect. Mild slow change is less urgent.
+> B. Correct. Sudden confusion suggests delirium.
+> C. Incorrect. This is a habit.
+> D. Incorrect. This alone is not alarming.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-mhc-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Mental Health Concepts
+- **Type:** dropdown
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has had very little sleep, talks very fast and is spending money freely.
+
+**Options**
+
+> Sentence: These changes suggest {1}, and the nurse's first concern is {2}.
+> Box 1: A. a hearing problem | B. an elevated mood episode | C. normal tiredness
+> Box 2: A. safety and basic needs such as rest and food | B. teaching a long new skill | C. choosing visiting hours
+
+**Key (right answer)**
+
+> Box 1 → B; Box 2 → A
+
+**Rationale**
+
+> Recognise the pattern and protect the client.
+
+**Why each choice**
+
+> Box 1: Little need for sleep, fast speech and risky spending fit an elevated mood.
+> Box 2: Protect the person from harm and exhaustion first.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-rel-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Religious and Spiritual Influences on Health
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client asks to pray before surgery. What should the nurse do?
+
+**Options**
+
+> A. Say there is no time for that
+> B. Offer to say the nurse's own prayers with them as the only choice on the ward
+> C. Tell them medicine matters more than faith
+> D. Give privacy and time, and arrange spiritual support if wanted
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Support the client's own beliefs.
+
+**Why each choice**
+
+> A. Incorrect. A brief time can usually be made.
+> B. Incorrect. The client's practice leads.
+> C. Incorrect. This is dismissive.
+> D. Correct. This meets a spiritual need.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-rel-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Religious and Spiritual Influences on Health
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client says, 'This illness must be a punishment.' What is the best response?
+
+**Options**
+
+> A. 'That sounds very heavy. Would you like to talk about it?'
+> B. 'Do not be silly, germs do not punish anyone, so there is nothing to think about.'
+> C. 'Yes, perhaps you should reflect on that.'
+> D. 'Let us focus on your temperature.'
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Listen for spiritual distress and offer support such as spiritual care staff.
+
+**Why each choice**
+
+> A. Correct. This opens space for the spiritual distress.
+> B. Incorrect. This dismisses a deep belief.
+> C. Incorrect. This adds guilt.
+> D. Incorrect. This avoids the concern.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-fall-confusion-05
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Sensory/Perceptual Alterations
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] New confusion and a pulled line. Mrs. G. (Older adult, Medical unit at night). Question 5 of 6: take-action.
+> [Nurses' notes] Soon after: She says she needs to get to her baby. She has not passed urine for many hours and the lower belly feels full.
+> [Nurses' notes] Midnight: Her daughter has arrived and sits with her.
+> [Question] Put these actions in order when she says she needs to find her baby.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Acknowledge her worry without arguing
+> 2. Offer something familiar, such as her daughter's company
+> 3. Approach calmly from the front and say who you are
+> 4. Gently tell her where she is and that she is safe
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Approach calmly from the front and say who you are
+> 2. Acknowledge her worry without arguing
+> 3. Gently tell her where she is and that she is safe
+> 4. Offer something familiar, such as her daughter's company
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Calm, honest, kind and familiar.
+
+**Why each choice**
+
+> 1. This avoids startling her.
+> 2. She feels heard.
+> 3. This orients her without confrontation.
+> 4. Familiar people soothe.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sen-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Sensory/Perceptual Alterations
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client says insects are crawling on the walls, but none are there. What is the best reply?
+
+**Options**
+
+> A. 'Yes, I will get rid of them for you.'
+> B. 'There is nothing there, so stop it.'
+> C. 'I do not see them, but I can see you are frightened. I will stay with you.'
+> D. 'Point to them so we can count them.'
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> State reality gently, respond to the feeling and check for a cause.
+
+**Why each choice**
+
+> A. Incorrect. Agreeing strengthens the false perception.
+> B. Incorrect. This argues and frightens.
+> C. Correct. This is honest and supportive.
+> D. Incorrect. This feeds the hallucination.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sen-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Sensory/Perceptual Alterations
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with hallucinations becomes worse in the evening. What information is most useful to record?
+
+**Options**
+
+> A. When and where it happens and what is going on around them
+> B. Only that the client was strange
+> C. The nurse's own guess about what may have happened in the client's past life
+> D. Nothing, if it has passed
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Record time, place and stimuli.
+
+**Why each choice**
+
+> A. Correct. Patterns show triggers.
+> B. Incorrect. This is vague.
+> C. Incorrect. Guesses mislead.
+> D. Incorrect. Patterns are lost.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-str-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Stress Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which nonverbal cue most suggests a client is under stress?
+
+**Options**
+
+> A. Resting with relaxed shoulders
+> B. Smiling and chatting happily with a visitor about a favourite weekend hobby
+> C. Gripping the sheet with a tense jaw and quick breathing
+> D. Sleeping soundly after lunch
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Watch the body as well as the words, then ask.
+
+**Why each choice**
+
+> A. Incorrect. This suggests comfort.
+> B. Incorrect. This suggests ease.
+> C. Correct. Body tension shows distress.
+> D. Incorrect. This suggests rest.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-str-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Stress Management
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which relaxation methods can the nurse teach? Select all that apply.
+
+**Options**
+
+> A. Holding in every worry
+> B. Slow deep breathing
+> C. Picturing a calm place
+> D. Drinking alcohol to unwind
+> E. Tensing and relaxing muscle groups in turn
+
+**Key (right answer)**
+
+> B, C, E
+
+**Rationale**
+
+> Offer choices and practise together.
+
+**Why each choice**
+
+> A. Incorrect. Suppression can raise stress.
+> B. Correct. It calms the body.
+> C. Correct. Guided imagery distracts and soothes.
+> D. Incorrect. This creates other harms.
+> E. Correct. It reduces tension.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sup-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Support Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A family will care for a parent with Alzheimer disease at home. Which plan helps most?
+
+**Options**
+
+> A. Have one person do everything without breaks
+> B. Set a steady daily routine and agree who helps and when
+> C. Change the daily routine often so that the parent has to stay alert and keeps learning
+> D. Remove all familiar objects from the home
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Plan routine, safety and respite together.
+
+**Why each choice**
+
+> A. Incorrect. This leads to burnout.
+> B. Correct. Routine and shared care reduce stress.
+> C. Incorrect. Change increases confusion.
+> D. Incorrect. Familiar things help orientation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sup-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Support Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A relative answers every question for an alert client. What should the nurse do?
+
+**Options**
+
+> A. Accept the relative's answers for the client, since that is quicker for everyone
+> B. Order the relative to leave at once
+> C. Politely ask the client directly and give them time
+> D. Stop asking questions altogether
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Keep the client at the centre and include family as the client wishes.
+
+**Why each choice**
+
+> A. Incorrect. The client's views may be lost.
+> B. Incorrect. This damages trust unnecessarily.
+> C. Correct. The client should take part in decisions.
+> D. Incorrect. Care needs the client's input.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-sup-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Support Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which question best explores how a client feels about a new diagnosis?
+
+**Options**
+
+> A. 'What has been on your mind since you heard?'
+> B. 'You are coping fine, yes?'
+> C. 'It could be much worse than this, so try to look on the bright side, could you not?'
+> D. 'Do you want the leaflet?'
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Open questions let the client say what matters to them.
+
+**Why each choice**
+
+> A. Correct. Open and gentle.
+> B. Incorrect. This invites a yes.
+> C. Incorrect. This minimises feelings.
+> D. Incorrect. This does not explore feelings.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-tc-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Therapeutic Communication
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which are therapeutic communication techniques? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Telling the client what you would do in their place
+> 2. Using silence to give the client time
+> 3. Restating what was heard to check meaning
+> 4. Giving false reassurance that all will be well
+> 5. Asking open questions
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Therapeutic communication means listening more than speaking.
+
+**Why each choice**
+
+> 1. Advice takes over their choice.
+> 2. Silence lets thoughts form.
+> 3. This shows listening.
+> 4. This dismisses real worry.
+> 5. These invite fuller answers.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-tc-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Therapeutic Communication
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with aphasia after a stroke is trying to ask for something. What should the nurse do?
+
+**Options**
+
+> A. Finish every sentence quickly for them so that they do not have to struggle
+> B. Allow time and offer pictures or a board to point to
+> C. Speak loudly as if they cannot hear
+> D. Come back only when they speak clearly
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Be patient and use other ways to communicate.
+
+**Why each choice**
+
+> A. Incorrect. This may guess wrongly and frustrate.
+> B. Correct. Time and aids help them express the need.
+> C. Incorrect. Aphasia is not hearing loss.
+> D. Incorrect. This leaves the need unmet.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-tc-04
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Therapeutic Communication
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client shares a worry. Sort each reply the nurse could give.
+
+**Options**
+
+> Groups: A. Therapeutic | B. Not therapeutic
+> Items:
+> 1. 'Everything happens for a reason.'
+> 2. 'You should not feel that way.'
+> 3. 'You seem upset. What is on your mind?'
+> 4. 'I am here and I have time to listen.'
+
+**Key (right answer)**
+
+> 1 → B; 2 → B; 3 → A; 4 → A
+
+**Rationale**
+
+> Invite, reflect and stay. Avoid clichés and judgement.
+
+**Why each choice**
+
+> 1. A cliché closes the talk.
+> 2. It rejects the feeling.
+> 3. It observes and invites.
+> 4. It offers presence.
 
 **Reviewer verdict:** 
 
@@ -1542,6 +10606,820 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-psy-env-01
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Therapeutic Environment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which room should the nurse choose for a newly admitted client who is restless and easily overstimulated?
+
+**Options**
+
+> A. A quiet single room close to the nurses' station
+> B. A busy four-bed room by the lift
+> C. A room at the far end with no staff nearby
+> D. A shared room with another client who shouts
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Match the room to safety and calm needs.
+
+**Why each choice**
+
+> A. Correct. Low noise and easy observation help.
+> B. Incorrect. Noise increases agitation.
+> C. Incorrect. Observation is difficult.
+> D. Incorrect. This adds stimulation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-env-02
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Therapeutic Environment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which action best supports a therapeutic environment on a mental health unit?
+
+**Options**
+
+> A. Let rules change with each shift
+> B. Keep a predictable daily schedule and clear expectations
+> C. Keep clients isolated from one another all day
+> D. Play loud television at all times
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> A calm, consistent, respectful setting aids recovery.
+
+**Why each choice**
+
+> A. Incorrect. This causes confusion.
+> B. Correct. Structure helps people feel safe.
+> C. Incorrect. Social contact is part of recovery.
+> D. Incorrect. Noise raises stress.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-psy-env-03
+
+- **Category:** Psychosocial Integrity
+- **Topic:** Therapeutic Environment
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's recovery seems slowed. Which outside factor should the nurse explore?
+
+**Options**
+
+> A. The brand of the bedside lamp
+> B. The number on the door
+> C. The colour of the meal tray
+> D. Worry about money and family conflict at home
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Ask what else is going on in the client's life.
+
+**Why each choice**
+
+> A. Incorrect. This is unlikely to matter.
+> B. Incorrect. This does not affect recovery.
+> C. Incorrect. This is unlikely to matter.
+> D. Correct. Outside stress can block recovery.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-dev-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Assistive Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with a new hearing problem keeps answering questions wrongly. What should the nurse check first?
+
+**Options**
+
+> A. Whether the client is being uncooperative or simply not paying attention
+> B. Whether the family can answer instead
+> C. Whether the client needs sedation
+> D. Whether the client's hearing aid is in, on and working
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Check the device before judging understanding.
+
+**Why each choice**
+
+> A. Incorrect. Do not assume behaviour.
+> B. Incorrect. The client should speak for themself.
+> C. Incorrect. This is unsafe.
+> D. Correct. A simple fix may restore communication.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-dev-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Assistive Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How should the nurse care for a client's dentures overnight?
+
+**Options**
+
+> A. Clean them and store them in a labelled container, as the client prefers
+> B. Wrap them in a paper tissue and leave them on the meal tray so they are easy to find
+> C. Soak them in very hot water
+> D. Leave them on the bed under the pillow
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Label and store devices safely.
+
+**Why each choice**
+
+> A. Correct. This protects them from loss and damage.
+> B. Incorrect. They are often thrown away.
+> C. Incorrect. Heat can warp them.
+> D. Incorrect. They may break or be lost.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-dev-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Assistive Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with poor vision is eating alone. Which action helps them stay independent?
+
+**Options**
+
+> A. Feed them so the meal is quicker
+> B. Place the tray just out of reach until someone is free, so that nothing gets spilled
+> C. Describe where each food is on the plate using clock positions
+> D. Say nothing to avoid embarrassment
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Give information and set up so they can do it themself.
+
+**Why each choice**
+
+> A. Incorrect. This removes independence.
+> B. Incorrect. They cannot eat.
+> C. Correct. This lets them serve themself.
+> D. Incorrect. They need information.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-dev-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Assistive Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is using a walker. Which shows correct use?
+
+**Options**
+
+> A. They push it far ahead and lean to reach it
+> B. They move the walker forward, step into it and keep it close
+> C. They use the walker to pull themself up from a chair and then walk quickly behind it
+> D. They carry it and walk normally
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Watch the client use the device and correct gently.
+
+**Why each choice**
+
+> A. Incorrect. This risks a fall.
+> B. Correct. This keeps their weight supported.
+> C. Incorrect. It can tip over.
+> D. Incorrect. It gives no support.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-dev-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Assistive Devices
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each problem by the device check that fits.
+
+**Options**
+
+> Groups: A. Hearing aid | B. Walking aid
+> Items:
+> 1. Handles at an awkward height
+> 2. No sound at all
+> 3. A worn rubber tip
+> 4. A whistling sound near the ear
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+
+**Rationale**
+
+> Check devices are working and fitted.
+
+**Why each choice**
+
+> 1. Height affects posture and safety.
+> 2. Check the battery and tubing.
+> 3. A worn tip can slip.
+> 4. Fit or wax can cause feedback.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-eli-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Elimination
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has trouble starting to pass urine after surgery. Which should the nurse try first?
+
+**Options**
+
+> A. Insert a catheter straight away so that the bladder is emptied without delay
+> B. Give privacy, a usual position and the sound of running water
+> C. Press hard on the bladder
+> D. Restrict all fluids
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Try non-invasive methods first, and report if unable to void.
+
+**Why each choice**
+
+> A. Incorrect. A catheter needs an order and carries infection risk.
+> B. Correct. Simple measures often help.
+> C. Incorrect. This can cause injury.
+> D. Incorrect. This lowers urine and does not help.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-eli-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Elimination
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which care protects the skin of a client who is incontinent? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Pat the skin dry
+> 2. Leave a wet pad on until the next round
+> 3. Apply a barrier cream
+> 4. Rub the area hard with soap
+> 5. Clean gently soon after each episode
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Keep skin clean, dry and protected.
+
+**Why each choice**
+
+> 1. Rubbing damages it.
+> 2. Skin breaks down.
+> 3. It shields the skin.
+> 4. This breaks skin.
+> 5. Moisture and waste harm skin.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-eli-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Elimination
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has had no bowel movement for several days and now passes small amounts of liquid stool. What should the nurse suspect?
+
+**Options**
+
+> A. Faecal impaction with overflow
+> B. A return to the normal bowel habit
+> C. Too much fibre today
+> D. A urinary infection
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Assess the abdomen and report. Do not treat as simple diarrhea.
+
+**Why each choice**
+
+> A. Correct. Liquid can leak around hard stool.
+> B. Incorrect. Several days of no stool is not normal.
+> C. Incorrect. This does not explain the pattern.
+> D. Incorrect. This does not cause this pattern.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-eli-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Elimination
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> During bladder irrigation, the fluid going in does not come out and the client has lower belly pain. What should the nurse do first?
+
+**Options**
+
+> A. Speed up the irrigation to push the blockage through
+> B. Disconnect the catheter and leave it open
+> C. Stop the irrigation and check the tubing for kinks or clots
+> D. Tell the client the pain is normal
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Stop inflow, check drainage and call the provider if not relieved.
+
+**Why each choice**
+
+> A. Incorrect. This could injure the bladder.
+> B. Incorrect. This invites infection.
+> C. Correct. More fluid would stretch the bladder.
+> D. Incorrect. It is a warning sign.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-eli-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Elimination
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client reports trouble with elimination. Sort each finding.
+
+**Options**
+
+> Groups: A. Suggests constipation | B. Suggests a urinary problem
+> Items:
+> 1. Passing small amounts of urine very often
+> 2. Burning when passing urine
+> 3. Feeling full in the belly with no stool for days
+> 4. Hard, dry stool passed with straining
+
+**Key (right answer)**
+
+> 1 → B; 2 → B; 3 → A; 4 → A
+
+**Rationale**
+
+> Ask about pattern, amount and discomfort.
+
+**Why each choice**
+
+> 1. This may mean the bladder is not emptying.
+> 2. This points to the urinary tract.
+> 3. Stool is collecting.
+> 4. This is typical of constipation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which are complications of long bed rest that the nurse should watch for? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Stiff joints
+> 2. Chest infection
+> 3. Faster gut movement
+> 4. Stronger bones
+> 5. Pressure injury
+> 6. Blood clots in the legs
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → B; 5 → A; 6 → A
+
+**Rationale**
+
+> Immobility affects every body system.
+
+**Why each choice**
+
+> 1. Muscles and joints shorten.
+> 2. Shallow breathing lets secretions collect.
+> 3. The gut usually slows.
+> 4. Bone is lost without weight bearing.
+> 5. Pressure cuts off blood to the skin.
+> 6. Blood pools when muscles are still.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is in skeletal traction. The nurse sees the weights resting on the floor. What should the nurse do?
+
+**Options**
+
+> A. Remove the weights for a while
+> B. Tie the weights up to the bed frame
+> C. Leave them because they are safer on the floor
+> D. Reposition the client so the weights hang freely, without lifting them
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Keep the line of pull and check skin and circulation.
+
+**Why each choice**
+
+> A. Incorrect. Never remove them without an order.
+> B. Incorrect. This stops the traction.
+> C. Incorrect. There is then no traction.
+> D. Correct. Weights must hang free to keep the pull.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has a new cast on the lower leg. Which finding should be reported at once?
+
+**Options**
+
+> A. Mild itching under the cast
+> B. Increasing pain with cold, numb toes
+> C. Warm pink toes that move
+> D. The client asking when it will come off
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Check colour, warmth, movement and sensation.
+
+**Why each choice**
+
+> A. Incorrect. This is common.
+> B. Correct. These may mean pressure is cutting off circulation.
+> C. Incorrect. This is healthy.
+> D. Incorrect. This is a normal question.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How can the nurse help keep good alignment for a client lying on their back?
+
+**Options**
+
+> A. Let the feet drop unsupported
+> B. Place one thick pillow under the knees all the time
+> C. Use pillows or rolls to support the body in a straight line
+> D. Turn the neck to one side with many pillows
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Support natural posture and reposition often.
+
+**Why each choice**
+
+> A. Incorrect. This causes foot drop.
+> B. Incorrect. This can reduce blood flow and cause stiffness.
+> C. Correct. This prevents strain and rotation.
+> D. Incorrect. This strains the neck.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before repositioning an immobile client, what should the nurse do?
+
+**Options**
+
+> A. Move them by yourself whatever their size, so that they are not disturbed by more staff
+> B. Drag them up the bed by the arms
+> C. Do it alone regardless of their size
+> D. Explain the move and ask them to help as far as they safely can
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Inform, use help and lift rather than drag.
+
+**Why each choice**
+
+> A. Incorrect. This startles and risks injury.
+> B. Incorrect. Dragging injures shoulders and skin.
+> C. Incorrect. Use help and aids.
+> D. Correct. This reduces fear and strain.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-06
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which measure best promotes circulation in the legs of a resting client, when not contraindicated?
+
+**Options**
+
+> A. Ankle pumping and range of motion exercises
+> B. Crossing the legs for comfort
+> C. Massaging a painful swollen calf
+> D. Tight bands around the knees
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Move the legs, and never rub a suspected clot.
+
+**Why each choice**
+
+> A. Correct. Muscle action moves blood back.
+> B. Incorrect. This slows blood flow.
+> C. Incorrect. This could move a clot.
+> D. Incorrect. These block flow.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-mob-07
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Mobility/Immobility
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse checks the skin of a client on bed rest. Select the findings that need action.
+
+**Options**
+
+> The skin of the arms is warm. [1] A red patch on the heel does not fade when pressed. [2] The pad under the client is damp. [3] The client's nails are trimmed. [4] The sheets are smooth.
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2
+
+**Rationale**
+
+> Relieve pressure, keep skin dry and reassess.
+
+**Why each choice**
+
+> 1. (select) This is an early pressure injury.
+> 2. (select) Moisture breaks down skin.
+> 3. (do not select) Not a skin risk here.
+> 4. (do not select) This protects the skin.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-bcc-comfort-07
 
 - **Category:** Basic Care and Comfort
@@ -1582,6 +11460,326 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-bcc-com-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with mild pain asks for something besides medicine. Which is a suitable option?
+
+**Options**
+
+> A. Telling them to try to think about something else and then leaving the room
+> B. Placing a heating pad on a numb area
+> C. Repositioning, then music or slow breathing as they prefer
+> D. Refusing to help until the pain is severe
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Offer comfort measures alongside, not instead of, needed medicine.
+
+**Why each choice**
+
+> A. Incorrect. This offers no support.
+> B. Incorrect. Heat on numb skin can burn.
+> C. Correct. These can ease discomfort.
+> D. Incorrect. Early care works better.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client wants to use heat for a sore leg that is swollen, red and warm. What should the nurse do?
+
+**Options**
+
+> A. Apply heat for a long time
+> B. Hold the heat and report the signs, which may mean a clot or infection
+> C. Massage the leg firmly for a few minutes first and then place the heating pad over the sore area
+> D. Tell the client to walk it off
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Check for contraindications before any therapy.
+
+**Why each choice**
+
+> A. Incorrect. This may harm.
+> B. Correct. Heat could worsen it.
+> C. Incorrect. Massage could move a clot.
+> D. Incorrect. This is unsafe.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Two clients have the same operation. One reports severe pain, the other mild. What should the nurse understand?
+
+**Options**
+
+> A. Pain is personal, so each report is accepted and assessed
+> B. The client who reports severe pain is probably exaggerating it
+> C. Both need exactly the same plan
+> D. The client with mild pain needs no more checks
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Believe the report and tailor care.
+
+**Why each choice**
+
+> A. Correct. Perception differs.
+> B. Incorrect. This leaves pain untreated.
+> C. Incorrect. Needs differ.
+> D. Incorrect. Pain can change.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client chooses comfort care rather than further curative treatment. What should the nurse do?
+
+**Options**
+
+> A. Keep arguing for more treatment
+> B. Visit much less often, since nothing more can be done now
+> C. Ask the family to overrule the client
+> D. Support the choice and focus on easing symptoms
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Comfort care is still active care that eases symptoms.
+
+**Why each choice**
+
+> A. Incorrect. This disrespects the choice.
+> B. Incorrect. Much can still be done.
+> C. Incorrect. A capable client decides.
+> D. Correct. The client's choice is respected.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How should the nurse judge whether a comfort measure worked?
+
+**Options**
+
+> A. See whether the nurse feels it helped
+> B. Count how long the measure was given
+> C. Assume the measure has worked if the client is quiet and has not used the call bell again
+> D. Ask the client to rate the discomfort again and describe the change
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Reassess and change the plan if needed.
+
+**Why each choice**
+
+> A. Incorrect. This is not the client's experience.
+> B. Incorrect. Time does not show effect.
+> C. Incorrect. Quiet may mean withdrawal.
+> D. Correct. The client's report is the measure.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-06
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client enjoys music and wants it during dressing changes. What should the nurse do?
+
+**Options**
+
+> A. Include it in the plan and check it does not disturb others
+> B. Say music has no place in hospital
+> C. Play the nurse's own favourite songs loudly to take the client's mind off the dressing
+> D. Use it instead of the ordered pain medicine
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Add the client's preferred therapy safely.
+
+**Why each choice**
+
+> A. Correct. Preferred therapies can lower distress.
+> B. Incorrect. It is a helpful, low-risk option.
+> C. Incorrect. The client's choice matters.
+> D. Incorrect. It adds to, not replaces, pain care.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-07
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client at the end of life has a dry, sore mouth. Which care helps most?
+
+**Options**
+
+> A. Lemon and glycerin swabs often
+> B. Frequent gentle mouth care and lip moisturising
+> C. Alcohol mouthwash
+> D. Give no mouth care at all, to avoid disturbing them
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Small frequent comfort measures matter.
+
+**Why each choice**
+
+> A. Incorrect. These can dry and irritate.
+> B. Correct. This relieves dryness.
+> C. Incorrect. Alcohol dries the mouth.
+> D. Incorrect. Discomfort increases.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-com-08
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nonpharmacological Comfort Interventions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is breathless from a lung condition. Which position usually eases breathing?
+
+**Options**
+
+> A. Lying flat on the back
+> B. Lying face down with no pillow
+> C. Sitting upright and leaning slightly forward with arms supported
+> D. Curled up tightly on one side with the knees drawn up to the chest and arms folded
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Use position, a fan and calm coaching as comfort measures.
+
+**Why each choice**
+
+> A. Incorrect. This makes breathing harder.
+> B. Incorrect. This is uncomfortable and may be unsafe here.
+> C. Correct. This helps the lungs expand.
+> D. Incorrect. This limits expansion.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-bcc-nutr-08
 
 - **Category:** Basic Care and Comfort
@@ -1615,6 +11813,611 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. A nurse does not mix or choose textures by guesswork. The texture must match the order exactly, or the client may aspirate.
 > C. Correct. A texture that does not match the order is a safety risk. The nurse does not use the tray, and gets the correct texture before the client eats or drinks.
 > D. Incorrect. Thin fluids are the most likely to be aspirated. The client needs the ordered texture, and the dietitian is not needed to correct a tray.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client coughs and has a wet voice after sips of water. What should the nurse do?
+
+**Options**
+
+> A. Offer bigger sips to clear the throat
+> B. Lay the client flat to rest
+> C. Carry on with the meal slowly and write down the coughing afterwards
+> D. Stop oral intake and request a swallowing assessment
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Protect the airway first, then arrange a swallowing assessment.
+
+**Why each choice**
+
+> A. Incorrect. This raises the risk.
+> B. Incorrect. Aspiration risk is higher lying flat.
+> C. Incorrect. Feeding should stop.
+> D. Correct. These are signs of aspiration risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client receives tube feeding. Which actions help prevent aspiration? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Watch for coughing, distension or nausea
+> 2. Push the feed in quickly to finish early
+> 3. Check tube placement as policy requires
+> 4. Lay the client flat during the feed
+> 5. Keep the head of the bed raised during and after feeds
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Position the client, verify the tube and keep watching for problems.
+
+**Why each choice**
+
+> 1. These warn of intolerance.
+> 2. This causes reflux.
+> 3. A displaced tube can feed the lungs.
+> 4. This raises aspiration risk.
+> 5. Gravity keeps feed down.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client on tube feeding develops diarrhea. What should the nurse do first?
+
+**Options**
+
+> A. Stop all feeding for good
+> B. Ignore it as an expected effect
+> C. Assess the feed, the medicines and for signs of infection
+> D. Add water to the feed bag without an order
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Look for the cause, protect skin and report.
+
+**Why each choice**
+
+> A. Incorrect. Nutrition is still needed.
+> B. Incorrect. It can cause dehydration.
+> C. Correct. Several causes are possible.
+> D. Incorrect. Changing the feed needs an order.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which finding suggests a client is becoming dehydrated?
+
+**Options**
+
+> A. Swollen ankles, a full bounding pulse and weight gain since yesterday
+> B. Dry mouth, dark urine and feeling dizzy on standing
+> C. Pale urine in good amounts
+> D. Crackles in the lungs
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Watch intake, output, weight and mucous membranes.
+
+**Why each choice**
+
+> A. Incorrect. This suggests fluid excess.
+> B. Correct. These show low body fluid.
+> C. Incorrect. This suggests good hydration.
+> D. Incorrect. This suggests fluid overload.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client on a blood thinner that works against vitamin K asks about greens. What should the nurse advise?
+
+**Options**
+
+> A. Keep the amount of vitamin K foods steady from day to day
+> B. Never eat any green vegetable again
+> C. Eat large amounts whenever you like
+> D. Take an extra vitamin K tablet on any day without greens, to keep the level topped up
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Consistency is the key with warfarin.
+
+**Why each choice**
+
+> A. Correct. Sudden changes alter the drug's effect.
+> B. Incorrect. This is not needed.
+> C. Incorrect. This changes the effect.
+> D. Incorrect. This works against the drug.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-06
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with weak hands wants to feed themself. What helps most?
+
+**Options**
+
+> A. Feed them to avoid mess
+> B. Offer adapted utensils and set up the tray within reach
+> C. Give only liquids through a straw
+> D. Leave the lids on to prevent spills
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Set up and adapt so they can do it.
+
+**Why each choice**
+
+> A. Incorrect. This removes independence.
+> B. Correct. This supports independence.
+> C. Incorrect. This may be unsafe and is not needed.
+> D. Incorrect. They cannot open them.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-07
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which shows that fluid balance records are being used well?
+
+**Options**
+
+> A. Only the drinks are recorded
+> B. The chart is filled in from memory at the end of the shift so that care is not interrupted
+> C. Figures are copied from the day before
+> D. Intake and output are totalled, compared and acted on with weight
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Measure, total, compare and report.
+
+**Why each choice**
+
+> A. Incorrect. Output is missing.
+> B. Incorrect. This is inaccurate.
+> C. Incorrect. This is false recording.
+> D. Correct. Data is only useful if reviewed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-nut-08
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each client need, select the diet change that usually fits.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Softer or thickened food | B. Less salt | C. Steady carbohydrate
+> Rows:
+> 1. Difficulty chewing and swallowing
+> 2. Fluid build-up from heart failure
+> 3. Diabetes with changing glucose levels
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → C
+
+**Rationale**
+
+> Follow the dietitian's plan and the client's choices.
+
+**Why each choice**
+
+> 1. Texture changes make eating safer.
+> 2. Less salt limits fluid retention.
+> 3. Regular carbohydrate helps control glucose.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-aspiration-dysphagia-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Eating safely after a stroke. Mr. S. (Older adult, Rehabilitation unit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Lunch: Coughs while drinking water and has a wet-sounding voice afterwards. Food collects in one cheek. Weak on the right side.
+> [History and physical] History: Recent stroke. Wears dentures. Lived independently before.
+> [Question] Select the findings that suggest he is not swallowing safely.
+
+**Options**
+
+> Findings: [1] he coughs while drinking water ; [2] he lived independently before ; [3] food collects in one cheek ; [4] he wears dentures ; [5] his voice sounds wet afterwards .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 3, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Coughing, wet voice and pocketing food are warning signs.
+
+**Why each choice**
+
+> 1. (select) Relevant. Liquid may be entering the airway.
+> 2. (do not select) This helps plan goals but is not a swallowing sign.
+> 3. (select) Relevant. Weak mouth muscles leave food behind.
+> 4. (do not select) Dentures matter for chewing but are not signs of aspiration here.
+> 5. (select) Relevant. Fluid may be sitting near the vocal cords.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-aspiration-dysphagia-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Eating safely after a stroke. Mr. S. (Older adult, Rehabilitation unit). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Lunch: Coughs while drinking water and has a wet-sounding voice afterwards. Food collects in one cheek. Weak on the right side.
+> [Nurses' notes] After lunch: He has eaten little this week. His clothes feel looser. His mouth is dry and coated.
+> [Question] For each finding, select the risk it points to.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Aspiration | B. Poor nutrition and hydration
+> Rows:
+> 1. Eating little for a week
+> 2. Wet voice after drinking
+> 3. Looser clothes
+> 4. Food left in the cheek
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> He faces two problems: unsafe swallowing and poor intake.
+
+**Why each choice**
+
+> 1. Intake is too low.
+> 2. Fluid may be in the airway.
+> 3. This suggests weight loss.
+> 4. Left food can be inhaled later.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-aspiration-dysphagia-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Eating safely after a stroke. Mr. S. (Older adult, Rehabilitation unit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Lunch: Coughs while drinking water and has a wet-sounding voice afterwards. Food collects in one cheek. Weak on the right side.
+> [Nurses' notes] Evening: He sounds congested and feels warm.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Evening | Fast | Near his usual | Fast | A little low | Raised
+> [Question] What is the priority now?
+
+**Options**
+
+> A. Stop eating and drinking by mouth and report the signs of aspiration
+> B. Encourage him to take bigger drinks of water through the meal so that the cough is cleared away
+> C. Wait for the next weekly weighing
+> D. Lay him flat so he can rest
+
+**Key (right answer)**
+
+> A
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Protect the airway, then arrange assessment.
+
+**Why each choice**
+
+> A. Correct. His airway and lungs come first.
+> B. Incorrect. This raises the risk of aspiration.
+> C. Incorrect. This delays an urgent problem.
+> D. Incorrect. Lying flat makes aspiration worse.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-aspiration-dysphagia-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Eating safely after a stroke. Mr. S. (Older adult, Rehabilitation unit). Question 4 of 6: generate-solutions.
+> [Nurses' notes] After lunch: He has eaten little this week. His clothes feel looser. His mouth is dry and coated.
+> [Nurses' notes] Evening: He sounds congested and feels warm.
+> [Orders and medications] New orders: Nothing by mouth until swallowing is assessed. Refer to speech-language pathologist and dietitian. Chest check.
+> [Question] Which actions belong in the plan? Select all that apply.
+
+**Options**
+
+> A. Ask the dietitian to plan nutrition
+> B. Offer thin drinks with a straw to make them easier
+> C. Refer to the speech-language pathologist
+> D. Give regular gentle mouth care
+> E. Crush all tablets without checking
+
+**Key (right answer)**
+
+> A, C, D
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Team care, safe textures and mouth care.
+
+**Why each choice**
+
+> A. Correct. Intake and weight need support.
+> B. Incorrect. Straws and thin liquids can raise the risk.
+> C. Correct. They assess swallowing and advise textures.
+> D. Correct. A clean mouth lowers the germs that can be inhaled.
+> E. Incorrect. Some tablets must not be crushed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-aspiration-dysphagia-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Eating safely after a stroke. Mr. S. (Older adult, Rehabilitation unit). Question 5 of 6: take-action.
+> [Nurses' notes] Next day: The speech-language pathologist advised a soft diet and thickened drinks, sitting fully upright.
+> [Question] Put these steps for helping him eat safely in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Keep him upright for a while and check his mouth
+> 2. Check that the food and drink match the plan
+> 3. Help him sit fully upright
+> 4. Offer small mouthfuls and allow time to swallow
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Help him sit fully upright
+> 2. Check that the food and drink match the plan
+> 3. Offer small mouthfuls and allow time to swallow
+> 4. Keep him upright for a while and check his mouth
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Position, check, pace, stay upright.
+
+**Why each choice**
+
+> 1. Position comes first.
+> 2. Wrong textures are dangerous.
+> 3. Small amounts are safer.
+> 4. This stops food being inhaled later.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-aspiration-dysphagia-06
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Nutrition and Oral Hydration
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Eating safely after a stroke. Mr. S. (Older adult, Rehabilitation unit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] A week later: He follows the plan, coughs much less, eats most meals and his mouth is clean.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> A week later | Regular, normal | Near his usual | Easy | Normal on room air | Normal
+> [Question] For each finding a week later, select whether it shows the plan is working.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Working | B. Not working
+> Rows:
+> 1. A wet voice after every drink
+> 2. Temperature is normal
+> 3. Eats most meals
+> 4. Coughs much less at meals
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Check safety, intake and lungs together.
+
+**Why each choice**
+
+> 1. This would show continued aspiration.
+> 2. No sign of chest infection.
+> 3. Intake has improved.
+> 4. Swallowing is safer.
 
 **Reviewer verdict:** 
 
@@ -1713,6 +12516,1043 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-bcc-hyg-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Personal Hygiene
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before helping a client wash, what should the nurse do?
+
+**Options**
+
+> A. Assess what the client can safely do and their usual routine
+> B. Wash them completely without asking
+> C. Wait until they ask for help every time
+> D. Use the same method for every client
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Assess, then help only as much as needed.
+
+**Why each choice**
+
+> A. Correct. This keeps independence and safety.
+> B. Incorrect. This ignores ability and choice.
+> C. Incorrect. They may not ask when unsafe.
+> D. Incorrect. Needs differ.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-hyg-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Personal Hygiene
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which action protects a client's dignity during a bed bath?
+
+**Options**
+
+> A. Leave the curtain open so help can be seen
+> B. Chat across the client with a colleague about others
+> C. Cover them, exposing only the part being washed
+> D. Undress them fully before starting
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Privacy and respect are part of hygiene care.
+
+**Why each choice**
+
+> A. Incorrect. This removes privacy.
+> B. Incorrect. This is disrespectful and breaks privacy.
+> C. Correct. This keeps privacy and warmth.
+> D. Incorrect. This exposes them needlessly.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-hyg-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Personal Hygiene
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions are appropriate in care after death, when allowed by policy? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Keep identification on the body
+> 2. Remove tubes in a case needing investigation
+> 3. Discuss the person casually in the corridor
+> 4. Ask about family cultural or religious wishes
+> 5. Treat the body with respect and close the eyes gently
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A; 5 → A
+
+**Rationale**
+
+> Follow law, policy and family wishes.
+
+**Why each choice**
+
+> 1. This prevents error.
+> 2. Devices may need to stay.
+> 3. Privacy still applies.
+> 4. Customs differ.
+> 5. Dignity continues.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-hyg-04
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Personal Hygiene
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with a stroke and a weak left arm is learning to dress. What should the nurse teach?
+
+**Options**
+
+> A. Put the strong arm in first
+> B. Wait for someone else to dress them
+> C. Use only the weak arm to do all of the dressing so that it gets as much exercise as possible
+> D. Put the weak arm into the sleeve first, then the strong arm
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Dress the weak side first and undress it last.
+
+**Why each choice**
+
+> A. Incorrect. This makes the weak arm harder to fit.
+> B. Incorrect. This removes independence.
+> C. Incorrect. This is not realistic.
+> D. Correct. The strong arm can then do more.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-hyg-05
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Personal Hygiene
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the usual steps of care after an expected death in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Wash and position the body with dignity
+> 2. Confirm that death has been verified as policy requires
+> 3. Label and record, then arrange transfer
+> 4. Ask the family about wishes and give them time
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Confirm that death has been verified as policy requires
+> 2. Ask the family about wishes and give them time
+> 3. Wash and position the body with dignity
+> 4. Label and record, then arrange transfer
+
+**Rationale**
+
+> Follow policy, law and family wishes.
+
+**Why each choice**
+
+> 1. Care after death starts after this.
+> 2. Customs and farewells are respected.
+> 3. Respectful care continues.
+> 4. This keeps identity safe.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-slp-01
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Rest and Sleep
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is woken often at night for routine care. What is the best change?
+
+**Options**
+
+> A. Do every task at a different time
+> B. Group care so that there are longer undisturbed periods
+> C. Stop all observations overnight without review
+> D. Give a sleeping tablet each night so that the waking does not matter
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Plan care around rest, keeping needed checks.
+
+**Why each choice**
+
+> A. Incorrect. This causes more waking.
+> B. Correct. Sleep needs uninterrupted time.
+> C. Incorrect. Some are needed for safety.
+> D. Incorrect. This does not fix the cause.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-slp-02
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Rest and Sleep
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client says they sleep badly in hospital. What should the nurse ask first?
+
+**Options**
+
+> A. What their sleep is usually like and what is different now
+> B. Whether they would like to be given the strongest sleeping pill that can be ordered
+> C. Why they cannot just relax
+> D. What time the night nurse arrived
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Compare with their usual pattern.
+
+**Why each choice**
+
+> A. Correct. This finds the cause.
+> B. Incorrect. Assessment comes first.
+> C. Incorrect. This blames.
+> D. Incorrect. This does not help.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-bcc-slp-03
+
+- **Category:** Basic Care and Comfort
+- **Topic:** Rest and Sleep
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with heart failure wakes breathless when lying flat. Which helps them rest?
+
+**Options**
+
+> A. Lay them flat for longer each night so that they slowly get used to it
+> B. Give a large drink at bedtime
+> C. Raise the head of the bed or use extra pillows
+> D. Turn off all monitoring
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Link the illness to what disturbs sleep, and report new breathlessness.
+
+**Why each choice**
+
+> A. Incorrect. This worsens breathlessness.
+> B. Incorrect. This may add fluid overload.
+> C. Correct. This eases breathing.
+> D. Incorrect. This removes safety checks.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-child-anaphylaxis-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] A rash and wheeze during an antibiotic. Child B. (Pediatric, Children's unit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Infusion started: A school-age child receiving a first dose of an antibiotic says their mouth tingles and their tummy hurts. Red welts appear on the chest. A parent is at the bedside.
+> [History and physical] History: Skin infection. Asthma. No known drug allergy before today.
+> [Question] Select the findings that suggest an allergic reaction.
+
+**Options**
+
+> Findings: [1] red welts appear on the chest ; [2] a parent is at the bedside ; [3] the mouth tingles ; [4] the infection is in the skin ; [5] the tummy hurts .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 3, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Several body systems together suggest a severe allergy.
+
+**Why each choice**
+
+> 1. (select) Relevant. Hives are a classic allergy sign.
+> 2. (do not select) Helpful support, but not a sign of allergy.
+> 3. (select) Relevant. This can begin a serious reaction.
+> 4. (do not select) This is why the drug was given.
+> 5. (select) Relevant. Gut symptoms can be part of the reaction.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-child-anaphylaxis-06
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] A rash and wheeze during an antibiotic. Child B. (Pediatric, Children's unit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Some hours later: The child is calm and breathing well. The parent asks what happens next.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Later | Near normal for age | Back to usual | Easy | Normal | Normal
+> [Question] For each plan after recovery, select whether it is correct.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Correct | B. Not correct
+> Rows:
+> 1. Arrange allergy follow-up
+> 2. Record the allergy and tell the family
+> 3. Give the same antibiotic at home
+> 4. Keep watching because symptoms can return
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Observe, record, teach, follow up.
+
+**Why each choice**
+
+> 1. This confirms the allergy and plans care.
+> 2. This protects the child in future.
+> 3. The child must avoid it.
+> 4. A second wave can occur.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-opioid-sedation-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Too sleepy after pain medicine. Mrs. L. (Adult, Surgical unit after abdominal surgery). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Evening round: Asleep and hard to wake. Breathing is slow and shallow and she snores. Her pain was high earlier and she received opioid medicine more than once.
+> [History and physical] History: Sleep apnea. Also takes a sleeping tablet at home. Older kidney problem.
+> [Question] For each factor, select whether it raises her risk of slow breathing.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Raises the risk | B. Does not raise it
+> Rows:
+> 1. Sleep apnea
+> 2. A healed skin scar
+> 3. A sleeping tablet at home
+> 4. A kidney problem
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Look for conditions and drugs that add to sedation.
+
+**Why each choice**
+
+> 1. Breathing is already disturbed in sleep.
+> 2. This does not affect breathing.
+> 3. Sedatives add to opioid effects.
+> 4. Some opioid products may build up.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adv-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client taking warfarin asks to use an anti-inflammatory tablet for knee pain. What should the nurse say?
+
+**Options**
+
+> A. Ask the prescriber first, because it can raise the bleeding risk
+> B. It is safe as long as the tablet is bought from a pharmacy without any prescription
+> C. Take it at night so it does not meet the warfarin
+> D. Stop warfarin on the days you take it
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Check interactions, including over-the-counter drugs.
+
+**Why each choice**
+
+> A. Correct. The two together increase bleeding.
+> B. Incorrect. Shop medicines can still interact.
+> C. Incorrect. Timing does not remove the risk.
+> D. Incorrect. Stopping can cause a clot.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adv-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client starts a medicine that causes drowsiness. What should the nurse include in teaching? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Take an extra dose if you feel wakeful
+> 2. Tell your prescriber about other sleep or pain medicines
+> 3. Climb ladders as usual on the first day
+> 4. Avoid alcohol
+> 5. Avoid driving until you know how it affects you
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A; 5 → A
+
+**Rationale**
+
+> Teach common effects and what needs a call.
+
+**Why each choice**
+
+> 1. Never change the dose alone.
+> 2. Sedatives add up.
+> 3. Falls are a risk.
+> 4. It adds to sleepiness.
+> 5. Sleepiness causes accidents.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adv-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each finding after a new medicine.
+
+**Options**
+
+> Groups: A. Common side effect: monitor | B. Serious: report now
+> Items:
+> 1. Mild dry mouth
+> 2. Black, tarry stool
+> 3. Yellow skin and dark urine
+> 4. Mild nausea that settles with food
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A
+
+**Rationale**
+
+> Report signs of organ damage, bleeding or allergy at once.
+
+**Why each choice**
+
+> 1. This is uncomfortable but not dangerous.
+> 2. This may mean bleeding in the gut.
+> 3. This may mean liver injury.
+> 4. This is often expected.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adv-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Two IV medicines are ordered at the same time through one line. What should the nurse check first?
+
+**Options**
+
+> A. Which bag is larger
+> B. Which of the two medicines the client says they prefer to have first
+> C. Whether the two are compatible in the same line
+> D. Whether the bags are the same colour
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Check a compatibility reference or ask the pharmacist, and flush between drugs if needed.
+
+**Why each choice**
+
+> A. Incorrect. Size does not decide compatibility.
+> B. Incorrect. This has no bearing on safety.
+> C. Correct. Incompatible drugs can form particles and block or harm.
+> D. Incorrect. Colour does not show compatibility.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adv-06
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Adverse Effects/Contraindications/Side Effects/Interactions
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has a new adverse effect from a medicine. After assessing the client, what should the nurse do?
+
+**Options**
+
+> A. Keep giving the drug and hope the effect fades
+> B. Notify the provider and record the effect and the response
+> C. Reassure the client that this is normal and carry on without looking into it any further
+> D. Remove the drug from the record
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Report, document and follow up.
+
+**Why each choice**
+
+> A. Incorrect. Harm may continue.
+> B. Correct. Others need to know to change treatment.
+> C. Incorrect. The effect needs evaluation.
+> D. Incorrect. Records must stay accurate.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-transfusion-reaction-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Chills during a blood transfusion. Mr. N. (Adult, Medical unit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Start: The transfusion began a short time ago. He says he feels cold and has lower back pain. He is shivering and anxious and the IV site burns.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Soon after it started | Fast | Lower than before | Fast | Slightly low | Raised
+> [Question] Select the findings that suggest a transfusion reaction.
+
+**Options**
+
+> Findings: [1] his temperature has risen ; [2] he has anaemia from blood loss ; [3] he feels cold and has lower back pain ; [4] he is shivering and anxious ; [5] he had a transfusion years ago .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 3, 4
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Back pain, chills and fever during transfusion mean stop and check.
+
+**Why each choice**
+
+> 1. (select) Relevant. Fever can signal a reaction.
+> 2. (do not select) This is why he needs blood.
+> 3. (select) Relevant. This is a classic warning sign.
+> 4. (select) Relevant. This can begin a serious reaction.
+> 5. (do not select) A history point, not a current sign.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-transfusion-reaction-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Chills during a blood transfusion. Mr. N. (Adult, Medical unit). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Start: The transfusion began a short time ago. He says he feels cold and has lower back pain. He is shivering and anxious and the IV site burns.
+> [Nurses' notes] Moments later: His urine is dark red-brown.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Soon after it started | Fast | Lower than before | Fast | Slightly low | Raised
+> [Question] For each finding, select the type of reaction it most suggests.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Destroyed red cells | B. Fluid overload
+> Rows:
+> 1. Lower back pain with fever
+> 2. Dark red-brown urine
+> 3. Burning at the IV site with falling pressure
+> 4. Crackles and breathlessness with full neck veins
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Different reactions look different, but stop first in each case.
+
+**Why each choice**
+
+> 1. A typical sign of hemolysis.
+> 2. Broken red cells pass into the urine.
+> 3. These can happen with hemolysis.
+> 4. These suggest too much fluid.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-transfusion-reaction-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Chills during a blood transfusion. Mr. N. (Adult, Medical unit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Start: The transfusion began a short time ago. He says he feels cold and has lower back pain. He is shivering and anxious and the IV site burns.
+> [Nurses' notes] Moments later: His urine is dark red-brown.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Soon after it started | Fast | Lower than before | Fast | Slightly low | Raised
+> [Question] He has chills and back pain. What should the nurse do first?
+
+**Options**
+
+> A. Slow the transfusion and give a blanket
+> B. Finish the unit while watching closely
+> C. Write the incident report first
+> D. Stop the transfusion
+
+**Key (right answer)**
+
+> D
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Stop the blood first. Check facility policy and the orders.
+
+**Why each choice**
+
+> A. Incorrect. The reaction would continue.
+> B. Incorrect. This could be fatal.
+> C. Incorrect. Care comes before paperwork.
+> D. Correct. No more incompatible blood must enter.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-transfusion-reaction-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Chills during a blood transfusion. Mr. N. (Adult, Medical unit). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Soon after: He says something feels very wrong and his chest is tight.
+> [Orders and medications] New orders: Stop the transfusion. Saline by new tubing. Return the unit. Blood and urine tests. Monitor urine.
+> [Question] Which actions are correct next? Select all that apply.
+
+**Options**
+
+> A. Run saline through new tubing
+> B. Flush the old tubing of blood into the client
+> C. Discard the bag in the waste bin
+> D. Return the bag and tubing to the blood bank
+> E. Monitor vital signs and urine output
+
+**Key (right answer)**
+
+> A, D, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Keep the line, return the unit, watch closely.
+
+**Why each choice**
+
+> A. Correct. This keeps the line open without more blood.
+> B. Incorrect. This gives more of the unit.
+> C. Incorrect. The bank needs it.
+> D. Correct. They are tested.
+> E. Correct. The kidneys are at risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-transfusion-reaction-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Chills during a blood transfusion. Mr. N. (Adult, Medical unit). Question 5 of 6: take-action.
+> [Nurses' notes] After action: The transfusion is stopped and saline is running through new tubing. The provider and blood bank are informed.
+> [Orders and medications] New orders: Stop the transfusion. Saline by new tubing. Return the unit. Blood and urine tests. Monitor urine.
+> [Question] Put these actions in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Keep the line open with saline on new tubing
+> 2. Collect samples, return the unit and record
+> 3. Stop the transfusion
+> 4. Assess and call the provider and blood bank
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Stop the transfusion
+> 2. Keep the line open with saline on new tubing
+> 3. Assess and call the provider and blood bank
+> 4. Collect samples, return the unit and record
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Stop, keep open, report, investigate.
+
+**Why each choice**
+
+> 1. Stop the cause.
+> 2. Access stays for treatment.
+> 3. Report and get orders.
+> 4. Complete the investigation.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-transfusion-reaction-06
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Chills during a blood transfusion. Mr. N. (Adult, Medical unit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Later: He says the back pain is gone. Urine is pale. He is calm.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Later | Normal | Near usual | Easy | Normal | Normal
+> [Question] For each finding later, select whether it shows recovery.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Shows recovery | B. Concern
+> Rows:
+> 1. Vital signs near usual
+> 2. Back pain is gone
+> 3. Urine is pale
+> 4. Very little urine
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Watch urine and kidneys after a reaction.
+
+**Why each choice**
+
+> 1. Circulation is stable.
+> 2. Symptoms have settled.
+> 3. Red cell pigment is clearing.
+> 4. This would suggest kidney injury.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-bld-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Who should check a unit of blood at the bedside before it is hung?
+
+**Options**
+
+> A. Two qualified staff, against the client's identity band
+> B. One nurse from memory
+> C. One visitor who knows the client well and can confirm their face and name
+> D. The porter who delivered it
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Follow the transfusion policy exactly.
+
+**Why each choice**
+
+> A. Correct. Two checks reduce wrong-blood errors.
+> B. Incorrect. Memory is unsafe.
+> C. Incorrect. Visitors cannot verify blood.
+> D. Incorrect. This is not a clinical check.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-bld-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Blood and Blood Products
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which IV fluid is used to prime the tubing for red blood cells?
+
+**Options**
+
+> A. Dextrose in water
+> B. Normal saline
+> C. Lactated Ringer's solution
+> D. Parenteral nutrition
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Only normal saline runs with blood.
+
+**Why each choice**
+
+> A. Incorrect. It can damage red cells.
+> B. Correct. It does not harm red cells.
+> C. Incorrect. Its calcium can cause clotting.
+> D. Incorrect. Nothing is mixed with this line.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-pharm-central-01
 
 - **Category:** Pharmacological and Parenteral Therapies
@@ -1753,6 +13593,417 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-pp-cvc-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Central Venous Access Devices
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before attaching a syringe to a central line connector, what should the nurse do?
+
+**Options**
+
+> A. Scrub the connector with antiseptic and let it dry
+> B. Blow on the connector to clear dust
+> C. Wipe it with a dry paper towel
+> D. Touch the end of the connector with a clean gloved finger to check that it is dry
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Friction and drying time matter. Follow policy.
+
+**Why each choice**
+
+> A. Correct. This removes germs from the entry point.
+> B. Incorrect. This adds germs.
+> C. Incorrect. This does not disinfect.
+> D. Incorrect. This contaminates it.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-cvc-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Central Venous Access Devices
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> What should the client be taught to report about a central line? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Feeling hungry before meals
+> 2. Fever or chills
+> 3. Redness, pain or discharge at the site
+> 4. Swelling of the arm or neck on that side
+> 5. A dry and intact dressing
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A; 5 → B
+
+**Rationale**
+
+> Teach infection and clot signs before discharge.
+
+**Why each choice**
+
+> 1. This is unrelated.
+> 2. These may mean infection.
+> 3. Local signs of infection.
+> 4. A clot may be forming.
+> 5. This is expected.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-cvc-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Central Venous Access Devices
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each action for central line care.
+
+**Options**
+
+> Groups: A. Correct | B. Incorrect
+> Items:
+> 1. Force a flush against resistance
+> 2. Flush as ordered before and after use
+> 3. Leave a loose dressing until the next change day
+> 4. Clean hands before touching the line
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+
+**Rationale**
+
+> Keep it clean, sealed and never forced.
+
+**Why each choice**
+
+> 1. This can damage the line or push a clot.
+> 2. This keeps the line open.
+> 3. A loose dressing lets germs in.
+> 4. This prevents infection.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-calc-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Dosage Calculations
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A calculation gives an answer needing many tablets for one dose. What should the nurse do?
+
+**Options**
+
+> A. Give the tablets because the arithmetic is finished
+> B. Give half now and half later
+> C. Stop, recheck the calculation and verify the order
+> D. Ask the client if that sounds right
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Ask whether the answer makes sense before giving anything.
+
+**Why each choice**
+
+> A. Incorrect. Arithmetic can be wrong.
+> B. Incorrect. This does not fix a possible error.
+> C. Correct. An unusual amount suggests an error.
+> D. Incorrect. The nurse is responsible for checking.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-calc-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Dosage Calculations
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps of a safe dose calculation in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Convert so that both amounts use the same unit
+> 2. Judge whether the answer is reasonable and have it checked if required
+> 3. Read the order and the medicine label with their units
+> 4. Calculate, showing each step
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Read the order and the medicine label with their units
+> 2. Convert so that both amounts use the same unit
+> 3. Calculate, showing each step
+> 4. Judge whether the answer is reasonable and have it checked if required
+
+**Rationale**
+
+> A consistent method reduces errors.
+
+**Why each choice**
+
+> 1. Start with accurate information.
+> 2. Mixed units cause large errors.
+> 3. Written steps can be checked.
+> 4. This catches mistakes.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-exp-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Expected Actions/Outcomes
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client received a medicine for nausea. Which finding shows it has worked?
+
+**Options**
+
+> A. The client is asleep and cannot be woken easily
+> B. The client has a new headache
+> C. The bag of fluid has finished
+> D. The client says the nausea has eased and is sipping fluids
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Evaluate the symptom the medicine was given for.
+
+**Why each choice**
+
+> A. Incorrect. This suggests too much sedation.
+> B. Incorrect. This may be a side effect.
+> C. Incorrect. This says nothing about nausea.
+> D. Correct. This is the intended effect.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-exp-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Expected Actions/Outcomes
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse does not know what a prescribed medicine does. What should the nurse do before giving it?
+
+**Options**
+
+> A. Check a drug reference or ask the pharmacist
+> B. Give it because a prescriber ordered it
+> C. Ask the client to guess what it is for
+> D. Give it first and then wait to see what happens before looking it up
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Know the drug before you give it.
+
+**Why each choice**
+
+> A. Correct. The nurse must know the purpose and main risks.
+> B. Incorrect. The nurse is also responsible.
+> C. Incorrect. This is not a reliable source.
+> D. Incorrect. This puts the client at risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-exp-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Expected Actions/Outcomes
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's blood pressure is high despite a long-standing medicine. What should the nurse ask first?
+
+**Options**
+
+> A. Which colour the tablet packet is
+> B. How and when the client has really been taking it
+> C. Whether the client has tried to stop eating entirely
+> D. If the client can explain how the drug was invented
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Ask about actual use, without blame.
+
+**Why each choice**
+
+> A. Incorrect. This gives little useful information.
+> B. Correct. Missed doses are a common cause.
+> C. Incorrect. This is not the usual cause.
+> D. Incorrect. This is irrelevant.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-exp-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Expected Actions/Outcomes
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each drug by the effect the nurse would expect.
+
+**Options**
+
+> Groups: A. Lower blood pressure | B. Lower blood glucose | C. Reduce fluid overload
+> Items:
+> 1. Furosemide
+> 2. Metformin
+> 3. Amlodipine
+> 4. Ramipril
+
+**Key (right answer)**
+
+> 1 → C; 2 → B; 3 → A; 4 → A
+
+**Rationale**
+
+> Know the expected action so you can judge the response.
+
+**Why each choice**
+
+> 1. It makes the kidneys pass fluid.
+> 2. It is used for type two diabetes.
+> 3. It relaxes blood vessels.
+> 4. It is an ACE inhibitor.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-exp-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Expected Actions/Outcomes
+- **Type:** dropdown
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client takes a reliever inhaler for wheeze.
+
+**Options**
+
+> Sentence: The nurse judges it effective if breathing is {1} and the wheeze is {2}.
+> Box 1: A. easier and the client can speak in full sentences | B. harder and the client can say only single words | C. unchanged but the client feels more anxious
+> Box 2: A. louder than before | B. gone because no air is moving | C. less than before
+
+**Key (right answer)**
+
+> Box 1 → A; Box 2 → C
+
+**Rationale**
+
+> Evaluate with breathing effort, speech and air entry.
+
+**Why each choice**
+
+> Box 1: Easier breathing and speech show relief.
+> Box 2: A silent chest with distress is a danger sign, not improvement.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-pharm-medadmin-03
 
 - **Category:** Pharmacological and Parenteral Therapies
@@ -1783,6 +14034,635 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 > Box 1: A witness at the waste protects the client, the staff and the supply of a controlled drug. Wasting it alone, or keeping it, leaves room for diversion.
 > Box 2: Controlled drugs must be recorded when they are taken, given and wasted, so that the count is always correct. Delaying or skipping the record is a serious breach.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-child-anaphylaxis-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] A rash and wheeze during an antibiotic. Child B. (Pediatric, Children's unit). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Soon after: The voice sounds hoarse and the child is frightened and clings to the parent.
+> [Orders and medications] Emergency orders: Stop the antibiotic. Give epinephrine as prescribed, oxygen and IV fluids.
+> [Question] Which actions are correct in this emergency? Select all that apply.
+
+**Options**
+
+> A. Let the child walk around to calm down
+> B. Keep IV access with new tubing and fluids as ordered
+> C. Restart the antibiotic when the welts fade
+> D. Give epinephrine into the muscle as ordered
+> E. Give oxygen and keep the airway open
+
+**Key (right answer)**
+
+> B, D, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Treat fast and do not restart the drug.
+
+**Why each choice**
+
+> A. Incorrect. Movement can worsen falling pressure.
+> B. Correct. Fluids support falling pressure.
+> C. Incorrect. Re-exposure can be fatal.
+> D. Correct. It opens the airway and supports circulation.
+> E. Correct. Breathing needs support.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-postpartum-bleeding-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Heavy bleeding after birth. Ms. K. (Maternity, Birth unit, soon after delivery). Question 4 of 6: generate-solutions.
+> [Nurses' notes] A few minutes later: The uterus firms with massage and then softens again. The bladder feels full above the pubic bone.
+> [Nurses' notes] Soon after: She looks pale and sweaty.
+> [Orders and medications] Urgent orders: IV fluids, a medicine to contract the uterus and repeat blood tests.
+> [Question] Which actions belong in her care now? Select all that apply.
+
+**Options**
+
+> A. Raise the head of the bed high and leave her alone
+> B. Keep massaging and help her empty her bladder
+> C. Check the uterotonic order and her history before giving it
+> D. Wait for the blood test results before doing anything
+> E. Make sure there is good IV access
+
+**Key (right answer)**
+
+> B, C, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Act on the cause, get access and check medicines before giving them.
+
+**Why each choice**
+
+> A. Incorrect. She needs to lie flat and be watched.
+> B. Correct. An empty bladder lets the uterus contract.
+> C. Correct. Some of these medicines are unsafe with certain conditions.
+> D. Incorrect. Treatment starts while tests are pending.
+> E. Correct. Fluids and medicines can be given quickly.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before giving a new medicine, which information is most important for the nurse to review?
+
+**Options**
+
+> A. The client's favourite drink for swallowing pills
+> B. How long the client has been on the ward
+> C. Which visitor brought the client to hospital
+> D. Allergies, other medicines and results that affect this drug
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Review the data that could make the medicine harmful before preparing it.
+
+**Why each choice**
+
+> A. Incorrect. Helpful for comfort but not for safety.
+> B. Incorrect. This does not guide the decision.
+> C. Incorrect. This is not relevant to the drug.
+> D. Correct. These can show the drug is unsafe today.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse is mixing regular insulin and NPH insulin in one syringe. Put the steps in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Draw up the cloudy NPH insulin
+> 2. Add air to the cloudy NPH vial without touching the insulin
+> 3. Draw up the clear regular insulin
+> 4. Add air to the clear regular insulin vial
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Add air to the cloudy NPH vial without touching the insulin
+> 2. Add air to the clear regular insulin vial
+> 3. Draw up the clear regular insulin
+> 4. Draw up the cloudy NPH insulin
+
+**Rationale**
+
+> Clear before cloudy. Check the order and follow facility policy for a second check.
+
+**Why each choice**
+
+> 1. This sets the pressure and keeps the needle clean.
+> 2. Both vials now have the right pressure.
+> 3. Clear is drawn first so it is not contaminated.
+> 4. The longer-acting insulin goes in last.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse is giving an intramuscular injection to an adult. Which site is preferred for safety?
+
+**Options**
+
+> A. The ventrogluteal site on the side of the hip
+> B. The upper inner quadrant of the buttock, near the centre
+> C. The fold of skin on the abdomen
+> D. The inner side of the forearm
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Choose a site that gives muscle depth and avoids nerves.
+
+**Why each choice**
+
+> A. Correct. It is away from large nerves and vessels.
+> B. Incorrect. This risks injury to the sciatic nerve.
+> C. Incorrect. This is a subcutaneous site.
+> D. Incorrect. This is used for skin tests.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions are part of medicine reconciliation at admission? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Copy last year's list without checking it
+> 2. Throw away the client's home medicines without asking
+> 3. Compare the list with the new hospital orders
+> 4. Ask about over-the-counter and herbal products
+> 5. List all prescribed medicines the client takes at home
+
+**Key (right answer)**
+
+> 1 → B; 2 → B; 3 → A; 4 → A; 5 → A
+
+**Rationale**
+
+> Reconciliation is repeated at each transfer and at discharge.
+
+**Why each choice**
+
+> 1. Old lists may be wrong.
+> 2. Disposal needs consent and policy.
+> 3. Gaps and duplicates are found.
+> 4. These can interact.
+> 5. This is the starting point.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A dose of a controlled medicine is partly unused. What should the nurse do with the rest?
+
+**Options**
+
+> A. Save it in a pocket for the next dose
+> B. Put the rest down the sink on your own straight away and sign the record later in the shift
+> C. Waste it with a witness and record it as policy requires
+> D. Give it to the client to take home
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Controlled substances are counted, witnessed and documented.
+
+**Why each choice**
+
+> A. Incorrect. This is unsafe and against the law.
+> B. Incorrect. Wasting needs a witness.
+> C. Correct. This prevents diversion and keeps counts correct.
+> D. Incorrect. Only dispensed prescriptions go home.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-06
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> An order reads a medicine by mouth, but the client now cannot swallow. What should the nurse do?
+
+**Options**
+
+> A. Crush the tablet, mix it with water and give it through a new route so no dose is missed
+> B. Contact the prescriber for a different route or form
+> C. Place the tablet under the tongue and wait
+> D. Skip it and record that it was taken
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Check that each order still suits the client.
+
+**Why each choice**
+
+> A. Incorrect. Changing route needs an order, and some tablets must not be crushed.
+> B. Correct. The route is part of the order.
+> C. Incorrect. This is not the ordered route.
+> D. Incorrect. This is a false record.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-07
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A dose is to be adjusted within ordered limits. For each step, select whether it happens before or after changing the dose.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Before the change | B. After the change
+> Rows:
+> 1. Assess the client and the value the order depends on
+> 2. Read the order's limits
+> 3. Check the response and any side effects
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B
+
+**Rationale**
+
+> Titration is assess, adjust within limits, then reassess.
+
+**Why each choice**
+
+> 1. The decision needs current data.
+> 2. The nurse must stay within them.
+> 3. This shows the effect of the change.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-adm-08
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Medication Administration
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is learning to give their own subcutaneous injections. What best shows they are ready?
+
+**Options**
+
+> A. They say the video was easy to follow
+> B. A relative says the client is good with their hands
+> C. They have read the leaflet twice
+> D. They give an injection correctly while the nurse watches
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Teach, demonstrate, then ask the client to show it back.
+
+**Why each choice**
+
+> A. Incorrect. Watching is not doing.
+> B. Incorrect. This is not evidence of this skill.
+> C. Incorrect. Reading does not show technique.
+> D. Correct. Return demonstration shows the skill.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-iv-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Parenteral/Intravenous Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's IV site is cool, swollen and pale, and the infusion has slowed. What is happening?
+
+**Options**
+
+> A. The vein is inflamed from the fluid
+> B. The client has developed an infection that is spreading through the blood
+> C. Fluid is leaking into the tissue around the vein
+> D. The bag is hung too high
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Stop the infusion, remove the device and restart elsewhere.
+
+**Why each choice**
+
+> A. Incorrect. Phlebitis is usually warm and red.
+> B. Incorrect. This would show whole-body signs.
+> C. Correct. Coolness and pale swelling suggest infiltration.
+> D. Incorrect. This would speed the flow.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-iv-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Parenteral/Intravenous Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which arm should the nurse avoid when starting an IV?
+
+**Options**
+
+> A. The arm on the side that the client does not normally write with
+> B. The arm with a working dialysis fistula
+> C. Either arm with visible straight veins
+> D. The arm furthest from the door
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Protect fistulas and limbs with lymph node removal.
+
+**Why each choice**
+
+> A. Incorrect. This arm is often preferred.
+> B. Correct. Damage to the fistula would stop dialysis access.
+> C. Incorrect. These are good choices.
+> D. Incorrect. Room layout does not matter.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-iv-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Parenteral/Intravenous Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client receiving IV fluids becomes breathless with new crackles. What should the nurse suspect?
+
+**Options**
+
+> A. Dehydration that is getting worse
+> B. An infiltrated IV site
+> C. A normal response to fluids
+> D. Fluid overload
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Slow the infusion as protocol allows, sit the client up and call the provider.
+
+**Why each choice**
+
+> A. Incorrect. This does not cause crackles.
+> B. Incorrect. This causes local swelling only.
+> C. Incorrect. New breathlessness is never ignored.
+> D. Correct. Extra fluid collects in the lungs.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-iv-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Parenteral/Intravenous Therapies
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has a patient-controlled analgesia pump. Which teaching is correct? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Tell the nurse if pain stays strong
+> 2. Only you should press the button
+> 3. Ask a relative to press while you sleep
+> 4. The pump gives a dose every time you press without limit
+> 5. Press when you feel pain, before it gets severe
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → B; 5 → A
+
+**Rationale**
+
+> Check pump settings against the order with a second nurse.
+
+**Why each choice**
+
+> 1. The plan may need changing.
+> 2. A sleepy client will not press, which protects them.
+> 3. This can cause overdose.
+> 4. It has a lockout set by the order.
+> 5. Small doses work better early.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-iv-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Parenteral/Intravenous Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which should the nurse ask before putting in a peripheral IV?
+
+**Options**
+
+> A. Which side the client sleeps on at home
+> B. The name of the client's last doctor
+> C. About allergies to latex and skin cleaning products
+> D. Whether the client would prefer a red, blue or clear dressing over the site
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Explain the procedure and check allergies first.
+
+**Why each choice**
+
+> A. Incorrect. This is not essential.
+> B. Incorrect. This does not affect the insertion.
+> C. Correct. These affect the supplies chosen.
+> D. Incorrect. Colour is not a safety matter.
 
 **Reviewer verdict:** 
 
@@ -1835,6 +14715,656 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-cs2-opioid-sedation-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Too sleepy after pain medicine. Mrs. L. (Adult, Surgical unit after abdominal surgery). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Evening round: Asleep and hard to wake. Breathing is slow and shallow and she snores. Her pain was high earlier and she received opioid medicine more than once.
+> [History and physical] History: Sleep apnea. Also takes a sleeping tablet at home. Older kidney problem.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Evening | Slow | A little low | Slow and shallow | Low | Normal
+> [Question] Select the findings that show a dangerous response to the opioid.
+
+**Options**
+
+> Findings: [1] her pain was high earlier ; [2] her breathing is slow and shallow ; [3] her oxygen level is low ; [4] she is hard to wake ; [5] her temperature is normal .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 2, 3, 4
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Sedation and slow breathing are warning signs of opioid toxicity.
+
+**Why each choice**
+
+> 1. (do not select) This explains why medicine was given, not the danger now.
+> 2. (select) Relevant. Opioids depress breathing.
+> 3. (select) Relevant. She is not getting enough oxygen.
+> 4. (select) Relevant. Deep sedation comes before breathing failure.
+> 5. (do not select) This does not show toxicity.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-opioid-sedation-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Too sleepy after pain medicine. Mrs. L. (Adult, Surgical unit after abdominal surgery). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Evening round: Asleep and hard to wake. Breathing is slow and shallow and she snores. Her pain was high earlier and she received opioid medicine more than once.
+> [Nurses' notes] Moments later: Pupils are very small. She mumbles when shaken, then drifts off.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Evening | Slow | A little low | Slow and shallow | Low | Normal
+> [Question] She is very hard to wake. What should the nurse do first?
+
+**Options**
+
+> A. Let her sleep and check again later
+> B. Give the next opioid dose on schedule because her pain was high earlier in the day
+> C. Offer her a cup of tea
+> D. Stimulate her, support her breathing and call for urgent help
+
+**Key (right answer)**
+
+> D
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Rouse, breathe, call, then treat.
+
+**Why each choice**
+
+> A. Incorrect. Sedation can end in arrest.
+> B. Incorrect. This would deepen the sedation.
+> C. Incorrect. She cannot safely drink.
+> D. Correct. Airway and breathing come first.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-opioid-sedation-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Too sleepy after pain medicine. Mrs. L. (Adult, Surgical unit after abdominal surgery). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Moments later: Pupils are very small. She mumbles when shaken, then drifts off.
+> [Nurses' notes] Monitor: Her oxygen level has fallen.
+> [Orders and medications] New orders: Stop the opioid. Give naloxone as prescribed. Continuous monitoring. New pain plan after review.
+> [Question] Which actions are correct now? Select all that apply.
+
+**Options**
+
+> A. Ask a relative to press the pain button for her
+> B. Lay her flat and leave the room
+> C. Give oxygen and naloxone as ordered
+> D. Stop the opioid infusion or pump
+> E. Stay and watch breathing, even after she wakes
+
+**Key (right answer)**
+
+> C, D, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Stop the drug, reverse it and keep monitoring.
+
+**Why each choice**
+
+> A. Incorrect. Only the client presses it.
+> B. Incorrect. She needs watching and an open airway.
+> C. Correct. Naloxone reverses opioid effects.
+> D. Correct. No more drug should enter.
+> E. Correct. The reversal can wear off before the opioid does.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-opioid-sedation-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Too sleepy after pain medicine. Mrs. L. (Adult, Surgical unit after abdominal surgery). Question 5 of 6: take-action.
+> [Nurses' notes] After treatment: After the reversal medicine she wakes and breathes well, and says her pain is back.
+> [Orders and medications] New orders: Stop the opioid. Give naloxone as prescribed. Continuous monitoring. New pain plan after review.
+> [Question] After she wakes, put the next actions in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Record the event and report it
+> 2. Ask the prescriber for a safer pain plan
+> 3. Keep monitoring breathing and sedation closely
+> 4. Assess her pain and listen to her
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Keep monitoring breathing and sedation closely
+> 2. Assess her pain and listen to her
+> 3. Ask the prescriber for a safer pain plan
+> 4. Record the event and report it
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Safety first, then pain, then plan and record.
+
+**Why each choice**
+
+> 1. Sedation can return.
+> 2. She now reports pain.
+> 3. The plan needs to change.
+> 4. This supports learning and safety.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-opioid-sedation-06
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Too sleepy after pain medicine. Mrs. L. (Adult, Surgical unit after abdominal surgery). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Later: She stays awake and alert. Her pain is managed with a new plan.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Later | Normal | Near her usual | Easy | Normal | Normal
+> [Question] For each finding later, select whether it shows a good outcome.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Good outcome | B. Concern
+> Rows:
+> 1. Drifting off again while talking
+> 2. Pain managed with a new plan
+> 3. Breathing is easy
+> 4. Awake and alert
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Keep watching for returning sedation.
+
+**Why each choice**
+
+> 1. This would suggest returning sedation.
+> 2. Comfort is being met safely.
+> 3. Breathing has recovered.
+> 4. Sedation has lifted.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-pain-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client asks for pain relief. What should the nurse do first?
+
+**Options**
+
+> A. Ask about the pain's site, strength and nature
+> B. Give the strongest drug ordered to act quickly
+> C. Tell the client to wait for the medicine round
+> D. Check whether the client looks as though it hurts
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Believe and measure the client's report, then act.
+
+**Why each choice**
+
+> A. Correct. Assessment guides the choice of relief.
+> B. Incorrect. This may be more than needed.
+> C. Incorrect. Pain should be assessed now.
+> D. Incorrect. Looks can mislead; self-report matters.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-pain-02
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client on an opioid is hard to wake and breathing slowly. What should the nurse do first?
+
+**Options**
+
+> A. Give the next dose on time because the client's pain score was high earlier in the day
+> B. Stop the opioid, try to rouse the client and support breathing
+> C. Let the client sleep and check again next shift
+> D. Offer a warm drink and a blanket
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Call for help, give oxygen and naloxone as ordered.
+
+**Why each choice**
+
+> A. Incorrect. This could stop breathing.
+> B. Correct. Breathing is the priority.
+> C. Incorrect. Sedation can progress to death.
+> D. Incorrect. This does not treat the danger.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-pain-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which actions help prevent opioid constipation? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Offer fluids if allowed
+> 2. Stop all food until the pain settles
+> 3. Ask about a laxative order early
+> 4. Wait until the client has had no stool for a long time
+> 5. Encourage movement as able
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Plan bowel care from the first dose.
+
+**Why each choice**
+
+> 1. Fluid keeps stool soft.
+> 2. Less food slows the bowel further.
+> 3. Prevention is easier than treatment.
+> 4. Impaction may follow.
+> 5. Activity helps the bowel.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-pain-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After a pain medicine, when should the nurse reassess the client?
+
+**Options**
+
+> A. Only if the client presses the call bell again
+> B. At the end of the shift
+> C. At the time the medicine is expected to be working
+> D. Immediately, before the medicine can act
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Reassess, record the score and side effects.
+
+**Why each choice**
+
+> A. Incorrect. Many clients do not complain.
+> B. Incorrect. This is too late to change the plan.
+> C. Correct. This shows whether it helped.
+> D. Incorrect. No effect can be seen yet.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-pain-05
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Pharmacological Pain Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> An older adult with dementia cannot describe pain but grimaces when moved. What should the nurse do?
+
+**Options**
+
+> A. Assume there is no pain because none is reported
+> B. Give a sedative to stop the grimacing
+> C. Ask only the family about pain and avoid examining the client so as not to upset them
+> D. Use a behaviour-based pain scale and treat as needed
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Choose a pain tool that fits the client's age and understanding.
+
+**Why each choice**
+
+> A. Incorrect. This leaves pain untreated.
+> B. Incorrect. This hides the sign without treating pain.
+> C. Incorrect. The nurse must also assess.
+> D. Correct. Behaviour is how this client reports pain.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-tpn-01
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Total Parenteral Nutrition
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client on parenteral nutrition is very thirsty, passing a lot of urine and confused. What should the nurse check first?
+
+**Options**
+
+> A. Hearing in both ears
+> B. The colour of the dressing tape
+> C. The length of the client's hair
+> D. Blood glucose
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Monitor glucose as ordered and report high results.
+
+**Why each choice**
+
+> A. Incorrect. This does not explain the signs.
+> B. Incorrect. This is unrelated.
+> C. Incorrect. This has no bearing.
+> D. Correct. High glucose is a common problem with this feed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-tpn-03
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Total Parenteral Nutrition
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each action for a client on parenteral nutrition.
+
+**Options**
+
+> Groups: A. Safe | B. Unsafe
+> Items:
+> 1. Add a medicine to the bag on the ward
+> 2. Change the tubing as policy sets
+> 3. Weigh the client regularly
+> 4. Speed up the rate to catch up on a late bag
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → B
+
+**Rationale**
+
+> Keep the line clean, the rate as ordered and the bag unaltered.
+
+**Why each choice**
+
+> 1. Additives belong to the pharmacy.
+> 2. This lowers infection risk.
+> 3. Weight shows fluid and nutrition trends.
+> 4. This can cause high glucose and fluid overload.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pp-tpn-04
+
+- **Category:** Pharmacological and Parenteral Therapies
+- **Topic:** Total Parenteral Nutrition
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each finding in a client on parenteral nutrition, select the problem it most suggests.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Infection | B. High glucose | C. Fluid overload
+> Rows:
+> 1. Crackles and quick weight gain
+> 2. Strong thirst and passing a lot of urine
+> 3. Fever with redness at the line site
+
+**Key (right answer)**
+
+> 1 → C; 2 → B; 3 → A
+
+**Rationale**
+
+> Watch temperature, glucose, weight and lungs.
+
+**Why each choice**
+
+> 1. Extra fluid is collecting.
+> 2. These are signs of high glucose.
+> 3. Lines can become infected.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-vit-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Changes/Abnormalities in Vital Signs
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's pulse has risen and blood pressure has fallen over the last few checks. What should the nurse do?
+
+**Options**
+
+> A. Wait for the next routine check
+> B. Record the numbers and do nothing else
+> C. Assume that the machine is faulty and ignore the trend
+> D. Assess the client now and report the trend
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Trends matter more than a single reading.
+
+**Why each choice**
+
+> A. Incorrect. Delay allows deterioration.
+> B. Incorrect. Recording is not responding.
+> C. Incorrect. Check the client first.
+> D. Correct. A worsening trend may mean shock.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-vit-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Changes/Abnormalities in Vital Signs
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which can raise a client's heart rate? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Anxiety
+> 2. Blood loss
+> 3. Pain
+> 4. Deep restful sleep
+> 5. Fever
+> 6. A medicine that slows the heart
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B; 5 → A; 6 → B
+
+**Rationale**
+
+> Look for the cause before treating a number.
+
+**Why each choice**
+
+> 1. Stress hormones speed the heart.
+> 2. The heart tries to keep up.
+> 3. It activates the stress response.
+> 4. The rate usually slows.
+> 5. The body's demand rises.
+> 6. This lowers the rate.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-rrp-diag-04
 
 - **Category:** Reduction of Risk Potential
@@ -1875,6 +15405,1289 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-rrp-dgn-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Diagnostic Tests
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's heart tracing shows a new irregular pattern and they feel faint. What should the nurse do first?
+
+**Options**
+
+> A. Assess the client and call for help
+> B. Wait to see if the pattern fixes itself
+> C. Turn the monitor volume down
+> D. Finish other work and return
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Symptoms plus a new rhythm need urgent review.
+
+**Why each choice**
+
+> A. Correct. The client, not the screen, guides action.
+> B. Incorrect. Symptoms mean urgent action.
+> C. Incorrect. This hides a warning.
+> D. Incorrect. Delay is unsafe.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-dgn-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Diagnostic Tests
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Before a scan using contrast dye, what should the nurse check?
+
+**Options**
+
+> A. Shoe size
+> B. The client's preferred name for the scanner
+> C. Whether the client likes the colour of the gown
+> D. Allergy history and kidney function
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Screen before contrast and watch after.
+
+**Why each choice**
+
+> A. Incorrect. Irrelevant.
+> B. Incorrect. Irrelevant.
+> C. Incorrect. Irrelevant.
+> D. Correct. Dye can cause reactions and stress the kidneys.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-dgn-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Diagnostic Tests
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> During a test of the baby's heart rate in pregnancy, which finding is usually reassuring?
+
+**Options**
+
+> A. The heart rate never changes at all
+> B. The heart rate rises when the baby moves
+> C. The heart rate falls after each contraction
+> D. No heartbeat can be found
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Report anything that is not reassuring.
+
+**Why each choice**
+
+> A. Incorrect. Lack of variation is worrying.
+> B. Correct. Accelerations suggest a well baby.
+> C. Incorrect. This may signal a problem.
+> D. Incorrect. This needs urgent action.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-lab-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Laboratory Values
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The laboratory phones a critical result for a client. What should the nurse do first?
+
+**Options**
+
+> A. Read it back, assess the client and tell the provider promptly
+> B. Write it on a scrap of paper for later
+> C. Wait for the full printed report to reach the ward before doing anything about it
+> D. Tell the client and leave it there
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Verify, assess, report and document.
+
+**Why each choice**
+
+> A. Correct. Critical results need quick action.
+> B. Incorrect. It may be lost.
+> C. Incorrect. Delay can harm.
+> D. Incorrect. The provider must be informed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-lab-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Laboratory Values
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which step is essential when taking a blood sample?
+
+**Options**
+
+> A. Label the tubes later at the desk
+> B. Pre-label tubes for several clients together
+> C. Label the tube at the bedside after checking identity
+> D. Ask a visitor to hold the labelled tube
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Correct identity and labelling come first.
+
+**Why each choice**
+
+> A. Incorrect. Samples can be confused.
+> B. Incorrect. This invites error.
+> C. Correct. This prevents mix-ups.
+> D. Incorrect. Visitors should not handle samples.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-lab-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Laboratory Values
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client has a drip running in the left arm. Where should the nurse avoid taking blood?
+
+**Options**
+
+> A. From the other arm
+> B. Above the drip site on the same arm
+> C. From a suitable site below the other elbow
+> D. From the opposite hand if allowed
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Avoid sampling near an infusion.
+
+**Why each choice**
+
+> A. Incorrect. This is usually a good choice.
+> B. Correct. Infusion fluid can change the result.
+> C. Incorrect. This avoids the drip.
+> D. Incorrect. This also avoids the drip.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-lab-04
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Laboratory Values
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> How should a client collect a clean midstream urine sample?
+
+**Options**
+
+> A. Collect the very first drops
+> B. Scoop it from a used bedpan
+> C. Keep it at room temperature overnight
+> D. Clean the area, start passing urine, then catch the middle part
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> A clean midstream sample, sent promptly, gives reliable results.
+
+**Why each choice**
+
+> A. Incorrect. These wash germs from the skin.
+> B. Incorrect. It is contaminated.
+> C. Incorrect. Germs would multiply.
+> D. Correct. This lowers contamination.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-lab-05
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Laboratory Values
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client asks why they must not eat before some blood tests. What should the nurse explain?
+
+**Options**
+
+> A. Eating makes the needle hurt more
+> B. Food can change some results, so follow the instructions given
+> C. The laboratory cannot take any samples in the hour or two after a meal has been served
+> D. Fasting always improves health
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Explain the purpose and the preparation.
+
+**Why each choice**
+
+> A. Incorrect. This is not the reason.
+> B. Correct. This keeps results accurate.
+> C. Incorrect. This is untrue.
+> D. Incorrect. This is not the purpose.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-alt-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which client has the highest risk of aspiration?
+
+**Options**
+
+> A. A drowsy client after sedation who has trouble swallowing
+> B. An alert client eating a sandwich upright
+> C. A client walking to the bathroom
+> D. A client with a healed ankle sprain
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Keep at-risk clients upright, alert and checked before eating.
+
+**Why each choice**
+
+> A. Correct. Reduced alertness and swallowing raise the risk.
+> B. Incorrect. This is low risk.
+> C. Incorrect. This is unrelated.
+> D. Incorrect. This is unrelated.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-alt-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Alterations in Body Systems
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which raise the risk of poor blood flow to the legs? For each one, select Yes or No.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Yes | B. No
+> Rows:
+> 1. Smoking
+> 2. Regular walking
+> 3. Diabetes
+> 4. Ankle exercises while resting
+> 5. Long periods of not moving
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → B; 5 → A
+
+**Rationale**
+
+> Screen for risk and teach movement.
+
+**Why each choice**
+
+> 1. It narrows vessels.
+> 2. This helps circulation.
+> 3. It damages vessels.
+> 4. These help blood return.
+> 5. Blood pools in still legs.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-alt-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client's urine output has dropped sharply compared with earlier in the day. What should the nurse do?
+
+**Options**
+
+> A. Wait until tomorrow to see if it returns
+> B. Record it and give no further thought
+> C. Check the client and catheter, then report the change
+> D. Restrict all fluids at once without an order or a check
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Compare with baseline and act.
+
+**Why each choice**
+
+> A. Incorrect. Kidney injury can progress.
+> B. Incorrect. A change from baseline needs action.
+> C. Correct. A fall in output can signal a serious problem.
+> D. Incorrect. This may worsen it.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-alt-04
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which client is most likely to develop a pressure injury?
+
+**Options**
+
+> A. A thin, immobile client who is incontinent and eats little
+> B. An active client with good appetite
+> C. A client reading in a chair who shifts often
+> D. A visitor waiting in the lounge
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Assess risk early and protect the skin.
+
+**Why each choice**
+
+> A. Correct. Several risks combine.
+> B. Incorrect. Low risk.
+> C. Incorrect. Low risk.
+> D. Incorrect. Not a client at risk.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-alt-05
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Alterations in Body Systems
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each action by whether it helps prevent complications for a resting client.
+
+**Options**
+
+> Groups: A. Helps | B. Does not help
+> Items:
+> 1. Deep breathing each hour while awake
+> 2. Drinking very little to avoid the toilet
+> 3. Staying still to save energy
+> 4. Changing position regularly
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A
+
+**Rationale**
+
+> Movement, breathing and fluids prevent many problems.
+
+**Why each choice**
+
+> 1. This opens the lungs.
+> 2. This can cause constipation and clots.
+> 3. Stillness raises risk.
+> 4. This protects skin and lungs.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cast-compartment-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Pain that does not settle in a cast. Teen C. (Pediatric, Orthopedic unit). Question 2 of 6: analyze-cues.
+> [Nurses' notes] After cast: An adolescent with a broken lower leg has a new cast. Pain is rising although medicine was given. It is worse when the toes are gently moved. The toes are puffy and feel tingly.
+> [Nurses' notes] Later: The cast feels very tight and the toes are puffier than before.
+> [Question] For each finding, select whether it is an early or a late warning.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Early warning | B. Late warning
+> Rows:
+> 1. Tingling
+> 2. Pale, cool toes
+> 3. Loss of the pulse
+> 4. Pain on passive movement of the toes
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → B; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Act on early signs and do not wait for late ones.
+
+**Why each choice**
+
+> 1. Nerve signals change early.
+> 2. Loss of blood flow is a later, serious sign.
+> 3. This is a very late sign.
+> 4. This appears early.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cast-compartment-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Pain that does not settle in a cast. Teen C. (Pediatric, Orthopedic unit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Later: The cast feels very tight and the toes are puffier than before.
+> [Nurses' notes] Soon after: The toes are pale and cool.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Later | Faster | Slightly high | Fast | Normal | Normal
+> [Question] What is the priority action?
+
+**Options**
+
+> A. Call the surgical team urgently and report the changes
+> B. Raise the leg far above the heart on several pillows and wait to see whether it settles
+> C. Give more medicine and recheck next shift
+> D. Apply a warm pack to the toes
+
+**Key (right answer)**
+
+> A
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> This is a limb emergency. Check facility policy and the orders.
+
+**Why each choice**
+
+> A. Correct. Pressure must be relieved quickly.
+> B. Incorrect. This may reduce blood flow further.
+> C. Incorrect. Masking pain delays treatment.
+> D. Incorrect. This does not relieve pressure.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-cpx-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After a procedure through the groin artery, the nurse sees a growing swelling at the site. What should the nurse do first?
+
+**Options**
+
+> A. Get the client up to walk
+> B. Apply firm pressure and call for help
+> C. Put a warm pack over it
+> D. Recheck it at the time of the next routine visit
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Watch the site, pulses and vital signs.
+
+**Why each choice**
+
+> A. Incorrect. Movement can increase bleeding.
+> B. Correct. This may be bleeding into the tissue.
+> C. Incorrect. Heat can increase bleeding.
+> D. Incorrect. Bleeding cannot wait.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-cpx-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Where should a urinary drainage bag be kept?
+
+**Options**
+
+> A. On the bed beside the client, level with the chest, so it can be seen
+> B. On the floor for gravity
+> C. Above the client on a pole
+> D. Below the level of the bladder and off the floor
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Keep a closed, free-flowing system.
+
+**Why each choice**
+
+> A. Incorrect. Urine can flow back.
+> B. Incorrect. The floor carries germs.
+> C. Incorrect. This pushes urine back.
+> D. Correct. This stops backflow and contamination.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-cpx-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client wakes after electroconvulsive therapy. What is the priority?
+
+**Options**
+
+> A. Give a full meal straight away
+> B. Let them get up and walk back to their room alone so that they wake up fully
+> C. Keep the airway clear and check breathing and responses
+> D. Ask them to sign new documents
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Recovery care is airway, vital signs, orientation and safety.
+
+**Why each choice**
+
+> A. Incorrect. Swallowing may not be safe yet.
+> B. Incorrect. Falls are likely.
+> C. Correct. Safety after anaesthesia and seizure comes first.
+> D. Incorrect. They may be confused.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-cpx-04
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> While inserting a nasogastric tube, the client starts coughing violently and cannot speak. What should the nurse do?
+
+**Options**
+
+> A. Push it in quickly to finish
+> B. Pull the tube back at once
+> C. Give a drink of water to help it down
+> D. Tape it in place and check later
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Stop, withdraw and let the client recover before retrying.
+
+**Why each choice**
+
+> A. Incorrect. This could injure the lungs.
+> B. Correct. It may have entered the airway.
+> C. Incorrect. This risks aspiration.
+> D. Incorrect. This leaves it in the airway.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-cpx-05
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications of Diagnostic Tests/Treatments/Procedures
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each finding after a procedure, select the likely problem.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Bleeding | B. Infection | C. Allergic reaction
+> Rows:
+> 1. Fast pulse and a soaked dressing
+> 2. Sudden rash and wheeze after a dye
+> 3. Fever days later with a hot red site
+
+**Key (right answer)**
+
+> 1 → A; 2 → C; 3 → B
+
+**Rationale**
+
+> Match the pattern and timing to the complication.
+
+**Why each choice**
+
+> 1. Blood is being lost.
+> 2. Signs of allergy.
+> 3. Signs of infection.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-sur-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications from Surgical Procedures and Health Alterations
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Some days after abdominal surgery, a client has fever and a red wound with thick discharge. What should the nurse suspect?
+
+**Options**
+
+> A. Wound infection
+> B. Normal healing
+> C. A reaction to the dressing colour
+> D. Too much fluid intake
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Report, obtain a culture if ordered, and support healing.
+
+**Why each choice**
+
+> A. Correct. These are typical signs.
+> B. Incorrect. Fever and pus are not expected.
+> C. Incorrect. This does not explain it.
+> D. Incorrect. This is unrelated.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-sur-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications from Surgical Procedures and Health Alterations
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which shows that breathing exercises after surgery are working?
+
+**Options**
+
+> A. New crackles and fever appear
+> B. The client breathes shallowly to avoid pain
+> C. Lungs sound clearer and the client breathes deeply with less effort
+> D. The device sits unused on the table
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Manage pain so deep breathing is possible.
+
+**Why each choice**
+
+> A. Incorrect. This suggests a problem.
+> B. Incorrect. This raises risk.
+> C. Correct. Air is moving well.
+> D. Incorrect. It cannot help unused.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-sur-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Potential for Complications from Surgical Procedures and Health Alterations
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which signs may mean a clot in the leg after surgery? Select all that apply.
+
+**Options**
+
+> A. Warmth and redness
+> B. Cool dry skin on the arm
+> C. Both ankles equal and soft
+> D. Calf pain or tenderness
+> E. Swelling of one calf
+
+**Key (right answer)**
+
+> A, D, E
+
+**Rationale**
+
+> Do not massage. Report and follow orders.
+
+**Why each choice**
+
+> A. Correct. Local inflammation.
+> B. Incorrect. Unrelated.
+> C. Incorrect. This is not a sign.
+> D. Correct. A common sign.
+> E. Correct. Blocked flow causes swelling.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cast-compartment-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Pain that does not settle in a cast. Teen C. (Pediatric, Orthopedic unit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] After cast: An adolescent with a broken lower leg has a new cast. Pain is rising although medicine was given. It is worse when the toes are gently moved. The toes are puffy and feel tingly.
+> [Question] Select the findings that may mean the leg is in danger.
+
+**Options**
+
+> Findings: [1] pain is worse when the toes are moved ; [2] the toes feel tingly ; [3] the break came from a bicycle fall ; [4] there are no known allergies ; [5] pain is rising although medicine was given .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Pain out of proportion and on movement, with tingling, points to compartment syndrome.
+
+**Why each choice**
+
+> 1. (select) Relevant. This suggests high pressure in the muscle space.
+> 2. (select) Relevant. Nerves are being affected.
+> 3. (do not select) This explains the injury but not the danger now.
+> 4. (do not select) This does not relate to the leg.
+> 5. (select) Relevant. Pain that does not settle is an early warning.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cast-compartment-04
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Pain that does not settle in a cast. Teen C. (Pediatric, Orthopedic unit). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Soon after: The toes are pale and cool.
+> [Orders and medications] Urgent orders: Do not eat or drink. Surgical team to review now. Split the cast.
+> [Question] The toes are pale and cool. Which actions are correct now? Select all that apply.
+
+**Options**
+
+> A. Keep the client without food or drink as ordered
+> B. Wrap the leg more tightly
+> C. Keep the leg at the level of the heart
+> D. Put something under the cast to scratch the skin
+> E. Check colour, warmth, feeling and movement often
+
+**Key (right answer)**
+
+> A, C, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Level leg, close checks, prepare.
+
+**Why each choice**
+
+> A. Correct. Surgery may be needed.
+> B. Incorrect. This adds pressure.
+> C. Correct. This helps blood flow.
+> D. Incorrect. This can injure the skin.
+> E. Correct. Changes guide urgency.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cast-compartment-06
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Pain that does not settle in a cast. Teen C. (Pediatric, Orthopedic unit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] Next morning: The toes are pink and warm, move well and feel normal.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Next morning | Normal for age | Normal | Easy | Normal | Normal
+> [Question] For each finding next morning, select whether it shows recovery.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Shows recovery | B. Concern
+> Rows:
+> 1. Normal feeling
+> 2. Numb toes that are getting worse
+> 3. Pink, warm toes
+> 4. Toes move well
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Keep checking because pressure can return.
+
+**Why each choice**
+
+> 1. Nerve pressure has eased.
+> 2. This would need urgent review.
+> 3. Blood flow has returned.
+> 4. Nerves and muscles work.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-ass-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After surgery on a limb, the foot becomes pale and cool and the pulse cannot be felt. What should the nurse do?
+
+**Options**
+
+> A. Cover with a blanket and check later
+> B. Raise the leg high above the heart and wait
+> C. Record that the foot is sleeping
+> D. Report it urgently
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Compare with the other limb and act fast.
+
+**Why each choice**
+
+> A. Incorrect. Delay can cost the limb.
+> B. Incorrect. This may reduce flow further.
+> C. Incorrect. This misses an emergency.
+> D. Correct. Blood supply may be blocked.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-ass-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which is an early and important sign of a change in neurological status?
+
+**Options**
+
+> A. A change in hair texture
+> B. A dry elbow
+> C. A change in level of consciousness
+> D. A new wish for a different meal from the menu
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Compare alertness with the baseline each time.
+
+**Why each choice**
+
+> A. Incorrect. Unrelated.
+> B. Incorrect. Unrelated.
+> C. Correct. It often appears first.
+> D. Incorrect. Unrelated.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-ass-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which can be signs of low blood glucose? Select all that apply.
+
+**Options**
+
+> A. Sweating
+> B. Very large urine output and thirst
+> C. Confusion
+> D. Shakiness
+> E. Slow deep breathing with fruity breath
+
+**Key (right answer)**
+
+> A, C, D
+
+**Rationale**
+
+> Check glucose and treat at once if low.
+
+**Why each choice**
+
+> A. Correct. Part of the same response.
+> B. Incorrect. These suggest high glucose.
+> C. Correct. The brain lacks fuel.
+> D. Correct. The body releases stress hormones.
+> E. Incorrect. This suggests high glucose with ketones.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-ass-04
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which factor is likely to delay wound healing?
+
+**Options**
+
+> A. Eating enough protein
+> B. Poorly controlled diabetes
+> C. Good hydration
+> D. Keeping the wound clean and covered
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Look at nutrition, circulation, infection and medicines.
+
+**Why each choice**
+
+> A. Incorrect. This helps healing.
+> B. Correct. It affects blood flow and immunity.
+> C. Incorrect. This helps healing.
+> D. Incorrect. This helps healing.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-ass-05
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** System-Specific Assessments
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Sort each change in a client.
+
+**Options**
+
+> Groups: A. Report now | B. Keep watching
+> Items:
+> 1. New weakness on one side
+> 2. A sudden fall in alertness
+> 3. Mild dryness of the lips
+> 4. Small stable bruise at an injection site
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → B; 4 → B
+
+**Rationale**
+
+> Sudden or spreading changes are reported.
+
+**Why each choice**
+
+> 1. This may be a stroke.
+> 2. A serious change.
+> 3. Give mouth care and watch.
+> 4. Expected and can be watched.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-rrp-proc-02
 
 - **Category:** Reduction of Risk Potential
@@ -1905,6 +16718,262 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 > Box 1: An x-ray is the best way to confirm that the tube tip is in the stomach before it is first used. Listening for air ("whoosh") is not reliable. Bubbles in water do not show that the tube is not in the lungs, because a tube in the airway can also give bubbles.
 > Box 2: A change in the external mark may mean that the tube has moved. The pH of the stomach aspirate is acidic, which shows that the tip is in the stomach. The nurse stops and calls the provider if the check does not give a clear result.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-cast-compartment-05
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Therapeutic Procedures
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Pain that does not settle in a cast. Teen C. (Pediatric, Orthopedic unit). Question 5 of 6: take-action.
+> [Nurses' notes] After the cast is split: The team split the cast. Pain is less and the toes are warmer.
+> [Orders and medications] Urgent orders: Do not eat or drink. Surgical team to review now. Split the cast.
+> [Question] Put the nursing actions around splitting the cast in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Explain what will happen to the adolescent and family
+> 2. Help the team split the cast
+> 3. Check again and record the change
+> 4. Check circulation, feeling and movement as a baseline
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Explain what will happen to the adolescent and family
+> 2. Check circulation, feeling and movement as a baseline
+> 3. Help the team split the cast
+> 4. Check again and record the change
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Explain, baseline, act, compare.
+
+**Why each choice**
+
+> 1. This reduces fear.
+> 2. Needed to compare after.
+> 3. Pressure is relieved.
+> 4. This shows the effect.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-thr-01
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Therapeutic Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client arrives from surgery under general anaesthesia and is snoring loudly. What should the nurse do first?
+
+**Options**
+
+> A. Let them sleep because snoring is normal
+> B. Give a drink to wake them
+> C. Start discharge teaching
+> D. Open the airway by lifting the jaw and check breathing
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Airway first after anaesthesia.
+
+**Why each choice**
+
+> A. Incorrect. It can mean obstruction.
+> B. Incorrect. They could choke.
+> C. Incorrect. They cannot take it in.
+> D. Correct. The tongue may be blocking it.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-thr-02
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Therapeutic Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A chest drainage system shows no rise and fall and the client is more breathless. What should the nurse check first?
+
+**Options**
+
+> A. The tubing for kinks, clots or a blockage, while assessing the client
+> B. Whether the client wants a different pillow
+> C. Whether to clamp the tube and leave it
+> D. The television volume
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Assess the client and the whole system, then call.
+
+**Why each choice**
+
+> A. Correct. A blocked tube can stop drainage.
+> B. Incorrect. This misses the problem.
+> C. Incorrect. Clamping can cause a dangerous build-up.
+> D. Incorrect. Irrelevant.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-thr-03
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Therapeutic Procedures
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> When is the best time to teach a client deep breathing and coughing for surgery?
+
+**Options**
+
+> A. Only after they develop a chest infection
+> B. While they are still under anaesthetic
+> C. Before surgery, with practice
+> D. On the day they go home
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Teach and practise in advance.
+
+**Why each choice**
+
+> A. Incorrect. Too late.
+> B. Incorrect. They cannot learn.
+> C. Correct. Learning is easier without pain or drowsiness.
+> D. Incorrect. The period of risk has passed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-thr-04
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Therapeutic Procedures
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with a suspected hip fracture must be moved. Which actions help prevent more injury? Select all that apply.
+
+**Options**
+
+> A. Keep the leg supported and still
+> B. Get enough helpers and a transfer aid
+> C. Pull the leg to line it up yourself
+> D. Ask the client to stand and walk to the bed
+> E. Check pulses and feeling before and after
+
+**Key (right answer)**
+
+> A, B, E
+
+**Rationale**
+
+> Support, move little and reassess.
+
+**Why each choice**
+
+> A. Correct. Movement can damage tissue.
+> B. Correct. A smooth move is safer.
+> C. Incorrect. This can cause injury.
+> D. Incorrect. This could displace the fracture.
+> E. Correct. This detects harm.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-rrp-thr-05
+
+- **Category:** Reduction of Risk Potential
+- **Topic:** Therapeutic Procedures
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the steps before a client leaves for surgery in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Give any ordered pre-operative medicine, then keep the client in bed with the bell
+> 2. Record vital signs and allergies
+> 3. Remove items as policy requires and help the client pass urine
+> 4. Confirm identity and that consent is signed
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Confirm identity and that consent is signed
+> 2. Record vital signs and allergies
+> 3. Remove items as policy requires and help the client pass urine
+> 4. Give any ordered pre-operative medicine, then keep the client in bed with the bell
+
+**Rationale**
+
+> Finish checks before sedation.
+
+**Why each choice**
+
+> 1. Safety checks come first.
+> 2. The team needs a baseline.
+> 3. This prepares the body.
+> 4. Sedation raises fall risk.
 
 **Reviewer verdict:** 
 
@@ -2018,6 +17087,392 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-cs2-head-injury-icp-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Slowly getting sleepier after a fall. Mr. R. (Adult, Neurology observation unit). Question 1 of 6: recognize-cues.
+> [Nurses' notes] Admission: Fell and hit his head. Briefly confused at the scene. He is awake, but slower to answer than an hour ago. The headache is getting worse and he has vomited once without nausea.
+> [Question] Select the findings that suggest pressure in the skull is rising.
+
+**Options**
+
+> Findings: [1] he has no known allergies ; [2] the headache is getting worse ; [3] he vomited without nausea ; [4] he fell and hit his head ; [5] he is slower to answer than before .
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 2, 3, 5
+> Scoring: Plus/minus scoring: +1 for each right statement you highlight and −1 for each wrong statement you highlight, never below 0. The most you can score is the number of right statements.
+
+**Rationale**
+
+> Changes over time matter more than one reading.
+
+**Why each choice**
+
+> 1. (do not select) This is unrelated.
+> 2. (select) Relevant. A worsening headache is a warning.
+> 3. (select) Relevant. This can mean pressure on the brain.
+> 4. (do not select) This is the cause, not a sign of current change.
+> 5. (select) Relevant. A change in alertness is the key sign.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-head-injury-icp-02
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Slowly getting sleepier after a fall. Mr. R. (Adult, Neurology observation unit). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Later: He is harder to wake. One pupil is larger than the other.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Later | Slow | Rising | Irregular | Normal | Normal
+> [Question] For each change, select whether it is a warning of rising pressure.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Warning sign | B. Not a warning sign
+> Rows:
+> 1. Irregular breathing
+> 2. Unequal pupils
+> 3. Slowing pulse with rising blood pressure
+> 4. Asking for a blanket
+
+**Key (right answer)**
+
+> 1 → A; 2 → A; 3 → A; 4 → B
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Pulse, pressure, breathing and pupils together tell the story.
+
+**Why each choice**
+
+> 1. Brain control of breathing is affected.
+> 2. Pressure on a nerve.
+> 3. This is a late, serious pattern.
+> 4. This is not a warning.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-head-injury-icp-04
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Slowly getting sleepier after a fall. Mr. R. (Adult, Neurology observation unit). Question 4 of 6: generate-solutions.
+> [Nurses' notes] Soon after: He now answers only with single words.
+> [Orders and medications] Urgent orders: Urgent scan. Neurosurgical review. Hold blood thinner.
+> [Question] Which actions help while waiting? Select all that apply.
+
+**Options**
+
+> A. Hold the blood thinner
+> B. Cluster many stimulating tasks together
+> C. Encourage him to cough and strain
+> D. Keep the head raised and the neck straight
+> E. Repeat neurological checks closely
+
+**Key (right answer)**
+
+> A, D, E
+> Scoring: Plus/minus scoring: +1 for each right choice you select and −1 for each wrong choice you select, never below 0. The most you can score is the number of right choices.
+
+**Rationale**
+
+> Position, monitor and avoid anything that raises pressure.
+
+**Why each choice**
+
+> A. Correct. It can worsen bleeding.
+> B. Incorrect. This can raise pressure.
+> C. Incorrect. Straining raises pressure.
+> D. Correct. This helps blood drain from the head.
+> E. Correct. Change can be quick.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-head-injury-icp-06
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Slowly getting sleepier after a fall. Mr. R. (Adult, Neurology observation unit). Question 6 of 6: evaluate-outcomes.
+> [Nurses' notes] After treatment: He is easier to wake, the pupils match, and the headache is less.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> After treatment | Normal | Near usual | Easy | Normal | Normal
+> [Question] For each finding after treatment, select whether it shows improvement.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Improvement | B. Concern
+> Rows:
+> 1. Pupils match
+> 2. New weakness in one arm
+> 3. Headache is less
+> 4. Easier to wake
+
+**Key (right answer)**
+
+> 1 → A; 2 → B; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Compare with the earlier baseline.
+
+**Why each choice**
+
+> 1. Pressure on the nerve has eased.
+> 2. This would need urgent report.
+> 3. A good sign. Check the whole picture.
+> 4. Consciousness is returning.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-abs-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> While suctioning a tracheostomy, the client's heart rate drops and they look dusky. What should the nurse do?
+
+**Options**
+
+> A. Suction longer to finish clearing
+> B. Stop suctioning and give oxygen
+> C. Push the catheter deeper
+> D. Leave to find the family
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Keep each pass short and give oxygen between passes.
+
+**Why each choice**
+
+> A. Incorrect. This makes it worse.
+> B. Correct. Suctioning can cause low oxygen and a slow heart.
+> C. Incorrect. This adds injury.
+> D. Incorrect. The client is unstable.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-abs-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A newborn is under phototherapy lights. Which care is correct?
+
+**Options**
+
+> A. Shield the eyes, turn the baby and watch temperature and fluids
+> B. Cover the whole body with a thick warm blanket so that the newborn does not lose any heat
+> C. Apply oily lotion to the skin
+> D. Stop all feeding during treatment
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Protect eyes, hydrate and monitor.
+
+**Why each choice**
+
+> A. Correct. This protects and keeps the treatment working.
+> B. Incorrect. Light must reach the skin.
+> C. Incorrect. Oil can cause burns.
+> D. Incorrect. Fluids help clear bilirubin.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-abs-04
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which change in a client with a head injury suggests rising pressure in the skull?
+
+**Options**
+
+> A. A request for a sandwich
+> B. Mild soreness at the scalp
+> C. Increasing drowsiness with vomiting and unequal pupils
+> D. Normal restful sleep from which the client wakes up easily when spoken to
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Report neurological changes at once and keep the head raised as ordered.
+
+**Why each choice**
+
+> A. Incorrect. This is not a warning sign.
+> B. Incorrect. This is expected.
+> C. Correct. These are warning signs.
+> D. Incorrect. This alone is not alarming.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-abs-05
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client on peritoneal dialysis has cloudy drainage and belly pain. What should the nurse do?
+
+**Options**
+
+> A. Carry on as usual since this is normal
+> B. Add water to the bag to clear it
+> C. Report possible infection and send a sample as ordered
+> D. Lay the client on their front over the catheter to help the fluid drain out
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Peritonitis is the key risk with this treatment.
+
+**Why each choice**
+
+> A. Incorrect. Clear fluid is expected.
+> B. Incorrect. Never alter the fluid.
+> C. Correct. Cloudy fluid suggests peritonitis.
+> D. Incorrect. This is unsafe.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-abs-06
+
+- **Category:** Physiological Adaptation
+- **Topic:** Alterations in Body Systems
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse looks at a surgical wound. Sort each finding.
+
+**Options**
+
+> Groups: A. Expected healing | B. Possible infection
+> Items:
+> 1. Spreading redness and heat
+> 2. Pink new tissue at the edges
+> 3. Edges drawing together
+> 4. Thick yellow-green discharge with smell
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → A; 4 → B
+
+**Rationale**
+
+> Report spreading signs and take a sample if ordered.
+
+**Why each choice**
+
+> 1. Infection may be spreading.
+> 2. Healing tissue.
+> 3. Normal closure.
+> 4. Suggests infection.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-cs-ak-05
 
 - **Category:** Physiological Adaptation
@@ -2064,6 +17519,330 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > 3. Insulin and dextrose move potassium into the cells over about 30 minutes.
 > 4. This adds to the effect of insulin and works within about 30 minutes.
 > 5. The glucose may fall, and the potassium must be rechecked to see whether more treatment is needed.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-fl-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Fluid and Electrolyte Imbalances
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client taking a loop diuretic has muscle weakness and an irregular pulse. What should the nurse suspect?
+
+**Options**
+
+> A. High calcium from the diuretic
+> B. Too much fluid
+> C. Low potassium
+> D. A normal effect to ignore
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Check the level, place on a heart monitor as ordered and report.
+
+**Why each choice**
+
+> A. Incorrect. Loop diuretics tend to lose calcium.
+> B. Incorrect. This does not explain the signs.
+> C. Correct. These diuretics lose potassium, which affects muscle and heart.
+> D. Incorrect. A new irregular pulse is never ignored.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-fl-02
+
+- **Category:** Physiological Adaptation
+- **Topic:** Fluid and Electrolyte Imbalances
+- **Type:** sata
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which are signs of fluid overload? Select all that apply.
+
+**Options**
+
+> A. Crackles in the lungs
+> B. Sunken eyes
+> C. Very dry tongue
+> D. Swollen ankles
+> E. Sudden weight gain
+> F. Full neck veins
+
+**Key (right answer)**
+
+> A, D, E, F
+
+**Rationale**
+
+> Weigh daily at the same time and watch breathing.
+
+**Why each choice**
+
+> A. Correct. Fluid collects there.
+> B. Incorrect. This suggests fluid loss.
+> C. Incorrect. This suggests dehydration.
+> D. Correct. Fluid moves into tissue.
+> E. Correct. Fluid weighs a lot.
+> F. Correct. Volume is high.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-fl-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Fluid and Electrolyte Imbalances
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client treated for dehydration is improving. Which finding shows this?
+
+**Options**
+
+> A. Urine output increases and dizziness on standing settles
+> B. Mouth becomes drier
+> C. Pulse races on standing
+> D. Urine becomes darker
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Compare output, pulse, pressure and weight.
+
+**Why each choice**
+
+> A. Correct. Volume is returning.
+> B. Incorrect. This is worsening.
+> C. Incorrect. Volume is still low.
+> D. Incorrect. This shows ongoing loss.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-fl-04
+
+- **Category:** Physiological Adaptation
+- **Topic:** Fluid and Electrolyte Imbalances
+- **Type:** dragdrop sort
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse assesses the fluid balance of several clients. Sort each finding.
+
+**Options**
+
+> Groups: A. Fluid deficit | B. Fluid excess
+> Items:
+> 1. Puffy ankles that pit when pressed
+> 2. Dizzy when standing
+> 3. Full neck veins while sitting up
+> 4. Dry, sticky mouth
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B; 4 → A
+
+**Rationale**
+
+> Trends in weight are the best daily clue.
+
+**Why each choice**
+
+> 1. Fluid in the tissues.
+> 2. Low circulating volume.
+> 3. High volume.
+> 4. Too little fluid.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-hem-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Hemodynamics
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Which findings suggest the heart is not pumping enough blood?
+
+**Options**
+
+> A. Warm pink skin and clear thinking
+> B. Strong pulses, warm skin, a clear mind and a good urine output
+> C. Weak pulses, cool skin, confusion and low urine output
+> D. A good appetite and energy
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Low output shows in the brain, kidneys and skin.
+
+**Why each choice**
+
+> A. Incorrect. This suggests good flow.
+> B. Incorrect. This suggests good flow.
+> C. Correct. Organs are under-supplied.
+> D. Incorrect. This does not suggest low output.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-hem-02
+
+- **Category:** Physiological Adaptation
+- **Topic:** Hemodynamics
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with a new pacemaker has hiccups and dizziness, and the pulse is slow. What should the nurse do?
+
+**Options**
+
+> A. Assess, check the monitor and report a possible pacing fault
+> B. Tell them to raise the arm on the side of the device high above the head
+> C. Wait, because new pacemakers often do this
+> D. Remove the dressing and press on the device
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Monitor, protect the site and call.
+
+**Why each choice**
+
+> A. Correct. The device may not be capturing.
+> B. Incorrect. This can dislodge leads.
+> C. Incorrect. These are warning signs.
+> D. Incorrect. This could harm.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-hem-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Hemodynamics
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is due for hemodialysis. What should the nurse check on the fistula?
+
+**Options**
+
+> A. That blood pressure can safely be taken on that arm
+> B. A buzzing feel and a whooshing sound over it
+> C. That an IV drip is running in it
+> D. That the arm is tightly wrapped
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Protect the fistula: no cuffs, needles or tight items.
+
+**Why each choice**
+
+> A. Incorrect. Pressure cuffs are avoided there.
+> B. Correct. These show blood is flowing.
+> C. Incorrect. The fistula is only for dialysis.
+> D. Incorrect. Tight wrapping can stop flow.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-hem-04
+
+- **Category:** Physiological Adaptation
+- **Topic:** Hemodynamics
+- **Type:** highlight
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> The nurse reassesses a client after a heart attack. Select the findings that suggest worsening.
+
+**Options**
+
+> The client is sitting in a chair. [1] New crackles are heard at the lung bases. [2] The skin has become cold and clammy. [3] The client asks for a newspaper. [4] Urine output has fallen.
+> (Selectable statements are numbered.)
+
+**Key (right answer)**
+
+> Select: 1, 2, 4
+
+**Rationale**
+
+> These point to the heart failing as a pump. Act at once.
+
+**Why each choice**
+
+> 1. (select) Fluid may be backing up.
+> 2. (select) Blood flow is poor.
+> 3. (do not select) Not a warning sign.
+> 4. (select) The kidneys are getting less blood.
 
 **Reviewer verdict:** 
 
@@ -2148,6 +17927,127 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. A recent overdose of this kind is not by itself a contraindication. The provider decides, together with the poison centre, whether a treatment is useful.
 > C. Incorrect. A recent overdose of this kind is not by itself a contraindication.
 > D. Incorrect. Iron overdose alone is not a contraindication to lavage, although the provider decides on the best treatment.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-ill-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Illness Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with a long-term lung disease reports new confusion and more sleepiness. What should the nurse do?
+
+**Options**
+
+> A. Let them rest without checking
+> B. Turn the oxygen up as high as it will go without an order and then let them sleep
+> C. Record it as usual tiredness
+> D. Assess breathing and oxygen level and report at once
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> A change in alertness is urgent.
+
+**Why each choice**
+
+> A. Incorrect. Sleepiness may be dangerous.
+> B. Incorrect. Oxygen is given carefully.
+> C. Incorrect. A change from normal needs action.
+> D. Correct. This can mean carbon dioxide is building up.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-ill-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Illness Management
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with pneumonia has thick sputum. Which plan helps clear it?
+
+**Options**
+
+> A. Keep them lying flat and very still in bed so that they save their energy for breathing
+> B. Restrict all fluids
+> C. Suppress every cough
+> D. Encourage fluids if allowed, deep breathing and moving about
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Support the airway and watch oxygen levels.
+
+**Why each choice**
+
+> A. Incorrect. Secretions pool.
+> B. Incorrect. Sputum thickens.
+> C. Incorrect. Coughing clears the airway.
+> D. Correct. These loosen and move secretions.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-ill-04
+
+- **Category:** Physiological Adaptation
+- **Topic:** Illness Management
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> For each change in a client with diabetes, select the more likely direction.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Low glucose | B. High glucose
+> Rows:
+> 1. Great thirst and frequent urine
+> 2. Sweating, shaking and sudden hunger
+> 3. Fast, deep breathing with a fruity smell
+
+**Key (right answer)**
+
+> 1 → B; 2 → A; 3 → B
+
+**Rationale**
+
+> Check the glucose before treating.
+
+**Why each choice**
+
+> 1. Typical of high glucose.
+> 2. Typical of low glucose.
+> 3. Suggests ketones with high glucose.
 
 **Reviewer verdict:** 
 
@@ -2312,6 +18212,487 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 
 ---
 
+### q2-cs2-child-anaphylaxis-02
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** matrix
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] A rash and wheeze during an antibiotic. Child B. (Pediatric, Children's unit). Question 2 of 6: analyze-cues.
+> [Nurses' notes] Moments later: The lips are swelling. The child coughs and says it is hard to breathe. A wheeze is heard and the child looks pale.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Minutes later | Very fast for age | Falling | Fast and noisy | Low | Normal
+> [Question] For each finding, select which body system it shows is affected.
+
+**Options**
+
+> Choose one column for each row.
+> Columns: A. Airway and breathing | B. Circulation | C. Skin
+> Rows:
+> 1. Red welts
+> 2. Falling blood pressure
+> 3. Swollen lips and a wheeze
+> 4. Hard to breathe
+
+**Key (right answer)**
+
+> 1 → C; 2 → B; 3 → A; 4 → A
+> Scoring: 1 point for each row that you answer correctly.
+
+**Rationale**
+
+> Anaphylaxis can affect airway, circulation and skin at once.
+
+**Why each choice**
+
+> 1. Histamine acts on the skin.
+> 2. Blood vessels are widening.
+> 3. The airway is narrowing.
+> 4. This is a threat to life.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-child-anaphylaxis-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] A rash and wheeze during an antibiotic. Child B. (Pediatric, Children's unit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Moments later: The lips are swelling. The child coughs and says it is hard to breathe. A wheeze is heard and the child looks pale.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> At start | Fast for age | Near usual | Slightly fast | Normal | Normal
+> [Question] The lips are swelling and breathing is hard. What should the nurse do first?
+
+**Options**
+
+> A. Slow the antibiotic and wait to see
+> B. Stop the antibiotic, call for emergency help and prepare epinephrine
+> C. Give an antihistamine by mouth, keep the infusion running and check again a little later
+> D. Send the parent to the waiting room
+
+**Key (right answer)**
+
+> B
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Stop, call, treat with epinephrine.
+
+**Why each choice**
+
+> A. Incorrect. The reaction can progress quickly.
+> B. Correct. Stopping the trigger and giving epinephrine save lives.
+> C. Incorrect. This does not treat airway swelling.
+> D. Incorrect. This does not treat the child.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-child-anaphylaxis-05
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] A rash and wheeze during an antibiotic. Child B. (Pediatric, Children's unit). Question 5 of 6: take-action.
+> [Nurses' notes] Soon after: The voice sounds hoarse and the child is frightened and clings to the parent.
+> [Orders and medications] Emergency orders: Stop the antibiotic. Give epinephrine as prescribed, oxygen and IV fluids.
+> [Question] Put the first actions in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Monitor closely and record times
+> 2. Call for help
+> 3. Stop the infusion
+> 4. Give epinephrine as ordered and oxygen
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Stop the infusion
+> 2. Call for help
+> 3. Give epinephrine as ordered and oxygen
+> 4. Monitor closely and record times
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Stop, call, treat, monitor. Check facility policy and the orders.
+
+**Why each choice**
+
+> 1. Remove the cause.
+> 2. Extra hands and drugs are needed.
+> 3. Treat the reaction.
+> 4. Watch for return of symptoms.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-head-injury-icp-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Slowly getting sleepier after a fall. Mr. R. (Adult, Neurology observation unit). Question 3 of 6: prioritize-hypotheses.
+> [Nurses' notes] Soon after: He now answers only with single words.
+> [Vital signs] Time | Heart rate | Blood pressure | Breathing | Oxygen level | Temperature
+> Later | Slow | Rising | Irregular | Normal | Normal
+> [Question] He is becoming harder to wake. What is the priority?
+
+**Options**
+
+> A. Let him sleep so his headache eases
+> B. Call the provider urgently and support the airway
+> C. Give the usual blood thinner on time and recheck at the next round
+> D. Sit him in a chair to wake him
+
+**Key (right answer)**
+
+> B
+> Scoring: All or nothing: 1 point for the right answer.
+
+**Rationale**
+
+> Report at once and protect airway and brain.
+
+**Why each choice**
+
+> A. Incorrect. Sleep hides deterioration.
+> B. Correct. A sleepier client with unequal pupils needs immediate action.
+> C. Incorrect. This can worsen bleeding.
+> D. Incorrect. He needs urgent review and safe positioning.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-cs2-head-injury-icp-05
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New case study: please check the story, every key and every explanation.
+
+**Stem**
+
+> [Case study] Slowly getting sleepier after a fall. Mr. R. (Adult, Neurology observation unit). Question 5 of 6: take-action.
+> [Nurses' notes] After review: The team arranged an urgent scan and prepared for surgery.
+> [Orders and medications] Urgent orders: Urgent scan. Neurosurgical review. Hold blood thinner.
+> [Question] Put these actions in order before he goes for the scan.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Confirm orders and hold the blood thinner
+> 2. Make sure the airway and breathing are supported
+> 3. Transfer with monitoring and give a clear handover
+> 4. Report the change and call for help
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Report the change and call for help
+> 2. Make sure the airway and breathing are supported
+> 3. Confirm orders and hold the blood thinner
+> 4. Transfer with monitoring and give a clear handover
+> Scoring: 1 point for each item that you place in the right position.
+
+**Rationale**
+
+> Report, support, confirm, transfer.
+
+**Why each choice**
+
+> 1. Speed matters.
+> 2. The brain needs oxygen.
+> 3. Follow the plan.
+> 4. Safe transfer keeps watching.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-em-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is found unresponsive and not breathing normally. What should the nurse do first?
+
+**Options**
+
+> A. Take a full set of observations
+> B. Call for help and start CPR
+> C. Look up the medical history
+> D. Wait for the doctor before touching the client
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Follow current resuscitation guidance and the client's code status.
+
+**Why each choice**
+
+> A. Incorrect. This delays CPR.
+> B. Correct. Circulation must be supported at once.
+> C. Incorrect. This wastes time.
+> D. Incorrect. Delay reduces survival.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-em-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client is having a seizure in bed. What should the nurse do?
+
+**Options**
+
+> A. Hold the limbs still firmly
+> B. Put a spoon between the teeth
+> C. Give them sips of a sweet drink as soon as the jaw relaxes, while they are still on their back
+> D. Protect from injury, turn to the side and time the seizure
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Stay, protect, time and assess afterwards.
+
+**Why each choice**
+
+> A. Incorrect. This can cause injury.
+> B. Incorrect. Nothing goes in the mouth.
+> C. Incorrect. Aspiration risk is high.
+> D. Correct. This keeps the airway and record.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-em-04
+
+- **Category:** Physiological Adaptation
+- **Topic:** Medical Emergencies
+- **Type:** dragdrop order
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Put the first actions for a choking adult who cannot speak or cough in order.
+
+**Options**
+
+> Shown in this (mixed) order:
+> 1. Repeat until the object comes out or they collapse
+> 2. If they become unresponsive, start CPR
+> 3. Give back blows or abdominal thrusts as trained
+> 4. Confirm they are choking and call for help
+
+**Key (right answer)**
+
+> Correct order:
+> 1. Confirm they are choking and call for help
+> 2. Give back blows or abdominal thrusts as trained
+> 3. Repeat until the object comes out or they collapse
+> 4. If they become unresponsive, start CPR
+
+**Rationale**
+
+> Follow current first aid and resuscitation training.
+
+**Why each choice**
+
+> 1. A silent person has a blocked airway.
+> 2. These can clear the object.
+> 3. Keep trying while conscious.
+> 4. Circulation must be supported.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-pat-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Pathophysiology
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Why does an injured area become red and warm?
+
+**Options**
+
+> A. The blood flow in the area slows down and stops
+> B. The nerves stop working
+> C. Blood flow to the area increases during inflammation
+> D. Germs are always present
+
+**Key (right answer)**
+
+> C
+
+**Rationale**
+
+> Inflammation is the body's first response to injury.
+
+**Why each choice**
+
+> A. Incorrect. That would make it pale and cool.
+> B. Incorrect. This does not cause warmth.
+> C. Correct. This brings repair cells.
+> D. Incorrect. Inflammation can occur without infection.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-pat-02
+
+- **Category:** Physiological Adaptation
+- **Topic:** Pathophysiology
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Why do clients with poorly controlled diabetes get infections more easily?
+
+**Options**
+
+> A. High glucose weakens immune cells and blood flow
+> B. Insulin treatment slowly destroys the white blood cells that fight germs
+> C. Diabetes stops fever for good
+> D. They drink too much water
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Link the disease process to the risk.
+
+**Why each choice**
+
+> A. Correct. Defence and healing are slower.
+> B. Incorrect. Insulin does not do this.
+> C. Incorrect. This is not the reason.
+> D. Incorrect. Thirst is a result, not the cause.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-pat-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Pathophysiology
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Why can a client with kidney failure develop anaemia?
+
+**Options**
+
+> A. The kidneys remove all iron from the body at once
+> B. Urine carries away healthy red cells normally
+> C. The liver stops working in all kidney disease
+> D. The kidneys make less of the hormone that drives red cell production
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Kidneys also have hormone roles.
+
+**Why each choice**
+
+> A. Incorrect. This is not the main cause.
+> B. Incorrect. Not expected.
+> C. Incorrect. This is untrue.
+> D. Correct. Fewer red cells are made.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
 ### q-pa-unexp-01
 
 - **Category:** Physiological Adaptation
@@ -2345,6 +18726,126 @@ For each question, fill in **Reviewer verdict** (for example: Agree / Change / R
 > B. Incorrect. If bleeding is suspected, the infusion must be stopped, not slowed.
 > C. Incorrect. Aspirin increases the risk of bleeding and is not given after a thrombolytic.
 > D. Correct. Bleeding in the brain is a known and life-threatening risk of clot-dissolving drugs. The drug is stopped and an urgent CT scan is arranged.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-unx-01
+
+- **Category:** Physiological Adaptation
+- **Topic:** Unexpected Response to Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> Shortly after a new medicine for blood pressure, a client's face and tongue swell. What should the nurse do first?
+
+**Options**
+
+> A. Apply ice and wait an hour
+> B. Call for emergency help and watch the airway
+> C. Give the next dose later on to confirm that the medicine was the cause
+> D. Record it as a mild side effect
+
+**Key (right answer)**
+
+> B
+
+**Rationale**
+
+> Airway swelling is an emergency.
+
+**Why each choice**
+
+> A. Incorrect. The airway may close.
+> B. Correct. Swelling can block breathing.
+> C. Incorrect. This is dangerous.
+> D. Incorrect. It is an emergency.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-unx-02
+
+- **Category:** Physiological Adaptation
+- **Topic:** Unexpected Response to Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> A client with a urinary catheter develops fever and cloudy, strong-smelling urine. What is the likely problem?
+
+**Options**
+
+> A. An expected effect of having a catheter
+> B. Too much fibre in the diet
+> C. A normal response to bed rest
+> D. A catheter-related urinary infection
+
+**Key (right answer)**
+
+> D
+
+**Rationale**
+
+> Report, obtain a sample as ordered and ask whether the catheter is still needed.
+
+**Why each choice**
+
+> A. Incorrect. Infection is not expected.
+> B. Incorrect. Unrelated.
+> C. Incorrect. Unrelated.
+> D. Correct. These are typical signs.
+
+**Reviewer verdict:** 
+
+**Comments:** 
+
+---
+
+### q2-pa-unx-03
+
+- **Category:** Physiological Adaptation
+- **Topic:** Unexpected Response to Therapies
+- **Type:** mcq
+- **Needs review:** Clinical check (real doubt about the clinical answer)
+- **Reason:** New question: please check the key, every explanation and the wording.
+
+**Stem**
+
+> After an unexpected reaction, which plan supports recovery?
+
+**Options**
+
+> A. Stop the cause as ordered, monitor closely and record the reaction
+> B. Carry on with the same therapy, watch for a few more days and hope that it settles down
+> C. Say nothing to avoid worry
+> D. Remove the allergy note afterwards
+
+**Key (right answer)**
+
+> A
+
+**Rationale**
+
+> Treat, monitor, document and inform.
+
+**Why each choice**
+
+> A. Correct. This treats and prevents repeats.
+> B. Incorrect. Harm may continue.
+> C. Incorrect. The client must be informed.
+> D. Incorrect. The warning must stay.
 
 **Reviewer verdict:** 
 

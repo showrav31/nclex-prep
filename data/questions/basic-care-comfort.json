@@ -1,13 +1,13 @@
 {
  "categoryId": "basic-care-comfort",
  "quotas": {
-  "basic-care-comfort--assistive-devices": 4,
-  "basic-care-comfort--elimination": 6,
-  "basic-care-comfort--mobility-immobility": 6,
-  "basic-care-comfort--nonpharmacological-comfort-interventions": 8,
-  "basic-care-comfort--nutrition-and-oral-hydration": 8,
-  "basic-care-comfort--personal-hygiene": 4,
-  "basic-care-comfort--rest-and-sleep": 3
+  "basic-care-comfort--assistive-devices": 9,
+  "basic-care-comfort--elimination": 11,
+  "basic-care-comfort--mobility-immobility": 13,
+  "basic-care-comfort--nonpharmacological-comfort-interventions": 16,
+  "basic-care-comfort--nutrition-and-oral-hydration": 16,
+  "basic-care-comfort--personal-hygiene": 9,
+  "basic-care-comfort--rest-and-sleep": 6
  },
  "questions": [
   {
@@ -1735,6 +1735,1430 @@
    "key": 1,
    "rationale": "Rest allows healing. The nurse plans care so that the client has periods of uninterrupted rest: care is grouped, treatments are timed around meals and sleep, noise and light are reduced at night, and unnecessary checks are avoided when the client is stable. The client's condition and the provider's orders come first.",
    "needsReview": false
+  },
+  {
+   "id": "q2-bcc-dev-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client with a new hearing problem keeps answering questions wrongly. What should the nurse check first?",
+   "options": [
+    "Whether the client is being uncooperative or simply not paying attention",
+    "Whether the family can answer instead",
+    "Whether the client needs sedation",
+    "Whether the client's hearing aid is in, on and working"
+   ],
+   "optionRationales": [
+    "Incorrect. Do not assume behaviour.",
+    "Incorrect. The client should speak for themself.",
+    "Incorrect. This is unsafe.",
+    "Correct. A simple fix may restore communication."
+   ],
+   "key": 3,
+   "rationale": "Check the device before judging understanding.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-dev-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "How should the nurse care for a client's dentures overnight?",
+   "options": [
+    "Clean them and store them in a labelled container, as the client prefers",
+    "Wrap them in a paper tissue and leave them on the meal tray so they are easy to find",
+    "Soak them in very hot water",
+    "Leave them on the bed under the pillow"
+   ],
+   "optionRationales": [
+    "Correct. This protects them from loss and damage.",
+    "Incorrect. They are often thrown away.",
+    "Incorrect. Heat can warp them.",
+    "Incorrect. They may break or be lost."
+   ],
+   "key": 0,
+   "rationale": "Label and store devices safely.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-dev-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with poor vision is eating alone. Which action helps them stay independent?",
+   "options": [
+    "Feed them so the meal is quicker",
+    "Place the tray just out of reach until someone is free, so that nothing gets spilled",
+    "Describe where each food is on the plate using clock positions",
+    "Say nothing to avoid embarrassment"
+   ],
+   "optionRationales": [
+    "Incorrect. This removes independence.",
+    "Incorrect. They cannot eat.",
+    "Correct. This lets them serve themself.",
+    "Incorrect. They need information."
+   ],
+   "key": 2,
+   "rationale": "Give information and set up so they can do it themself.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-dev-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p05"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is using a walker. Which shows correct use?",
+   "options": [
+    "They push it far ahead and lean to reach it",
+    "They move the walker forward, step into it and keep it close",
+    "They use the walker to pull themself up from a chair and then walk quickly behind it",
+    "They carry it and walk normally"
+   ],
+   "optionRationales": [
+    "Incorrect. This risks a fall.",
+    "Correct. This keeps their weight supported.",
+    "Incorrect. It can tip over.",
+    "Incorrect. It gives no support."
+   ],
+   "key": 1,
+   "rationale": "Watch the client use the device and correct gently.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-eli-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client has trouble starting to pass urine after surgery. Which should the nurse try first?",
+   "options": [
+    "Insert a catheter straight away so that the bladder is emptied without delay",
+    "Give privacy, a usual position and the sound of running water",
+    "Press hard on the bladder",
+    "Restrict all fluids"
+   ],
+   "optionRationales": [
+    "Incorrect. A catheter needs an order and carries infection risk.",
+    "Correct. Simple measures often help.",
+    "Incorrect. This can cause injury.",
+    "Incorrect. This lowers urine and does not help."
+   ],
+   "key": 1,
+   "rationale": "Try non-invasive methods first, and report if unable to void.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-eli-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which care protects the skin of a client who is incontinent? For each one, select Yes or No.",
+   "rationale": "Keep skin clean, dry and protected.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Pat the skin dry",
+     "key": 0,
+     "why": "Rubbing damages it."
+    },
+    {
+     "text": "Leave a wet pad on until the next round",
+     "key": 1,
+     "why": "Skin breaks down."
+    },
+    {
+     "text": "Apply a barrier cream",
+     "key": 0,
+     "why": "It shields the skin."
+    },
+    {
+     "text": "Rub the area hard with soap",
+     "key": 1,
+     "why": "This breaks skin."
+    },
+    {
+     "text": "Clean gently soon after each episode",
+     "key": 0,
+     "why": "Moisture and waste harm skin."
+    }
+   ]
+  },
+  {
+   "id": "q2-bcc-eli-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client has had no bowel movement for several days and now passes small amounts of liquid stool. What should the nurse suspect?",
+   "options": [
+    "Faecal impaction with overflow",
+    "A return to the normal bowel habit",
+    "Too much fibre today",
+    "A urinary infection"
+   ],
+   "optionRationales": [
+    "Correct. Liquid can leak around hard stool.",
+    "Incorrect. Several days of no stool is not normal.",
+    "Incorrect. This does not explain the pattern.",
+    "Incorrect. This does not cause this pattern."
+   ],
+   "key": 0,
+   "rationale": "Assess the abdomen and report. Do not treat as simple diarrhea.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-eli-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "During bladder irrigation, the fluid going in does not come out and the client has lower belly pain. What should the nurse do first?",
+   "options": [
+    "Speed up the irrigation to push the blockage through",
+    "Disconnect the catheter and leave it open",
+    "Stop the irrigation and check the tubing for kinks or clots",
+    "Tell the client the pain is normal"
+   ],
+   "optionRationales": [
+    "Incorrect. This could injure the bladder.",
+    "Incorrect. This invites infection.",
+    "Correct. More fluid would stretch the bladder.",
+    "Incorrect. It is a warning sign."
+   ],
+   "key": 2,
+   "rationale": "Stop inflow, check drainage and call the provider if not relieved.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-mob-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which are complications of long bed rest that the nurse should watch for? For each one, select Yes or No.",
+   "rationale": "Immobility affects every body system.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Stiff joints",
+     "key": 0,
+     "why": "Muscles and joints shorten."
+    },
+    {
+     "text": "Chest infection",
+     "key": 0,
+     "why": "Shallow breathing lets secretions collect."
+    },
+    {
+     "text": "Faster gut movement",
+     "key": 1,
+     "why": "The gut usually slows."
+    },
+    {
+     "text": "Stronger bones",
+     "key": 1,
+     "why": "Bone is lost without weight bearing."
+    },
+    {
+     "text": "Pressure injury",
+     "key": 0,
+     "why": "Pressure cuts off blood to the skin."
+    },
+    {
+     "text": "Blood clots in the legs",
+     "key": 0,
+     "why": "Blood pools when muscles are still."
+    }
+   ]
+  },
+  {
+   "id": "q2-bcc-mob-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p08"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is in skeletal traction. The nurse sees the weights resting on the floor. What should the nurse do?",
+   "options": [
+    "Remove the weights for a while",
+    "Tie the weights up to the bed frame",
+    "Leave them because they are safer on the floor",
+    "Reposition the client so the weights hang freely, without lifting them"
+   ],
+   "optionRationales": [
+    "Incorrect. Never remove them without an order.",
+    "Incorrect. This stops the traction.",
+    "Incorrect. There is then no traction.",
+    "Correct. Weights must hang free to keep the pull."
+   ],
+   "key": 3,
+   "rationale": "Keep the line of pull and check skin and circulation.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-mob-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client has a new cast on the lower leg. Which finding should be reported at once?",
+   "options": [
+    "Mild itching under the cast",
+    "Increasing pain with cold, numb toes",
+    "Warm pink toes that move",
+    "The client asking when it will come off"
+   ],
+   "optionRationales": [
+    "Incorrect. This is common.",
+    "Correct. These may mean pressure is cutting off circulation.",
+    "Incorrect. This is healthy.",
+    "Incorrect. This is a normal question."
+   ],
+   "key": 1,
+   "rationale": "Check colour, warmth, movement and sensation.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-mob-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p07"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "How can the nurse help keep good alignment for a client lying on their back?",
+   "options": [
+    "Let the feet drop unsupported",
+    "Place one thick pillow under the knees all the time",
+    "Use pillows or rolls to support the body in a straight line",
+    "Turn the neck to one side with many pillows"
+   ],
+   "optionRationales": [
+    "Incorrect. This causes foot drop.",
+    "Incorrect. This can reduce blood flow and cause stiffness.",
+    "Correct. This prevents strain and rotation.",
+    "Incorrect. This strains the neck."
+   ],
+   "key": 2,
+   "rationale": "Support natural posture and reposition often.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-mob-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p06"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Before repositioning an immobile client, what should the nurse do?",
+   "options": [
+    "Move them by yourself whatever their size, so that they are not disturbed by more staff",
+    "Drag them up the bed by the arms",
+    "Do it alone regardless of their size",
+    "Explain the move and ask them to help as far as they safely can"
+   ],
+   "optionRationales": [
+    "Incorrect. This startles and risks injury.",
+    "Incorrect. Dragging injures shoulders and skin.",
+    "Incorrect. Use help and aids.",
+    "Correct. This reduces fear and strain."
+   ],
+   "key": 3,
+   "rationale": "Inform, use help and lift rather than drag.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-mob-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p09"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which measure best promotes circulation in the legs of a resting client, when not contraindicated?",
+   "options": [
+    "Ankle pumping and range of motion exercises",
+    "Crossing the legs for comfort",
+    "Massaging a painful swollen calf",
+    "Tight bands around the knees"
+   ],
+   "optionRationales": [
+    "Correct. Muscle action moves blood back.",
+    "Incorrect. This slows blood flow.",
+    "Incorrect. This could move a clot.",
+    "Incorrect. These block flow."
+   ],
+   "key": 0,
+   "rationale": "Move the legs, and never rub a suspected clot.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p03",
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p12"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client with mild pain asks for something besides medicine. Which is a suitable option?",
+   "options": [
+    "Telling them to try to think about something else and then leaving the room",
+    "Placing a heating pad on a numb area",
+    "Repositioning, then music or slow breathing as they prefer",
+    "Refusing to help until the pain is severe"
+   ],
+   "optionRationales": [
+    "Incorrect. This offers no support.",
+    "Incorrect. Heat on numb skin can burn.",
+    "Correct. These can ease discomfort.",
+    "Incorrect. Early care works better."
+   ],
+   "key": 2,
+   "rationale": "Offer comfort measures alongside, not instead of, needed medicine.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p07"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client wants to use heat for a sore leg that is swollen, red and warm. What should the nurse do?",
+   "options": [
+    "Apply heat for a long time",
+    "Hold the heat and report the signs, which may mean a clot or infection",
+    "Massage the leg firmly for a few minutes first and then place the heating pad over the sore area",
+    "Tell the client to walk it off"
+   ],
+   "optionRationales": [
+    "Incorrect. This may harm.",
+    "Correct. Heat could worsen it.",
+    "Incorrect. Massage could move a clot.",
+    "Incorrect. This is unsafe."
+   ],
+   "key": 1,
+   "rationale": "Check for contraindications before any therapy.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Two clients have the same operation. One reports severe pain, the other mild. What should the nurse understand?",
+   "options": [
+    "Pain is personal, so each report is accepted and assessed",
+    "The client who reports severe pain is probably exaggerating it",
+    "Both need exactly the same plan",
+    "The client with mild pain needs no more checks"
+   ],
+   "optionRationales": [
+    "Correct. Perception differs.",
+    "Incorrect. This leaves pain untreated.",
+    "Incorrect. Needs differ.",
+    "Incorrect. Pain can change."
+   ],
+   "key": 0,
+   "rationale": "Believe the report and tailor care.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p09"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client chooses comfort care rather than further curative treatment. What should the nurse do?",
+   "options": [
+    "Keep arguing for more treatment",
+    "Visit much less often, since nothing more can be done now",
+    "Ask the family to overrule the client",
+    "Support the choice and focus on easing symptoms"
+   ],
+   "optionRationales": [
+    "Incorrect. This disrespects the choice.",
+    "Incorrect. Much can still be done.",
+    "Incorrect. A capable client decides.",
+    "Correct. The client's choice is respected."
+   ],
+   "key": 3,
+   "rationale": "Comfort care is still active care that eases symptoms.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p13"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "How should the nurse judge whether a comfort measure worked?",
+   "options": [
+    "See whether the nurse feels it helped",
+    "Count how long the measure was given",
+    "Assume the measure has worked if the client is quiet and has not used the call bell again",
+    "Ask the client to rate the discomfort again and describe the change"
+   ],
+   "optionRationales": [
+    "Incorrect. This is not the client's experience.",
+    "Incorrect. Time does not show effect.",
+    "Incorrect. Quiet may mean withdrawal.",
+    "Correct. The client's report is the measure."
+   ],
+   "key": 3,
+   "rationale": "Reassess and change the plan if needed.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p06"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client enjoys music and wants it during dressing changes. What should the nurse do?",
+   "options": [
+    "Include it in the plan and check it does not disturb others",
+    "Say music has no place in hospital",
+    "Play the nurse's own favourite songs loudly to take the client's mind off the dressing",
+    "Use it instead of the ordered pain medicine"
+   ],
+   "optionRationales": [
+    "Correct. Preferred therapies can lower distress.",
+    "Incorrect. It is a helpful, low-risk option.",
+    "Incorrect. The client's choice matters.",
+    "Incorrect. It adds to, not replaces, pain care."
+   ],
+   "key": 0,
+   "rationale": "Add the client's preferred therapy safely.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-07",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p10"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client at the end of life has a dry, sore mouth. Which care helps most?",
+   "options": [
+    "Lemon and glycerin swabs often",
+    "Frequent gentle mouth care and lip moisturising",
+    "Alcohol mouthwash",
+    "Give no mouth care at all, to avoid disturbing them"
+   ],
+   "optionRationales": [
+    "Incorrect. These can dry and irritate.",
+    "Correct. This relieves dryness.",
+    "Incorrect. Alcohol dries the mouth.",
+    "Incorrect. Discomfort increases."
+   ],
+   "key": 1,
+   "rationale": "Small frequent comfort measures matter.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-com-08",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nonpharmacological-comfort-interventions",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nonpharmacological-comfort-interventions--p05"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client is breathless from a lung condition. Which position usually eases breathing?",
+   "options": [
+    "Lying flat on the back",
+    "Lying face down with no pillow",
+    "Sitting upright and leaning slightly forward with arms supported",
+    "Curled up tightly on one side with the knees drawn up to the chest and arms folded"
+   ],
+   "optionRationales": [
+    "Incorrect. This makes breathing harder.",
+    "Incorrect. This is uncomfortable and may be unsafe here.",
+    "Correct. This helps the lungs expand.",
+    "Incorrect. This limits expansion."
+   ],
+   "key": 2,
+   "rationale": "Use position, a fan and calm coaching as comfort measures.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p01"
+   ],
+   "cjStep": "prioritize-hypotheses",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client coughs and has a wet voice after sips of water. What should the nurse do?",
+   "options": [
+    "Offer bigger sips to clear the throat",
+    "Lay the client flat to rest",
+    "Carry on with the meal slowly and write down the coughing afterwards",
+    "Stop oral intake and request a swallowing assessment"
+   ],
+   "optionRationales": [
+    "Incorrect. This raises the risk.",
+    "Incorrect. Aspiration risk is higher lying flat.",
+    "Incorrect. Feeding should stop.",
+    "Correct. These are signs of aspiration risk."
+   ],
+   "key": 3,
+   "rationale": "Protect the airway first, then arrange a swallowing assessment.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p11"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "A client receives tube feeding. Which actions help prevent aspiration? For each one, select Yes or No.",
+   "rationale": "Position the client, verify the tube and keep watching for problems.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Watch for coughing, distension or nausea",
+     "key": 0,
+     "why": "These warn of intolerance."
+    },
+    {
+     "text": "Push the feed in quickly to finish early",
+     "key": 1,
+     "why": "This causes reflux."
+    },
+    {
+     "text": "Check tube placement as policy requires",
+     "key": 0,
+     "why": "A displaced tube can feed the lungs."
+    },
+    {
+     "text": "Lay the client flat during the feed",
+     "key": 1,
+     "why": "This raises aspiration risk."
+    },
+    {
+     "text": "Keep the head of the bed raised during and after feeds",
+     "key": 0,
+     "why": "Gravity keeps feed down."
+    }
+   ]
+  },
+  {
+   "id": "q2-bcc-nut-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p12"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client on tube feeding develops diarrhea. What should the nurse do first?",
+   "options": [
+    "Stop all feeding for good",
+    "Ignore it as an expected effect",
+    "Assess the feed, the medicines and for signs of infection",
+    "Add water to the feed bag without an order"
+   ],
+   "optionRationales": [
+    "Incorrect. Nutrition is still needed.",
+    "Incorrect. It can cause dehydration.",
+    "Correct. Several causes are possible.",
+    "Incorrect. Changing the feed needs an order."
+   ],
+   "key": 2,
+   "rationale": "Look for the cause, protect skin and report.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p04"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which finding suggests a client is becoming dehydrated?",
+   "options": [
+    "Swollen ankles, a full bounding pulse and weight gain since yesterday",
+    "Dry mouth, dark urine and feeling dizzy on standing",
+    "Pale urine in good amounts",
+    "Crackles in the lungs"
+   ],
+   "optionRationales": [
+    "Incorrect. This suggests fluid excess.",
+    "Correct. These show low body fluid.",
+    "Incorrect. This suggests good hydration.",
+    "Incorrect. This suggests fluid overload."
+   ],
+   "key": 1,
+   "rationale": "Watch intake, output, weight and mucous membranes.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p02"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client on a blood thinner that works against vitamin K asks about greens. What should the nurse advise?",
+   "options": [
+    "Keep the amount of vitamin K foods steady from day to day",
+    "Never eat any green vegetable again",
+    "Eat large amounts whenever you like",
+    "Take an extra vitamin K tablet on any day without greens, to keep the level topped up"
+   ],
+   "optionRationales": [
+    "Correct. Sudden changes alter the drug's effect.",
+    "Incorrect. This is not needed.",
+    "Incorrect. This changes the effect.",
+    "Incorrect. This works against the drug."
+   ],
+   "key": 0,
+   "rationale": "Consistency is the key with warfarin.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-06",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p08"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client with weak hands wants to feed themself. What helps most?",
+   "options": [
+    "Feed them to avoid mess",
+    "Offer adapted utensils and set up the tray within reach",
+    "Give only liquids through a straw",
+    "Leave the lids on to prevent spills"
+   ],
+   "optionRationales": [
+    "Incorrect. This removes independence.",
+    "Correct. This supports independence.",
+    "Incorrect. This may be unsafe and is not needed.",
+    "Incorrect. They cannot open them."
+   ],
+   "key": 1,
+   "rationale": "Set up and adapt so they can do it.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-07",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p13"
+   ],
+   "cjStep": "evaluate-outcomes",
+   "integratedProcess": "communication-documentation",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "Which shows that fluid balance records are being used well?",
+   "options": [
+    "Only the drinks are recorded",
+    "The chart is filled in from memory at the end of the shift so that care is not interrupted",
+    "Figures are copied from the day before",
+    "Intake and output are totalled, compared and acted on with weight"
+   ],
+   "optionRationales": [
+    "Incorrect. Output is missing.",
+    "Incorrect. This is inaccurate.",
+    "Incorrect. This is false recording.",
+    "Correct. Data is only useful if reviewed."
+   ],
+   "key": 3,
+   "rationale": "Measure, total, compare and report.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-hyg-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Before helping a client wash, what should the nurse do?",
+   "options": [
+    "Assess what the client can safely do and their usual routine",
+    "Wash them completely without asking",
+    "Wait until they ask for help every time",
+    "Use the same method for every client"
+   ],
+   "optionRationales": [
+    "Correct. This keeps independence and safety.",
+    "Incorrect. This ignores ability and choice.",
+    "Incorrect. They may not ask when unsafe.",
+    "Incorrect. Needs differ."
+   ],
+   "key": 0,
+   "rationale": "Assess, then help only as much as needed.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-hyg-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p05"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "caring",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "Which action protects a client's dignity during a bed bath?",
+   "options": [
+    "Leave the curtain open so help can be seen",
+    "Chat across the client with a colleague about others",
+    "Cover them, exposing only the part being washed",
+    "Undress them fully before starting"
+   ],
+   "optionRationales": [
+    "Incorrect. This removes privacy.",
+    "Incorrect. This is disrespectful and breaks privacy.",
+    "Correct. This keeps privacy and warmth.",
+    "Incorrect. This exposes them needlessly."
+   ],
+   "key": 2,
+   "rationale": "Privacy and respect are part of hygiene care.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-hyg-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "culture-spirituality",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "Which actions are appropriate in care after death, when allowed by policy? For each one, select Yes or No.",
+   "rationale": "Follow law, policy and family wishes.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording.",
+   "cols": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "text": "Keep identification on the body",
+     "key": 0,
+     "why": "This prevents error."
+    },
+    {
+     "text": "Remove tubes in a case needing investigation",
+     "key": 1,
+     "why": "Devices may need to stay."
+    },
+    {
+     "text": "Discuss the person casually in the corridor",
+     "key": 1,
+     "why": "Privacy still applies."
+    },
+    {
+     "text": "Ask about family cultural or religious wishes",
+     "key": 0,
+     "why": "Customs differ."
+    },
+    {
+     "text": "Treat the body with respect and close the eyes gently",
+     "key": 0,
+     "why": "Dignity continues."
+    }
+   ]
+  },
+  {
+   "id": "q2-bcc-hyg-04",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p03"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "teaching-learning",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with a stroke and a weak left arm is learning to dress. What should the nurse teach?",
+   "options": [
+    "Put the strong arm in first",
+    "Wait for someone else to dress them",
+    "Use only the weak arm to do all of the dressing so that it gets as much exercise as possible",
+    "Put the weak arm into the sleeve first, then the strong arm"
+   ],
+   "optionRationales": [
+    "Incorrect. This makes the weak arm harder to fit.",
+    "Incorrect. This removes independence.",
+    "Incorrect. This is not realistic.",
+    "Correct. The strong arm can then do more."
+   ],
+   "key": 3,
+   "rationale": "Dress the weak side first and undress it last.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-slp-01",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--rest-and-sleep--p03"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client is woken often at night for routine care. What is the best change?",
+   "options": [
+    "Do every task at a different time",
+    "Group care so that there are longer undisturbed periods",
+    "Stop all observations overnight without review",
+    "Give a sleeping tablet each night so that the waking does not matter"
+   ],
+   "optionRationales": [
+    "Incorrect. This causes more waking.",
+    "Correct. Sleep needs uninterrupted time.",
+    "Incorrect. Some are needed for safety.",
+    "Incorrect. This does not fix the cause."
+   ],
+   "key": 1,
+   "rationale": "Plan care around rest, keeping needed checks.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-slp-02",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--rest-and-sleep--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "mcq",
+   "difficulty": 2,
+   "stem": "A client says they sleep badly in hospital. What should the nurse ask first?",
+   "options": [
+    "What their sleep is usually like and what is different now",
+    "Whether they would like to be given the strongest sleeping pill that can be ordered",
+    "Why they cannot just relax",
+    "What time the night nurse arrived"
+   ],
+   "optionRationales": [
+    "Correct. This finds the cause.",
+    "Incorrect. Assessment comes first.",
+    "Incorrect. This blames.",
+    "Incorrect. This does not help."
+   ],
+   "key": 0,
+   "rationale": "Compare with their usual pattern.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-slp-03",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--rest-and-sleep",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--rest-and-sleep--p02"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "clinical-judgment",
+   "type": "mcq",
+   "difficulty": 3,
+   "stem": "A client with heart failure wakes breathless when lying flat. Which helps them rest?",
+   "options": [
+    "Lay them flat for longer each night so that they slowly get used to it",
+    "Give a large drink at bedtime",
+    "Raise the head of the bed or use extra pillows",
+    "Turn off all monitoring"
+   ],
+   "optionRationales": [
+    "Incorrect. This worsens breathlessness.",
+    "Incorrect. This may add fluid overload.",
+    "Correct. This eases breathing.",
+    "Incorrect. This removes safety checks."
+   ],
+   "key": 2,
+   "rationale": "Link the illness to what disturbs sleep, and report new breathlessness.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-mob-07",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--mobility-immobility",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--mobility-immobility--p03"
+   ],
+   "cjStep": "recognize-cues",
+   "integratedProcess": "clinical-judgment",
+   "type": "highlight",
+   "difficulty": 3,
+   "stem": "The nurse checks the skin of a client on bed rest. Select the findings that need action.",
+   "segments": [
+    {
+     "text": "The skin of the arms is warm. "
+    },
+    {
+     "text": "A red patch on the heel does not fade when pressed.",
+     "key": true,
+     "why": "This is an early pressure injury."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The pad under the client is damp.",
+     "key": true,
+     "why": "Moisture breaks down skin."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The client's nails are trimmed.",
+     "key": false,
+     "why": "Not a skin risk here."
+    },
+    {
+     "text": " "
+    },
+    {
+     "text": "The sheets are smooth.",
+     "key": false,
+     "why": "This protects the skin."
+    }
+   ],
+   "rationale": "Relieve pressure, keep skin dry and reassess.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-eli-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--elimination",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--elimination--p01"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "A client reports trouble with elimination. Sort each finding.",
+   "mode": "sort",
+   "bins": [
+    "Suggests constipation",
+    "Suggests a urinary problem"
+   ],
+   "items": [
+    {
+     "text": "Passing small amounts of urine very often",
+     "key": 1,
+     "why": "This may mean the bladder is not emptying."
+    },
+    {
+     "text": "Burning when passing urine",
+     "key": 1,
+     "why": "This points to the urinary tract."
+    },
+    {
+     "text": "Feeling full in the belly with no stool for days",
+     "key": 0,
+     "why": "Stool is collecting."
+    },
+    {
+     "text": "Hard, dry stool passed with straining",
+     "key": 0,
+     "why": "This is typical of constipation."
+    }
+   ],
+   "rationale": "Ask about pattern, amount and discomfort.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-nut-08",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--nutrition-and-oral-hydration",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--nutrition-and-oral-hydration--p09"
+   ],
+   "cjStep": "generate-solutions",
+   "integratedProcess": "clinical-judgment",
+   "type": "matrix",
+   "difficulty": 3,
+   "stem": "For each client need, select the diet change that usually fits.",
+   "cols": [
+    "Softer or thickened food",
+    "Less salt",
+    "Steady carbohydrate"
+   ],
+   "rows": [
+    {
+     "text": "Difficulty chewing and swallowing",
+     "key": 0,
+     "why": "Texture changes make eating safer."
+    },
+    {
+     "text": "Fluid build-up from heart failure",
+     "key": 1,
+     "why": "Less salt limits fluid retention."
+    },
+    {
+     "text": "Diabetes with changing glucose levels",
+     "key": 2,
+     "why": "Regular carbohydrate helps control glucose."
+    }
+   ],
+   "rationale": "Follow the dietitian's plan and the client's choices.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-hyg-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--personal-hygiene",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--personal-hygiene--p04"
+   ],
+   "cjStep": "take-action",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Put the usual steps of care after an expected death in order.",
+   "mode": "order",
+   "items": [
+    {
+     "text": "Wash and position the body with dignity",
+     "why": "Respectful care continues."
+    },
+    {
+     "text": "Confirm that death has been verified as policy requires",
+     "why": "Care after death starts after this."
+    },
+    {
+     "text": "Label and record, then arrange transfer",
+     "why": "This keeps identity safe."
+    },
+    {
+     "text": "Ask the family about wishes and give them time",
+     "why": "Customs and farewells are respected."
+    }
+   ],
+   "key": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "rationale": "Follow policy, law and family wishes.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
+  },
+  {
+   "id": "q2-bcc-dev-05",
+   "categoryId": "basic-care-comfort",
+   "topicId": "basic-care-comfort--assistive-devices",
+   "secondaryTopicIds": [],
+   "learningPointIds": [
+    "basic-care-comfort--assistive-devices--p02"
+   ],
+   "cjStep": "analyze-cues",
+   "integratedProcess": "nursing-process",
+   "type": "dragdrop",
+   "difficulty": 3,
+   "stem": "Sort each problem by the device check that fits.",
+   "mode": "sort",
+   "bins": [
+    "Hearing aid",
+    "Walking aid"
+   ],
+   "items": [
+    {
+     "text": "Handles at an awkward height",
+     "key": 1,
+     "why": "Height affects posture and safety."
+    },
+    {
+     "text": "No sound at all",
+     "key": 0,
+     "why": "Check the battery and tubing."
+    },
+    {
+     "text": "A worn rubber tip",
+     "key": 1,
+     "why": "A worn tip can slip."
+    },
+    {
+     "text": "A whistling sound near the ear",
+     "key": 0,
+     "why": "Fit or wax can cause feedback."
+    }
+   ],
+   "rationale": "Check devices are working and fitted.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New question: please check the key, every explanation and the wording."
   }
- ]
+ ],
+ "minFirstPoints": {
+  "basic-care-comfort--mobility-immobility": 6,
+  "basic-care-comfort--nonpharmacological-comfort-interventions": 8,
+  "basic-care-comfort--nutrition-and-oral-hydration": 8
+ }
 }

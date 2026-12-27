@@ -340,7 +340,7 @@ function validateQuestion(q, expectCat, extra = []) {
     (q.rows || []).concat(q.items || []).forEach((r, i) => { if (r.ecg !== undefined && !ecgOk(r.ecg)) E(`row/item ${i + 1}: ecg needs a known rhythm and a rate from 0 to 300`); });
     if (q.caseStudy !== undefined) {
       const cs = q.caseStudy;
-      if (!cs || !/^cs-[a-z0-9]+(-[a-z0-9]+)*$/.test(cs.id) || !Number.isInteger(cs.step) || cs.step < 1 || cs.step > 6) E(`caseStudy needs {id: "cs-…", step: 1 to 6}`);
+      if (!cs || !/^cs2?-[a-z0-9]+(-[a-z0-9]+)*$/.test(cs.id) || !Number.isInteger(cs.step) || cs.step < 1 || cs.step > 6) E(`caseStudy needs {id: "cs-…", step: 1 to 6}`);
       else if (q.cjStep !== cjByOrder[cs.step]) E(`caseStudy step ${cs.step} must use cjStep "${cjByOrder[cs.step]}"`);
     }
     checkChecks(q, E, extra);
@@ -377,6 +377,22 @@ bankFiles.forEach(f => {
   if (!fs.readFileSync(path.join(root, "js/app.js"), "utf8").includes(`"questions/${file.categoryId}"`)) errors.push(`js/app.js QUESTION_FILES does not list questions/${file.categoryId}`);
   if (!fs.readFileSync(path.join(root, "sw.js"), "utf8").includes(`"data/questions/${f}"`)) errors.push(`sw.js DATA does not list data/questions/${f}`);
 });
+
+// ---- new round-2 questions ("q2-") must not be near-copies of another question: compare the words of the stem and the right answers
+{
+  const stop = new Set("nurse client which what should select apply that with this from their they have when each most following action actions best first does for one yes into also being after before about than other".split(" "));
+  const answers = q => q.answer ? q.answer.map(k => q.options[k]) : q.type === "mcq" ? [q.options[q.key]] : q.type === "sata" ? q.key.map(k => q.options[k]) : q.rows ? q.rows.map(r => r.text) : q.items ? q.items.map(r => r.text) : q.segments ? q.segments.filter(r => r.key).map(r => r.text) : q.blanks ? q.blanks.map(b => b.options[b.key]) : [];
+  const words = q => new Set((String(q.stem || q.q || "") + " " + answers(q).join(" ")).toLowerCase().match(/[a-z]{3,}/g)?.filter(w => !stop.has(w)).map(w => w.slice(0, 6)) || []);
+  const legacy = read("data/questions.json"), all = bankFiles.flatMap(f => read("data/questions/" + f).questions)
+    .concat(Array.isArray(legacy) ? legacy : legacy.questions, read("data/casestudies.json").caseStudies.flatMap(c => c.questions)).map(q => [q.id, words(q)]);
+  all.filter(([id]) => /^q2-/.test(id)).forEach(([id, a]) => {
+    for (const [other, b] of all) {
+      if (other === id) continue;
+      let same = 0; a.forEach(w => { if (b.has(w)) same++; });
+      if (same / Math.max(1, a.size + b.size - same) >= 0.45) { errors.push(`question ${id} is a near-copy of ${other}`); break; }
+    }
+  });
+}
 
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
 const swList = name => JSON.parse(sw.match(new RegExp("const " + name + " = (\\[[\\s\\S]*?\\]);"))[1].replace(/,\s*\]/, "]"));
@@ -464,9 +480,14 @@ else {
     caseCount++;
     const CE = m => errors.push(`case study ${cs.id || "(no id)"}: ${m}`);
     id("case study", cs.id);
-    if (!/^cs-[a-z0-9]+(-[a-z0-9]+)*$/.test(cs.id || "")) CE(`id must look like "cs-…"`);
+    if (!/^cs2?-[a-z0-9]+(-[a-z0-9]+)*$/.test(cs.id || "")) CE(`id must look like "cs-…" or "cs2-…"`);
+    const wordsOnly = /^cs2-/.test(cs.id || ""); // round-2 cases: no numbers anywhere, checked below
     ["title", "client", "setting", "summary"].forEach(k => { if (!nonEmpty(cs[k])) CE(`needs ${k}`); });
-    if (!Number.isFinite(cs.age) || cs.age < 0 || cs.age > 110) CE("needs the client's age in years");
+    if (!wordsOnly && (!Number.isFinite(cs.age) || cs.age < 0 || cs.age > 110)) CE("needs the client's age in years");
+    if (wordsOnly) {
+      const shown = allText({ ...cs, id: undefined, tabs: cs.tabs.map(t => ({ ...t, id: undefined, rows: t.rows && t.rows.map(r => ({ ...r, id: undefined })), entries: t.entries && t.entries.map(e => ({ ...e, id: undefined })) })), questions: cs.questions.map(q => ({ ...q, id: undefined, categoryId: undefined, topicId: undefined, secondaryTopicIds: undefined, learningPointIds: undefined, caseStudy: undefined, uses: undefined, scoring: undefined })) });
+      shown.forEach(t => { if (/\d/.test(t.replace(/SpO₂|SpO2/g, ""))) CE(`a "cs2-" case may not show numbers: "${t.slice(0, 60)}"`); });
+    }
     if (!CASE_GROUPS.includes(cs.group)) CE(`group must be one of ${CASE_GROUPS.join(", ")}`);
     groupsSeen[cs.group] = (groupsSeen[cs.group] || 0) + 1;
     // ---- the exhibit tabs
@@ -526,7 +547,7 @@ else {
       validateQuestion(q, topicCat[q.topicId], extra);
       (q.checks || []).forEach(c => { checksInCase++; if (c.kind === "peds-vital") pedsChecks.add(c.name); });
     });
-    if (checksInCase < 4) CE("needs at least 4 interpretation checks (lab, vital sign, ABG ...) that tie its numbers to the reference tables");
+    if (!wordsOnly && checksInCase < 4) CE("needs at least 4 interpretation checks (lab, vital sign, ABG ...) that tie its numbers to the reference tables");
     if (cs.age < 18) ["hr", "rr"].forEach(nm => { if (!pedsChecks.has(nm)) CE(`a pediatric case needs a peds-vital check for ${nm}`); });
   });
   if ((groupsSeen["Pediatric"] || 0) + (groupsSeen["Maternity"] || 0) + (groupsSeen["Older adult"] || 0) < 2) errors.push("at least 2 case studies must be pediatric, maternity or older adult");
