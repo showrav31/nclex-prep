@@ -1971,13 +1971,13 @@
       "Heart rate (per minute)",
       "138",
       "152",
-      "176"
+      "210"
      ],
      [
       "Respiratory rate (per minute)",
       "42",
       "50",
-      "58"
+      "66"
      ],
      [
       "Oxygen saturation (%)",
@@ -2007,7 +2007,7 @@
      "ageMonths": 6,
      "ageText": "6-month-old",
      "name": "hr",
-     "value": 176,
+     "value": 210,
      "flag": "high"
     },
     {
@@ -2023,7 +2023,7 @@
      "ageMonths": 6,
      "ageText": "6-month-old",
      "name": "rr",
-     "value": 58,
+     "value": 66,
      "flag": "high"
     }
    ],
@@ -2036,12 +2036,12 @@
     {
      "text": "Heart rate",
      "key": 2,
-     "why": "A heart rate that rises from a normal value of 138 to 176 beats/min is above the range for an infant. The heart is working harder because of low oxygen or distress."
+     "why": "A heart rate that rises from a normal value of 138 to 210 beats/min is above the range for an infant. The heart is working harder because of low oxygen or distress."
     },
     {
      "text": "Respiratory rate",
      "key": 2,
-     "why": "A rate of 58 breaths/min is above the usual range for an infant of 6 months. Fast breathing with low oxygen is a sign that the infant is working hard to breathe."
+     "why": "A rate of 66 breaths/min is above the usual range for an infant of 6 months. Fast breathing with low oxygen is a sign that the infant is working hard to breathe."
     },
     {
      "text": "Oxygen saturation",
@@ -2054,8 +2054,10 @@
      "why": "The temperature has not changed."
     }
    ],
-   "rationale": "The normal vital signs of children change with age, so the nurse compares each value with the range for the child's age and looks at the trend. For a 6-month-old infant the heart rate is usually about 110 to 150 beats/min and the respiratory rate about 25 to 45 breaths/min. A rising heart and respiratory rate with a falling oxygen saturation is a worsening child, and is reported at once.",
-   "needsReview": false
+   "rationale": "The normal vital signs of children change with age, so the nurse compares each value with the range for the child's age and looks at the trend. For a 6-month-old infant the heart rate is usually about 100 to 190 beats/min when awake (90 to 160 asleep) and the respiratory rate about 30 to 53 breaths/min. A rising heart and respiratory rate with a falling oxygen saturation is a worsening child, and is reported at once.",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "numbers changed to match the verified key numbers"
   },
   {
    "id": "q-hp-assess-02",

@@ -253,6 +253,10 @@ function checkLessons(root) {
     const pg = kn.items.find(x => x.id === "piaget-ages"), R = require("./reference-ranges.js"), P = R.PIAGET, v = pg ? pg.value : "";
     [`Sensorimotor: birth to about ${P.sensorimotor[1]} years`, `Preoperational: about ${P.preoperational[0]} to ${P.preoperational[1]} years`, `Concrete operations: about ${P["concrete operational"][0]} to ${P["concrete operational"][1]} years`, `Formal operations: ${R.PIAGET_FORMAL_FROM}`]
       .forEach(x => { if (!v.includes(x)) errors.push(`tests/reference-ranges.js Piaget ages disagree with keyNumbers piaget-ages ("${x}" is not in it)`); });
+    // the infant rates in tests/reference-ranges.js agree with the key numbers
+    const pv = (kn.items.find(x => x.id === "peds-vitals") || {}).value || "", I = R.PEDS_VITALS.infant;
+    [`infant 1 month to 1 year ${I.hr[0]}-${I.hr[1]} / ${I.hr[2]}-`, `infant under 1 year ${I.rr[0]}-${I.rr[1]}`]
+      .forEach(x => { if (!pv.includes(x)) errors.push(`tests/reference-ranges.js infant rates disagree with keyNumbers peds-vitals ("${x}" is not in it)`); });
     // Erikson: adolescence and young adulthood meet at the age in the key numbers, with one year of tolerance either way
     const er = kn.items.find(x => x.id === "erikson-ages"), E = R.ERIKSON, A = E["identity versus role confusion"], Y = E["intimacy versus isolation"];
     [`adolescence, about ${A[0]} to ${A[1]} years`, `young adult, about ${Y[0]} to ${Y[1]} years`].forEach(x => { if (!(er ? er.value : "").includes(x)) errors.push(`tests/reference-ranges.js Erikson ages disagree with keyNumbers erikson-ages ("${x}" is not in it)`); });

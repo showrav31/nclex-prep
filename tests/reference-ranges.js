@@ -6,6 +6,7 @@
 //  - Pediatric vital signs: Hockenberry & Wilson, Wong's Nursing Care of Infants and Children (11th ed.), vital sign tables;
 //    Harriet Lane Handbook (22nd ed.); AHA Pediatric Advanced Life Support (PALS) 2020, normal and hypotension limits
 //    (hypotension below 70 + 2 x age in years for ages 1 to 10); Canadian Paediatric Society / SickKids resources agree to within the margins used here.
+//    The infant heart and breathing rates are the exception: they follow the verified key numbers (see the note in the table).
 //  - Fetal heart rate: baseline 110 to 160 beats/min (SOGC 2020 intrapartum fetal surveillance guideline; ACOG/NICHD 2008 use the same limits).
 //  - Growth: birth weight doubles at about 4 to 6 months and triples by about 12 months (Wong's; WHO growth standards give the same pattern);
 //    healthy term newborns lose up to about 7 to 10% of birth weight in the first days and regain it by about 10 to 14 days (Canadian Paediatric Society, Health Canada / WHO joint statement; AAP).
@@ -16,7 +17,10 @@
 // age group (by age in months): [core low, core high, outer low, outer high]
 const PEDS_VITALS = {
   newborn:      { label: "newborn (birth to 1 month)", hr: [120, 160, 100, 180], rr: [35, 55, 30, 60], sbp: [65, 85, 55, 95] },
-  infant:       { label: "infant (1 to 12 months)",    hr: [110, 150, 90, 170],  rr: [25, 45, 20, 50], sbp: [75, 100, 70, 106] },
+  // infant heart and breathing rates follow keyNumbers "peds-vitals" (source/key-numbers-set3.json: PALS 2015, Fleming 2011; University of Calgary,
+  // PedsCases, HealthLink BC). Core = the verified ranges (heart rate awake 100-190, breathing 30-53; tests/check-lessons.js checks they agree).
+  // Outer: heart rate 90 is the verified asleep minimum and over 200 is clearly fast; older charts give 30-60 breaths, so only outside 25-60 is clearly abnormal.
+  infant:       { label: "infant (1 to 12 months)",    hr: [100, 190, 90, 200],  rr: [30, 53, 25, 60], sbp: [75, 100, 70, 106] },
   toddler:      { label: "toddler (1 to 3 years)",     hr: [100, 135, 80, 150],  rr: [22, 32, 20, 40], sbp: [85, 100, 75, 110] },
   preschool:    { label: "preschooler (3 to 6 years)", hr: [85, 120, 70, 140],   rr: [20, 28, 18, 34], sbp: [90, 105, 80, 112] },
   "school-age": { label: "school-age (6 to 12 years)", hr: [75, 105, 60, 120],   rr: [16, 24, 14, 30], sbp: [95, 115, 85, 125] },

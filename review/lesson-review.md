@@ -1085,7 +1085,7 @@ Generated from `data/lessons/` by `node tests/export-review-sheet.js`. Do not ed
 
 > 1. Try less restrictive ways first: reorient, reduce noise, treat pain, use a sitter or alarms. A restraint is the last choice. (covers p01)
 > 2. Match the device to the need. Never restrain for staff convenience or as punishment. A device the client cannot remove is a restraint. (covers p01)
-> 3. A restraint needs a provider's order, renewed as policy says. In an emergency, apply it and get the order promptly. Explain why. [regional] (covers p02)
+> 3. Get a prescriber's order before non-emergency restraint, and before medicine used as restraint even in emergencies. Other emergency restraint: last resort, order promptly after. [regional] (covers p02)
 > 4. Use a quick-release knot tied to the bed frame, never the side rail. Keep it loose enough for fingers to fit under. (covers p02)
 > 5. Check the client often, as policy says: circulation, skin, breathing, comfort, toileting, food and fluids. Release the limbs on schedule. [regional] (covers p03)
 > 6. Ask each time if it is still needed. Chart the reason, what you tried first, each check and the client's response. (covers p03)

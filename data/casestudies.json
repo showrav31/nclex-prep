@@ -6547,7 +6547,7 @@
        "from": 1,
        "cells": [
         "16:00",
-        "172",
+        "208",
         "88/54",
         "62",
         "89 (room air)",
@@ -6559,7 +6559,7 @@
        "from": 3,
        "cells": [
         "16:30",
-        "176",
+        "212",
         "86/52",
         "66",
         "88 (room air)",
@@ -6571,7 +6571,7 @@
        "from": 5,
        "cells": [
         "19:00",
-        "184",
+        "216",
         "78/44",
         "74",
         "85 (oxygen 1 L/min)",
@@ -6733,7 +6733,7 @@
        "ageMonths": 4,
        "ageText": "4-month-old",
        "name": "hr",
-       "value": 172,
+       "value": 208,
        "flag": "high"
       },
       {
@@ -6758,7 +6758,7 @@
       {
        "text": "a respiratory rate of 62 breaths per minute",
        "key": true,
-       "why": "Relevant. For a 4-month-old, a rate above about 50 breaths per minute is fast."
+       "why": "Relevant. For a 4-month-old, a rate above about 53 breaths per minute is fast."
       },
       {
        "text": ", "
@@ -6788,9 +6788,9 @@
        "text": ", "
       },
       {
-       "text": "a heart rate of 172 beats per minute",
+       "text": "a heart rate of 208 beats per minute",
        "key": true,
-       "why": "Relevant. A pulse above about 150 in an infant shows distress, fever or low oxygen."
+       "why": "Relevant. A pulse above about 190 in an awake infant shows distress, fever or low oxygen."
       },
       {
        "text": ", "
@@ -6829,7 +6829,9 @@
       }
      ],
      "rationale": "Fast breathing, nasal flaring, chest retractions, wheeze, crackles and a low SpO₂ in an infant who has had a cold for 3 days and has a sick contact point to bronchiolitis. Poor feeding with few wet diapers shows a risk of dehydration.",
-     "needsReview": false
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "numbers changed to match the verified key numbers"
     },
     {
      "id": "q-cs-bq-02",
@@ -6871,7 +6873,7 @@
        "ageMonths": 4,
        "ageText": "4-month-old",
        "name": "hr",
-       "value": 172,
+       "value": 208,
        "flag": "high"
       }
      ],
@@ -6925,7 +6927,7 @@
      "integratedProcess": "clinical-judgment",
      "type": "mcq",
      "difficulty": 4,
-     "stem": "It is 16:30. Her breathing has become faster at 66 breaths per minute with a pulse of 176 and deeper retractions. She is sleepy between cries. Which problem is the highest priority?",
+     "stem": "It is 16:30. Her breathing has become faster at 66 breaths per minute with a pulse of 212 and deeper retractions. She is sleepy between cries. Which problem is the highest priority?",
      "caseStudy": {
       "id": "cs-bronchiolitis-infant",
       "step": 3
@@ -6950,7 +6952,7 @@
        "ageMonths": 4,
        "ageText": "4-month-old",
        "name": "hr",
-       "value": 176,
+       "value": 212,
        "flag": "high"
       },
       {
@@ -6974,7 +6976,9 @@
      ],
      "key": 1,
      "rationale": "In an infant with bronchiolitis, increasing work of breathing and sleepiness are signs of fatigue and impending respiratory failure. The airway and the breathing take priority over the hydration, the fever and the family's anxiety.",
-     "needsReview": false
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "numbers changed to match the verified key numbers"
     },
     {
      "id": "q-cs-bq-04",
@@ -7049,7 +7053,7 @@
      "integratedProcess": "clinical-judgment",
      "type": "mcq",
      "difficulty": 5,
-     "stem": "At 19:00 the baby is limp, grunting and pale and mottled, with a respiratory rate of 74 breaths per minute, a pulse of 184 and an SpO₂ of 85% on oxygen at 1 L/min. What should the nurse do first?",
+     "stem": "At 19:00 the baby is limp, grunting and pale and mottled, with a respiratory rate of 74 breaths per minute, a pulse of 216 and an SpO₂ of 85% on oxygen at 1 L/min. What should the nurse do first?",
      "caseStudy": {
       "id": "cs-bronchiolitis-infant",
       "step": 5
@@ -7074,7 +7078,7 @@
        "ageMonths": 4,
        "ageText": "4-month-old",
        "name": "hr",
-       "value": 184,
+       "value": 216,
        "flag": "high"
       },
       {
@@ -7098,7 +7102,9 @@
      ],
      "key": 0,
      "rationale": "Grunting, deep retractions, limpness, mottling, a very fast pulse and falling oxygen show respiratory failure in an infant, which can progress to cardiac arrest. The nurse stays, clears the airway, increases the oxygen and calls for help.",
-     "needsReview": false
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "numbers changed to match the verified key numbers"
     },
     {
      "id": "q-cs-bq-06",
@@ -7131,7 +7137,7 @@
        ],
        [
         "Heart rate (/min)",
-        "184",
+        "216",
         "142"
        ],
        [
@@ -7204,7 +7210,7 @@
       {
        "text": "Heart rate",
        "key": 0,
-       "why": "The pulse has fallen from 184 to 142, which is within the expected range."
+       "why": "The pulse has fallen from 216 to 142, which is within the expected range."
       },
       {
        "text": "Oxygen level",
@@ -7228,7 +7234,9 @@
       }
      ],
      "rationale": "The baby is recovering: she is breathing more easily, her oxygen has risen, she is alert and she is feeding with wet diapers. The nurse continues to watch for a relapse, as bronchiolitis can peak on days 3 to 5, keeps the isolation precautions and teaches the family about nasal suction, hand washing and the signs of trouble.",
-     "needsReview": false
+     "needsReview": true,
+     "reviewKind": "clinical",
+     "reviewNote": "numbers changed to match the verified key numbers"
     }
    ],
    "id": "cs-bronchiolitis-infant",

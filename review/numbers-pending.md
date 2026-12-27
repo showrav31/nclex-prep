@@ -50,6 +50,10 @@ The 33 verified items of sets 1, 2 and 3 are in `data/reference.json` under `key
 - How often to do neurological checks after a head injury
 - How often to check circulation under a new cast
 
+## Questions that state rules no set has verified (not changed)
+- `q-safety-wrist-restraint`: check the restrained client at least every 2 hours
+- `q-psy-behav-02`: the US one-hour face-to-face evaluation
+
 ## Listed as waiting in an older set, now covered by set 3
 - Stages of labour (but not how long each stage may last)
 - Child car seat rules in Alberta
