@@ -1,0 +1,444 @@
+﻿"id","group","name","what it does","examples","used for","before you give it","watch for","teach the client","priority rule","trap","antidote (from reference)","lab values (from reference)","needs review","reason","reviewed","reviewer verdict","comments"
+"dc-ace-inhibitors","Heart and blood pressure","ACE inhibitors","Lower blood pressure by stopping the body from making a strong vessel-tightening substance. They also ease the work of the heart and protect the kidneys in some people.","captopril, enalapril, lisinopril, ramipril, perindopril","High blood pressure, heart failure, after a heart attack, and kidney protection in diabetes.","1. Check blood pressure. Hold and call if it is below the ordered limit.
+2. Check potassium and kidney tests.
+3. Ask about pregnancy. These drugs can harm the unborn baby.
+4. Ask about past swelling of the face, lips or tongue.","1. Swelling of the face, lips, tongue or throat is an emergency. Stop the drug and get help.
+2. Dizziness or fainting, most often with the first doses.
+3. High potassium: weakness or an irregular heartbeat.
+4. A dry, nagging cough. Tell the prescriber; do not just stop.","1. Stand up slowly.
+2. Do not use salt substitutes or potassium pills unless your prescriber says so.
+3. Tell your prescriber at once if you may be pregnant.","Airway first: any swelling of the tongue or throat is treated before everything else.","Thinking the cough is a chest infection. It is a common effect of this class.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-arbs","Heart and blood pressure","Angiotensin receptor blockers (ARBs)","Block the receptor for a vessel-tightening substance, so blood vessels relax and blood pressure falls.","losartan, valsartan, candesartan, irbesartan, telmisartan","High blood pressure, heart failure and kidney protection in diabetes, often when an ACE inhibitor causes a cough.","1. Check blood pressure.
+2. Check potassium and kidney tests.
+3. Ask about pregnancy. These drugs can harm the unborn baby.","1. Dizziness or fainting.
+2. High potassium: weakness or an irregular heartbeat.
+3. Swelling of the face, lips or tongue. This is rare but an emergency.
+4. Less urine than usual.","1. Stand up slowly.
+2. Ask before using potassium pills or salt substitutes.
+3. Keep taking it even if you feel well.","Check blood pressure and watch for airway swelling before anything else.","Giving it in pregnancy. Like ACE inhibitors, it is not safe.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-beta-blockers","Heart and blood pressure","Beta blockers","Slow the heart, lower blood pressure and reduce the heart's need for oxygen. Some also act on the airways.","metoprolol, atenolol, bisoprolol, propranolol, carvedilol","High blood pressure, angina, heart attack, heart failure, some fast rhythms and migraine prevention.","1. Check the apical pulse and blood pressure. Hold and call if below the ordered limits.
+2. Ask about asthma, COPD and heart block.
+3. Ask about diabetes, because the drug can hide signs of low glucose.","1. Slow pulse, low blood pressure or fainting.
+2. Wheeze or trouble breathing, mainly with non-selective drugs such as propranolol.
+3. New swelling, weight gain or breathlessness in heart failure.
+4. Tiredness, cold hands and feet.","1. Never stop suddenly. This can cause chest pain or a dangerous heart rhythm.
+2. Learn to take your pulse.
+3. If you have diabetes, check your glucose. Sweating may be your main warning sign.","A very slow pulse with dizziness comes before routine tasks.","Stopping the drug suddenly because the client feels well.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-calcium-channel-blockers","Heart and blood pressure","Calcium channel blockers","Stop calcium from entering heart and vessel muscle. Vessels relax, and some drugs also slow the heart.","amlodipine, nifedipine, diltiazem, verapamil","High blood pressure, angina and some fast heart rhythms.","1. Check blood pressure and pulse.
+2. With diltiazem or verapamil, ask about heart block or heart failure.
+3. Ask about grapefruit juice.","1. Low blood pressure or slow pulse.
+2. Swelling of the ankles.
+3. Constipation, especially with verapamil.
+4. Headache, flushing and dizziness.","1. Stand up slowly.
+2. Avoid grapefruit juice unless your pharmacist says it is safe.
+3. Swallow long-acting tablets whole. Do not crush them.","Check the pulse before drugs that slow the heart.","Crushing a long-acting tablet, which releases the whole amount at once.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-loop-diuretics","Heart and blood pressure","Loop diuretics","Make the kidneys pass a large amount of salt and water. They remove extra fluid quickly.","furosemide, bumetanide, ethacrynic acid","Fluid overload in heart, kidney or liver disease, and pulmonary edema.","1. Check blood pressure and fluid status.
+2. Check potassium and kidney tests.
+3. Take a baseline weight and check intake and output.","1. Low potassium: weakness, cramps or an irregular heartbeat.
+2. Dehydration: thirst, dry mouth, dizziness or low blood pressure.
+3. Ringing in the ears or hearing loss, especially with fast IV injection.
+4. Low sodium: confusion.","1. Weigh yourself at the same time each day and report sudden changes.
+2. Stand up slowly.
+3. Ask when to take it so that it does not wake you at night.
+4. Eat potassium-rich food if your prescriber advises.","Low potassium with an irregular pulse is urgent, especially if the client also takes digoxin.","Forgetting that loop diuretics waste potassium, while potassium-sparing drugs keep it.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Sodium: 135–145 mEq/L","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-thiazide-diuretics","Heart and blood pressure","Thiazide diuretics","Make the kidneys pass more salt and water. They also lower blood pressure over time.","hydrochlorothiazide, chlorthalidone, indapamide, metolazone","High blood pressure and mild fluid overload.","1. Check blood pressure and fluid status.
+2. Check potassium, sodium and glucose.
+3. Ask about gout and diabetes.","1. Low potassium or low sodium.
+2. Higher blood glucose.
+3. A painful, swollen joint, which may be gout.
+4. Sunburn more easily.","1. Use sun protection.
+2. Ask when to take it so that it does not wake you at night.
+3. Report cramps, weakness or unusual thirst.","Check for low potassium before giving if the client is weak or has an irregular pulse.","Missing a rise in glucose in a client with diabetes.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Sodium: 135–145 mEq/L","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-potassium-sparing-diuretics","Heart and blood pressure","Potassium-sparing diuretics","Make the kidneys pass salt and water but keep potassium in the body.","spironolactone, eplerenone, amiloride, triamterene","Heart failure, liver disease with fluid build-up, high aldosterone states and, with other diuretics, to keep potassium.","1. Check potassium and kidney tests. Hold and call if potassium is high.
+2. Ask about potassium pills, salt substitutes and other drugs that raise potassium.","1. High potassium: weakness, tingling or an irregular heartbeat.
+2. Dehydration or low blood pressure.
+3. With spironolactone, breast tenderness or enlargement.","1. Avoid salt substitutes and potassium pills unless prescribed.
+2. Ask how much potassium-rich food is safe.
+3. Report weakness or a strange heartbeat at once.","High potassium comes first because it can stop the heart.","Giving potassium supplements with this class, as you might with loop diuretics.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-nitrates","Heart and blood pressure","Nitrates","Widen blood vessels, so the heart works less and more blood reaches the heart muscle.","nitroglycerin, isosorbide dinitrate, isosorbide mononitrate","Angina (heart chest pain) and some cases of heart failure or heart attack.","1. Check blood pressure and pulse.
+2. Ask about drugs for erection problems or lung pressure, such as sildenafil or tadalafil. Never combine them.
+3. Ask about head injury or severe low blood pressure.","1. Low blood pressure, dizziness or fainting.
+2. Headache, which is common.
+3. Chest pain that does not ease.","1. Sit down before taking a dose under the tongue.
+2. Call emergency services if chest pain is not relieved as your plan describes.
+3. Keep tablets in their original bottle, away from heat and light.
+4. Wear a patch only for the hours your prescriber sets.","Chest pain that does not go away is an emergency.","Giving a nitrate to someone who recently used a drug such as sildenafil.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-digoxin","Heart and blood pressure","Digoxin","Makes the heart beat more strongly and slows the heart rate.","digoxin","Heart failure and control of the rate in atrial fibrillation.","1. Count the apical pulse. Hold and call if it is below the ordered limit.
+2. Check potassium and kidney tests.
+3. Check the digoxin level when ordered.","1. Loss of appetite, nausea or vomiting.
+2. Vision changes, such as yellow or green halos.
+3. Slow or irregular pulse.
+4. Confusion, especially in older adults.","1. Learn to take your pulse before each dose.
+2. Take it exactly as ordered. Do not double a missed dose.
+3. Report nausea, vision changes or weakness.","A slow or irregular pulse with nausea means check for toxicity before the next dose.","Forgetting that low potassium raises the risk of digoxin toxicity.","Digoxin: Digoxin immune fab. Toxicity: nausea, vision changes, bradycardia. Low potassium raises the risk.","Lab values to check (read from data/reference.json):
+- Digoxin: 0.5–2.0 ng/mL
+- Potassium: 3.5–5.0 mEq/L","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-heparins","Blood clots and cholesterol","Heparin and low-molecular-weight heparins","Stop new clots from forming and existing clots from growing. They do not dissolve clots.","heparin, enoxaparin, dalteparin, tinzaparin","Preventing and treating deep vein thrombosis and pulmonary embolism, and some heart conditions.","1. Check platelets and look for bleeding.
+2. For IV heparin, check the aPTT or other test the protocol uses.
+3. Have another nurse check the dose.
+4. Ask about recent surgery, spinal or epidural catheter, or bleeding problems.","1. Bleeding: gums, bruises, black stool, blood in urine or sudden headache.
+2. A fall in platelets with a new clot may mean a serious reaction to heparin.
+3. New leg pain, chest pain or shortness of breath.","1. Give the injection into fatty tissue and do not rub the site.
+2. Use a soft toothbrush and an electric shaver.
+3. Report bleeding, black stool or a bad headache at once.","Active bleeding or a sudden drop in platelets: stop and call.","Expecting routine aPTT checks for low-molecular-weight heparin. It usually does not need them.","Heparin: Protamine sulfate. Monitor aPTT. Watch for bleeding.","aPTT and heparin (read from data/reference.json):
+- Heparin and the aPTT target: Many textbooks teach a target of 1.5 to 2.5 times the control (or mean normal) aPTT. Labs now often set the target range to match an anti-Xa level of 0.3 to 0.7 units/mL, because aPTT results vary by lab and reagent. Use the target range your lab and protocol give.
+Lab values to check (read from data/reference.json):
+- Platelets: 150,000–400,000 /mm³","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-warfarin","Blood clots and cholesterol","Warfarin","Lowers the liver's production of clotting factors that need vitamin K. It takes days to work fully.","warfarin","Preventing clots with atrial fibrillation, mechanical heart valves, deep vein thrombosis and pulmonary embolism.","1. Check the INR and look for bleeding.
+2. Review all drugs and herbs. Many change the effect.
+3. Ask about pregnancy. Warfarin can harm the unborn baby.","1. Bleeding: gums, nose, bruises, black stool or blood in urine.
+2. Sudden severe headache or confusion.
+3. Falls, because a head injury can bleed.","1. Keep your intake of vitamin K foods, such as greens, steady from week to week.
+2. Do not take NSAIDs or new herbs without asking.
+3. Have your blood tests as planned and wear a medical alert.","A head injury or a sudden bad headache in a client on warfarin is urgent.","Telling the client to stop eating all vitamin K foods. Steady intake is the goal.","Warfarin: Vitamin K (phytonadione). Monitor INR. Keep vitamin K intake consistent.","Warfarin INR targets (read from data/reference.json):
+- Warfarin INR targets: Most indications: 2.0 to 3.0. Higher-risk mechanical valves and recurrent systemic emboli: 2.5 to 3.5. The prescriber sets the exact target.","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-direct-oral-anticoagulants","Blood clots and cholesterol","Direct oral anticoagulants","Block one specific clotting factor to prevent clots. They usually need no routine clotting tests.","apixaban, rivaroxaban, dabigatran, edoxaban","Preventing stroke in atrial fibrillation and preventing or treating venous clots.","1. Check kidney function and look for bleeding.
+2. Ask about a spinal or epidural catheter or recent surgery.
+3. Check for other blood thinners or NSAIDs.","1. Bleeding signs, such as black stool or unusual bruising.
+2. Sudden severe headache or weakness.
+3. Back pain or leg numbness after a spinal or epidural procedure.","1. Do not stop without talking to your prescriber. Stopping can cause a clot or stroke.
+2. Keep dabigatran capsules in the original bottle.
+3. Tell dentists and surgeons you take a blood thinner.","Signs of serious bleeding or a new stroke come first.","Using the INR to judge this class the way you would for warfarin.","","","Clinical check (real doubt about the clinical answer)","New drug card: reversal agents exist for some of these drugs but are not in the reference data, so none is named. Please check.","","",""
+"dc-antiplatelets","Blood clots and cholesterol","Antiplatelet drugs","Stop platelets from sticking together, so clots are less likely to form in arteries.","acetylsalicylic acid (aspirin), clopidogrel, ticagrelor, prasugrel","Heart attack, stroke prevention, angina and after a heart stent.","1. Check for bleeding and platelets.
+2. Ask about stomach ulcers and other blood thinners.
+3. Do not give aspirin to a child or teen with a viral illness.","1. Bleeding or easy bruising.
+2. Black stool or stomach pain.
+3. Ringing in the ears with aspirin.
+4. Shortness of breath with ticagrelor.","1. Do not stop after a stent unless your heart specialist says so.
+2. Take with food if it upsets your stomach.
+3. Ask before taking NSAIDs.","Signs of bleeding are reported before the next dose.","Giving aspirin to a child with fever from a virus, because of Reye syndrome.","","Lab values to check (read from data/reference.json):
+- Platelets: 150,000–400,000 /mm³","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-thrombolytics","Blood clots and cholesterol","Thrombolytics","Dissolve clots that have already formed. They can cause serious bleeding.","alteplase, tenecteplase","Ischemic stroke, heart attack in some settings and large pulmonary embolism.","1. Screen carefully for bleeding risks, such as recent surgery, head injury or past brain bleeding.
+2. Find out when symptoms started. The time limit is set by protocol.
+3. For stroke, a head scan must rule out bleeding first.","1. Sudden severe headache, new confusion or weaker limbs.
+2. Bleeding from gums, IV sites, urine or stool.
+3. Low blood pressure or a fast pulse.","1. Tell the nurse at once about headache, bleeding or new weakness.
+2. Stay on bed rest as ordered.
+3. Family: report any change in speech or alertness.","A new neurological change during the infusion: stop it and call at once.","Placing extra IV lines or injections after the drug starts.","","","Clinical check (real doubt about the clinical answer)","New drug card on a high-risk drug: please check eligibility and monitoring wording against local protocol.","","",""
+"dc-statins","Blood clots and cholesterol","Statins","Lower the liver's cholesterol production and reduce the risk of heart attack and stroke.","atorvastatin, rosuvastatin, simvastatin, pravastatin","High cholesterol and prevention of heart and blood vessel disease.","1. Check liver tests and cholesterol results.
+2. Ask about pregnancy. Statins are usually stopped in pregnancy.
+3. Ask about other drugs that interact.","1. Muscle pain, tenderness or weakness.
+2. Dark urine, which can mean muscle breakdown.
+3. Yellow skin or upper stomach pain.","1. Report unexplained muscle pain.
+2. Ask about grapefruit juice with your statin.
+3. Keep up healthy food and activity. The drug does not replace them.","Muscle pain with dark urine is reported at once.","Treating muscle pain as normal exercise soreness without asking more.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-insulin","Sugar and hormones","Insulin","Moves glucose from the blood into the cells. Types differ in how fast they start and how long they last.","insulin lispro, insulin aspart, regular insulin, NPH insulin, insulin glargine, insulin degludec","Type one diabetes, some type two diabetes, diabetic ketoacidosis and high potassium in hospital.","1. Check blood glucose.
+2. For mealtime insulin, check that food is ready.
+3. Check the type and dose, with a second nurse if policy says.
+4. Never share pens between clients.","1. Low glucose: shaking, sweating, fast heartbeat, confusion or seizure.
+2. Lumps or dips at injection sites.
+3. Low potassium with IV insulin.","1. Rotate injection sites.
+2. Carry fast sugar and know the signs of low glucose.
+3. Follow your sick-day plan. Do not stop insulin when ill without advice.
+4. Store insulin as the label says.","Signs of low glucose are treated first, before asking more questions.","Mixing insulin glargine with another insulin in one syringe.","Insulin (hypoglycemia): Glucose: 15 g fast carbs if awake; IV dextrose or glucagon if not. Recheck blood glucose in 15 minutes.","Lab values to check (read from data/reference.json):
+- Glucose (fasting): 70–100 mg/dL (3.9–5.6 mmol/L)","Clinical check (real doubt about the clinical answer)","New drug card on a high-alert drug: please check against facility policy.","","",""
+"dc-sulfonylureas","Sugar and hormones","Sulfonylureas","Make the pancreas release more insulin.","gliclazide, glyburide, glipizide, glimepiride","Type two diabetes.","1. Check blood glucose.
+2. Check that the client can eat.
+3. Ask about kidney and liver disease and alcohol use.","1. Low blood glucose, especially in older adults.
+2. Weight gain.
+3. Skin rash or yellow skin.","1. Take with food and do not skip meals.
+2. Know the signs of low glucose and carry fast sugar.
+3. Limit alcohol and ask about it.","Low glucose is treated before anything else.","Giving the dose to a client who is fasting for a test.","","Lab values to check (read from data/reference.json):
+- Glucose (fasting): 70–100 mg/dL (3.9–5.6 mmol/L)","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-metformin","Sugar and hormones","Metformin","Lowers the liver's glucose output and helps the body use insulin better.","metformin","Type two diabetes, often the first drug used.","1. Check kidney function.
+2. Ask about contrast dye tests or surgery. The drug may be held.
+3. Ask about heavy alcohol use.","1. Stomach upset and diarrhea.
+2. Rare lactic acidosis: unusual tiredness, muscle pain, fast breathing.
+3. Low vitamin B12 with long use: tingling.","1. Take it with meals to ease stomach upset.
+2. Tell every provider you take it before a scan with dye.
+3. Ask what to do on days when you are ill and not eating.","Signs of lactic acidosis are an emergency.","Thinking metformin alone often causes low glucose. It rarely does.","","Lab values to check (read from data/reference.json):
+- Glucose (fasting): 70–100 mg/dL (3.9–5.6 mmol/L)
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-sglt2-inhibitors","Sugar and hormones","SGLT2 inhibitors","Make the kidneys pass extra glucose in the urine.","empagliflozin, dapagliflozin, canagliflozin","Type two diabetes, and some heart and kidney disease.","1. Check kidney function and fluid status.
+2. Ask about surgery, fasting or illness. The drug is often paused.
+3. Ask about past genital or urine infections.","1. Genital yeast infections and urine infections.
+2. Dehydration and low blood pressure.
+3. Ketoacidosis, even if glucose is not very high: nausea, stomach pain, fast breathing.
+4. Pain or swelling of the genital area with fever.","1. Drink fluids as your prescriber advises.
+2. Keep the genital area clean and dry.
+3. Stop and call if you feel very unwell, following your sick-day plan.","Vomiting and fast breathing need a ketone check, even with a modest glucose.","Ruling out ketoacidosis only because the glucose is not high.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-glp1-agonists","Sugar and hormones","GLP-1 receptor agonists","Help the pancreas release insulin after food, slow stomach emptying and reduce appetite.","semaglutide, liraglutide, dulaglutide","Type two diabetes, weight management in some people and heart protection in some.","1. Ask about pancreatitis, gallbladder disease or certain rare thyroid tumours in the family.
+2. Check kidney function if vomiting.
+3. Tell the anesthesia team before a procedure.","1. Nausea, vomiting or diarrhea.
+2. Severe upper stomach pain that may spread to the back.
+3. Right upper stomach pain, which may be the gallbladder.","1. Stop and call for severe stomach pain.
+2. Eat smaller meals.
+3. Learn how to use the pen and store it as labelled.","Severe persistent stomach pain is reported at once.","Treating severe stomach pain as ordinary nausea.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-thyroid-replacement","Sugar and hormones","Thyroid hormone replacement","Replaces missing thyroid hormone and returns metabolism to normal.","levothyroxine, liothyronine","Low thyroid (hypothyroidism) and after thyroid removal.","1. Check pulse and blood pressure.
+2. Check thyroid blood results.
+3. Ask about heart disease. Start gently in older adults.","1. Fast or irregular pulse or chest pain.
+2. Weight loss, shaking, sweating or poor sleep, which suggest too much.
+3. Tiredness, cold and weight gain, which suggest too little.","1. Take it on an empty stomach, the same way every day.
+2. Keep it apart from calcium, iron and antacids.
+3. It is usually lifelong. Do not stop.","Chest pain or a fast irregular pulse is reported first.","Thinking a high TSH means too much drug. It usually means too little.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antithyroid-drugs","Sugar and hormones","Antithyroid drugs","Stop the thyroid gland from making too much hormone.","methimazole, propylthiouracil","Overactive thyroid (hyperthyroidism), sometimes before surgery or other treatment.","1. Check thyroid tests, blood count and liver tests.
+2. Ask about pregnancy. The choice of drug depends on the stage.","1. Sore throat, fever or mouth sores, which may mean very low white cells.
+2. Yellow skin or dark urine.
+3. Signs of low thyroid, such as tiredness and weight gain.","1. Report fever or sore throat at once.
+2. Take it regularly, even when you feel better.
+3. Keep your blood test appointments.","Fever with a sore throat needs a blood count before the next dose.","Treating a sore throat as a simple cold.","","Lab values to check (read from data/reference.json):
+- WBC: 5,000–10,000 /mm³","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-corticosteroids","Sugar and hormones","Corticosteroids","Strong anti-inflammatory hormones that also calm the immune system.","prednisone, dexamethasone, hydrocortisone, methylprednisolone","Asthma flare, autoimmune disease, severe allergy, adrenal insufficiency and some swelling in the brain.","1. Check blood glucose, blood pressure and weight.
+2. Look for infection.
+3. Ask about stomach ulcers.","1. High blood glucose.
+2. Infection, which may show few signs.
+3. Mood or sleep changes.
+4. Weight gain, swelling, easy bruising and bone loss with long use.","1. Never stop suddenly after long use.
+2. Take with food.
+3. Avoid people who are ill and tell your prescriber about fever.
+4. Carry a steroid card or alert if advised.","A sudden stop after long use can cause adrenal crisis, which is urgent.","Stopping steroids at once because the symptoms have gone.","","Lab values to check (read from data/reference.json):
+- Glucose (fasting): 70–100 mg/dL (3.9–5.6 mmol/L)","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-opioids","Pain and inflammation","Opioids","Act on the brain and spinal cord to reduce the sense of pain.","morphine, hydromorphone, fentanyl, oxycodone","Moderate to severe pain, and some breathlessness at the end of life.","1. Assess pain, breathing rate and sedation level.
+2. Check the last dose time.
+3. Check other sedating drugs and alcohol use.","1. Sleepiness that is hard to wake from and slow, shallow breathing.
+2. Constipation and nausea.
+3. Low blood pressure or falls.
+4. Trouble passing urine.","1. Do not drink alcohol or take sleeping pills with it.
+2. Do not drive until you know how it affects you.
+3. Drink fluid and use a bowel plan.
+4. Store it locked away from others.","Breathing and level of consciousness come before the pain score.","Holding pain relief out of fear of addiction when the client has real pain.","Opioids (e.g. morphine): Naloxone. Watch respiratory rate. Naloxone wears off sooner than many opioids, so a repeat dose may be needed.","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-nsaids","Pain and inflammation","NSAIDs","Lower pain, fever and swelling by blocking chemicals that cause inflammation.","ibuprofen, naproxen, ketorolac, indomethacin, celecoxib","Mild to moderate pain, fever, arthritis and menstrual cramps.","1. Ask about stomach ulcers, kidney disease and heart failure.
+2. Ask about blood thinners.
+3. Ask about pregnancy and asthma that gets worse with aspirin.","1. Black stool, stomach pain or vomiting blood.
+2. Less urine or swelling.
+3. Higher blood pressure.
+4. Chest pain or weakness on one side.","1. Take with food.
+2. Do not combine two NSAIDs.
+3. Ask before using in pregnancy.","Signs of stomach bleeding or kidney injury come first.","Giving NSAIDs to a client who is dehydrated or has kidney disease.","","Lab values to check (read from data/reference.json):
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-acetaminophen","Pain and inflammation","Acetaminophen","Lowers pain and fever. It has little effect on inflammation.","acetaminophen (paracetamol)","Mild to moderate pain and fever.","1. Add up all the acetaminophen from every product, including cold remedies.
+2. Ask about liver disease and alcohol use.","1. Nausea, vomiting or upper right stomach pain.
+2. Yellow skin or dark urine.
+3. Rare serious skin rash.","1. Read labels and do not take two products that contain it.
+2. Do not take more than your prescriber allows.
+3. Get help at once after taking too much, even if you feel well.","A suspected overdose is urgent even before symptoms start.","Forgetting that many combination medicines also contain acetaminophen.","Acetaminophen (overdose): Acetylcysteine. Liver damage risk.","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-benzodiazepines","Mind and brain","Benzodiazepines","Calm the brain. They reduce anxiety, stop seizures and cause sleepiness.","lorazepam, diazepam, midazolam, clonazepam, alprazolam","Anxiety, seizures, alcohol withdrawal and sedation before procedures.","1. Check breathing rate and alertness.
+2. Ask about alcohol, opioids and other sedatives.
+3. Check fall risk.","1. Heavy sleepiness or slow breathing.
+2. Confusion, falls or odd agitation in older adults or children.
+3. Dependence with long use.","1. Do not drink alcohol.
+2. Do not stop suddenly after regular use. Seizures can happen.
+3. Do not drive while sleepy.","Slow breathing comes first, especially with opioids.","Using one for sleep in an older adult without thinking about falls.","Benzodiazepines (e.g. lorazepam): Flumazenil. Watch for seizures.","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-ssris","Mind and brain","SSRIs","Raise serotonin in the brain to improve mood and reduce anxiety. They take several weeks to work fully.","sertraline, fluoxetine, escitalopram, citalopram, paroxetine","Depression, anxiety, panic, obsessive-compulsive disorder and trauma-related disorders.","1. Ask about mood and thoughts of suicide.
+2. Ask about MAOIs, other serotonin drugs and St John's wort.
+3. Ask about pregnancy.","1. Thoughts of self-harm, especially early in treatment or with a dose change.
+2. Serotonin syndrome: agitation, fever, sweating, stiff or twitching muscles.
+3. Nausea, sleep change or sexual side effects.
+4. Low sodium in older adults.","1. It takes weeks to help. Keep taking it.
+2. Do not stop suddenly.
+3. Tell us at once if your mood gets darker.","Safety first: ask directly about thoughts of suicide.","Stopping the drug because it has not worked after a few days.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-tricyclic-antidepressants","Mind and brain","Tricyclic antidepressants","Raise some brain chemicals to lift mood, and calm some types of nerve pain.","amitriptyline, nortriptyline, imipramine","Depression, nerve pain, migraine prevention and some sleep problems.","1. Ask about mood and thoughts of suicide.
+2. Ask about heart rhythm problems, glaucoma and trouble passing urine.
+3. Check blood pressure lying and standing.","1. Dry mouth, constipation, urine retention and blurred vision.
+2. Dizziness on standing and sleepiness.
+3. Fast or irregular heartbeat.","1. Stand up slowly.
+2. Keep only a small supply if your prescriber advises.
+3. Do not drink alcohol.","Overdose is very dangerous to the heart, so assess safety and report early.","Forgetting the anticholinergic effects in an older adult.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-maois","Mind and brain","MAO inhibitors","Block the enzyme that breaks down mood chemicals. They interact with many foods and drugs.","phenelzine, tranylcypromine, selegiline","Depression that has not improved with other drugs.","1. Review every drug, including cold remedies and antidepressants.
+2. Ask about foods high in tyramine.
+3. Check blood pressure.","1. Sudden severe headache, stiff neck, sweating or very high blood pressure.
+2. Dizziness on standing.
+3. Agitation or serotonin syndrome.","1. Avoid aged cheese, cured meats, soy sauce and some beers.
+2. Ask a pharmacist before any new medicine.
+3. A washout period is needed before many other antidepressants.","A severe headache with high blood pressure is an emergency.","Switching to another antidepressant without the needed washout.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-lithium","Mind and brain","Lithium","A mood stabilizer. The gap between a helpful level and a harmful one is small.","lithium carbonate, lithium citrate","Bipolar disorder.","1. Check the lithium level when ordered.
+2. Check kidney, thyroid and sodium results.
+3. Ask about vomiting, diarrhea, fluid intake and diuretics or NSAIDs.","1. Early toxicity: nausea, vomiting, diarrhea, coarse tremor.
+2. Worse toxicity: confusion, slurred speech, poor balance, seizures.
+3. Thirst, frequent urine or weight gain.","1. Keep salt and fluid intake steady.
+2. Ask before taking any new medicine.
+3. Call if you are vomiting, have diarrhea or sweat heavily.
+4. Keep your blood test appointments.","Confusion or poor balance: hold the drug and check the level.","Forgetting that dehydration or low salt raises the lithium level.","","Lithium blood level (read from data/reference.json):
+- Lithium therapeutic blood level: 0.6 to 1.2 mEq/L (same number in mmol/L). Ranges vary by lab and by the reason for treatment (for example maintenance 0.6 to 0.8; acute mania higher). Toxicity risk rises above about 1.5.","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antipsychotics","Mind and brain","Antipsychotics","Block dopamine, and for newer drugs also serotonin, to reduce hallucinations, delusions and agitation.","haloperidol, chlorpromazine, risperidone, olanzapine, quetiapine, clozapine","Schizophrenia, bipolar disorder and severe agitation.","1. Check movement, blood pressure, weight and glucose.
+2. Check heart rhythm history.
+3. With clozapine, check the white cell count as required.","1. Stiffness, restlessness, tremor or sudden muscle spasm.
+2. Fever with rigid muscles and confusion, which is an emergency.
+3. Repeated mouth or tongue movements.
+4. Weight gain and high glucose.","1. Stand up slowly.
+2. Report new movements early.
+3. With clozapine, report fever or sore throat.","Fever with muscle rigidity is treated as an emergency.","Confusing restlessness from the drug with worsening agitation and giving more.","","Lab values to check (read from data/reference.json):
+- WBC: 5,000–10,000 /mm³","Clinical check (real doubt about the clinical answer)","New drug card: antipsychotics raise death risk in older adults with dementia in Canada and the US. Please check the wording.","","",""
+"dc-anticonvulsants","Mind and brain","Anticonvulsants","Calm overactive brain signals to prevent seizures. Some also treat mood disorders or nerve pain.","phenytoin, carbamazepine, valproate, levetiracetam, lamotrigine","Seizure disorders, and for some drugs, bipolar disorder or nerve pain.","1. Ask about the last seizure and doses missed.
+2. Check drug levels and liver tests when ordered.
+3. Ask about pregnancy and birth control.","1. Sleepiness, dizziness or poor balance.
+2. A new rash, especially with blisters or mouth sores.
+3. Yellow skin or easy bruising.
+4. Mood changes or thoughts of self-harm.","1. Never stop suddenly.
+2. Report any rash at once.
+3. With phenytoin, care well for your gums and teeth.
+4. Some drugs make birth control pills less reliable.","Airway and safety during a seizure come first.","Stopping the drug because seizures have not happened for a while.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-penicillins","Infection","Penicillins","Kill bacteria by breaking their cell walls.","amoxicillin, ampicillin, penicillin V, piperacillin with tazobactam","Many bacterial infections, such as strep throat, pneumonia and some skin infections.","1. Ask about allergies and past reactions.
+2. Collect cultures before the first dose when ordered.
+3. Watch closely with the first dose.","1. Hives, swelling, wheeze or low blood pressure, which mean anaphylaxis.
+2. Severe watery diarrhea, which may be C. difficile.
+3. Rash.","1. Finish the course as prescribed.
+2. Call for rash, swelling or breathing trouble.
+3. Report bad diarrhea.","Stop the drug and get help for any sign of anaphylaxis.","Calling stomach upset an allergy, or ignoring a history of true anaphylaxis.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-cephalosporins","Infection","Cephalosporins","Kill bacteria by breaking their cell walls. They are related to penicillins.","cefazolin, cephalexin, cefuroxime, ceftriaxone","Skin, lung and urine infections, and before surgery.","1. Ask about allergies and past reactions.
+2. Collect cultures before the first dose when ordered.
+3. Ask what happened with any penicillin allergy.","1. Allergic reaction, including anaphylaxis.
+2. Severe diarrhea.
+3. Pain at the IV site.","1. Finish the course.
+2. Report rash, swelling or bad diarrhea.
+3. Tell providers about any antibiotic allergy.","Airway swelling is treated first.","Mixing ceftriaxone with calcium in an IV line in a newborn.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-aminoglycosides","Infection","Aminoglycosides","Stop bacteria from making proteins. They treat serious infections.","gentamicin, tobramycin, amikacin","Serious infections, often with another antibiotic.","1. Check kidney function and hearing.
+2. Collect cultures before the first dose.
+3. Arrange drug levels as ordered.","1. Ringing in the ears, hearing loss or dizziness.
+2. Less urine or rising creatinine.
+3. Muscle weakness or breathing trouble.","1. Report ringing ears or balance problems.
+2. Drink fluid if allowed.
+3. Keep your blood test appointments.","New hearing loss or falling urine output is reported before the next dose.","Drawing a drug level at the wrong point, so the result misleads.","","Lab values to check (read from data/reference.json):
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-macrolides","Infection","Macrolides","Stop bacteria from making proteins.","azithromycin, clarithromycin, erythromycin","Chest infections, some skin infections and for people allergic to penicillin.","1. Ask about heart rhythm problems.
+2. Check other drugs for interactions.
+3. Ask about liver disease.","1. Nausea, cramps or diarrhea.
+2. Fainting or an irregular heartbeat.
+3. Yellow skin.","1. Take as the label says.
+2. Report fainting or a fluttering heart.
+3. Ask before adding new medicines.","Fainting or an irregular heartbeat needs an ECG check.","Ignoring the many drug interactions, especially with clarithromycin and erythromycin.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-fluoroquinolones","Infection","Fluoroquinolones","Stop bacteria from copying their DNA.","ciprofloxacin, levofloxacin, moxifloxacin","Some urine, lung, bone and gut infections.","1. Ask about myasthenia gravis, seizures and aortic aneurysm.
+2. Check other drugs, including antacids and iron.
+3. Check kidney function.","1. Tendon pain or swelling, especially the heel.
+2. Numbness, burning or tingling.
+3. Confusion or agitation.
+4. Chest, back or stomach pain that is sudden and severe.","1. Stop and call for tendon pain.
+2. Keep antacids, calcium and iron apart from your dose.
+3. Protect your skin from the sun.
+4. Check glucose if you have diabetes.","Sudden tendon pain means stop and report.","Taking the drug together with antacids or dairy, which lowers its effect.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-tetracyclines","Infection","Tetracyclines","Stop bacteria from making proteins.","doxycycline, tetracycline, minocycline","Acne, chlamydia, some chest infections and tick-borne disease.","1. Ask about pregnancy. These drugs harm developing teeth and bone.
+2. Ask the child's age.","1. Sunburn.
+2. Pain on swallowing.
+3. Severe headache with vision changes.
+4. Severe diarrhea.","1. Take with a full glass of water and stay upright for a while.
+2. Keep dairy, antacids and iron apart from your dose.
+3. Use sun protection.","Trouble swallowing or a severe headache with vision changes is reported.","Giving it to a young child or a pregnant client without checking.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-vancomycin","Infection","Vancomycin","Stops bacteria from building cell walls. It is used for serious resistant infections.","vancomycin","Methicillin-resistant Staph aureus (MRSA) and, taken by mouth, C. difficile diarrhea.","1. Check kidney function.
+2. Arrange drug levels as ordered.
+3. Check the IV site and follow the protocol for infusion speed.","1. Flushing, red rash on the face and neck or low blood pressure during the infusion.
+2. Less urine.
+3. Hearing changes.
+4. IV site pain or swelling.","1. Report flushing or itching during the infusion.
+2. Report less urine or hearing changes.
+3. Finish the course.","Stop or slow the infusion and assess if flushing and low blood pressure appear.","Running the infusion too fast and calling the flushing a penicillin allergy.","","Lab values to check (read from data/reference.json):
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-sulfonamides","Infection","Sulfonamides","Stop bacteria from making folate, which they need to grow.","sulfamethoxazole with trimethoprim, sulfadiazine","Urine infections, some lung infections and some skin infections.","1. Ask about sulfa allergy.
+2. Check kidney function, blood count and potassium.
+3. Ask about pregnancy and newborns.","1. A rash that spreads, blisters or mouth sores.
+2. Fever, sore throat or easy bruising.
+3. High potassium.","1. Drink plenty of fluid if allowed.
+2. Use sun protection.
+3. Report any rash at once.","A blistering rash is an emergency.","Giving it near the end of pregnancy or to a young infant.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antifungals","Infection","Antifungals","Damage fungal cells to treat fungal infections.","fluconazole, nystatin, terbinafine, amphotericin B","Thrush, skin and nail fungus and serious fungal infections.","1. Check liver and kidney tests.
+2. Check other drugs for interactions.
+3. For amphotericin B, check potassium and magnesium.","1. Nausea or rash.
+2. Yellow skin or dark urine.
+3. With IV amphotericin B: fever, chills, low potassium and kidney injury.","1. Use it for the full course, even if the skin looks better.
+2. Hold nystatin liquid in your mouth before swallowing.
+3. Report yellow skin.","Infusion reactions and low potassium are checked first.","Stopping early because the symptoms have gone.","","Lab values to check (read from data/reference.json):
+- Potassium: 3.5–5.0 mEq/L
+- Magnesium: 1.3–2.1 mEq/L","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antivirals","Infection","Antivirals","Stop viruses from copying themselves. They work against particular viruses only.","acyclovir, valacyclovir, oseltamivir, tenofovir","Herpes infections, influenza, hepatitis B and HIV, depending on the drug.","1. Check kidney function.
+2. Ask when symptoms started.
+3. Ask about other drugs.","1. Nausea, headache or diarrhea.
+2. Less urine.
+3. Confusion, especially in older adults with kidney disease.","1. Start early and take as prescribed.
+2. Drink fluid if allowed.
+3. Do not stop HIV or hepatitis drugs without advice.","Kidney function is checked before dosing in frail or older clients.","Expecting an antibiotic to treat a virus.","","Lab values to check (read from data/reference.json):
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antitubercular-drugs","Infection","Antitubercular drugs","Several drugs used together to kill tuberculosis bacteria over a long course.","isoniazid, rifampin, pyrazinamide, ethambutol","Active and latent tuberculosis.","1. Check liver tests and ask about alcohol use.
+2. Check vision before ethambutol.
+3. Ask about birth control.","1. Yellow skin, dark urine or nausea.
+2. Numbness or tingling in hands and feet.
+3. Blurred vision or colour changes.","1. Take every dose for the whole course. Stopping early breeds resistance.
+2. Rifampin turns urine and tears orange.
+3. Use extra birth control with rifampin.
+4. Isoniazid may be given with pyridoxine (a B vitamin).","Keep airborne precautions for active TB until the client is no longer infectious.","Stopping treatment once the cough improves.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-ppis-and-h2-blockers","Stomach and gut","PPIs and H2 blockers","Reduce stomach acid. Proton pump inhibitors do it more strongly than H2 blockers.","omeprazole, pantoprazole, lansoprazole, famotidine","Reflux, ulcers, heartburn and protection during serious illness.","1. Ask about swallowing and stomach symptoms.
+2. Check kidney function for H2 blockers.
+3. Ask about other drugs.","1. Headache or diarrhea.
+2. Severe watery diarrhea, which may be C. difficile.
+3. Confusion in older adults with some H2 blockers.
+4. With long use: low magnesium, low vitamin B12 and weaker bones.","1. Take a PPI before a meal, as the label says.
+2. Report black stool or trouble swallowing.
+3. Ask whether you still need it after a while.","Black stool or vomiting blood is urgent.","Using acid drugs to hide warning signs such as weight loss or bleeding.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antiemetics","Stomach and gut","Antiemetics","Stop nausea and vomiting by acting on the brain or gut.","ondansetron, metoclopramide, dimenhydrinate, prochlorperazine","Nausea and vomiting after surgery, with cancer treatment or from illness.","1. Check the cause and fluid status.
+2. Ask about heart rhythm problems.
+3. Ask about other sedating drugs.","1. Sleepiness and falls.
+2. Headache or constipation with ondansetron.
+3. Unusual movements or stiffness with metoclopramide or prochlorperazine.
+4. Irregular heartbeat.","1. Change position slowly.
+2. Report odd movements at once.
+3. Sip fluids often.","Protect the airway of a drowsy client who is vomiting.","Missing a bowel obstruction by treating vomiting without finding the cause.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-bronchodilators","Breathing and allergy","Bronchodilators","Relax airway muscles so air moves more easily. Some act fast; others last longer.","salbutamol, ipratropium, tiotropium, salmeterol, formoterol","Asthma and COPD.","1. Listen to the lungs and check oxygen saturation.
+2. Check pulse.
+3. Watch how the client uses the inhaler.","1. Shaking, fast heartbeat or nervousness.
+2. Dry mouth or trouble passing urine with anticholinergic types.
+3. Little relief or worse breathing.","1. Use the fast reliever for sudden symptoms. The long-acting one is not for attacks.
+2. Learn the inhaler steps and use a spacer if advised.
+3. Call emergency services if the reliever does not help.","In an attack, give the fast-acting reliever before anything long-acting.","Using a long-acting beta drug alone for asthma.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-inhaled-corticosteroids","Breathing and allergy","Inhaled corticosteroids","Reduce swelling inside the airways. They prevent attacks but do not relieve a sudden one.","fluticasone, budesonide, beclomethasone, mometasone","Long-term control of asthma and some COPD.","1. Check breathing and inhaler technique.
+2. Look in the mouth for white patches.","1. Mouth thrush and hoarse voice.
+2. Cough after use.","1. Rinse your mouth and spit after each use.
+2. Use every day as ordered, even when you feel well.
+3. If you use a reliever too, use it first when told to.","Sudden breathing trouble needs the reliever, not this drug.","Using it as a rescue inhaler.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-antihistamines","Breathing and allergy","Antihistamines","Block histamine to ease allergy symptoms. Older types also cause sleepiness.","diphenhydramine, hydroxyzine, cetirizine, loratadine","Allergic rhinitis, hives, itching and some nausea or sleep problems.","1. Ask about glaucoma and trouble passing urine.
+2. Ask about other sedating drugs and age.","1. Sleepiness and falls.
+2. Dry mouth, constipation or urine retention.
+3. Confusion in older adults.
+4. Unexpected excitement in children.","1. Do not drive if sleepy.
+2. Do not mix with alcohol.
+3. Ask before giving to a young child.","An allergic reaction with breathing trouble needs epinephrine first, not an antihistamine.","Giving an antihistamine as the first treatment for anaphylaxis.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-oxytocics","Pregnancy and birth","Oxytocics (uterine stimulants)","Make the uterus contract.","oxytocin, ergonovine, methylergonovine, carboprost, misoprostol","Starting or helping labour, and preventing or treating bleeding after birth.","1. Check the fetal heart rate and contraction pattern before labour use.
+2. Check blood pressure before ergot drugs.
+3. Ask about asthma before carboprost.","1. Contractions too frequent or too strong.
+2. Fetal heart rate changes.
+3. High blood pressure with ergot drugs.
+4. Headache or confusion from fluid overload with long oxytocin.","1. Tell us about strong pain without a rest between contractions.
+2. After birth, report heavy bleeding or large clots.
+3. Report headache or chest pain.","With too many contractions or fetal distress, stop the oxytocin and call.","Giving an ergot drug to a client with high blood pressure.","","","Clinical check (real doubt about the clinical answer)","New obstetric drug card: please check against current Canadian labour protocols.","","",""
+"dc-magnesium-sulfate","Pregnancy and birth","Magnesium sulfate","Calms nerve and muscle activity. It is used to prevent seizures and to correct low magnesium.","magnesium sulfate","Preeclampsia and eclampsia, protecting the preterm baby's brain, and low magnesium.","1. Check breathing rate, reflexes, urine output and level of consciousness.
+2. Check kidney function.
+3. Have the antidote available.","1. Loss of knee reflexes.
+2. Slow breathing.
+3. Low urine output.
+4. Deep sleepiness.","1. You may feel warm and flushed.
+2. Tell the nurse about trouble breathing or weakness.
+3. Stay in bed with help to move.","Lost reflexes or slow breathing: stop the infusion and give the antidote as ordered.","Missing low urine output, which lets magnesium build up.","Magnesium sulfate: Calcium gluconate. Toxicity: loss of deep tendon reflexes, RR below 12, low urine output.","","Clinical check (real doubt about the clinical answer)","New obstetric drug card: please check monitoring wording against facility protocol.","","",""
+"dc-tocolytics","Pregnancy and birth","Tocolytics","Relax the uterus to delay preterm birth for a short time.","nifedipine, indomethacin, terbutaline","Delaying preterm labour long enough for steroid treatment or transfer.","1. Check maternal vital signs and fetal heart rate.
+2. Check for reasons not to delay, such as infection, heavy bleeding or fetal distress.
+3. Ask about heart disease.","1. Low blood pressure or fast heartbeat.
+2. Chest pain or shortness of breath, which may mean fluid in the lungs.
+3. Changes in the fetal heart rate.","1. Report chest pain, breathlessness or dizziness at once.
+2. Report contractions that return or fluid leaking.
+3. Rest as advised.","Breathing trouble in the mother is treated first.","Delaying birth when there is infection or heavy bleeding.","","","Clinical check (real doubt about the clinical answer)","New obstetric drug card: tocolytic choice differs between places. Please check.","","",""
+"dc-muscle-relaxants","Muscles and immune system","Muscle relaxants","Reduce muscle spasm and stiffness. Most act on the brain or spinal cord.","baclofen, cyclobenzaprine, tizanidine, dantrolene","Muscle spasm, spasticity from nerve disease and, for dantrolene, malignant hyperthermia.","1. Check other sedating drugs and alcohol.
+2. Check blood pressure and liver tests.
+3. Check fall risk.","1. Sleepiness, weakness or dizziness.
+2. Low blood pressure.
+3. Confusion, especially in older adults.","1. Do not drive until you know the effect.
+2. Do not stop baclofen suddenly.
+3. Do not drink alcohol.","Safety and breathing come first in a very sleepy client.","Stopping baclofen all at once, which can cause seizures.","","","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""
+"dc-immunosuppressants","Muscles and immune system","Immunosuppressants","Lower the immune response to stop transplant rejection or calm autoimmune disease.","cyclosporine, tacrolimus, mycophenolate, azathioprine, methotrexate","Organ transplant and autoimmune diseases.","1. Look for infection and check the blood count.
+2. Check kidney and liver tests.
+3. Ask about pregnancy. Several of these harm the baby.","1. Fever, sore throat or other signs of infection.
+2. Less urine or rising creatinine.
+3. Easy bruising or mouth sores.
+4. High blood pressure or tremor.","1. Avoid sick people and wash hands often.
+2. Ask before any vaccine. Live vaccines are usually avoided.
+3. Never stop a transplant drug on your own.
+4. Check the methotrexate schedule carefully; taking it too often is dangerous.","Fever in an immunosuppressed client is urgent.","Thinking a mild fever is nothing to worry about.","","Lab values to check (read from data/reference.json):
+- WBC: 5,000–10,000 /mm³
+- Creatinine: 0.6–1.2 mg/dL","Clinical check (real doubt about the clinical answer)","New drug card: please check every point and the wording.","","",""

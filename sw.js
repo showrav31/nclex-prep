@@ -8,10 +8,10 @@
                             (tests/check-data.js checks the two hashes below; `node tests/stamp-sw.js` bumps the versions and updates the hashes).
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
-const VERSION = "v29";
-const DATA_VERSION = "d15";
-const SHELL_HASH = "8e92bc9c80e05797"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
-const DATA_HASH = "d3c1a9ee261a6394";  // hash of the data files in DATA (the same for DATA_VERSION)
+const VERSION = "v32";
+const DATA_VERSION = "d16";
+const SHELL_HASH = "762997634b2b86d4"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
+const DATA_HASH = "7bdcc5ce98e90066";  // hash of the data files in DATA (the same for DATA_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
 const SHELL = [
@@ -36,6 +36,7 @@ const SHELL = [
   "js/progress.js",
   "js/reports.js",
   "js/lessons.js",
+  "js/drugs.js",
   "js/drills.js",
   "js/ecg.js",
   "js/flashcards.js",
@@ -66,7 +67,8 @@ const DATA = [
   "data/lessons/physiological-adaptation.json",
   "data/lessons/safety-infection-control.json",
   "data/lessons/reduction-risk-potential.json",
-  "data/lessons/basic-care-comfort.json", "data/lessons/psychosocial-integrity.json", "data/lessons/health-promotion.json"
+  "data/lessons/basic-care-comfort.json", "data/lessons/psychosocial-integrity.json", "data/lessons/health-promotion.json",
+  "data/drug-classes.json"
 ];
 const BASE = new URL("./", self.location).pathname; // e.g. /nclex-prep/
 const rel = url => url.pathname.startsWith(BASE) ? url.pathname.slice(BASE.length) : null;

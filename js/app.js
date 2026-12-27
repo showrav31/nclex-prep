@@ -128,7 +128,7 @@ function openApp() {
 
 /* ---------- NAVIGATION (hash-based, so Android's Back button works) ---------- */
 const SCREENS = ["home", "learn", "practice", "progress", "more"];
-const SUBS = { learn: ["syllabus", "notes", "ngn", "quick"], practice: ["drill", "drillhub", "cases", "mock", "cards", "mistakes"] };
+const SUBS = { learn: ["syllabus", "notes", "ngn", "quick", "drugcards"], practice: ["drill", "drillhub", "cases", "mock", "cards", "mistakes"] };
 const curSub = { learn: "syllabus", practice: "drill" };
 let pendingScroll = null;
 
@@ -149,6 +149,7 @@ function show() {
     document.querySelectorAll(`#${screen} .sub`).forEach(s => s.classList.toggle("on", s.id === cur));
     document.querySelectorAll(`#${screen} .seg button`).forEach(b => b.classList.toggle("on", b.dataset.sub === cur));
     if (cur === "notes") renderNotes();
+    if (cur === "drugcards") renderDrugCards();
     if (cur === "cards") renderCards();
     if (cur === "cases") renderCases();
     if (cur === "drillhub") renderDrills();
