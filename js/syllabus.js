@@ -49,7 +49,7 @@ function renderCats() {
     h += `<div class="card" id="c-${c.id}"><div class="head" onclick="this.parentNode.classList.toggle('open')"><h3>${esc(c.name)}</h3><span class="pill">${esc(c.weightRange)} of exam</span></div><div class="bar"><i id="b-${c.id}"></i></div><div class="note" id="p-${c.id}" style="margin-top:6px"></div><div class="body">
     <p class="note" style="margin-top:0">${esc(c.description)}</p>
     ${lc ? `<p class="note lcount">📖 Lessons read: <b>${lc.read} of ${lc.n}</b></p>` : ""}
-    <button class="btn ghost" style="margin-bottom:8px" onclick="startQuiz('${c.id}')" ${nq ? "" : "disabled"}>${nq ? `Practise ${nq} question${nq === 1 ? "" : "s"} on this ▶` : "No practice questions yet"}</button>`;
+    <button class="btn ghost" style="margin-bottom:8px" onclick="startQuiz('${c.id}')" ${nq ? "" : "disabled"}>${nq ? `Practise ${nq} question${nq === 1 ? "" : "s"} on this ▶` : "No practice questions yet"}</button>${c.id === "pharmacological-parenteral" ? `<button type="button" class="btn ghost" style="margin:0 0 8px" onclick="go('learn','drugcards')">💊 Drug cards ▶</button>` : ""}`;
     c.topics.forEach(t => {
       const v = S.lv[t.id] || 0, n = t.learningPoints.length, d = pointsDone(t), hasNote = S.notes[t.id] && S.notes[t.id].text;
       h += `<div class="topic"><button class="tname" onclick="openTopic('${t.id}')"><span>${esc(t.name)}</span><small>${d}/${n} points${hasNote ? " · 📝 note" : ""}${hasLesson(t.id) ? lessonRead(t.id) ? " · 📖 read" : " · 📖 lesson" : ""}</small></button><div class="lvl">${["Weak", "OK", "Confident"].map((l, i) => `<button class="s${i + 1} ${v == i + 1 ? "on" : ""}" onclick="setLv('${t.id}',${i + 1})">${l}</button>`).join("")}</div></div>`;

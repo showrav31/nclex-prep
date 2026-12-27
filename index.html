@@ -94,6 +94,7 @@
     <button data-sub="notes">Notes</button>
     <button data-sub="ngn">Exam</button>
     <button data-sub="quick">Quick ref</button>
+    <button data-sub="drugcards">Drugs</button>
   </div>
 
   <div class="sub" id="syllabus">
@@ -150,6 +151,16 @@
     <div class="card"><h3>High-alert medications & antidotes</h3><div class="scroll"><table id="antidotes"></table></div></div>
     <div class="card"><h3>Normal vital signs by age</h3><div class="scroll"><table id="vitals"></table></div><p class="note" id="vitalsNote"></p></div>
     <p class="note">All of these are also flashcard decks: Practice → Cards.</p>
+  </div>
+
+  <div class="sub" id="drugcards">
+    <div class="card">
+      <h3>💊 Drug cards</h3>
+      <p class="note" style="margin-top:0">One card for each drug class: what it does, what to check, what to watch and what to teach.</p>
+      <input class="search" id="drugSearch" type="search" placeholder="🔍 Search a drug, class or use" aria-label="Search drug cards" oninput="drugSearch(this.value)">
+      <div class="chips scroll-x" id="drugGroups" aria-label="Filter by group"></div>
+      <div id="drugList"></div>
+    </div>
   </div>
 </section>
 
@@ -307,6 +318,7 @@
 <script src="js/progress.js"></script>
 <script src="js/reports.js"></script>
 <script src="js/lessons.js"></script>
+<script src="js/drugs.js"></script>
 <script src="js/drills.js"></script>
 <script src="js/offline.js"></script>
 <script src="js/ecg.js"></script>

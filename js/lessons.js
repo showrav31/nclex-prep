@@ -102,6 +102,7 @@ function lessonHtml(l) {
     ${(l.traps || []).length ? `<details class="item ldet"><summary><b>Common traps (${l.traps.length})</b></summary><ul class="lkp">${l.traps.map(t => `<li>${fmt(t)}</li>`).join("")}</ul></details>` : ""}
     ${l.compareTable ? lessonTable(l.compareTable) : ""}
     ${lessonRefTables(l)}
+    <div class="ldrugs" data-lesson="${esc(l.id)}"></div>
     ${l.canadaNote ? `<div class="lcan"><span class="pill">regional</span> <b>Canada note.</b> ${fmt(l.canadaNote.text)}</div>` : ""}
     ${lessonEnd(l)}
     <div class="repbar"><button type="button" class="linkbtn" onclick="reportLesson('${esc(l.id)}')">⚑ ${isReported(l.id) ? "Report another problem" : "Report a problem with this lesson"}</button></div>`;
@@ -141,6 +142,7 @@ function toggleLesson(tid, forceOpen) {
 }
 function showLesson(tid, l) {
   $("lessonBody").innerHTML = lessonHtml(l);
+  fillLessonDrugs(l.id); // js/drugs.js
   if (!lessonRead(tid)) { S.lessons.read[tid] = dayKey(); markActive(); save(); }
   paintLessonHead(tid, true);
 }

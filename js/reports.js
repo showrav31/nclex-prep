@@ -2,14 +2,14 @@
    (S.reports, so Backup / Restore covers them) and listed in More > My reports, where she can copy or download them to send to the developer or
    her instructor.
 
-   S.reports[id] = {kind: "question" | "case question" | "drill question" | "lesson" | "flashcard", items: [{reason, note, at, d, cat, topic, stem}]}
+   S.reports[id] = {kind: "question" | "case question" | "drill question" | "lesson" | "drug card" | "flashcard", items: [{reason, note, at, d, cat, topic, stem}]}
    id is the question id or the flashcard id. Each report keeps a copy of the category, topic and stem (or the card text) as they were when she
    reported, so the list stays readable even if the content is changed later. */
 
 const REPORT_REASONS = [["wrong", "Wrong answer"], ["unclear", "Unclear wording"], ["typo", "Typo"], ["outdated", "Out of date"], ["other", "Other"]];
 const REPORT_LABEL = Object.fromEntries(REPORT_REASONS);
 const plainText = s => String(s == null ? "" : s).replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
-let REP = null; // the report being written: {kind: "q" (question) | "l" (lesson) | "c" (card), id, reason}
+let REP = null; // the report being written: {kind: "q" (question) | "l" (lesson) | "d" (drug card) | "c" (flashcard), id, reason}
 
 const reportsOf = id => (S.reports[id] && S.reports[id].items) || [];
 const isReported = id => reportsOf(id).length > 0;
@@ -24,6 +24,10 @@ function reportTarget(kind, id) {
   if (kind === "l") { // a quick lesson (js/lessons.js), id "les-<topicId>"
     const l = lessonById(id), t = l && TOPIC[l.topicId]; if (!l || !t) return null;
     return { kind: "lesson", cat: CAT[t.cat].name, topic: t.name, stem: plainText(l.summary) };
+  }
+  if (kind === "d") { // a drug card (js/drugs.js), id "dc-..."
+    const c = drugCard(id); if (!c) return null;
+    return { kind: "drug card", cat: "Drug cards", topic: drugGroup(c.group), stem: plainText(c.name + ": " + c.what) };
   }
   for (const d of allDecks()) { const c = d.cards.find(x => x.id === id); if (c) return { kind: "flashcard", cat: d.name, topic: "", stem: plainText(c.front) + " → " + plainText(c.back) }; }
   return null;
@@ -72,6 +76,7 @@ function refreshReportUI() {
   if (typeof FC !== "undefined" && FC) drawCard();
   if (typeof MK !== "undefined" && MK.view === "report") renderMock();
   renderReportsCard();
+  if (location.hash === "#learn/drugcards") renderDrugCards();
 }
 
 /* ---------- More > My reports ---------- */

@@ -1,0 +1,2241 @@
+{
+ "groups": [
+  {
+   "id": "heart",
+   "name": "Heart and blood pressure"
+  },
+  {
+   "id": "blood",
+   "name": "Blood clots and cholesterol"
+  },
+  {
+   "id": "endo",
+   "name": "Sugar and hormones"
+  },
+  {
+   "id": "pain",
+   "name": "Pain and inflammation"
+  },
+  {
+   "id": "mind",
+   "name": "Mind and brain"
+  },
+  {
+   "id": "infect",
+   "name": "Infection"
+  },
+  {
+   "id": "gut",
+   "name": "Stomach and gut"
+  },
+  {
+   "id": "breath",
+   "name": "Breathing and allergy"
+  },
+  {
+   "id": "ob",
+   "name": "Pregnancy and birth"
+  },
+  {
+   "id": "immune",
+   "name": "Muscles and immune system"
+  }
+ ],
+ "cards": [
+  {
+   "id": "dc-ace-inhibitors",
+   "name": "ACE inhibitors",
+   "group": "heart",
+   "what": "Lower blood pressure by stopping the body from making a strong vessel-tightening substance. They also ease the work of the heart and protect the kidneys in some people.",
+   "examples": [
+    "captopril",
+    "enalapril",
+    "lisinopril",
+    "ramipril",
+    "perindopril"
+   ],
+   "uses": "High blood pressure, heart failure, after a heart attack, and kidney protection in diabetes.",
+   "before": [
+    "Check blood pressure. Hold and call if it is below the ordered limit.",
+    "Check potassium and kidney tests.",
+    "Ask about pregnancy. These drugs can harm the unborn baby.",
+    "Ask about past swelling of the face, lips or tongue."
+   ],
+   "watch": [
+    "Swelling of the face, lips, tongue or throat is an emergency. Stop the drug and get help.",
+    "Dizziness or fainting, most often with the first doses.",
+    "High potassium: weakness or an irregular heartbeat.",
+    "A dry, nagging cough. Tell the prescriber; do not just stop."
+   ],
+   "teach": [
+    "Stand up slowly.",
+    "Do not use salt substitutes or potassium pills unless your prescriber says so.",
+    "Tell your prescriber at once if you may be pregnant."
+   ],
+   "priorityRule": "Airway first: any swelling of the tongue or throat is treated before everything else.",
+   "trap": "Thinking the cough is a chest infection. It is a common effect of this class.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--hemodynamics"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-arbs",
+   "name": "Angiotensin receptor blockers (ARBs)",
+   "group": "heart",
+   "what": "Block the receptor for a vessel-tightening substance, so blood vessels relax and blood pressure falls.",
+   "examples": [
+    "losartan",
+    "valsartan",
+    "candesartan",
+    "irbesartan",
+    "telmisartan"
+   ],
+   "uses": "High blood pressure, heart failure and kidney protection in diabetes, often when an ACE inhibitor causes a cough.",
+   "before": [
+    "Check blood pressure.",
+    "Check potassium and kidney tests.",
+    "Ask about pregnancy. These drugs can harm the unborn baby."
+   ],
+   "watch": [
+    "Dizziness or fainting.",
+    "High potassium: weakness or an irregular heartbeat.",
+    "Swelling of the face, lips or tongue. This is rare but an emergency.",
+    "Less urine than usual."
+   ],
+   "teach": [
+    "Stand up slowly.",
+    "Ask before using potassium pills or salt substitutes.",
+    "Keep taking it even if you feel well."
+   ],
+   "priorityRule": "Check blood pressure and watch for airway swelling before anything else.",
+   "trap": "Giving it in pregnancy. Like ACE inhibitors, it is not safe.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--hemodynamics"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-beta-blockers",
+   "name": "Beta blockers",
+   "group": "heart",
+   "what": "Slow the heart, lower blood pressure and reduce the heart's need for oxygen. Some also act on the airways.",
+   "examples": [
+    "metoprolol",
+    "atenolol",
+    "bisoprolol",
+    "propranolol",
+    "carvedilol"
+   ],
+   "uses": "High blood pressure, angina, heart attack, heart failure, some fast rhythms and migraine prevention.",
+   "before": [
+    "Check the apical pulse and blood pressure. Hold and call if below the ordered limits.",
+    "Ask about asthma, COPD and heart block.",
+    "Ask about diabetes, because the drug can hide signs of low glucose."
+   ],
+   "watch": [
+    "Slow pulse, low blood pressure or fainting.",
+    "Wheeze or trouble breathing, mainly with non-selective drugs such as propranolol.",
+    "New swelling, weight gain or breathlessness in heart failure.",
+    "Tiredness, cold hands and feet."
+   ],
+   "teach": [
+    "Never stop suddenly. This can cause chest pain or a dangerous heart rhythm.",
+    "Learn to take your pulse.",
+    "If you have diabetes, check your glucose. Sweating may be your main warning sign."
+   ],
+   "priorityRule": "A very slow pulse with dizziness comes before routine tasks.",
+   "trap": "Stopping the drug suddenly because the client feels well.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--hemodynamics"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-calcium-channel-blockers",
+   "name": "Calcium channel blockers",
+   "group": "heart",
+   "what": "Stop calcium from entering heart and vessel muscle. Vessels relax, and some drugs also slow the heart.",
+   "examples": [
+    "amlodipine",
+    "nifedipine",
+    "diltiazem",
+    "verapamil"
+   ],
+   "uses": "High blood pressure, angina and some fast heart rhythms.",
+   "before": [
+    "Check blood pressure and pulse.",
+    "With diltiazem or verapamil, ask about heart block or heart failure.",
+    "Ask about grapefruit juice."
+   ],
+   "watch": [
+    "Low blood pressure or slow pulse.",
+    "Swelling of the ankles.",
+    "Constipation, especially with verapamil.",
+    "Headache, flushing and dizziness."
+   ],
+   "teach": [
+    "Stand up slowly.",
+    "Avoid grapefruit juice unless your pharmacist says it is safe.",
+    "Swallow long-acting tablets whole. Do not crush them."
+   ],
+   "priorityRule": "Check the pulse before drugs that slow the heart.",
+   "trap": "Crushing a long-acting tablet, which releases the whole amount at once.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--hemodynamics"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-loop-diuretics",
+   "name": "Loop diuretics",
+   "group": "heart",
+   "what": "Make the kidneys pass a large amount of salt and water. They remove extra fluid quickly.",
+   "examples": [
+    "furosemide",
+    "bumetanide",
+    "ethacrynic acid"
+   ],
+   "uses": "Fluid overload in heart, kidney or liver disease, and pulmonary edema.",
+   "before": [
+    "Check blood pressure and fluid status.",
+    "Check potassium and kidney tests.",
+    "Take a baseline weight and check intake and output."
+   ],
+   "watch": [
+    "Low potassium: weakness, cramps or an irregular heartbeat.",
+    "Dehydration: thirst, dry mouth, dizziness or low blood pressure.",
+    "Ringing in the ears or hearing loss, especially with fast IV injection.",
+    "Low sodium: confusion."
+   ],
+   "teach": [
+    "Weigh yourself at the same time each day and report sudden changes.",
+    "Stand up slowly.",
+    "Ask when to take it so that it does not wake you at night.",
+    "Eat potassium-rich food if your prescriber advises."
+   ],
+   "priorityRule": "Low potassium with an irregular pulse is urgent, especially if the client also takes digoxin.",
+   "trap": "Forgetting that loop diuretics waste potassium, while potassium-sparing drugs keep it.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-sodium"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-thiazide-diuretics",
+   "name": "Thiazide diuretics",
+   "group": "heart",
+   "what": "Make the kidneys pass more salt and water. They also lower blood pressure over time.",
+   "examples": [
+    "hydrochlorothiazide",
+    "chlorthalidone",
+    "indapamide",
+    "metolazone"
+   ],
+   "uses": "High blood pressure and mild fluid overload.",
+   "before": [
+    "Check blood pressure and fluid status.",
+    "Check potassium, sodium and glucose.",
+    "Ask about gout and diabetes."
+   ],
+   "watch": [
+    "Low potassium or low sodium.",
+    "Higher blood glucose.",
+    "A painful, swollen joint, which may be gout.",
+    "Sunburn more easily."
+   ],
+   "teach": [
+    "Use sun protection.",
+    "Ask when to take it so that it does not wake you at night.",
+    "Report cramps, weakness or unusual thirst."
+   ],
+   "priorityRule": "Check for low potassium before giving if the client is weak or has an irregular pulse.",
+   "trap": "Missing a rise in glucose in a client with diabetes.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-sodium"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-potassium-sparing-diuretics",
+   "name": "Potassium-sparing diuretics",
+   "group": "heart",
+   "what": "Make the kidneys pass salt and water but keep potassium in the body.",
+   "examples": [
+    "spironolactone",
+    "eplerenone",
+    "amiloride",
+    "triamterene"
+   ],
+   "uses": "Heart failure, liver disease with fluid build-up, high aldosterone states and, with other diuretics, to keep potassium.",
+   "before": [
+    "Check potassium and kidney tests. Hold and call if potassium is high.",
+    "Ask about potassium pills, salt substitutes and other drugs that raise potassium."
+   ],
+   "watch": [
+    "High potassium: weakness, tingling or an irregular heartbeat.",
+    "Dehydration or low blood pressure.",
+    "With spironolactone, breast tenderness or enlargement."
+   ],
+   "teach": [
+    "Avoid salt substitutes and potassium pills unless prescribed.",
+    "Ask how much potassium-rich food is safe.",
+    "Report weakness or a strange heartbeat at once."
+   ],
+   "priorityRule": "High potassium comes first because it can stop the heart.",
+   "trap": "Giving potassium supplements with this class, as you might with loop diuretics.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--fluid-and-electrolyte-imbalances"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-nitrates",
+   "name": "Nitrates",
+   "group": "heart",
+   "what": "Widen blood vessels, so the heart works less and more blood reaches the heart muscle.",
+   "examples": [
+    "nitroglycerin",
+    "isosorbide dinitrate",
+    "isosorbide mononitrate"
+   ],
+   "uses": "Angina (heart chest pain) and some cases of heart failure or heart attack.",
+   "before": [
+    "Check blood pressure and pulse.",
+    "Ask about drugs for erection problems or lung pressure, such as sildenafil or tadalafil. Never combine them.",
+    "Ask about head injury or severe low blood pressure."
+   ],
+   "watch": [
+    "Low blood pressure, dizziness or fainting.",
+    "Headache, which is common.",
+    "Chest pain that does not ease."
+   ],
+   "teach": [
+    "Sit down before taking a dose under the tongue.",
+    "Call emergency services if chest pain is not relieved as your plan describes.",
+    "Keep tablets in their original bottle, away from heat and light.",
+    "Wear a patch only for the hours your prescriber sets."
+   ],
+   "priorityRule": "Chest pain that does not go away is an emergency.",
+   "trap": "Giving a nitrate to someone who recently used a drug such as sildenafil.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--hemodynamics",
+    "les-physiological-adaptation--medical-emergencies"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-digoxin",
+   "name": "Digoxin",
+   "group": "heart",
+   "what": "Makes the heart beat more strongly and slows the heart rate.",
+   "examples": [
+    "digoxin"
+   ],
+   "uses": "Heart failure and control of the rate in atrial fibrillation.",
+   "before": [
+    "Count the apical pulse. Hold and call if it is below the ordered limit.",
+    "Check potassium and kidney tests.",
+    "Check the digoxin level when ordered."
+   ],
+   "watch": [
+    "Loss of appetite, nausea or vomiting.",
+    "Vision changes, such as yellow or green halos.",
+    "Slow or irregular pulse.",
+    "Confusion, especially in older adults."
+   ],
+   "teach": [
+    "Learn to take your pulse before each dose.",
+    "Take it exactly as ordered. Do not double a missed dose.",
+    "Report nausea, vision changes or weakness."
+   ],
+   "priorityRule": "A slow or irregular pulse with nausea means check for toxicity before the next dose.",
+   "trap": "Forgetting that low potassium raises the risk of digoxin toxicity.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "antidoteId": "antidote-digoxin",
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-digoxin",
+     "lab-potassium"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-heparins",
+   "name": "Heparin and low-molecular-weight heparins",
+   "group": "blood",
+   "what": "Stop new clots from forming and existing clots from growing. They do not dissolve clots.",
+   "examples": [
+    "heparin",
+    "enoxaparin",
+    "dalteparin",
+    "tinzaparin"
+   ],
+   "uses": "Preventing and treating deep vein thrombosis and pulmonary embolism, and some heart conditions.",
+   "before": [
+    "Check platelets and look for bleeding.",
+    "For IV heparin, check the aPTT or other test the protocol uses.",
+    "Have another nurse check the dose.",
+    "Ask about recent surgery, spinal or epidural catheter, or bleeding problems."
+   ],
+   "watch": [
+    "Bleeding: gums, bruises, black stool, blood in urine or sudden headache.",
+    "A fall in platelets with a new clot may mean a serious reaction to heparin.",
+    "New leg pain, chest pain or shortness of breath."
+   ],
+   "teach": [
+    "Give the injection into fatty tissue and do not rub the site.",
+    "Use a soft toothbrush and an electric shaver.",
+    "Report bleeding, black stool or a bad headache at once."
+   ],
+   "priorityRule": "Active bleeding or a sudden drop in platelets: stop and call.",
+   "trap": "Expecting routine aPTT checks for low-molecular-weight heparin. It usually does not need them.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-reduction-risk-potential--laboratory-values"
+   ],
+   "antidoteId": "antidote-heparin",
+   "refTable": [
+    {
+     "title": "aPTT and heparin",
+     "source": "keyNumbers",
+     "ids": [
+      "aptt-heparin"
+     ]
+    },
+    {
+     "title": "Lab values to check",
+     "source": "labs",
+     "ids": [
+      "lab-platelets"
+     ]
+    }
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-warfarin",
+   "name": "Warfarin",
+   "group": "blood",
+   "what": "Lowers the liver's production of clotting factors that need vitamin K. It takes days to work fully.",
+   "examples": [
+    "warfarin"
+   ],
+   "uses": "Preventing clots with atrial fibrillation, mechanical heart valves, deep vein thrombosis and pulmonary embolism.",
+   "before": [
+    "Check the INR and look for bleeding.",
+    "Review all drugs and herbs. Many change the effect.",
+    "Ask about pregnancy. Warfarin can harm the unborn baby."
+   ],
+   "watch": [
+    "Bleeding: gums, nose, bruises, black stool or blood in urine.",
+    "Sudden severe headache or confusion.",
+    "Falls, because a head injury can bleed."
+   ],
+   "teach": [
+    "Keep your intake of vitamin K foods, such as greens, steady from week to week.",
+    "Do not take NSAIDs or new herbs without asking.",
+    "Have your blood tests as planned and wear a medical alert."
+   ],
+   "priorityRule": "A head injury or a sudden bad headache in a client on warfarin is urgent.",
+   "trap": "Telling the client to stop eating all vitamin K foods. Steady intake is the goal.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-reduction-risk-potential--laboratory-values"
+   ],
+   "antidoteId": "antidote-warfarin",
+   "refTable": {
+    "title": "Warfarin INR targets",
+    "source": "keyNumbers",
+    "ids": [
+     "inr-targets"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-direct-oral-anticoagulants",
+   "name": "Direct oral anticoagulants",
+   "group": "blood",
+   "what": "Block one specific clotting factor to prevent clots. They usually need no routine clotting tests.",
+   "examples": [
+    "apixaban",
+    "rivaroxaban",
+    "dabigatran",
+    "edoxaban"
+   ],
+   "uses": "Preventing stroke in atrial fibrillation and preventing or treating venous clots.",
+   "before": [
+    "Check kidney function and look for bleeding.",
+    "Ask about a spinal or epidural catheter or recent surgery.",
+    "Check for other blood thinners or NSAIDs."
+   ],
+   "watch": [
+    "Bleeding signs, such as black stool or unusual bruising.",
+    "Sudden severe headache or weakness.",
+    "Back pain or leg numbness after a spinal or epidural procedure."
+   ],
+   "teach": [
+    "Do not stop without talking to your prescriber. Stopping can cause a clot or stroke.",
+    "Keep dabigatran capsules in the original bottle.",
+    "Tell dentists and surgeons you take a blood thinner."
+   ],
+   "priorityRule": "Signs of serious bleeding or a new stroke come first.",
+   "trap": "Using the INR to judge this class the way you would for warfarin.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-pharmacological-parenteral--expected-actions-outcomes"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: reversal agents exist for some of these drugs but are not in the reference data, so none is named. Please check."
+  },
+  {
+   "id": "dc-antiplatelets",
+   "name": "Antiplatelet drugs",
+   "group": "blood",
+   "what": "Stop platelets from sticking together, so clots are less likely to form in arteries.",
+   "examples": [
+    "acetylsalicylic acid (aspirin)",
+    "clopidogrel",
+    "ticagrelor",
+    "prasugrel"
+   ],
+   "uses": "Heart attack, stroke prevention, angina and after a heart stent.",
+   "before": [
+    "Check for bleeding and platelets.",
+    "Ask about stomach ulcers and other blood thinners.",
+    "Do not give aspirin to a child or teen with a viral illness."
+   ],
+   "watch": [
+    "Bleeding or easy bruising.",
+    "Black stool or stomach pain.",
+    "Ringing in the ears with aspirin.",
+    "Shortness of breath with ticagrelor."
+   ],
+   "teach": [
+    "Do not stop after a stent unless your heart specialist says so.",
+    "Take with food if it upsets your stomach.",
+    "Ask before taking NSAIDs."
+   ],
+   "priorityRule": "Signs of bleeding are reported before the next dose.",
+   "trap": "Giving aspirin to a child with fever from a virus, because of Reye syndrome.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-platelets"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-thrombolytics",
+   "name": "Thrombolytics",
+   "group": "blood",
+   "what": "Dissolve clots that have already formed. They can cause serious bleeding.",
+   "examples": [
+    "alteplase",
+    "tenecteplase"
+   ],
+   "uses": "Ischemic stroke, heart attack in some settings and large pulmonary embolism.",
+   "before": [
+    "Screen carefully for bleeding risks, such as recent surgery, head injury or past brain bleeding.",
+    "Find out when symptoms started. The time limit is set by protocol.",
+    "For stroke, a head scan must rule out bleeding first."
+   ],
+   "watch": [
+    "Sudden severe headache, new confusion or weaker limbs.",
+    "Bleeding from gums, IV sites, urine or stool.",
+    "Low blood pressure or a fast pulse."
+   ],
+   "teach": [
+    "Tell the nurse at once about headache, bleeding or new weakness.",
+    "Stay on bed rest as ordered.",
+    "Family: report any change in speech or alertness."
+   ],
+   "priorityRule": "A new neurological change during the infusion: stop it and call at once.",
+   "trap": "Placing extra IV lines or injections after the drug starts.",
+   "lessonIds": [
+    "les-physiological-adaptation--medical-emergencies",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card on a high-risk drug: please check eligibility and monitoring wording against local protocol."
+  },
+  {
+   "id": "dc-statins",
+   "name": "Statins",
+   "group": "blood",
+   "what": "Lower the liver's cholesterol production and reduce the risk of heart attack and stroke.",
+   "examples": [
+    "atorvastatin",
+    "rosuvastatin",
+    "simvastatin",
+    "pravastatin"
+   ],
+   "uses": "High cholesterol and prevention of heart and blood vessel disease.",
+   "before": [
+    "Check liver tests and cholesterol results.",
+    "Ask about pregnancy. Statins are usually stopped in pregnancy.",
+    "Ask about other drugs that interact."
+   ],
+   "watch": [
+    "Muscle pain, tenderness or weakness.",
+    "Dark urine, which can mean muscle breakdown.",
+    "Yellow skin or upper stomach pain."
+   ],
+   "teach": [
+    "Report unexplained muscle pain.",
+    "Ask about grapefruit juice with your statin.",
+    "Keep up healthy food and activity. The drug does not replace them."
+   ],
+   "priorityRule": "Muscle pain with dark urine is reported at once.",
+   "trap": "Treating muscle pain as normal exercise soreness without asking more.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-insulin",
+   "name": "Insulin",
+   "group": "endo",
+   "what": "Moves glucose from the blood into the cells. Types differ in how fast they start and how long they last.",
+   "examples": [
+    "insulin lispro",
+    "insulin aspart",
+    "regular insulin",
+    "NPH insulin",
+    "insulin glargine",
+    "insulin degludec"
+   ],
+   "uses": "Type one diabetes, some type two diabetes, diabetic ketoacidosis and high potassium in hospital.",
+   "before": [
+    "Check blood glucose.",
+    "For mealtime insulin, check that food is ready.",
+    "Check the type and dose, with a second nurse if policy says.",
+    "Never share pens between clients."
+   ],
+   "watch": [
+    "Low glucose: shaking, sweating, fast heartbeat, confusion or seizure.",
+    "Lumps or dips at injection sites.",
+    "Low potassium with IV insulin."
+   ],
+   "teach": [
+    "Rotate injection sites.",
+    "Carry fast sugar and know the signs of low glucose.",
+    "Follow your sick-day plan. Do not stop insulin when ill without advice.",
+    "Store insulin as the label says."
+   ],
+   "priorityRule": "Signs of low glucose are treated first, before asking more questions.",
+   "trap": "Mixing insulin glargine with another insulin in one syringe.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-pharmacological-parenteral--expected-actions-outcomes"
+   ],
+   "antidoteId": "antidote-insulin",
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-glucose-fasting"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card on a high-alert drug: please check against facility policy."
+  },
+  {
+   "id": "dc-sulfonylureas",
+   "name": "Sulfonylureas",
+   "group": "endo",
+   "what": "Make the pancreas release more insulin.",
+   "examples": [
+    "gliclazide",
+    "glyburide",
+    "glipizide",
+    "glimepiride"
+   ],
+   "uses": "Type two diabetes.",
+   "before": [
+    "Check blood glucose.",
+    "Check that the client can eat.",
+    "Ask about kidney and liver disease and alcohol use."
+   ],
+   "watch": [
+    "Low blood glucose, especially in older adults.",
+    "Weight gain.",
+    "Skin rash or yellow skin."
+   ],
+   "teach": [
+    "Take with food and do not skip meals.",
+    "Know the signs of low glucose and carry fast sugar.",
+    "Limit alcohol and ask about it."
+   ],
+   "priorityRule": "Low glucose is treated before anything else.",
+   "trap": "Giving the dose to a client who is fasting for a test.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-glucose-fasting"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-metformin",
+   "name": "Metformin",
+   "group": "endo",
+   "what": "Lowers the liver's glucose output and helps the body use insulin better.",
+   "examples": [
+    "metformin"
+   ],
+   "uses": "Type two diabetes, often the first drug used.",
+   "before": [
+    "Check kidney function.",
+    "Ask about contrast dye tests or surgery. The drug may be held.",
+    "Ask about heavy alcohol use."
+   ],
+   "watch": [
+    "Stomach upset and diarrhea.",
+    "Rare lactic acidosis: unusual tiredness, muscle pain, fast breathing.",
+    "Low vitamin B12 with long use: tingling."
+   ],
+   "teach": [
+    "Take it with meals to ease stomach upset.",
+    "Tell every provider you take it before a scan with dye.",
+    "Ask what to do on days when you are ill and not eating."
+   ],
+   "priorityRule": "Signs of lactic acidosis are an emergency.",
+   "trap": "Thinking metformin alone often causes low glucose. It rarely does.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-glucose-fasting",
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-sglt2-inhibitors",
+   "name": "SGLT2 inhibitors",
+   "group": "endo",
+   "what": "Make the kidneys pass extra glucose in the urine.",
+   "examples": [
+    "empagliflozin",
+    "dapagliflozin",
+    "canagliflozin"
+   ],
+   "uses": "Type two diabetes, and some heart and kidney disease.",
+   "before": [
+    "Check kidney function and fluid status.",
+    "Ask about surgery, fasting or illness. The drug is often paused.",
+    "Ask about past genital or urine infections."
+   ],
+   "watch": [
+    "Genital yeast infections and urine infections.",
+    "Dehydration and low blood pressure.",
+    "Ketoacidosis, even if glucose is not very high: nausea, stomach pain, fast breathing.",
+    "Pain or swelling of the genital area with fever."
+   ],
+   "teach": [
+    "Drink fluids as your prescriber advises.",
+    "Keep the genital area clean and dry.",
+    "Stop and call if you feel very unwell, following your sick-day plan."
+   ],
+   "priorityRule": "Vomiting and fast breathing need a ketone check, even with a modest glucose.",
+   "trap": "Ruling out ketoacidosis only because the glucose is not high.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-glp1-agonists",
+   "name": "GLP-1 receptor agonists",
+   "group": "endo",
+   "what": "Help the pancreas release insulin after food, slow stomach emptying and reduce appetite.",
+   "examples": [
+    "semaglutide",
+    "liraglutide",
+    "dulaglutide"
+   ],
+   "uses": "Type two diabetes, weight management in some people and heart protection in some.",
+   "before": [
+    "Ask about pancreatitis, gallbladder disease or certain rare thyroid tumours in the family.",
+    "Check kidney function if vomiting.",
+    "Tell the anesthesia team before a procedure."
+   ],
+   "watch": [
+    "Nausea, vomiting or diarrhea.",
+    "Severe upper stomach pain that may spread to the back.",
+    "Right upper stomach pain, which may be the gallbladder."
+   ],
+   "teach": [
+    "Stop and call for severe stomach pain.",
+    "Eat smaller meals.",
+    "Learn how to use the pen and store it as labelled."
+   ],
+   "priorityRule": "Severe persistent stomach pain is reported at once.",
+   "trap": "Treating severe stomach pain as ordinary nausea.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-thyroid-replacement",
+   "name": "Thyroid hormone replacement",
+   "group": "endo",
+   "what": "Replaces missing thyroid hormone and returns metabolism to normal.",
+   "examples": [
+    "levothyroxine",
+    "liothyronine"
+   ],
+   "uses": "Low thyroid (hypothyroidism) and after thyroid removal.",
+   "before": [
+    "Check pulse and blood pressure.",
+    "Check thyroid blood results.",
+    "Ask about heart disease. Start gently in older adults."
+   ],
+   "watch": [
+    "Fast or irregular pulse or chest pain.",
+    "Weight loss, shaking, sweating or poor sleep, which suggest too much.",
+    "Tiredness, cold and weight gain, which suggest too little."
+   ],
+   "teach": [
+    "Take it on an empty stomach, the same way every day.",
+    "Keep it apart from calcium, iron and antacids.",
+    "It is usually lifelong. Do not stop."
+   ],
+   "priorityRule": "Chest pain or a fast irregular pulse is reported first.",
+   "trap": "Thinking a high TSH means too much drug. It usually means too little.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antithyroid-drugs",
+   "name": "Antithyroid drugs",
+   "group": "endo",
+   "what": "Stop the thyroid gland from making too much hormone.",
+   "examples": [
+    "methimazole",
+    "propylthiouracil"
+   ],
+   "uses": "Overactive thyroid (hyperthyroidism), sometimes before surgery or other treatment.",
+   "before": [
+    "Check thyroid tests, blood count and liver tests.",
+    "Ask about pregnancy. The choice of drug depends on the stage."
+   ],
+   "watch": [
+    "Sore throat, fever or mouth sores, which may mean very low white cells.",
+    "Yellow skin or dark urine.",
+    "Signs of low thyroid, such as tiredness and weight gain."
+   ],
+   "teach": [
+    "Report fever or sore throat at once.",
+    "Take it regularly, even when you feel better.",
+    "Keep your blood test appointments."
+   ],
+   "priorityRule": "Fever with a sore throat needs a blood count before the next dose.",
+   "trap": "Treating a sore throat as a simple cold.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-wbc"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-corticosteroids",
+   "name": "Corticosteroids",
+   "group": "endo",
+   "what": "Strong anti-inflammatory hormones that also calm the immune system.",
+   "examples": [
+    "prednisone",
+    "dexamethasone",
+    "hydrocortisone",
+    "methylprednisolone"
+   ],
+   "uses": "Asthma flare, autoimmune disease, severe allergy, adrenal insufficiency and some swelling in the brain.",
+   "before": [
+    "Check blood glucose, blood pressure and weight.",
+    "Look for infection.",
+    "Ask about stomach ulcers."
+   ],
+   "watch": [
+    "High blood glucose.",
+    "Infection, which may show few signs.",
+    "Mood or sleep changes.",
+    "Weight gain, swelling, easy bruising and bone loss with long use."
+   ],
+   "teach": [
+    "Never stop suddenly after long use.",
+    "Take with food.",
+    "Avoid people who are ill and tell your prescriber about fever.",
+    "Carry a steroid card or alert if advised."
+   ],
+   "priorityRule": "A sudden stop after long use can cause adrenal crisis, which is urgent.",
+   "trap": "Stopping steroids at once because the symptoms have gone.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-glucose-fasting"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-opioids",
+   "name": "Opioids",
+   "group": "pain",
+   "what": "Act on the brain and spinal cord to reduce the sense of pain.",
+   "examples": [
+    "morphine",
+    "hydromorphone",
+    "fentanyl",
+    "oxycodone"
+   ],
+   "uses": "Moderate to severe pain, and some breathlessness at the end of life.",
+   "before": [
+    "Assess pain, breathing rate and sedation level.",
+    "Check the last dose time.",
+    "Check other sedating drugs and alcohol use."
+   ],
+   "watch": [
+    "Sleepiness that is hard to wake from and slow, shallow breathing.",
+    "Constipation and nausea.",
+    "Low blood pressure or falls.",
+    "Trouble passing urine."
+   ],
+   "teach": [
+    "Do not drink alcohol or take sleeping pills with it.",
+    "Do not drive until you know how it affects you.",
+    "Drink fluid and use a bowel plan.",
+    "Store it locked away from others."
+   ],
+   "priorityRule": "Breathing and level of consciousness come before the pain score.",
+   "trap": "Holding pain relief out of fear of addiction when the client has real pain.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--pharmacological-pain-management",
+    "les-pharmacological-parenteral--medication-administration",
+    "les-psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder"
+   ],
+   "antidoteId": "antidote-opioids",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-nsaids",
+   "name": "NSAIDs",
+   "group": "pain",
+   "what": "Lower pain, fever and swelling by blocking chemicals that cause inflammation.",
+   "examples": [
+    "ibuprofen",
+    "naproxen",
+    "ketorolac",
+    "indomethacin",
+    "celecoxib"
+   ],
+   "uses": "Mild to moderate pain, fever, arthritis and menstrual cramps.",
+   "before": [
+    "Ask about stomach ulcers, kidney disease and heart failure.",
+    "Ask about blood thinners.",
+    "Ask about pregnancy and asthma that gets worse with aspirin."
+   ],
+   "watch": [
+    "Black stool, stomach pain or vomiting blood.",
+    "Less urine or swelling.",
+    "Higher blood pressure.",
+    "Chest pain or weakness on one side."
+   ],
+   "teach": [
+    "Take with food.",
+    "Do not combine two NSAIDs.",
+    "Ask before using in pregnancy."
+   ],
+   "priorityRule": "Signs of stomach bleeding or kidney injury come first.",
+   "trap": "Giving NSAIDs to a client who is dehydrated or has kidney disease.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--pharmacological-pain-management",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-acetaminophen",
+   "name": "Acetaminophen",
+   "group": "pain",
+   "what": "Lowers pain and fever. It has little effect on inflammation.",
+   "examples": [
+    "acetaminophen (paracetamol)"
+   ],
+   "uses": "Mild to moderate pain and fever.",
+   "before": [
+    "Add up all the acetaminophen from every product, including cold remedies.",
+    "Ask about liver disease and alcohol use."
+   ],
+   "watch": [
+    "Nausea, vomiting or upper right stomach pain.",
+    "Yellow skin or dark urine.",
+    "Rare serious skin rash."
+   ],
+   "teach": [
+    "Read labels and do not take two products that contain it.",
+    "Do not take more than your prescriber allows.",
+    "Get help at once after taking too much, even if you feel well."
+   ],
+   "priorityRule": "A suspected overdose is urgent even before symptoms start.",
+   "trap": "Forgetting that many combination medicines also contain acetaminophen.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--pharmacological-pain-management",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "antidoteId": "antidote-acetaminophen",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-benzodiazepines",
+   "name": "Benzodiazepines",
+   "group": "mind",
+   "what": "Calm the brain. They reduce anxiety, stop seizures and cause sleepiness.",
+   "examples": [
+    "lorazepam",
+    "diazepam",
+    "midazolam",
+    "clonazepam",
+    "alprazolam"
+   ],
+   "uses": "Anxiety, seizures, alcohol withdrawal and sedation before procedures.",
+   "before": [
+    "Check breathing rate and alertness.",
+    "Ask about alcohol, opioids and other sedatives.",
+    "Check fall risk."
+   ],
+   "watch": [
+    "Heavy sleepiness or slow breathing.",
+    "Confusion, falls or odd agitation in older adults or children.",
+    "Dependence with long use."
+   ],
+   "teach": [
+    "Do not drink alcohol.",
+    "Do not stop suddenly after regular use. Seizures can happen.",
+    "Do not drive while sleepy."
+   ],
+   "priorityRule": "Slow breathing comes first, especially with opioids.",
+   "trap": "Using one for sleep in an older adult without thinking about falls.",
+   "lessonIds": [
+    "les-psychosocial-integrity--mental-health-concepts",
+    "les-psychosocial-integrity--chemical-and-other-dependencies-substance-use-disorder"
+   ],
+   "antidoteId": "antidote-benzodiazepines",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-ssris",
+   "name": "SSRIs",
+   "group": "mind",
+   "what": "Raise serotonin in the brain to improve mood and reduce anxiety. They take several weeks to work fully.",
+   "examples": [
+    "sertraline",
+    "fluoxetine",
+    "escitalopram",
+    "citalopram",
+    "paroxetine"
+   ],
+   "uses": "Depression, anxiety, panic, obsessive-compulsive disorder and trauma-related disorders.",
+   "before": [
+    "Ask about mood and thoughts of suicide.",
+    "Ask about MAOIs, other serotonin drugs and St John's wort.",
+    "Ask about pregnancy."
+   ],
+   "watch": [
+    "Thoughts of self-harm, especially early in treatment or with a dose change.",
+    "Serotonin syndrome: agitation, fever, sweating, stiff or twitching muscles.",
+    "Nausea, sleep change or sexual side effects.",
+    "Low sodium in older adults."
+   ],
+   "teach": [
+    "It takes weeks to help. Keep taking it.",
+    "Do not stop suddenly.",
+    "Tell us at once if your mood gets darker."
+   ],
+   "priorityRule": "Safety first: ask directly about thoughts of suicide.",
+   "trap": "Stopping the drug because it has not worked after a few days.",
+   "lessonIds": [
+    "les-psychosocial-integrity--mental-health-concepts",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-tricyclic-antidepressants",
+   "name": "Tricyclic antidepressants",
+   "group": "mind",
+   "what": "Raise some brain chemicals to lift mood, and calm some types of nerve pain.",
+   "examples": [
+    "amitriptyline",
+    "nortriptyline",
+    "imipramine"
+   ],
+   "uses": "Depression, nerve pain, migraine prevention and some sleep problems.",
+   "before": [
+    "Ask about mood and thoughts of suicide.",
+    "Ask about heart rhythm problems, glaucoma and trouble passing urine.",
+    "Check blood pressure lying and standing."
+   ],
+   "watch": [
+    "Dry mouth, constipation, urine retention and blurred vision.",
+    "Dizziness on standing and sleepiness.",
+    "Fast or irregular heartbeat."
+   ],
+   "teach": [
+    "Stand up slowly.",
+    "Keep only a small supply if your prescriber advises.",
+    "Do not drink alcohol."
+   ],
+   "priorityRule": "Overdose is very dangerous to the heart, so assess safety and report early.",
+   "trap": "Forgetting the anticholinergic effects in an older adult.",
+   "lessonIds": [
+    "les-psychosocial-integrity--mental-health-concepts",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-maois",
+   "name": "MAO inhibitors",
+   "group": "mind",
+   "what": "Block the enzyme that breaks down mood chemicals. They interact with many foods and drugs.",
+   "examples": [
+    "phenelzine",
+    "tranylcypromine",
+    "selegiline"
+   ],
+   "uses": "Depression that has not improved with other drugs.",
+   "before": [
+    "Review every drug, including cold remedies and antidepressants.",
+    "Ask about foods high in tyramine.",
+    "Check blood pressure."
+   ],
+   "watch": [
+    "Sudden severe headache, stiff neck, sweating or very high blood pressure.",
+    "Dizziness on standing.",
+    "Agitation or serotonin syndrome."
+   ],
+   "teach": [
+    "Avoid aged cheese, cured meats, soy sauce and some beers.",
+    "Ask a pharmacist before any new medicine.",
+    "A washout period is needed before many other antidepressants."
+   ],
+   "priorityRule": "A severe headache with high blood pressure is an emergency.",
+   "trap": "Switching to another antidepressant without the needed washout.",
+   "lessonIds": [
+    "les-psychosocial-integrity--mental-health-concepts",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-lithium",
+   "name": "Lithium",
+   "group": "mind",
+   "what": "A mood stabilizer. The gap between a helpful level and a harmful one is small.",
+   "examples": [
+    "lithium carbonate",
+    "lithium citrate"
+   ],
+   "uses": "Bipolar disorder.",
+   "before": [
+    "Check the lithium level when ordered.",
+    "Check kidney, thyroid and sodium results.",
+    "Ask about vomiting, diarrhea, fluid intake and diuretics or NSAIDs."
+   ],
+   "watch": [
+    "Early toxicity: nausea, vomiting, diarrhea, coarse tremor.",
+    "Worse toxicity: confusion, slurred speech, poor balance, seizures.",
+    "Thirst, frequent urine or weight gain."
+   ],
+   "teach": [
+    "Keep salt and fluid intake steady.",
+    "Ask before taking any new medicine.",
+    "Call if you are vomiting, have diarrhea or sweat heavily.",
+    "Keep your blood test appointments."
+   ],
+   "priorityRule": "Confusion or poor balance: hold the drug and check the level.",
+   "trap": "Forgetting that dehydration or low salt raises the lithium level.",
+   "lessonIds": [
+    "les-psychosocial-integrity--mental-health-concepts",
+    "les-reduction-risk-potential--laboratory-values"
+   ],
+   "refTable": {
+    "title": "Lithium blood level",
+    "source": "keyNumbers",
+    "ids": [
+     "lithium-range"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antipsychotics",
+   "name": "Antipsychotics",
+   "group": "mind",
+   "what": "Block dopamine, and for newer drugs also serotonin, to reduce hallucinations, delusions and agitation.",
+   "examples": [
+    "haloperidol",
+    "chlorpromazine",
+    "risperidone",
+    "olanzapine",
+    "quetiapine",
+    "clozapine"
+   ],
+   "uses": "Schizophrenia, bipolar disorder and severe agitation.",
+   "before": [
+    "Check movement, blood pressure, weight and glucose.",
+    "Check heart rhythm history.",
+    "With clozapine, check the white cell count as required."
+   ],
+   "watch": [
+    "Stiffness, restlessness, tremor or sudden muscle spasm.",
+    "Fever with rigid muscles and confusion, which is an emergency.",
+    "Repeated mouth or tongue movements.",
+    "Weight gain and high glucose."
+   ],
+   "teach": [
+    "Stand up slowly.",
+    "Report new movements early.",
+    "With clozapine, report fever or sore throat."
+   ],
+   "priorityRule": "Fever with muscle rigidity is treated as an emergency.",
+   "trap": "Confusing restlessness from the drug with worsening agitation and giving more.",
+   "lessonIds": [
+    "les-psychosocial-integrity--mental-health-concepts",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-wbc"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: antipsychotics raise death risk in older adults with dementia in Canada and the US. Please check the wording."
+  },
+  {
+   "id": "dc-anticonvulsants",
+   "name": "Anticonvulsants",
+   "group": "mind",
+   "what": "Calm overactive brain signals to prevent seizures. Some also treat mood disorders or nerve pain.",
+   "examples": [
+    "phenytoin",
+    "carbamazepine",
+    "valproate",
+    "levetiracetam",
+    "lamotrigine"
+   ],
+   "uses": "Seizure disorders, and for some drugs, bipolar disorder or nerve pain.",
+   "before": [
+    "Ask about the last seizure and doses missed.",
+    "Check drug levels and liver tests when ordered.",
+    "Ask about pregnancy and birth control."
+   ],
+   "watch": [
+    "Sleepiness, dizziness or poor balance.",
+    "A new rash, especially with blisters or mouth sores.",
+    "Yellow skin or easy bruising.",
+    "Mood changes or thoughts of self-harm."
+   ],
+   "teach": [
+    "Never stop suddenly.",
+    "Report any rash at once.",
+    "With phenytoin, care well for your gums and teeth.",
+    "Some drugs make birth control pills less reliable."
+   ],
+   "priorityRule": "Airway and safety during a seizure come first.",
+   "trap": "Stopping the drug because seizures have not happened for a while.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-penicillins",
+   "name": "Penicillins",
+   "group": "infect",
+   "what": "Kill bacteria by breaking their cell walls.",
+   "examples": [
+    "amoxicillin",
+    "ampicillin",
+    "penicillin V",
+    "piperacillin with tazobactam"
+   ],
+   "uses": "Many bacterial infections, such as strep throat, pneumonia and some skin infections.",
+   "before": [
+    "Ask about allergies and past reactions.",
+    "Collect cultures before the first dose when ordered.",
+    "Watch closely with the first dose."
+   ],
+   "watch": [
+    "Hives, swelling, wheeze or low blood pressure, which mean anaphylaxis.",
+    "Severe watery diarrhea, which may be C. difficile.",
+    "Rash."
+   ],
+   "teach": [
+    "Finish the course as prescribed.",
+    "Call for rash, swelling or breathing trouble.",
+    "Report bad diarrhea."
+   ],
+   "priorityRule": "Stop the drug and get help for any sign of anaphylaxis.",
+   "trap": "Calling stomach upset an allergy, or ignoring a history of true anaphylaxis.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-cephalosporins",
+   "name": "Cephalosporins",
+   "group": "infect",
+   "what": "Kill bacteria by breaking their cell walls. They are related to penicillins.",
+   "examples": [
+    "cefazolin",
+    "cephalexin",
+    "cefuroxime",
+    "ceftriaxone"
+   ],
+   "uses": "Skin, lung and urine infections, and before surgery.",
+   "before": [
+    "Ask about allergies and past reactions.",
+    "Collect cultures before the first dose when ordered.",
+    "Ask what happened with any penicillin allergy."
+   ],
+   "watch": [
+    "Allergic reaction, including anaphylaxis.",
+    "Severe diarrhea.",
+    "Pain at the IV site."
+   ],
+   "teach": [
+    "Finish the course.",
+    "Report rash, swelling or bad diarrhea.",
+    "Tell providers about any antibiotic allergy."
+   ],
+   "priorityRule": "Airway swelling is treated first.",
+   "trap": "Mixing ceftriaxone with calcium in an IV line in a newborn.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-aminoglycosides",
+   "name": "Aminoglycosides",
+   "group": "infect",
+   "what": "Stop bacteria from making proteins. They treat serious infections.",
+   "examples": [
+    "gentamicin",
+    "tobramycin",
+    "amikacin"
+   ],
+   "uses": "Serious infections, often with another antibiotic.",
+   "before": [
+    "Check kidney function and hearing.",
+    "Collect cultures before the first dose.",
+    "Arrange drug levels as ordered."
+   ],
+   "watch": [
+    "Ringing in the ears, hearing loss or dizziness.",
+    "Less urine or rising creatinine.",
+    "Muscle weakness or breathing trouble."
+   ],
+   "teach": [
+    "Report ringing ears or balance problems.",
+    "Drink fluid if allowed.",
+    "Keep your blood test appointments."
+   ],
+   "priorityRule": "New hearing loss or falling urine output is reported before the next dose.",
+   "trap": "Drawing a drug level at the wrong point, so the result misleads.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-macrolides",
+   "name": "Macrolides",
+   "group": "infect",
+   "what": "Stop bacteria from making proteins.",
+   "examples": [
+    "azithromycin",
+    "clarithromycin",
+    "erythromycin"
+   ],
+   "uses": "Chest infections, some skin infections and for people allergic to penicillin.",
+   "before": [
+    "Ask about heart rhythm problems.",
+    "Check other drugs for interactions.",
+    "Ask about liver disease."
+   ],
+   "watch": [
+    "Nausea, cramps or diarrhea.",
+    "Fainting or an irregular heartbeat.",
+    "Yellow skin."
+   ],
+   "teach": [
+    "Take as the label says.",
+    "Report fainting or a fluttering heart.",
+    "Ask before adding new medicines."
+   ],
+   "priorityRule": "Fainting or an irregular heartbeat needs an ECG check.",
+   "trap": "Ignoring the many drug interactions, especially with clarithromycin and erythromycin.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-fluoroquinolones",
+   "name": "Fluoroquinolones",
+   "group": "infect",
+   "what": "Stop bacteria from copying their DNA.",
+   "examples": [
+    "ciprofloxacin",
+    "levofloxacin",
+    "moxifloxacin"
+   ],
+   "uses": "Some urine, lung, bone and gut infections.",
+   "before": [
+    "Ask about myasthenia gravis, seizures and aortic aneurysm.",
+    "Check other drugs, including antacids and iron.",
+    "Check kidney function."
+   ],
+   "watch": [
+    "Tendon pain or swelling, especially the heel.",
+    "Numbness, burning or tingling.",
+    "Confusion or agitation.",
+    "Chest, back or stomach pain that is sudden and severe."
+   ],
+   "teach": [
+    "Stop and call for tendon pain.",
+    "Keep antacids, calcium and iron apart from your dose.",
+    "Protect your skin from the sun.",
+    "Check glucose if you have diabetes."
+   ],
+   "priorityRule": "Sudden tendon pain means stop and report.",
+   "trap": "Taking the drug together with antacids or dairy, which lowers its effect.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-tetracyclines",
+   "name": "Tetracyclines",
+   "group": "infect",
+   "what": "Stop bacteria from making proteins.",
+   "examples": [
+    "doxycycline",
+    "tetracycline",
+    "minocycline"
+   ],
+   "uses": "Acne, chlamydia, some chest infections and tick-borne disease.",
+   "before": [
+    "Ask about pregnancy. These drugs harm developing teeth and bone.",
+    "Ask the child's age."
+   ],
+   "watch": [
+    "Sunburn.",
+    "Pain on swallowing.",
+    "Severe headache with vision changes.",
+    "Severe diarrhea."
+   ],
+   "teach": [
+    "Take with a full glass of water and stay upright for a while.",
+    "Keep dairy, antacids and iron apart from your dose.",
+    "Use sun protection."
+   ],
+   "priorityRule": "Trouble swallowing or a severe headache with vision changes is reported.",
+   "trap": "Giving it to a young child or a pregnant client without checking.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-vancomycin",
+   "name": "Vancomycin",
+   "group": "infect",
+   "what": "Stops bacteria from building cell walls. It is used for serious resistant infections.",
+   "examples": [
+    "vancomycin"
+   ],
+   "uses": "Methicillin-resistant Staph aureus (MRSA) and, taken by mouth, C. difficile diarrhea.",
+   "before": [
+    "Check kidney function.",
+    "Arrange drug levels as ordered.",
+    "Check the IV site and follow the protocol for infusion speed."
+   ],
+   "watch": [
+    "Flushing, red rash on the face and neck or low blood pressure during the infusion.",
+    "Less urine.",
+    "Hearing changes.",
+    "IV site pain or swelling."
+   ],
+   "teach": [
+    "Report flushing or itching during the infusion.",
+    "Report less urine or hearing changes.",
+    "Finish the course."
+   ],
+   "priorityRule": "Stop or slow the infusion and assess if flushing and low blood pressure appear.",
+   "trap": "Running the infusion too fast and calling the flushing a penicillin allergy.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--medication-administration",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-sulfonamides",
+   "name": "Sulfonamides",
+   "group": "infect",
+   "what": "Stop bacteria from making folate, which they need to grow.",
+   "examples": [
+    "sulfamethoxazole with trimethoprim",
+    "sulfadiazine"
+   ],
+   "uses": "Urine infections, some lung infections and some skin infections.",
+   "before": [
+    "Ask about sulfa allergy.",
+    "Check kidney function, blood count and potassium.",
+    "Ask about pregnancy and newborns."
+   ],
+   "watch": [
+    "A rash that spreads, blisters or mouth sores.",
+    "Fever, sore throat or easy bruising.",
+    "High potassium."
+   ],
+   "teach": [
+    "Drink plenty of fluid if allowed.",
+    "Use sun protection.",
+    "Report any rash at once."
+   ],
+   "priorityRule": "A blistering rash is an emergency.",
+   "trap": "Giving it near the end of pregnancy or to a young infant.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antifungals",
+   "name": "Antifungals",
+   "group": "infect",
+   "what": "Damage fungal cells to treat fungal infections.",
+   "examples": [
+    "fluconazole",
+    "nystatin",
+    "terbinafine",
+    "amphotericin B"
+   ],
+   "uses": "Thrush, skin and nail fungus and serious fungal infections.",
+   "before": [
+    "Check liver and kidney tests.",
+    "Check other drugs for interactions.",
+    "For amphotericin B, check potassium and magnesium."
+   ],
+   "watch": [
+    "Nausea or rash.",
+    "Yellow skin or dark urine.",
+    "With IV amphotericin B: fever, chills, low potassium and kidney injury."
+   ],
+   "teach": [
+    "Use it for the full course, even if the skin looks better.",
+    "Hold nystatin liquid in your mouth before swallowing.",
+    "Report yellow skin."
+   ],
+   "priorityRule": "Infusion reactions and low potassium are checked first.",
+   "trap": "Stopping early because the symptoms have gone.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-potassium",
+     "lab-magnesium"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antivirals",
+   "name": "Antivirals",
+   "group": "infect",
+   "what": "Stop viruses from copying themselves. They work against particular viruses only.",
+   "examples": [
+    "acyclovir",
+    "valacyclovir",
+    "oseltamivir",
+    "tenofovir"
+   ],
+   "uses": "Herpes infections, influenza, hepatitis B and HIV, depending on the drug.",
+   "before": [
+    "Check kidney function.",
+    "Ask when symptoms started.",
+    "Ask about other drugs."
+   ],
+   "watch": [
+    "Nausea, headache or diarrhea.",
+    "Less urine.",
+    "Confusion, especially in older adults with kidney disease."
+   ],
+   "teach": [
+    "Start early and take as prescribed.",
+    "Drink fluid if allowed.",
+    "Do not stop HIV or hepatitis drugs without advice."
+   ],
+   "priorityRule": "Kidney function is checked before dosing in frail or older clients.",
+   "trap": "Expecting an antibiotic to treat a virus.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antitubercular-drugs",
+   "name": "Antitubercular drugs",
+   "group": "infect",
+   "what": "Several drugs used together to kill tuberculosis bacteria over a long course.",
+   "examples": [
+    "isoniazid",
+    "rifampin",
+    "pyrazinamide",
+    "ethambutol"
+   ],
+   "uses": "Active and latent tuberculosis.",
+   "before": [
+    "Check liver tests and ask about alcohol use.",
+    "Check vision before ethambutol.",
+    "Ask about birth control."
+   ],
+   "watch": [
+    "Yellow skin, dark urine or nausea.",
+    "Numbness or tingling in hands and feet.",
+    "Blurred vision or colour changes."
+   ],
+   "teach": [
+    "Take every dose for the whole course. Stopping early breeds resistance.",
+    "Rifampin turns urine and tears orange.",
+    "Use extra birth control with rifampin.",
+    "Isoniazid may be given with pyridoxine (a B vitamin)."
+   ],
+   "priorityRule": "Keep airborne precautions for active TB until the client is no longer infectious.",
+   "trap": "Stopping treatment once the cough improves.",
+   "lessonIds": [
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-ppis-and-h2-blockers",
+   "name": "PPIs and H2 blockers",
+   "group": "gut",
+   "what": "Reduce stomach acid. Proton pump inhibitors do it more strongly than H2 blockers.",
+   "examples": [
+    "omeprazole",
+    "pantoprazole",
+    "lansoprazole",
+    "famotidine"
+   ],
+   "uses": "Reflux, ulcers, heartburn and protection during serious illness.",
+   "before": [
+    "Ask about swallowing and stomach symptoms.",
+    "Check kidney function for H2 blockers.",
+    "Ask about other drugs."
+   ],
+   "watch": [
+    "Headache or diarrhea.",
+    "Severe watery diarrhea, which may be C. difficile.",
+    "Confusion in older adults with some H2 blockers.",
+    "With long use: low magnesium, low vitamin B12 and weaker bones."
+   ],
+   "teach": [
+    "Take a PPI before a meal, as the label says.",
+    "Report black stool or trouble swallowing.",
+    "Ask whether you still need it after a while."
+   ],
+   "priorityRule": "Black stool or vomiting blood is urgent.",
+   "trap": "Using acid drugs to hide warning signs such as weight loss or bleeding.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antiemetics",
+   "name": "Antiemetics",
+   "group": "gut",
+   "what": "Stop nausea and vomiting by acting on the brain or gut.",
+   "examples": [
+    "ondansetron",
+    "metoclopramide",
+    "dimenhydrinate",
+    "prochlorperazine"
+   ],
+   "uses": "Nausea and vomiting after surgery, with cancer treatment or from illness.",
+   "before": [
+    "Check the cause and fluid status.",
+    "Ask about heart rhythm problems.",
+    "Ask about other sedating drugs."
+   ],
+   "watch": [
+    "Sleepiness and falls.",
+    "Headache or constipation with ondansetron.",
+    "Unusual movements or stiffness with metoclopramide or prochlorperazine.",
+    "Irregular heartbeat."
+   ],
+   "teach": [
+    "Change position slowly.",
+    "Report odd movements at once.",
+    "Sip fluids often."
+   ],
+   "priorityRule": "Protect the airway of a drowsy client who is vomiting.",
+   "trap": "Missing a bowel obstruction by treating vomiting without finding the cause.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-bronchodilators",
+   "name": "Bronchodilators",
+   "group": "breath",
+   "what": "Relax airway muscles so air moves more easily. Some act fast; others last longer.",
+   "examples": [
+    "salbutamol",
+    "ipratropium",
+    "tiotropium",
+    "salmeterol",
+    "formoterol"
+   ],
+   "uses": "Asthma and COPD.",
+   "before": [
+    "Listen to the lungs and check oxygen saturation.",
+    "Check pulse.",
+    "Watch how the client uses the inhaler."
+   ],
+   "watch": [
+    "Shaking, fast heartbeat or nervousness.",
+    "Dry mouth or trouble passing urine with anticholinergic types.",
+    "Little relief or worse breathing."
+   ],
+   "teach": [
+    "Use the fast reliever for sudden symptoms. The long-acting one is not for attacks.",
+    "Learn the inhaler steps and use a spacer if advised.",
+    "Call emergency services if the reliever does not help."
+   ],
+   "priorityRule": "In an attack, give the fast-acting reliever before anything long-acting.",
+   "trap": "Using a long-acting beta drug alone for asthma.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--medical-emergencies"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-inhaled-corticosteroids",
+   "name": "Inhaled corticosteroids",
+   "group": "breath",
+   "what": "Reduce swelling inside the airways. They prevent attacks but do not relieve a sudden one.",
+   "examples": [
+    "fluticasone",
+    "budesonide",
+    "beclomethasone",
+    "mometasone"
+   ],
+   "uses": "Long-term control of asthma and some COPD.",
+   "before": [
+    "Check breathing and inhaler technique.",
+    "Look in the mouth for white patches."
+   ],
+   "watch": [
+    "Mouth thrush and hoarse voice.",
+    "Cough after use."
+   ],
+   "teach": [
+    "Rinse your mouth and spit after each use.",
+    "Use every day as ordered, even when you feel well.",
+    "If you use a reliever too, use it first when told to."
+   ],
+   "priorityRule": "Sudden breathing trouble needs the reliever, not this drug.",
+   "trap": "Using it as a rescue inhaler.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-antihistamines",
+   "name": "Antihistamines",
+   "group": "breath",
+   "what": "Block histamine to ease allergy symptoms. Older types also cause sleepiness.",
+   "examples": [
+    "diphenhydramine",
+    "hydroxyzine",
+    "cetirizine",
+    "loratadine"
+   ],
+   "uses": "Allergic rhinitis, hives, itching and some nausea or sleep problems.",
+   "before": [
+    "Ask about glaucoma and trouble passing urine.",
+    "Ask about other sedating drugs and age."
+   ],
+   "watch": [
+    "Sleepiness and falls.",
+    "Dry mouth, constipation or urine retention.",
+    "Confusion in older adults.",
+    "Unexpected excitement in children."
+   ],
+   "teach": [
+    "Do not drive if sleepy.",
+    "Do not mix with alcohol.",
+    "Ask before giving to a young child."
+   ],
+   "priorityRule": "An allergic reaction with breathing trouble needs epinephrine first, not an antihistamine.",
+   "trap": "Giving an antihistamine as the first treatment for anaphylaxis.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-physiological-adaptation--medical-emergencies"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-oxytocics",
+   "name": "Oxytocics (uterine stimulants)",
+   "group": "ob",
+   "what": "Make the uterus contract.",
+   "examples": [
+    "oxytocin",
+    "ergonovine",
+    "methylergonovine",
+    "carboprost",
+    "misoprostol"
+   ],
+   "uses": "Starting or helping labour, and preventing or treating bleeding after birth.",
+   "before": [
+    "Check the fetal heart rate and contraction pattern before labour use.",
+    "Check blood pressure before ergot drugs.",
+    "Ask about asthma before carboprost."
+   ],
+   "watch": [
+    "Contractions too frequent or too strong.",
+    "Fetal heart rate changes.",
+    "High blood pressure with ergot drugs.",
+    "Headache or confusion from fluid overload with long oxytocin."
+   ],
+   "teach": [
+    "Tell us about strong pain without a rest between contractions.",
+    "After birth, report heavy bleeding or large clots.",
+    "Report headache or chest pain."
+   ],
+   "priorityRule": "With too many contractions or fetal distress, stop the oxytocin and call.",
+   "trap": "Giving an ergot drug to a client with high blood pressure.",
+   "lessonIds": [
+    "les-health-promotion--ante-intra-postpartum-and-newborn-care",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New obstetric drug card: please check against current Canadian labour protocols."
+  },
+  {
+   "id": "dc-magnesium-sulfate",
+   "name": "Magnesium sulfate",
+   "group": "ob",
+   "what": "Calms nerve and muscle activity. It is used to prevent seizures and to correct low magnesium.",
+   "examples": [
+    "magnesium sulfate"
+   ],
+   "uses": "Preeclampsia and eclampsia, protecting the preterm baby's brain, and low magnesium.",
+   "before": [
+    "Check breathing rate, reflexes, urine output and level of consciousness.",
+    "Check kidney function.",
+    "Have the antidote available."
+   ],
+   "watch": [
+    "Loss of knee reflexes.",
+    "Slow breathing.",
+    "Low urine output.",
+    "Deep sleepiness."
+   ],
+   "teach": [
+    "You may feel warm and flushed.",
+    "Tell the nurse about trouble breathing or weakness.",
+    "Stay in bed with help to move."
+   ],
+   "priorityRule": "Lost reflexes or slow breathing: stop the infusion and give the antidote as ordered.",
+   "trap": "Missing low urine output, which lets magnesium build up.",
+   "lessonIds": [
+    "les-health-promotion--ante-intra-postpartum-and-newborn-care",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "antidoteId": "antidote-magnesium",
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New obstetric drug card: please check monitoring wording against facility protocol."
+  },
+  {
+   "id": "dc-tocolytics",
+   "name": "Tocolytics",
+   "group": "ob",
+   "what": "Relax the uterus to delay preterm birth for a short time.",
+   "examples": [
+    "nifedipine",
+    "indomethacin",
+    "terbutaline"
+   ],
+   "uses": "Delaying preterm labour long enough for steroid treatment or transfer.",
+   "before": [
+    "Check maternal vital signs and fetal heart rate.",
+    "Check for reasons not to delay, such as infection, heavy bleeding or fetal distress.",
+    "Ask about heart disease."
+   ],
+   "watch": [
+    "Low blood pressure or fast heartbeat.",
+    "Chest pain or shortness of breath, which may mean fluid in the lungs.",
+    "Changes in the fetal heart rate."
+   ],
+   "teach": [
+    "Report chest pain, breathlessness or dizziness at once.",
+    "Report contractions that return or fluid leaking.",
+    "Rest as advised."
+   ],
+   "priorityRule": "Breathing trouble in the mother is treated first.",
+   "trap": "Delaying birth when there is infection or heavy bleeding.",
+   "lessonIds": [
+    "les-health-promotion--ante-intra-postpartum-and-newborn-care",
+    "les-pharmacological-parenteral--medication-administration"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New obstetric drug card: tocolytic choice differs between places. Please check."
+  },
+  {
+   "id": "dc-muscle-relaxants",
+   "name": "Muscle relaxants",
+   "group": "immune",
+   "what": "Reduce muscle spasm and stiffness. Most act on the brain or spinal cord.",
+   "examples": [
+    "baclofen",
+    "cyclobenzaprine",
+    "tizanidine",
+    "dantrolene"
+   ],
+   "uses": "Muscle spasm, spasticity from nerve disease and, for dantrolene, malignant hyperthermia.",
+   "before": [
+    "Check other sedating drugs and alcohol.",
+    "Check blood pressure and liver tests.",
+    "Check fall risk."
+   ],
+   "watch": [
+    "Sleepiness, weakness or dizziness.",
+    "Low blood pressure.",
+    "Confusion, especially in older adults."
+   ],
+   "teach": [
+    "Do not drive until you know the effect.",
+    "Do not stop baclofen suddenly.",
+    "Do not drink alcohol."
+   ],
+   "priorityRule": "Safety and breathing come first in a very sleepy client.",
+   "trap": "Stopping baclofen all at once, which can cause seizures.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--expected-actions-outcomes",
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions"
+   ],
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  },
+  {
+   "id": "dc-immunosuppressants",
+   "name": "Immunosuppressants",
+   "group": "immune",
+   "what": "Lower the immune response to stop transplant rejection or calm autoimmune disease.",
+   "examples": [
+    "cyclosporine",
+    "tacrolimus",
+    "mycophenolate",
+    "azathioprine",
+    "methotrexate"
+   ],
+   "uses": "Organ transplant and autoimmune diseases.",
+   "before": [
+    "Look for infection and check the blood count.",
+    "Check kidney and liver tests.",
+    "Ask about pregnancy. Several of these harm the baby."
+   ],
+   "watch": [
+    "Fever, sore throat or other signs of infection.",
+    "Less urine or rising creatinine.",
+    "Easy bruising or mouth sores.",
+    "High blood pressure or tremor."
+   ],
+   "teach": [
+    "Avoid sick people and wash hands often.",
+    "Ask before any vaccine. Live vaccines are usually avoided.",
+    "Never stop a transplant drug on your own.",
+    "Check the methotrexate schedule carefully; taking it too often is dangerous."
+   ],
+   "priorityRule": "Fever in an immunosuppressed client is urgent.",
+   "trap": "Thinking a mild fever is nothing to worry about.",
+   "lessonIds": [
+    "les-pharmacological-parenteral--adverse-effects-contraindications-side-effects-interactions",
+    "les-safety-infection-control--standard-precautions-transmission-based-precautions-surgical-asepsis"
+   ],
+   "refTable": {
+    "title": "Lab values to check",
+    "source": "labs",
+    "ids": [
+     "lab-wbc",
+     "lab-creatinine"
+    ]
+   },
+   "needsReview": true,
+   "reviewKind": "clinical",
+   "reviewNote": "New drug card: please check every point and the wording."
+  }
+ ]
+}

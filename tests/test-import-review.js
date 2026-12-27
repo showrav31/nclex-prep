@@ -6,7 +6,7 @@ const { parseCsv } = require("./csv.js");
 const realRoot = path.join(__dirname, "..");
 let failed = 0;
 const check = (ok, msg) => { console.log((ok ? "✔ " : "✘ ") + msg); if (!ok) failed++; };
-const hashDir = () => { const h = crypto.createHash("sha1"); ["data/questions.json", "data/casestudies.json", "data/syllabus.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f), ...fs.readdirSync(path.join(realRoot, "data/lessons")).map(f => "data/lessons/" + f)].forEach(f => h.update(fs.readFileSync(path.join(realRoot, f)))); return h.digest("hex"); };
+const hashDir = () => { const h = crypto.createHash("sha1"); ["data/questions.json", "data/casestudies.json", "data/syllabus.json", "data/drug-classes.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f), ...fs.readdirSync(path.join(realRoot, "data/lessons")).map(f => "data/lessons/" + f), "data/drug-classes.json"].forEach(f => h.update(fs.readFileSync(path.join(realRoot, f)))); return h.digest("hex"); };
 const realBefore = hashDir();
 
 // ---- the CSV reader
@@ -20,7 +20,7 @@ const realBefore = hashDir();
 // ---- a throwaway copy of the data
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "nclex-ir-"));
 fs.mkdirSync(path.join(tmp, "data/questions"), { recursive: true }); fs.mkdirSync(path.join(tmp, "data/lessons"), { recursive: true });
-["data/questions.json", "data/casestudies.json", "data/syllabus.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f), ...fs.readdirSync(path.join(realRoot, "data/lessons")).map(f => "data/lessons/" + f)].forEach(f => fs.copyFileSync(path.join(realRoot, f), path.join(tmp, f)));
+["data/questions.json", "data/casestudies.json", "data/syllabus.json", "data/drug-classes.json", ...fs.readdirSync(path.join(realRoot, "data/questions")).map(f => "data/questions/" + f), ...fs.readdirSync(path.join(realRoot, "data/lessons")).map(f => "data/lessons/" + f)].forEach(f => fs.copyFileSync(path.join(realRoot, f), path.join(tmp, f)));
 const read = f => JSON.parse(fs.readFileSync(path.join(tmp, f), "utf8"));
 const moc = read("data/questions/management-of-care.json"), pharm = read("data/questions/pharmacological-parenteral.json"), legacy = read("data/questions.json"), cases = read("data/casestudies.json");
 const ID = { ok1: moc.questions[0].id, ok2: pharm.questions[3].id, okLegacy: legacy.questions[2].id, okCase: cases.caseStudies[2].questions[4].id, fix: moc.questions[5].id, remove: pharm.questions[6].id, blank: moc.questions[8].id, maybe: moc.questions[9].id,
@@ -101,6 +101,16 @@ fs.writeFileSync(csvFile, '"id","x"\n"a","b"\n'); check(run([csvFile, "--root", 
   check(strip2(fs.readFileSync(path.join(tmp, lf), "utf8")) === strip2(lineBefore), "the lesson file is otherwise identical (same layout)");
   const lc = importReview({ csv: "﻿" + [LHEAD, lrow(L.a, "FIX", "now wrong")].join("\r\n") + "\r\n", root: tmp, date: "2026-12-14" });
   check(lessonRev(L.a) === undefined && lc.cleared.length === 1, "a lesson that was reviewed OK and now comes back FIX loses its label");
+}
+
+// ---- drug cards: the same columns, read by card id; only `reviewed` is written
+{
+  const df = "data/drug-classes.json", cards = read(df).cards, D = { a: cards[0].id, b: cards[1].id };
+  const snap = () => { const o = read(df); o.cards.forEach(c => delete c.reviewed); return JSON.stringify(o); };
+  const sb = snap();
+  const r = importReview({ csv: `id,reviewer verdict,comments\n${D.a},OK,\n${D.b},FIX,"check the watch list"\ndc-does-not-exist,OK,\n`, root: tmp, date: "2026-12-13" });
+  check(!r.fatal && r.ok.length === 1 && r.fix.length === 1 && r.unknown.length === 1 && read(df).cards[0].reviewed.verdict === "OK" && read(df).cards[1].reviewed === undefined && snap() === sb && r.written.join() === df, "a drug card review sheet is read: OK adds only the reviewed label, FIX changes nothing, no id changes");
+  check(report(r).includes("Drug cards › " + cards[1].name) && report(r).includes("check the watch list"), "the report lists the FIX card with its name and comment");
 }
 
 check(hashDir() === realBefore, "the real question data was never touched by these tests");

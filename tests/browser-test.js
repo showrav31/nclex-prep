@@ -1981,6 +1981,80 @@ const V5 = {
     await ctx.setOffline(false); await ctx.close();
   }
 
+  // U. Drug cards (Learn > Drugs)
+  {
+    const DC = JSON.parse(fs.readFileSync(path.join(root, "data/drug-classes.json"), "utf8"));
+    const REFU = JSON.parse(fs.readFileSync(path.join(root, "data/reference.json"), "utf8"));
+    const clean = errs => errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage();
+    p.errs = []; p.on("pageerror", e => p.errs.push(e.message)); p.on("console", m => m.type() === "error" && p.errs.push(m.text()));
+    await ctx.addInitScript(() => { if (!localStorage.getItem("nclexDash2")) localStorage.setItem("nclexDash2", JSON.stringify({ v: 13, setup: true, name: "Dee", exam: "2028-07-01", minutes: 30, lessons: { read: {} }, prog: { placeSkip: true, installDismiss: true } })); });
+    await p.goto(U + "#home"); await p.waitForSelector("#home.on");
+    check(await p.evaluate(() => DC.state === "" && DC.cards.length === 0), "the drug card file is not loaded at start-up");
+    await p.goto(U + "#learn/syllabus"); await p.waitForSelector("#cats .card");
+    await p.evaluate(() => document.getElementById("c-pharmacological-parenteral").classList.add("open"));
+    await p.click('#c-pharmacological-parenteral button:has-text("Drug cards")'); await p.waitForSelector("#drugList .dcrow");
+    check(await p.$eval("#drugcards", e => e.classList.contains("on")) && (await p.$$("#drugList .dcrow")).length === DC.cards.length && (await p.textContent("#drugCount")).includes(DC.cards.length + " drug classes") && await noSideScroll(p), `the pharmacology category opens Learn > Drugs with all ${DC.cards.length} cards, and nothing scrolls sideways`);
+    check((await p.$$("#drugGroups .chip")).length === DC.groups.length + 1, "there is a filter chip for every class group, plus All");
+    await p.fill("#drugSearch", "warfa");
+    check((await p.$$("#drugList .dcrow")).length === 1 && (await p.textContent("#drugList")).includes("Warfarin"), "search finds a card by a drug name");
+    await p.fill("#drugSearch", "heart failure");
+    check((await p.$$("#drugList .dcrow")).length >= 4, "search finds cards by what they are used for");
+    await p.fill("#drugSearch", "zzzz"); check((await p.textContent("#drugList")).includes("No card matches"), "a search with no result says so");
+    await p.fill("#drugSearch", "");
+    await p.click('#drugGroups .chip[data-g="mind"]');
+    check((await p.$$("#drugList .dcrow")).length === DC.cards.filter(c => c.group === "mind").length, "a group chip filters the list");
+    await p.click('#drugGroups .chip[data-g=""]');
+
+    // every card draws, at 360px, with its parts; antidotes and lab values come from the reference data
+    const bad = [];
+    for (const c of DC.cards) {
+      await p.evaluate(id => openDrugCard(id), c.id); await p.waitForSelector("#sheetBody .lprio");
+      const t = await p.textContent("#sheetBody"), h = c.antidoteId && REFU.highAlert.find(x => x.id === c.antidoteId);
+      if (![c.what, c.trap, c.priorityRule, ...c.before, ...c.watch, ...c.teach].every(x => t.includes(x))) bad.push(c.id + ": a part is missing");
+      if (h ? !t.includes(h.antidote) : !!(await p.$("#sheetBody .dcanti"))) bad.push(c.id + ": antidote line");
+      if (!t.includes("Waiting for a clinical check")) bad.push(c.id + ": review note");
+      await p.evaluate(() => document.querySelectorAll("#sheetBody details").forEach(d => d.open = true));
+      if (!(await noSideScroll(p))) bad.push(c.id + ": sideways scroll");
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    }
+    check(bad.length === 0, `all ${DC.cards.length} cards show every part, their review note and (only where the reference data has one) the antidote, at 360px` + (bad.length ? ": " + bad.slice(0, 5).join(" | ") : ""));
+    await p.click('#drugList .dcrow[data-id="dc-warfarin"]'); await p.waitForSelector("#sheetBody details");
+    await p.evaluate(() => document.querySelectorAll("#sheetBody details").forEach(d => d.open = true));
+    check((await p.textContent("#sheetBody")).includes("2.0 to 3.0"), "the warfarin card shows the INR targets read from the key numbers");
+    await p.goBack(); await p.waitForSelector("#sheet", { state: "hidden" });
+    check(await p.$eval("#drugcards", e => e.classList.contains("on")), "Android Back closes the card and stays on the list");
+
+    // report a problem
+    await p.click('#drugList .dcrow[data-id="dc-digoxin"]'); await p.waitForSelector('#sheetBody button:has-text("Report a problem")');
+    await p.click('#sheetBody button:has-text("Report a problem")'); await p.waitForSelector("#repReasons");
+    await p.click('#repReasons .chip[data-r="unclear"]'); await p.fill("#repNote", "card note"); await p.click('#sheetBody button:has-text("Save my report")');
+    await p.waitForSelector("#sheet", { state: "hidden" });
+    const rep = (await state(p)).reports["dc-digoxin"];
+    check(rep && rep.kind === "drug card" && rep.items[0].topic && rep.items[0].stem.startsWith("Digoxin") && rep.items[0].note === "card note", "a problem report on a drug card is saved with its group, name and note");
+    check((await p.textContent('#drugList .dcrow[data-id="dc-digoxin"]')).includes("reported"), "the list marks the reported card");
+    check((await p.evaluate(() => reportsCsv())).includes("dc-digoxin"), "the report is in the CSV export");
+
+    // the link from a lesson, and back to the lesson
+    await p.evaluate(t => openTopic(t), "pharmacological-parenteral--pharmacological-pain-management"); await p.click("#lessonHead"); await p.waitForSelector("#lessonBody .ldrugs details");
+    const want = DC.cards.filter(c => c.lessonIds.includes("les-pharmacological-parenteral--pharmacological-pain-management"));
+    check((await p.textContent("#lessonBody .ldrugs summary")).includes("See drug card") && (await p.$$("#lessonBody .ldrugs .chip")).length === want.length && !(await p.$eval("#lessonBody .ldrugs details", d => d.open)), `a lesson offers 'See drug cards' (${want.length} on the pain lesson), closed until tapped`);
+    await p.click("#lessonBody .ldrugs summary"); check(await noSideScroll(p), "the drug card chips fit the phone");
+    await p.click('#lessonBody .ldrugs .chip:has-text("Opioids")'); await p.waitForSelector("#sheetBody .dcanti");
+    check((await p.textContent("#sheetBody .dcanti")).includes("Naloxone"), "tapping a chip opens the card, with the antidote from the reference data");
+    await p.click("#sheetBody .dclesson >> nth=0"); await p.waitForSelector("#lessonBody .lsum");
+    check(!!(await p.$("#tpLesson")), "a card links back to its related lesson");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    check(clean(p.errs).length === 0, "no console errors (drug cards)" + (clean(p.errs).length ? ": " + clean(p.errs).join(" | ") : ""));
+
+    // offline
+    await p.waitForFunction(() => OFF.dl.state === "ready", null, { timeout: 40000 });
+    await ctx.setOffline(true); await p.reload(); await p.goto(U + "#learn/drugcards"); await p.waitForSelector("#drugList .dcrow", { timeout: 15000 });
+    await p.click('#drugList .dcrow[data-id="dc-insulin"]'); await p.waitForSelector("#sheetBody .lprio");
+    check((await p.textContent("#sheetBody")).includes("Insulin") && clean(p.errs).length === 0, "offline: the drug cards open from the saved copy, with no console errors");
+    await ctx.setOffline(false); await ctx.close();
+  }
+
   await b.close(); server.close();
   console.log(failed ? `\n${failed} check(s) FAILED` : "\nAll checks passed");
   process.exit(failed ? 1 : 0);
