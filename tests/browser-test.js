@@ -2334,6 +2334,70 @@ const V5 = {
     }
   }
 
+  // W. Visuals tie-in: search and chips, "See it" after a wrong answer, the Home card, and nothing heavier at start
+  {
+    const VD = JSON.parse(fs.readFileSync(path.join(root, "data/visuals.json"), "utf8"));
+    const ctx = await b.newContext({ viewport: { width: 360, height: 740 } }), p = await ctx.newPage(), errs = [];
+    p.on("pageerror", e => errs.push(e.message)); p.on("console", m => m.type() === "error" && errs.push(m.text()));
+    await ctx.addInitScript(s => { if (!localStorage.getItem("nclexDash2")) localStorage.setItem("nclexDash2", s); }, JSON.stringify({ v: LATEST, setup: true, name: "Viz", exam: "2028-07-01", minutes: 30, prog: { placeSkip: true, installDismiss: true } }));
+    await p.goto(U); await p.waitForSelector("#hVizBtn");
+    await p.waitForTimeout(500); // the pictures may be saved for offline use in the background; the page itself must not run or style any of them
+    check(await p.evaluate(() => typeof window.VIZ === "undefined" && !document.querySelector('script[src*="js/viz"], #vzCss')), "the Home card 'Try a visual' loads nothing until it is tapped");
+    const seen = [];
+    for (let i = 0; i < 3; i++) {
+      await p.click("#hVizBtn"); await p.waitForFunction(last => window.VIZ && VIZ.current && VIZ.current() && VIZ.current().ready && VIZ.current().v.id !== last && !document.getElementById("sheet").hidden, seen[i - 1] || "");
+      seen.push(await p.evaluate(() => VIZ.current().v.id));
+      await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    }
+    check(seen.every((id, i) => VD.visuals.some(v => v.id === id) && id !== seen[i - 1]), "'Show me one' opens a random visual, never the same twice in a row");
+
+    await p.goto(U + "#learn/visuals"); await p.waitForSelector("#vizList .vzrow");
+    const rows = () => p.$$eval("#vizList .vzrow", els => els.map(e => e.dataset.id));
+    check((await p.$$("#vizList .vzrow .vzicon")).length === VD.visuals.length, "every row has an icon for its kind");
+    await p.fill("#vizSearch", "tracheostomy");
+    check((await rows()).join() === "vz-tubes" && (await p.textContent("#vizCount")) === "1 visual", "search finds a visual by a word in it");
+    await p.fill("#vizSearch", "zzzz");
+    check((await rows()).length === 0 && (await p.textContent("#vizList")).includes("Nothing matches"), "a search with no match says so");
+    await p.fill("#vizSearch", "");
+    const bad = [];
+    for (const g of VD.groups) {
+      await p.click(`#vizGroups [data-g="${g.id}"]`);
+      const got = await rows(), want = VD.visuals.filter(v => v.group === g.id).map(v => v.id);
+      if (got.join() !== want.join()) bad.push(g.id);
+    }
+    await p.click('#vizGroups [data-g=""]');
+    check(!bad.length && (await rows()).length === VD.visuals.length && await noSideScroll(p), "the group chips filter the list and it still fits 360px" + (bad.length ? ": " + bad.join(", ") : ""));
+
+    // "See it" after a wrong answer in practice, not after a right one, and never in a mock exam
+    await p.goto(U + "#practice/drill"); await p.waitForFunction(() => typeof LOADED !== "undefined" && LOADED.ready);
+    const topics = [...new Set(VD.visuals.flatMap(v => v.topicIds))];
+    const ask = () => p.evaluate(t => { const q = Q.find(x => t.includes(x.topic) && x.type === "mcq"); runQuiz([q], { cat: q.categoryId || "", topic: q.topic }); return JSON.parse(JSON.stringify(q)); }, topics);
+    const q1 = await ask(); await p.waitForSelector("#quiz .opt");
+    await p.click(`#quiz .opt >> nth=${q1.key === 0 ? 1 : 0}`); await p.click("#quiz #qSubmit");
+    await p.waitForSelector("#quiz .seeit button");
+    const n = (await p.$$("#quiz .seeit button")).length;
+    check(n >= 1 && n <= 2 && await noSideScroll(p), "after a wrong answer there is a 'See it' button for a visual of that topic");
+    await p.click("#quiz .seeit button >> nth=0"); await p.waitForFunction(() => VIZ.current() && VIZ.current().ready);
+    check(await p.evaluate(t => VIZ.current().v.topicIds.includes(t), q1.topic), "it opens a matching visual");
+    await p.evaluate(() => closeSheet()); await p.waitForSelector("#sheet", { state: "hidden" });
+    check(!!(await p.$("#quiz .rat")), "closing it returns to the answered question");
+    tapRight.root = "#quiz";
+    const q2 = await ask(); await p.waitForSelector("#quiz .opt"); await tapRight(p, q2); await p.click("#quiz #qSubmit"); await p.waitForSelector("#quiz .rat"); await p.waitForTimeout(200);
+    check(!(await p.$("#quiz .seeit")), "a right answer has no 'See it' button");
+    await p.goto(U + "#practice/mock"); await p.waitForSelector("#mock.on");
+    check(!(await p.$("#mockRun .seeit")) && !fs.readFileSync(path.join(root, "js/mock.js"), "utf8").includes("seeItSlot"), "mock exams never show 'See it'");
+
+    // the install and the data download did not grow by the pictures: only their word file is with the data
+    const SWSRC = fs.readFileSync(path.join(root, "sw.js"), "utf8");
+    const swArr = name => JSON.parse(SWSRC.match(new RegExp("const " + name + " = (\\[[\\s\\S]*?\\]);"))[1].replace(/,\s*\]/, "]"));
+    const size = f => fs.statSync(path.join(root, f)).size;
+    check(swArr("SHELL").concat(swArr("DATA")).filter(f => f.startsWith("js/viz/") || f.includes("visuals")).join() === "data/visuals.json" && size("data/visuals.json") < 200 * 1024 && size("js/viz/engine.js") < 30 * 1024,
+      "performance: of the pictures only their word file (under 200 KB) is in the first download; engine and drawings load later");
+    const clean = errs.filter(e => !/fonts\.g|ERR_INTERNET_DISCONNECTED|ERR_FAILED|Failed to load resource/.test(e));
+    check(!clean.length, "no console errors (visuals tie-in)" + (clean.length ? ": " + clean.slice(0, 5).join(" | ") : ""));
+    await ctx.close();
+  }
+
   await b.close(); server.close();
   console.log(failed ? `\n${failed} check(s) FAILED` : "\nAll checks passed");
   process.exit(failed ? 1 : 0);

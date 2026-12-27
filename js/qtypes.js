@@ -211,6 +211,7 @@ function reviewHtml(q, z) {
   return `<div class="rat"><b class="${z.last ? "ok" : "no"}">${banner}</b>${isNum ? `<br>Answer: <b>${fmtVal(q.key, q)} ${esc(q.unit)}</b>${slip ? `<br><i>Your answer is what you get if ${fmt(slip.why)}</i>` : ""}` : ""}${q.worked ? "" : `<br>${fmt(q.rationale)}`}</div>` +
     (q.worked ? workedHtml(q) : "") + // js/drills.js: generated questions show the worked solution step by step
     (!z.last && typeof lessonButton === "function" ? lessonButton(q) : "") + // js/lessons.js: "Read the lesson" after a wrong answer
+    (!z.last && typeof seeItSlot === "function" ? seeItSlot("topic", q.topic, 2) : "") + // js/app.js: "See it" when a visual matches the topic
     (q.scoring ? `<p class="note">Points: ${z.pts.got} of ${z.pts.max}. Scoring: ${esc(q.scoring)}</p>` : "") + (items.length ? `<details class="whyall" ${(z.last && !isNum) || q.worked ? "" : "open"}><summary>${isNum ? "Working and common slips" : "Why each choice is right or wrong"}</summary>${items.join("")}</details>` : "") +
     reviewEnd(q);
 }

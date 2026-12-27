@@ -10,12 +10,12 @@
                             first screen: the page saves them after every data file, and a picture she opens before that is kept as it arrives.
    A new worker waits until she taps "Update available" (the page never reloads under a quiz or mock exam). Old caches are removed once the
    new data is complete. While a new data version is still downloading, the old copy keeps answering, so offline use never breaks. */
-const VERSION = "v36";
+const VERSION = "v37";
 const DATA_VERSION = "d29";
-const VIZ_VERSION = "z5";
-const SHELL_HASH = "dab145d2207f4fd6"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
+const VIZ_VERSION = "z6";
+const SHELL_HASH = "7543dc34114442c3"; // hash of the app files in SHELL (tests/stamp-sw.js keeps VERSION and this line in step)
 const DATA_HASH = "ac164b12c28dcec4";  // hash of the data files in DATA (the same for DATA_VERSION)
-const VIZ_HASH = "277bd009269d822c";  // hash of the files in VIZ (the same for VIZ_VERSION)
+const VIZ_HASH = "74fa1b943a14d0db";  // hash of the files in VIZ (the same for VIZ_VERSION)
 const SHELL_CACHE = "nclex-shell-" + VERSION;
 const DATA_CACHE = "nclex-data-" + DATA_VERSION;
 const VIZ_CACHE = "nclex-viz-" + VIZ_VERSION;

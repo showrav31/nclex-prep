@@ -38,21 +38,46 @@ const script = src => scripts[src] || (scripts[src] = loadScript(src).catch(e =>
 const moduleFile = id => "js/viz/" + id.slice(3) + ".js";
 const loadModule = v => script(v.kind === "3d" ? "js/viz/engine.js" : "js/viz/flat.js").then(() => script(moduleFile(v.id))).then(() => { if (!mods[v.id]) throw new Error(v.id); });
 
-/* ---------- the list ---------- */
+/* ---------- the list: search, group chips, a small icon for each kind ---------- */
+const VF = { q: "", group: "" };
+const KIND_LABEL = { "3d": "3D model", diagram: "Diagram", animation: "Animation" }, KIND_ICON = { "3d": "🧊", diagram: "🗺️", animation: "🎞️" };
 function renderList() {
   const el = document.getElementById("vizList"); if (!el) return;
+  const box = document.getElementById("vizSearch"), chips = document.getElementById("vizGroups");
+  box.oninput = () => { VF.q = box.value; if (VZ.state === "ready") paintList(); };
+  VF.q = box.value;
   if (VZ.state !== "ready") {
     el.innerHTML = `<p class="note">${VZ.state === "error" ? "Couldn't load the visuals. Check your internet connection and tap Visuals again." : "Loading the visuals…"}</p>`;
+    chips.innerHTML = "";
     if (VZ.state !== "loading") load(renderList);
     return;
   }
-  el.innerHTML = VZ.groups.map(g => {
-    const list = VZ.list.filter(v => v.group === g.id);
-    return list.length ? `<h4 class="sub-h">${esc(g.name)}</h4>${list.map(row).join("")}` : "";
-  }).join("");
+  chips.innerHTML = [["", "All"]].concat(VZ.groups.map(g => [g.id, g.name])).map(([id, name]) => `<button type="button" class="chip ${VF.group === id ? "on" : ""}" aria-pressed="${VF.group === id}" data-g="${id}">${esc(name)}</button>`).join("");
+  chips.querySelectorAll("button").forEach(b => b.onclick = () => { VF.group = b.dataset.g; renderList(); });
+  paintList();
 }
-const KIND_LABEL = { "3d": "3D model", diagram: "Diagram", animation: "Animation" };
-const row = v => `<button type="button" class="vzrow" data-id="${v.id}" onclick="openVisual('${v.id}')"><b>${esc(v.title)}</b>${isReported(v.id) ? ` <span class="pill kn kn-ask">⚑ reported</span>` : ""}<small>${esc(KIND_LABEL[v.kind])} · ${esc(v.summary)}</small></button>`;
+const searchText = v => v.searchText || (v.searchText = [v.title, v.summary, KIND_LABEL[v.kind]].concat(v.parts.map(p => p.label), (v.views || []).map(x => x.label), v.topicIds.map(t => TOPIC[t] ? TOPIC[t].name : "")).join(" ").toLowerCase());
+function paintList() {
+  const el = document.getElementById("vizList"); if (!el) return;
+  const words = VF.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const found = VZ.list.filter(v => (!VF.group || v.group === VF.group) && words.every(w => searchText(v).includes(w)));
+  el.innerHTML = `<p class="note" style="margin:0" id="vizCount">${found.length} visual${found.length === 1 ? "" : "s"}</p>` + (VZ.groups.map(g => {
+    const list = found.filter(v => v.group === g.id);
+    return list.length ? `<h4 class="sub-h">${esc(g.name)}</h4>${list.map(row).join("")}` : "";
+  }).join("") || `<p class="note">Nothing matches. Try a shorter word, or choose “All”.</p>`);
+}
+const row = v => `<button type="button" class="vzrow" data-id="${v.id}" onclick="openVisual('${v.id}')"><span class="vzicon" aria-hidden="true">${KIND_ICON[v.kind]}</span><span><b>${esc(v.title)}</b>${isReported(v.id) ? ` <span class="pill kn kn-ask">⚑ reported</span>` : ""}<small>${esc(KIND_LABEL[v.kind])} · ${esc(v.summary)}</small></span></button>`;
+
+/* the Home card "Try a visual": any one, but not the same twice in a row */
+let lastPick = "";
+function openRandom() {
+  load(() => {
+    const list = VZ.list.filter(v => v.id !== lastPick);
+    if (!list.length) return toast("Couldn't load the visuals. Check your internet connection and try again.");
+    lastPick = list[Math.floor(Math.random() * list.length)].id;
+    openVisual(lastPick);
+  });
+}
 
 /* ---------- one visual ---------- */
 /* the view chips: from the word file, unless the drawing makes them itself (names read from data/reference.json) */
@@ -286,12 +311,12 @@ function fillSlots() {
       if (el.dataset.done) return;
       el.dataset.done = "1";
       const list = el.dataset.lesson ? forLesson(el.dataset.lesson) : forTopic(el.dataset.topic);
-      el.innerHTML = list.map(v => `<button type="button" class="btn ghost small seeitbtn" onclick="openVisual('${v.id}')">👁 See it: ${esc(v.title)}</button>`).join("");
+      el.innerHTML = list.slice(0, +el.dataset.max || list.length).map(v => `<button type="button" class="btn ghost small seeitbtn" onclick="openVisual('${v.id}')">👁 See it: ${esc(v.title)}</button>`).join("");
     });
   });
 }
 
-Object.assign(VIZ, { load, renderList, fillSlots, forTopic, forLesson, data: VZ, modules: mods, current: () => VZ.cur });
+Object.assign(VIZ, { load, renderList, openRandom, fillSlots, forTopic, forLesson, data: VZ, modules: mods, current: () => VZ.cur });
 window.openVisual = openVisual;
 window.vizById = id => VZ.byId[id] || null;
 window.vizGroupName = id => (VZ.groups.find(g => g.id === id) || {}).name || "";
