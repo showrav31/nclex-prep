@@ -52,7 +52,7 @@ function checkVisuals(root) {
     const E = m => errors.push(`${v.id || "(no id)"}: ${m}`);
     if (!/^vz-[a-z0-9]+(-[a-z0-9]+)*$/.test(v.id || "")) E('the id must look like "vz-..."');
     if (ids.has(v.id)) E("duplicate id"); ids.add(v.id);
-    const allowed = ["id", "title", "group", "kind", "topicIds", "lessonIds", "summary", "views", "parts", "steps", "quiz", "refTable", "needsReview", "reviewKind", "reviewNote", "reviewed"];
+    const allowed = ["id", "title", "group", "kind", "topicIds", "lessonIds", "summary", "views", "parts", "steps", "quiz", "quizOrdered", "order", "refTable", "needsReview", "reviewKind", "reviewNote", "reviewed"];
     Object.keys(v).forEach(k => { if (!allowed.includes(k)) E(`unknown field ${k}`); });
     if (registered[v.id] !== v.id.slice(3) + ".js") E(`needs js/viz/${String(v.id).slice(3)}.js with VIZ.add("${v.id}", ...)`);
     text(E, "title", v.title, 6);
@@ -70,7 +70,12 @@ function checkVisuals(root) {
         text(E, `view ${x.id} rhythm note`, x.ecg.note, 25);
       }
     });
-    [].concat(v.refTable || []).forEach(rt => { // a table read from data/reference.json; its numbers are never typed here
+    (v.order || []).forEach((o, i) => { // "put it in order": items are written in the right order
+      text(E, `order ${i + 1} title`, o.title, 8);
+      if (!Array.isArray(o.items) || o.items.length < 3) E(`order ${i + 1} needs at least 3 items`);
+      (o.items || []).forEach((it, k) => { text(E, `order ${i + 1} item ${k + 1}`, it.text, 25); text(E, `order ${i + 1} item ${k + 1} reason`, it.why, 25); });
+    });
+    [].concat(v.refTable || [], ...(v.views || []).map(x => x.refTable || [])).forEach(rt => { // a table read from data/reference.json; its numbers are never typed here
       text(E, "table title", rt.title, 8);
       const ref = json("data/reference.json"), pool = { labs: ref.labs, vitals: ref.vitals, keyNumbers: ref.keyNumbers.items }[rt.source];
       if (!pool) return E(`table source "${rt.source}" is not in data/reference.json`);

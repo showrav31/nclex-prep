@@ -66,3 +66,5 @@
 .vzfact{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
 .vzfact p{margin:2px 0}
 .vzecgbox p{margin:0 0 6px}
+.vzordstart{margin:8px 0}
+.vzordopt{width:100%;text-align:left;font:inherit;color:var(--ink);min-height:44px}
